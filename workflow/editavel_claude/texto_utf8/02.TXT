@@ -120,7 +120,7 @@ FC 1 0 10
 FS 1 1
 WS 1 1
 MD 1
-“Not... a killer?”\
+“Nao e... assassino?”\
 
 FC 2 2 1
 FS 2 1
@@ -405,7 +405,7 @@ MD 2
 FS 1 1
 WS 1 1
 MD 1
-“(Nod)”\
+"(Acena)"\
 
 FC 2 2 11
 FS 2 1
@@ -495,7 +495,7 @@ FC 2 2 11
 FS 2 1
 WS 2 1
 MD 2
-“Eh───right. Sorry I doubted you.”\
+"Eh---certo. Desculpe ter duvidado."\
 
 FC 1 0 9
 FS 1 1
@@ -551,7 +551,7 @@ MD 2
 FS 1 1
 WS 1 1
 MD 1
-“(Nod)”\
+"(Acena)"\
 
 FS 2 1
 WS 2 1
@@ -944,19 +944,19 @@ MP 0 1
 Puxo e o pano enrola nos dedos.
 \
 MP 0 1
- Again and again.
+De novo e de novo.
 \
 MP 0 1
- Rustle.
+Farfalhar.
 \
 MP 0 1
- Rustle. Rustle.
+Farfalhar. Farfalhar.
 \
 MP 0 1
- Rustle. Rustle. Rustle.
+Farfalhar. Farfalhar. Farfalhar.
 \
 MP 0 1
- Rustle. Rustle. Rustle. Rustle.
+Farfalhar. Farfalhar. Farfalhar. Farfalhar.
 \
 MP 0
 Farfalhar. Farfalhar. Farfalhar. Farfalhar. Farfalhar. Farfalhar. Farfalhar. Farfalhar...! Pele. Corpos moldados num lencol. Cascas vazias. A pele de centenas empilhadas ate que a escuridao e a umidade apodreceu e tudo fundiu num horrendo lencol lencol lencol lencol lencol lencol lencol...!!!!
@@ -1035,7 +1035,7 @@ Corro pela trilha.
 \
 MP 0 1
 
-                        I run until dawn.
+                        Corro ate o amanhecer.
 \
 MP 0 1
 
@@ -1051,7 +1051,7 @@ Amaldicoando a mim, nao fujo de mim.
 \
 MP 0 1
 
-                            And before my eyes
+                            E diante dos meus olhos
 \
 MP 0
 
@@ -1085,7 +1085,7 @@ MP 0 1
 O bater de asas negras.
 \
 MP 0 1
- The black eyes draw near.
+Os olhos negros se aproximam.
 \
 MP 0
 Gota, gota. O sangue rubro flui.
@@ -1095,7 +1095,7 @@ MD 0 1
 
 
 
-     ────Dawn approaches.
+     ----A aurora se aproxima.
 \
 MP 0 1
 Nos tornozelos rastejando, algo molhado e escorregadio.
@@ -1285,7 +1285,7 @@ Expulso o ar. E como cuspir fogo.
 
 
 MD 2
-“Can’t...... breathe...”\
+"Nao... consigo... respirar..."\
 
 MD 2
 Visao turva. Sem descanso, nao aguento. Restam dois ou tres dias.
@@ -1473,8 +1473,8 @@ MD 1
 FC 2 2 3
 FS 2 1
 MD 2
-“Same for you. A big difference from someone I
-know.”\
+"Voce tambem. Bem diferente de alguem
+que conheco."\
 
 FS 1 0
 WS 1 0
@@ -1852,7 +1852,7 @@ FC 2 2 9
 FS 2 1
 WS 2 1
 MD 2
-“Who────!?”\
+"Quem----!?"\
 
 FC 2 2 17
 FS 2 1
