@@ -380,8 +380,20 @@ def compile_texts(
                 extended_specs.append(TemplateLineSpec(
                     width=specs[-1].width,
                     indent=specs[-1].indent,
-                    suffix_backslash=specs[-1].suffix_backslash,
+                    suffix_backslash=False,
                 ))
+
+            if len(extended_specs) > len(specs) and specs[-1].suffix_backslash:
+                extended_specs[len(specs) - 1] = TemplateLineSpec(
+                    width=specs[-1].width,
+                    indent=specs[-1].indent,
+                    suffix_backslash=False,
+                )
+                extended_specs[-1] = TemplateLineSpec(
+                    width=extended_specs[-1].width,
+                    indent=extended_specs[-1].indent,
+                    suffix_backslash=True,
+                )
 
             compiled_lines: list[str] = []
             for wrapped_line, spec in zip(wrapped, extended_specs):
