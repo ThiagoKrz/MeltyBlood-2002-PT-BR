@@ -1,0 +1,248 @@
+//（ブロック１４ａ）
+//下志貴03
+EF 0 1 1
+GW 0
+
+//ウインドウ文字位置設定
+WI 0 64 24 28
+
+WI 1 156 32 23
+WI 2 156 336 23
+
+WS 1 0
+WS 2 0
+
+FI 1 24 0
+FI 2 24 296
+
+//顔の番号
+// 0 シオン
+// 1 アルクェイド
+// 2 シエル
+// 3 遠野秋葉
+// 4 翡翠＆琥珀（事実上未使用になります）
+// 5 翡翠
+// 6 琥珀
+// 7 遠野志貴
+// 8 都古有間
+// 9 ネロ
+//10 ワラキアの夜
+//11 弓塚さつき
+//12 レン
+
+
+// 顔ロード 顔管理番号0に顔０（シオン）をロード
+GF 0 0
+// 顔ロード 顔管理番号１に顔３（秋葉）をロード
+GF 1 3
+// 顔ロード 顔管理番号２に顔７（志貴）をロード
+GF 2 7
+//ネロ
+GF 3 9
+//志貴
+GF 4 7
+GF 5 10
+
+// BGロード
+GB 42
+
+// ６０フレームかけてホワイトイン
+EF 0 0 60
+
+
+FS 0 0
+WS 0 0
+
+GB 99
+GB 115
+GB 115
+GB 42 20
+GB 95 90 1
+GB 95
+GB 95 20
+GB 42 60
+GB 42
+
+GB 1 10
+BP 81
+
+FC 2 2 6
+WS 0 0
+FS 2 1
+WS 2 1
+MD 2
+“───It’s over. I don’t know who you are, but don’t
+speak of killers with that face.”\
+
+
+FC 1 4 29
+FS 1 1
+WS 1 1
+MD 1
+“Hu────ha, haha, hahahahaha!
+ No, that was amazing. I have to truly acknowledge
+what it means to be a ‘killer’.”\
+
+
+FC 2 0 7
+FS 2 1
+WS 2 1
+MD 2
+“Shiki, get away from there. Tatari is not
+disappearing. It is too early, so it still has
+some strength.”\
+
+
+FC 2 2 16
+MD 2
+“It is too early......?
+ Sion, what does that mean───”\
+
+
+FC 2 0 7
+MD 2 1
+“When Tatari is fully matured, it becomes a
+‘materialized rumor’ no matter how many times it
+is defeated. Tatari does not exist, it is a
+phenomenon.\
+
+MD 2
+ Even if defeated, it will seek out another
+rumor.”\
+
+
+FC 1 4 29
+MD 1
+“Exactly, Eltnam. Like you said, I appear no
+matter how many times I am defeated. That is how I
+operate in this human world, this museum which I
+amuse myself with.\
+
+MD 1
+ ...... But, this stage is set. For the first
+time, I was defeated by the same ones who caused
+me.\
+
+MD 1
+ ───So how was it, human?
+ Defeating your sin with your sin?”\
+
+
+FC 2 2 16
+MD 2
+“────What──”\
+
+MD 1
+“I am punishment.
+ I became your sin which could not take shape, and
+I am also the phenomenon which will award your
+penalty.\
+
+MD 1
+ Not accepting that, you sinned further to dispel
+it.\
+
+MD 1
+ You penalized yourself with murdering in order to
+eliminate your sin of murder.”\
+
+FC 2 2 10
+MD 2
+“────Bastard. Smiling like that, are you enjoying
+yourself?”\
+
+
+MD 1
+“Yes, very. There have been many short plays until
+now, but never one stunted like this.\
+
+MD 1 1
+ In order to cover up your past, you do the same
+horrible acts you tried to seal away in the first
+place.\
+
+MD 1
+ What skill. I know of nothing compared to humans
+when it comes to glittering emotion.”\
+
+
+FC 2 2 16
+MD 2
+“That’s────”\
+
+
+MD 1
+“But, that’s that.”\
+FS 1 0
+WS 1 0
+FS 2 0
+WS 2 0
+
+SE 2
+GB 17
+
+SE 1
+FC 1 5 4
+FS 1 1
+WS 1 1
+MD 1
+“I will compensate you many times over for ruining
+my fun, boy.”\
+
+
+FC 2 2 10
+FS 2 1
+WS 2 1
+MD 2
+“N, Nrvnqsr......!?”\
+
+
+FC 1 3 0
+MD 1
+“Curses will always return to those who uttered
+them. You are the one who killed yourself.
+Therefore, it is logical that you should be killed
+by your sin.\
+
+MD 1
+ As the one you fear, I am also compelled to carry
+out the curse.”\
+
+
+FC 2 2 16
+MD 2
+“────”\
+
+
+FC 2 0 20
+MD 2
+“Shiki......! His words use Suggestion, do not
+listen to them! Please think only of defeating the
+vampire before you!”\
+
+SE 1
+MD 1
+“Very well. If such a thing was possible, people
+would not be living in such agony.”\
+
+MD 1
+“Now───die by Tatari, human.”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+
+MS 2 2 7 0
+ Who will fight────
+    Shiki
+    Sion\
+
+WS 2 0
+GB 42
+BS 
+
+BT 255 10 11 11
+
+ED
+
+

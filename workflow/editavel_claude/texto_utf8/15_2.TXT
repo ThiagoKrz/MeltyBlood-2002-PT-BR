@@ -1,0 +1,400 @@
+//（ブロック１５）
+//（画面屋敷ロビー）
+EF 0 1 1
+GW 0
+
+//ウインドウ文字位置設定
+WI 0 64 24 28
+
+WI 1 156 32 23
+WI 2 156 336 23
+
+WS 1 0
+WS 2 0
+
+FI 1 24 0
+FI 2 24 296
+
+//顔の番号
+// 0 シオン
+// 1 アルクェイド
+// 2 シエル
+// 3 遠野秋葉
+// 4 翡翠＆琥珀（事実上未使用になります）
+// 5 翡翠
+// 6 琥珀
+// 7 遠野志貴
+// 8 都古有間
+// 9 ネロ
+//10 ワラキアの夜
+//11 弓塚さつき
+//12 レン
+
+
+// 顔ロード 顔管理番号0に顔０（シオン）をロード
+GF 0 0
+// 顔ロード 顔管理番号１に顔３（秋葉）をロード
+GF 1 3
+// 顔ロード 顔管理番号２に顔７（志貴）をロード
+GF 2 7
+GF 3 5
+GF 4 6
+GF 5 8
+
+// ６０フレームかけてホワイトイン
+EF 0 0 60
+
+EF 1 2 30
+
+//（ノーマルパート）
+//（画面・屋敷ロビー）
+
+GB 53
+BP 86
+
+FC 1 1 8
+FS 1 1
+WS 1 1
+MD 1
+“...... I bore so much shame and fought, yet to be
+defeated by Nii-san when he is so small────”\
+
+
+FC 2 2 1
+FS 2 1
+WS 2 1
+MD 2
+“That’s not it, sister.
+ You were simply in a bad position to begin with.
+ Well, I think you’re probably strongest when
+you’re normal.”\
+
+WS 2 0
+
+MD 1
+“Hmph───What kind of power up is this, stupid
+Kohaku...... you will, regret this────”\
+
+
+FC 1 4 1
+MD 1
+“Eh? Huh? H-hey Akiha-sama, if you are going to
+collapse, do it forward, forward! Please collapse
+on Shiki-san......!”\
+
+
+FC 1 1 10
+MD 1
+“Quiet...... You are coming with me,
+Kohaku......!”\
+
+
+FC 1 4 3
+MD 1
+“Kyaーーーー!
+ Stーーーーーーーーーーーーーーーーーーー
+ Oーーーーーーーーーーーーーーーーーーーー
+ Pーーーーーーーーーーーーーーーー!!!!”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+WS 2 0
+
+SE 23
+GB 43
+EF 1 2 120
+GB 125
+
+WS 2 1
+MD 2
+ With a large crash, G-Akiha comes tumbling down.
+ The fleeing Kohaku-san gets pinned underneath.\
+
+FC 2 2 1
+FS 2 1
+MD 2
+“...... It’s over. It’s all over.”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ It may be over, but how does one cope with this?
+ \
+
+FC 1 0 24
+FS 1 1
+WS 1 1
+MD 1
+“...... Shiki. What is this rumbling......?”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ She must have woke from Akiha collapsing.
+ If she shamelessly awoke from that, then she
+probably never lost consciousness in the first
+place.\
+
+FC 2 2 19
+FS 2 1
+WS 2 1
+MD 2
+“That was the end of the person pulling the
+strings.”\
+
+
+FC 1 0 20
+FS 1 1
+WS 1 1
+MD 1
+“...... I see. Then it was not a dream after
+all...... Yes, it is said the Night of Tatari is a
+nightmare, but it was quite the extraordinary
+nightmare.”\
+
+FC 2 2 17
+MD 2
+“I agree, but what do we do? Can it be fixed?”\
+
+
+FC 1 0 5
+MD 1
+“It is not possible. I deal with the unknown, and
+I am unsure I wish to know.”\
+
+FC 2 2 21
+FS 2 1
+WS 2 1
+MD 2
+“Oh man. Then we have to help Kohaku-san,
+then...... hm?”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ With the sound of something like air escaping
+from a balloon, G-Akiha returns to just Akiha.\
+
+
+FC 1 0 3
+FS 1 1
+WS 1 1
+MD 1
+“.....................”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ Sion seems to be having a massive headache.
+ ...... I understand how she feels, but this is
+all for the best.\
+
+MD 2
+ It wouldn’t be good to leave something that big
+just sleeping in the lobby, and having Akiha
+return to normal size does help out Kohaku-san who
+was trapped underneath.\
+
+
+FS 2 0
+MD 2
+“Ah, Ahhhh...... I can’t breathe...... Akiha-sama,
+please forgive meeeeee......”\
+
+
+WS 1 1
+MD 1
+“...... Kohaku, I hope you are prepared......
+first, I will begin by throwing away all those
+suspicious things in your room......”\
+
+
+MD 2
+“Ah, anything but that...... next time, I will
+learn from this failure and perfect a breast
+enhancement drug...”\
+
+
+MD 1
+“How many times must I tell you, I do not need
+that...... well, I will not be fooled again......”
+ \
+
+
+MD 2
+“Oogh, next time it’ll be perfect~~~......”\
+
+WS 1 0
+WS 2 0
+
+FC 2 2 13
+FS 2 1
+WS 2 1
+MD 2
+“.....................”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ It seems the fight between Kohaku-san and Akiha
+is still going on.\
+
+
+FC 2 2 15
+WS 2 1
+FS 2 1
+MD 2
+“...... Sion. Kohaku-san is okay now, right?”\
+
+
+FC 1 0 6
+FS 1 1
+WS 1 1
+MD 1
+“Yes, she is no longer acting as Tatari’s antenna.
+In the first place, she was only a receiver, as a
+third party believing she was a witch was
+necessary.\
+
+MD 1
+ ...... And with her defeat, that also fades away.
+ Unfortunately, Tatari will no longer occur in
+this town.”\
+
+
+FC 2 2 17
+FS 2 1
+WS 2 1
+MD 2
+“??? Unfortunately? What do you mean,
+unfortunately?”\
+
+FC 1 0 5
+FS 1 1
+WS 1 1
+MD 1
+“I meant for me.
+ ...... With Tatari gone, I cannot gain any
+results. I have no more reason to stay in town.”
+ \
+
+
+FC 1 0 3
+MD 1
+“Shiki, I have removed the Etherlite from you.
+ With this, we are no longer connected. Let us say
+goodbye.”\
+
+
+FC 2 2 1
+MD 2
+“Eh───but Sion, you still have to fulfill your
+goals, right?”\
+
+
+FC 1 0 6
+MD 1
+“It is not a matter of fulfilling, as I am now no
+longer able to fulfill them.\
+
+MD 1
+ ...... It is meaningless to say I am unsatisfied.
+ Time is precious, so I must be going.
+ Even if it was only for a short time, I thank you
+for your help.”\
+
+FS 1 0 4
+WS 1 0
+
+FC 2 2 17
+FS 2 1
+WS 2 1
+MD 2
+“Eh────wait, Sion!”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ Sion does not stop.
+ Along with the enigmas of this summer, she
+disappears without anything being brought to
+light.\
+
+FC 2 2 17
+FS 2 1
+MD 2
+“...... It’s a shame, but if she says she has no
+business here...”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ I see the girl off that I spent only a short time
+with. And, behind me,\
+
+FS 2 0
+WS 2 1
+MD 2
+“*mumble* *mumble* ...... how is this, Akiha-sama?
+With this, you can defeat that insensitive
+blockhead Shiki-san......”\
+
+FS 1 0
+WS 1 1
+MD 1
+“ZZzz...... I said, I will not be taken in by your
+words, Kohaku......”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ The two of them hold a conversation as they talk
+in their sleep in the ruins of the lobby.\
+
+
+FC 2 2 15
+FS 2 1
+MD 2
+“...... What a nightmare.”\
+
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ I make a wish.
+ When they wake up, I hope they try and forget
+everything that happened.\
+WS 2 0
+
+GB 42
+
+WS 2 1
+MD 2
+ Well, in the end,
+ this too is
+ a midsummer night’s dream─────\
+
+FS 1 0
+WS 1 0
+FS 2 0
+WS 2 0
+
+GB 42
+
+BS
+
+ED 2
+
+//（画面暗転、エンド）
+
+

@@ -1,0 +1,453 @@
+//（ブロック１４ｂ）
+//（画面・影絵の街）
+//（画面フラッシュ、効果音・ノイズ）
+EF 0 1 1
+GW 0
+
+//ウインドウ文字位置設定
+WI 0 64 24 28
+
+WI 1 156 32 23
+WI 2 156 336 23
+
+WS 1 0
+WS 2 0
+
+FI 1 24 0
+FI 2 24 296
+
+//顔の番号
+// 0 シオン
+// 1 アルクェイド
+// 2 シエル
+// 3 遠野秋葉
+// 4 翡翠＆琥珀（事実上未使用になります）
+// 5 翡翠
+// 6 琥珀
+// 7 遠野志貴
+// 8 都古有間
+// 9 ネロ
+//10 ワラキアの夜
+//11 弓塚さつき
+//12 レン
+
+// 顔ロード 顔管理番号0に顔０（シオン）をロード
+GF 0 0
+// 顔ロード 顔管理番号１に顔３（秋葉）をロード
+GF 1 3
+// 顔ロード 顔管理番号２に顔７（志貴）をロード
+GF 2 7
+// ワラキア
+GF 5 10
+
+// BGロード
+GB 42
+
+// ６０フレームかけてホワイトイン
+EF 0 0 60
+
+FS 0 0
+WS 0 0
+
+GB 99
+GB 116
+GB 116
+GB 42 20
+GB 96 90 1
+GB 96
+GB 96 20
+GB 42 60
+GB 42
+
+GB 5 10
+BP 85
+
+WS 0 0
+FS 2 0
+
+
+SE 1
+FC 1 5 5
+FS 1 1
+WS 1 1
+MD 1
+“A───aAaAAA, AA”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+WS 2 1
+MD 2
+ A warped sound.
+ With discomfortingly grating noises, it retreats.
+ \
+
+
+FC 2 2 6
+FS 2 1
+WS 2 1
+MD 2
+“────”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2 1
+ I focus on the “lines” floating on its body.
+ Were they always thin to begin with? Or maybe
+just a contradiction?\
+
+MD 2
+ There are no lines running throughout the body,
+only a swirling point.\
+
+
+FC 2 2 8
+MD 2
+“Disappear, killer───!”\
+
+FS 2 0
+WS 2 0
+
+SE 11
+GB 42 1
+GB 25 10
+GB 5 4
+
+WS 2 1
+MD 2
+ I strike the point.\
+
+SE 2
+FC 1 5 2
+FS 1 1
+WS 1 1
+MD 1
+“Ki────────KIKI, KIKIKIkiKIKIKIKIKIKI
+KIKIKIKIKIKIKIKIkiKIKIKIKIKIKIKIKIkiKIKIKIKI
+KIKIKIKIKIKIkiKIKIKIKIKIKIKIKIKIkiKIKIKIKIKI
+KIKIKIKIKIKIKIKIKIKIKIKIKI!!!!!!!!!!!”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2 1
+ It sounds like a broken record.
+ It laughs loudly like something rising and
+falling down a hill.\
+
+MD 2
+ Of course, any falling would be into the abyss,
+the theatre basement.\
+
+
+FC 2 0 7
+FS 2 1
+WS 2 1
+MD 2
+“────────”\
+
+
+SE 2
+FC 1 5 2
+FS 1 1
+WS 1 1
+MD 1
+“KI, KIKI, KIKIKiiiKIKIkiiiiiiiinot. stisti.
+Stistististististill, still, still, stillstill
+Stillstillstillstillstillstillstillstillstill
+Stillstillstillstillstillstillstillstillstill \
+
+SE 2
+MD 1
+Stillstillllllllllwithout understanding...Corpse
+(insufficient(execution NOT ENOUGH KILLING  BORING
+  UNSATISFIED  UNSATED KI, KIIKIIKIIKII!\
+
+SE 2
+MD 1
+STANDINGSTANDING, understanding, no understanding
+savage fifth floor tile break linglingling
+killing, killing, KILLING KILLING KILLING KILLING?
+1957w353490───”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ Crumbling.
+ As if the flesh itself became sound and crumbled
+away.\
+
+SE 14
+MD 2
+ The vampire is crumbling.
+ But, as if not sated, it takes the same knife as
+mine and stabs itself repeatedly with it.\
+
+FC 1 5 5
+FS 1 1
+WS 1 1
+MD 1 1
+“Hee, heeheehee, heeheehee there is no prostration
+kneeling final! Even IF IT IS AN utter tragedy
+failure incompetence fame glory allegation this
+chivalrous order given TO me TO me TO me to me \
+
+MD 1
+my brain decays my soul ALREADY lost from THE
+Beginning built again built again built again
+built again far too much!\
+
+MD 1
+Flower OF THE soul  Inflamed AND withered, THE
+nectar OF THE winecups decomposes and brilliant
+songs without exception distributed, alas, this
+priceless season.....................!!!!!!!!!!”\
+
+SE 14
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ Stab. Stab.
+ It screams as if in pleasure as its body
+disappears.\
+
+
+SE 14
+FC 2 2 16
+FS 2 1
+WS 2 1
+MD 2
+“────────”\
+
+SE 14
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ ...... I feel sick.
+ Seeing the end of that which has my own face is
+discomforting.\
+
+FC 2 0 3
+WS 2 1
+FS 2 1
+MD 2
+“...... Shiki, this had nothing to do with you.
+ It did not kill anything. It was unable to resist
+its Tatari nature. The easiest thing for it to
+kill was itself.”\
+
+
+FC 2 2 16
+MD 2
+“────”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ ...... I understand now.
+ After becoming a killer, it was going to
+disappear without killing anything.\
+
+MD 2
+ But, that was a contradiction.
+ So it took the closest and easiest target and
+began to kill its “self”.\
+
+SE 14
+FC 1 5 5
+WS 1 1
+FS 1 1
+MD 1
+“Fu, fufufun, fun, fffffuun, FUN, FuNN, FUNNN,
+fUN──────────!”\
+
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ ...... The fading, unpleasant sound.
+ As it dwindles, I let out a sigh of relief.\
+
+MD 2
+ Certainly, it was difficult watching something
+with my own face break down like that.
+ But, compared to the worst that could happen, it
+was bearable.\
+
+MD 2
+ If things were slightly different, it could’ve
+been Akiha.\
+
+MD 2
+ It’s really only something I’d think about.
+ But, if by some accident things were slightly
+different, and Tatari became Akiha────\
+
+WS 2 0
+GB 42
+BS BGMStop
+
+
+
+FC 2 2 16
+FS 2 1
+WS 2 1
+MD 2
+“────Eh?”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ In that instant.\
+
+
+WS 1 1
+MD 1
+
+
+“─────I SEE, YOu ArE AnxIOus?”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+WS 2 0
+
+GB 41 1
+GB 5 1
+GB 41 1
+GB 5 1
+GB 41
+GB 5
+BP 87
+
+
+FC 2 2 16
+FS 2 1
+WS 2 1
+MD 2
+“Wh-why────!?”\
+
+
+FC 1 5 6
+FS 1 1
+WS 1 1
+MD 1
+“It is simple, Nii-san.
+ You are the one who anxiously thought about me
+becoming a vampire.\
+
+FC 1 1 9
+MD 1
+ Since you suggested it so clearly, Nii-san, it
+was able to become a widespread rumor.”\
+
+
+FC 2 2 16
+MD 2
+“I, I suggested it───!?
+ That’s stupid. I only thought of it just now, so
+it couldn’t have spread......!”\
+
+
+MD 1 1
+“That is only for rumors without an original, you
+know.
+ I will explain it to you, Nii-san.\
+
+MD 1
+ As long as information flows of a rumor where the
+original exists, it is a confirmed reality.\
+
+MD 1
+ There is a Tohno Akiha who drinks blood, so all
+it requires is for the one who remembers it to
+become fearful and thus confirm it.\
+
+MD 1
+ Yes, it is merely presenting something which was
+hiding behind a curtain.”\
+
+
+FC 2 2 10
+MD 2
+“────────”\
+
+FC 1 1 12
+MD 1
+“────But this turnover is really something.
+I have no choice but to use this form to begin the
+curse even with this lack of ability.”\
+
+MD 1
+“Her abilities are limited, but I am quite
+interested in this appearance...... But, things
+cannot climax without a woman’s body to drink
+blood, right?”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ With Akiha’s face, that thing starts to giggle
+with amusement.
+ What a vulgar, unpleasant sound.\
+
+
+FC 2 2 10
+FS 2 1
+WS 2 1
+MD 2
+“Bastard────”\
+
+
+FC 1 1 12
+FS 1 1
+WS 1 1
+MD 1
+“Oh my, it seems you do not like what I am saying.
+ But please do not worry, Nii-san. Very soon, you
+will be unable to hear anything!”\
+
+FS 1 0
+WS 1 0
+
+
+FC 2 0 20
+FS 2 1
+WS 2 1
+MD 2
+“───Shiki!”\
+
+
+FC 2 2 10
+MD 2
+“I know......!
+ It’s Akiha’s form, but it’s a vampire.
+ I’ll have to return it to noise once more......!”
+ \
+
+FS 1 0
+WS 1 0
+FS 2 0
+
+MS 2 2 7 0
+ Who will fight────
+    Shiki
+    Sion\
+
+WS 2 0
+GB 41
+BS
+
+BT 255 13 4 85
+
+ED
+
+

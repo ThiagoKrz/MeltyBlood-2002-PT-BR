@@ -1,0 +1,388 @@
+//（ブロック１２）
+// 画面白
+EF 0 1 1
+GW 0
+
+//ウインドウ文字位置設定
+WI 0 64 24 28
+
+WI 1 156 32 23
+WI 2 156 336 23
+
+WS 1 0
+WS 2 0
+
+FI 1 24 0
+FI 2 24 296
+
+//顔の番号
+// 0 シオン
+// 1 アルクェイド
+// 2 シエル
+// 3 遠野秋葉
+// 4 翡翠＆琥珀（事実上未使用になります）
+// 5 翡翠
+// 6 琥珀
+// 7 遠野志貴
+// 8 都古有間
+// 9 ネロ
+//10 ワラキアの夜
+//11 弓塚さつき
+//12 レン
+
+// 顔ロード 顔管理番号0に顔０（シオン）をロード
+GF 0 0
+// 顔ロード 顔管理番号１に顔10（ワラキア）をロード
+GF 1 10
+// 顔ロード 顔管理番号２に顔７（志貴）をロード
+GF 2 7
+// 顔ロード ネロ
+GF 3 9
+// 顔ロード　ワラキア
+GF 5 10
+
+
+
+// ６０フレームかけてホワイトイン
+EF 0 0 60
+
+GB 22
+
+SE 2
+FC 1 5 3
+FS 1 1
+WS 1 1
+MD 1
+“No way────This, cannot”\
+
+
+FC 2 2 8
+FS 2 1
+WS 2 1
+MD 2
+“────Now!”\
+
+SE 11
+FS 1 0
+WS 1 0
+FS 2 0
+WS 2 0
+
+
+SE 11
+EF 0 1 1
+EF 0 0 1
+SE 12
+EF 0 1 1
+EF 0 0 1
+
+SE 2
+FC 1 5 3
+FS 1 1
+WS 1 1
+MD 1
+“Ah────I’m dis, a, pearing, after finally
+obtaining the body of a True Ancestor, for me to
+disappear, is────!”\
+
+
+FC 2 0 3
+FS 2 1
+WS 2 1
+MD 2
+“More precisely, you are falling.
+ Your calculations included only my numbers.
+ Arcueid knew how Shiki was a wild card, but you
+did not.\
+
+MD 2
+ No, you truly could not comprehend.
+ If you knew, you would never have attacked him
+directly.”\
+
+
+SE 2
+FC 1 5 3
+MD 1
+“────────────”\
+
+SE 2
+FC 1 5 7
+MD 1
+“────────────”\
+
+SE 2
+FC 1 5 2
+MD 1
+“Heh────Are you, okay, with that, Sion Eltnam? If
+I disappear, you will────”\
+
+MD 2
+“All humans will die someday. That is all.
+ But, Walachia...”\
+
+SE 2
+MD 1
+“I can still make it. I can still────”\
+
+MD 2
+“I will not accept you.
+ As long as I live, I will not allow another
+Tatari.”\
+
+SE 3
+MD 1
+“,.────,,,,,────,”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+WS 2 0
+
+GB 43
+GB 43
+GB 43
+GB 19
+
+BP 88
+
+FC 1 2 16
+FS 1 1
+WS 1 1
+MD 1
+“We...... did it?”\
+
+FC 2 0 3
+FS 2 1
+WS 2 1
+MD 2
+“Yes, Tatari has been defeated this time.
+ The Night of Walachia will no longer occur within
+this town.”\
+
+MD 1
+“This town...... Then he is still alive?”\
+
+MD 2
+“...... You cannot annihilate The Night of
+Walachia. The only way would be to return Zepia
+and kill him. However, that cycle will not occur
+for thousands of years.”\
+
+
+FC 1 2 1
+MD 1
+“───Oh. Then, you will...”\
+
+MD 2
+“Nothing has changed from before. I am still
+researching the cure for vampirism, and if The
+Night of Walachia occurs again, I will defeat it.”
+ \
+
+MD 1
+“You mean, alone?”\
+
+
+FC 2 0 0
+MD 2
+“No. The success rate of two people is higher than
+just one.\
+
+MD 2
+ If I will not suffice, I will team up with
+someone else. And I know the world has an endless
+supply of people willing to help.”\
+
+MD 2
+“So, worrying is needless.
+ Please ignore Walachia’s nonsense.
+ I will not be defeated so easily.”\
+
+MD 1
+“────Sion.”\
+
+FC 2 0 25
+MD 2
+“I have to thank you, Shiki.
+ You were my first partner, my first friend.”\
+
+
+MD 2
+“So for now, we must part.
+ Now that Tatari has vanished, the agent will come
+here to capture me.”\
+
+
+FC 1 2 1
+MD 1
+“I see. I guess it can’t be helped.
+ ...... Yeah, in the end, I couldn’t really do
+much.”\
+
+FC 2 0 3
+MD 2
+“Of course, this is my story after all.
+ You were just the audience wrapped up in my
+selfishness────”\
+
+FS 2 0
+MD 2
+ ───But at the same time, the one to lower the
+curtain.\
+
+FC 1 2 17
+FS 1 1
+MD 1
+“Did you say something, Sion?”\
+
+FC 2 0 25
+MD 2
+“No, it’s nothing. Then I will go back now. Shiki,
+you should go back before dawn.”\
+
+FC 1 2 0
+MD 1
+“...... Ah. Then, until next time.
+ If anything happens, let me know. If I can help,
+I will.”\
+
+FC 2 0 23
+MD 2
+“Yes, I will ask without holding back, so prepare
+yourself.”\
+
+
+FC 1 2 3
+MD 1
+“Haha, that sounds weird, Sion.
+ As always, your Japanese is a little off.”\
+
+FC 2 0 2
+MD 2
+“Yes, but, I do not think I am mistaken.”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ After the two of us smile, we part.\
+
+WS 2 0
+
+GB 42
+BS 1
+GB 14
+BP 83
+
+WS 1 1
+MD 1 1
+“Yeah, that’s right. I await the results of your
+research.\
+
+MD 1
+ If you gave up half-way through, I’d feel a
+little scornful of you, so you should also prepare
+yourself.”\
+
+WS 1 0
+
+GB 12
+
+WS 2 1
+MD 2
+ In the end, Shiki said that, as if he saw how I
+really felt. Then, he walked away.
+ In the place where we first fought, I saw him
+off.\
+
+MD 2
+“───He got me good. If he tells me that, then I
+cannot do anything else.”\
+
+MD 2 1
+ I am an overachiever, so scorn isn’t something I
+can tolerate.
+ ...... Well, more than anything else, \
+
+MD 2
+ I cannot break the promise I made with my first
+partner.\
+
+MD 2
+“───Shiki, I have to thank you again.”\
+
+MD 2
+ The way I have to be from now on,
+ My connection to The Night of Walachia.
+ He realized them both yet didn’t say anything. I
+have to thank him for his kindness.\
+
+
+
+MD 2
+“Well then, I must be going.”\
+
+MD 2
+ Will Tatari occur next in Australia or Europe?
+ If things happen quickly, it will be another ten
+years. Until then, I have to keep this body going.
+ However, I can’t succumb.\
+
+MD 2
+ Ah───man, what a heavy promise to make.\
+
+
+MD 2
+“Drinking blood will accelerate the process of
+becoming a vampire.
+ Even if the blood intake problem is solved, I
+have to find the way to resist vampirism.”\
+
+MD 2
+ In that case, what to do is simple.
+ It has been five minutes and ten seconds since
+Shiki and I parted.
+ Just like him, I walk away with a light gait.\
+
+MD 2
+ Walachia is no longer in this country.
+ As long as I live as myself, he will not occur
+here.\
+
+MD 2
+ ...... It was only once.
+ I was only here for a few days.
+ But still, I will never forget this country.\
+
+
+MD 2
+ This is where I made a promise with my first
+friend.
+ Even if we never meet again, I will never stop
+wanting to return here.\
+
+MD 2
+“If I were to make a wish, it would be to continue
+our honeymoon here as long as we could.”\
+WS 2 0
+GB 43
+
+WS 2 1
+MD 2
+ The sound of footsteps.
+ All that remains is the hot, hot summer air,
+ and a single, abiding memory────\
+
+FS 1 0
+WS 1 0
+FS 2 0
+WS 2 0
+BS 1
+
+
+ED 3
+//（画面暗転、スタッフロールへ。ワラキアエンド）
+
+
+

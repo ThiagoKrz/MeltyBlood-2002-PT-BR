@@ -1,0 +1,360 @@
+//（ブロック１３ａ）
+EF 0 1 1
+GW 0
+
+//ウインドウ文字位置設定
+WI 0 64 24 28
+
+WI 1 156 32 23
+WI 2 156 336 23
+
+WS 1 0
+WS 2 0
+
+FI 1 24 0
+FI 2 24 296
+
+//顔の番号
+// 0 シオン
+// 1 アルクェイド
+// 2 シエル
+// 3 遠野秋葉
+// 4 翡翠＆琥珀（事実上未使用になります）
+// 5 翡翠
+// 6 琥珀
+// 7 遠野志貴
+// 8 都古有間
+// 9 ネロ
+//10 ワラキアの夜
+//11 弓塚さつき
+//12 レン
+
+// 顔ロード 顔管理番号0に顔０（シオン）をロード
+GF 0 0
+// 顔ロード 顔管理番号１に顔３（秋葉）をロード
+GF 1 3
+// 顔ロード 顔管理番号２に顔７（志貴）をロード
+GF 2 7
+//　ネロ
+GF 3 9
+//　アルク
+GF 4 1
+//　ワラキア
+GF 5 10
+
+
+// ６０フレームかけてホワイトイン
+EF 0 0 60
+
+EF 0 1 1
+EF 0 0 1
+EF 0 1 1
+EF 0 0 1
+
+GB 22
+
+
+SE 2
+FC 1 4 2
+FS 1 1
+WS 1 1
+MD 1
+“That’s surprising. You really do have some
+aptitude after all, Sion.”\
+
+
+FC 2 0 18
+FS 2 1
+WS 2 1
+MD 2
+“*gasp*, *pant*, ah────with this, I’ll
+finally......!”\
+
+SE 2
+FC 1 4 3
+MD 1
+“Yes, you win. I’ll give you that. So I’ll just
+disappear now.
+ ───And then, you can fight hard again.”\
+
+
+FC 2 0 20
+MD 2
+“......? I, what......?”\
+
+SE 2
+FC 1 5 3
+MD 1
+“Enough of this True AnceSTOR already. I HaVE to
+resume my reaCHINg for the Sixth unTIL the CRImson
+Moon comes OnCE agAIn.”\
+
+
+FC 2 0 20
+MD 2
+“......! Shiki, please kill me......!”\
+
+
+FC 2 2 12
+MD 2
+“Eh──stu, stupid, you think I can do that!?”\
+
+
+FC 2 0 20
+MD 2
+“Just hurry! If you don’t, I’ll────”\
+
+
+SE 2
+FC 1 5 2
+MD 1
+“Become Tatari. My ChiLD, GivE me that WeLL
+prePAred body of Eltnam......!”\
+SE 3
+FS 1 0
+WS 1 0
+FS 2 0
+WS 2 0
+
+
+SE 10
+EF 0 1 1
+EF 0 0 1
+EF 0 1 1
+EF 0 0 1
+GB 43
+GB 43
+GB 43
+GB 43
+GB 19
+
+BP 84
+
+FC 2 2 16
+FS 2 1
+WS 2 1
+MD 2
+“...... What, did something happen......?”\
+
+MD 2
+“......! Sion, are you okay!?”\
+
+
+FC 1 0 25
+FS 1 1
+WS 1 1
+MD 1
+“............... Shi, ki.”\
+
+
+FC 2 2 4
+MD 2
+“...... Thank goodness you’re safe, Sion.”\
+
+
+MD 1
+“............ Yes. But, I did become like this
+after all.”\
+
+FC 2 2 16
+MD 2
+“? What are you say────!”\
+
+FS 2 0
+WS 2 0
+FS 1 0
+WS 1 0
+
+SE 13
+GB 42 1
+GB 25 10
+GB 19 4
+
+
+FC 2 2 16
+FS 2 1
+WS 2 1
+MD 2
+“......! Sion, what are────you saying?
+ Your eyes are, red────”\
+
+
+FC 1 0 1
+FS 1 1
+WS 1 1
+MD 1
+“...... It is as you can see. With Tatari’s
+destruction, I was also at my limit. Tatari’s
+strategy was better than mine.”\
+
+MD 1
+“As Tatari was defeated, Tatari’s vampiric impulse
+and even Tatari’s will were transferred to me and
+now swirl inside my head.\
+
+MD 1
+ Further explanation is unnecessary.
+ I am now completely a Dead Apostle. I have become
+Tatari’s successor.”\
+
+
+MD 2
+“............ No, you’re wrong. That’s not it at
+all. You’re still yourself, right?
+ So───you’re not under his control.”\
+
+MD 1
+“You say I am not Tatari.\
+
+MD 1
+ ...... Yes, that is correct, Shiki.
+ Truthfully, Tatari’s will did not transfer to me.
+What he wished for is beneath me.\
+
+MD 1
+ That is, yes.”\
+
+SE 3
+FC 1 0 25
+MD 1
+“────────”\
+
+FC 1 0 4
+MD 1
+“He is already gone. Tatari will soon be no more.”
+ \
+
+
+FC 2 2 4
+MD 2
+“I see, that’s good. ...... Then, won’t you return
+to normal?”\
+
+FC 1 0 14
+MD 1
+“────No. I am different from before.
+ I can no longer return to being human.”\
+
+MD 1
+“...... With a vampire’s body I was able to resist
+using my force of reason, but that reason has now
+lost.\
+
+FC 1 0 1
+MD 1
+ ...... Even this is painful.
+ But, we did promise.
+ At least I had to explain it to you.”\
+
+
+FC 2 2 16
+MD 2
+“Wha, what are you saying? Tatari is no longer
+here, right? So there’s nothing coercing you
+anymore. You can just act like you did before
+and────”\
+
+FC 1 0 4
+MD 1
+“───Yes, Tatari is gone.
+ However, I can no longer resist a part of me that
+has nothing to do with Tatari at all.”\
+
+FC 1 0 14
+MD 1
+“...... It would have been better if you were not
+here.
+ Maybe I could have resisted.”\
+
+MD 1 1
+“...... Shiki. Those who receive the blood of a
+Dead Apostle are not able to simply just live.\
+
+MD 1
+ As long as they have human emotions left, they
+attack people so as to drive those emotions away.
+ \
+
+MD 1
+ ...... When that stops, they become full
+vampires. Most Dead Apostles just desire human
+blood for sport.”\
+
+MD 1
+“But, I am still young.
+ I cannot take pleasure in drinking blood like
+Tatari nor do I desire blood to become stronger.
+ \
+
+FC 1 0 4
+MD 1
+ I just───want your blood, Shiki.”\
+
+
+FC 2 2 16
+MD 2
+“────Sion, you...”\
+
+
+FC 1 0 4
+MD 1
+“You promised, Shiki.
+ You said you were ready.
+ So───I want you to fulfill that promise.\
+
+MD 1
+ I can’t approve of myself being a vampire.
+ I hate being something that has to steal from
+others to live. I couldn’t bear being like that.”
+ \
+
+MD 1
+“But more than that, I want your blood.
+ If I can’t have it, I should just shoot my brains
+out. But I can’t kill myself. So────”\
+
+
+FC 2 2 6
+MD 2
+“────You want me to kill you?”\
+
+
+MD 1
+“Yes. If not, you will be killed.
+ I am finished.
+ I will lose control if I taste blood.
+ So before that happens────”\
+
+FC 2 2 2
+MD 2
+“...... That’s ridiculous.”\
+
+
+MD 1
+“Come on──please do it, Shiki......!”\
+
+FS 1 0 4
+WS 1 0
+
+
+FC 2 2 10
+FS 2 1
+MD 2
+“...... That’s ridiculous! Shit......! Why do I
+have to go through this again......!”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+WS 2 0
+EF 0 1 1
+EF 0 0 1
+EF 0 1 1
+EF 0 0 1
+GB 43
+
+
+BT 7 11 6 88
+
+ED
+

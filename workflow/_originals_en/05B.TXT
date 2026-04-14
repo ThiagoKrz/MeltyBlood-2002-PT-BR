@@ -1,0 +1,1241 @@
+//（ブロック５ｂ）
+
+// 画面白
+EF 0 1 1
+GW 0
+
+//ウインドウ文字位置設定
+WI 0 64 24 28
+
+WI 1 156 32 23
+WI 2 156 336 23
+
+WS 1 0
+WS 2 0
+
+FI 1 24 0
+FI 2 24 296
+
+//顔の番号
+// 0 シオン
+// 1 アルクェイド
+// 2 シエル
+// 3 遠野秋葉
+// 4 翡翠＆琥珀（事実上未使用になります）
+// 5 翡翠
+// 6 琥珀
+// 7 遠野志貴
+// 8 都古有間
+// 9 ネロ
+//10 ワラキアの夜
+//11 弓塚さつき
+//12 レン
+
+
+// 顔ロード 顔管理番号0に顔０（シオン）をロード
+GF 0 0
+// 顔ロード 顔管理番号１に顔３（秋葉）をロード
+GF 1 3
+// 顔ロード 顔管理番号２に顔７（志貴）をロード
+GF 2 7
+// 顔ロード 顔管理番号３に顔２（シエル）をロード
+GF 3 2
+
+
+// BGロード
+GB 5
+
+// ６０フレームかけてホワイトイン
+EF 0 0 60
+
+SE 11
+EF 0 1 1
+EF 0 0 1
+EF 0 1 1
+EF 0 0 1
+SE 9
+EF 1 1 15
+
+EF 1 0 30
+WS 0 0
+FS 2 0
+WS 2 1
+BP 81
+
+FC 2 2 10
+MD 2
+“Ah, you got me.”\
+
+FS 2 0
+MD 2
+ Wham, thud, thud.
+ After taking Akiha’s (merciless) attack, Akiha’s
+brother Tohno Shiki (that’s me) rolls on the
+ground.\
+
+FC 2 2 10
+FS 2 1
+MD 2
+“Dang, I let my guard down......!”\
+
+FS 2 0
+MD 2
+ ...... I let out those words of regret.
+ If I was truly serious, Akiha would probably
+escalate things as well.\
+
+MD 2
+ Keeping it at this level means I’ll have to be
+the one that holds back.\
+
+MD 2 1
+ I manage to resist Sion’s Etherlite enough to
+lose.
+ Well, I am being the true model of an older
+brother.\
+
+MD 2
+ You could call me the God of Older Brothers.\
+
+FS 2 1
+MD 2
+“Ah...... I can’t, move......”\
+
+FS 2 0
+MD 2
+ The God of Older Brothers acts defeated with all
+of his might.
+ But,\
+
+
+FC 2 0 22
+FS 2 1
+MD 2
+“Shiki, you lost on purpose, didn’t you───!?”\
+
+FC 1 1 5
+FS 1 1
+WS 1 1
+MD 1
+“Nii-san, you held back, didn’t you......!”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ They both yell at me at the same time.
+ I never had much of a chance in the first place.
+ \
+
+FS 1 1
+WS 1 1
+MD 1
+“Do you enjoy making a fool of me so much when you
+hold back!? I demand you stand up and start over,
+Nii-san!”\
+
+FC 2 2 16
+FS 2 1
+WS 2 1
+MD 2
+“D-don’t say that! Maybe I was holding back, but
+you really did hit me hard, so I can’t attack now!
+ \
+
+MD 2
+ And if you knew I was holding back, you could’ve
+held back and listened to me!”\
+
+FC 1 1 11
+MD 1
+“Ah...... That, that is true.”\
+
+FC 2 2 6
+MD 2
+“See? Geez, you’re going to get in trouble one of
+these days, flying off the handle like that.
+Whenever you’re like that it’s bad unless you calm
+down.”\
+
+
+FC 1 0 3
+MD 1
+“──────I understand now.”\
+
+MD 1
+“Then, no matter what happened, you did not intend
+to fight her.”\
+
+
+MD 2
+“Of course. No matter how hard you tell me to, I
+wouldn’t do it.”\
+
+
+MD 1
+“...... Very well. Then I will capture her. Please
+wait on the sides, Shiki.”\
+
+
+MD 2
+“...... Hey now. It isn’t just that I don’t want
+to fight with Akiha, it’s that I don’t want Akiha
+to fight with anyone. If you are looking for a
+fight, I’ll give you one, Sion.”\
+
+FC 1 0 5
+MD 1
+“Can you fight me in your condition?
+ Your chances of victory are extremely low.”\
+
+
+FC 2 2 16
+MD 2
+“I’ll fight anyway. And you probably couldn’t beat
+her. Against someone she doesn’t know, she has no
+mercy. Once she gets serious, she won’t lose.”\
+
+
+FC 1 0 3
+MD 1
+“...... I see, you have given me a few more
+details. Certainly, she is a strong opponent and
+not one to face without preparation.”\
+
+MD 2
+“Then...”\
+
+MD 1
+“...... I understand. Our goal is to search for
+the vampire. I will just have to wait until later
+to obtain a sample from Tohno Akiha. First, we
+must find the vampire.”\
+
+FC 2 2 5
+MD 2
+“───Thank goodness. You anger as easily as Akiha
+does.”\
+
+
+FC 1 0 0
+MD 1
+“She does not have a short temper. It is only
+because you say the things you do. You can tell
+just by looking.”\
+
+
+FC 2 2 16
+MD 2
+“Eh────?”\
+
+FC 1 1 9
+MD 1
+“Oh? Who gets angry easily, Nii-san?”\
+
+FC 2 2 18
+MD 2
+“! N,no, I was wrong... I just let it slip out, I
+just......”\
+
+FC 1 1 1
+MD 1
+“Hm. I will listen very carefully to everything
+you have to say when we get back. ...... And you
+over there, are you really looking for the
+vampire?”\
+
+
+FC 2 0 0
+MD 2
+“That is a fact. I am receiving help from Shiki
+for that purpose.”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ Sion answers without hesitation.
+ ...... Well, that is a fact, but she really
+hasn’t said the most important part, has she?\
+
+FC 1 1 4
+FS 1 1
+WS 1 1
+MD 1
+“In that case, let us make a compromise. I do not
+know what your goal is, but if you will not fight
+me, I will not fight you either.\
+
+MD 1
+ ...... I suppose our goals are the same, so would
+it not be better to talk things over?”\
+
+
+FC 2 2 16
+MD 2
+“? Goals are the same......?”\
+
+
+FC 2 0 3
+MD 2
+“────”\
+
+
+FC 1 1 2
+MD 1
+“Normally I would finish a fight, but I will stop
+here. ...... To be honest, I am interested in your
+abilities.”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ Akiha starts to laugh suspiciously.\
+
+FC 2 0 0
+FS 2 1
+WS 2 1
+MD 2
+“That is true. Having more people would help.”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ Amazingly, Sion agrees right away.\
+
+FS 1 1
+WS 1 1
+MD 1
+“Good, you seem to understand things well.
+ Lately, I have dealt only with someone who will
+not listen, so I think we will get along well.”\
+
+FS 2 1
+WS 2 1
+MD 2
+“I agree. It would be best if we all got along.”
+ \
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ Two girls making eye contact and being in
+agreement.\
+
+FC 2 2 16
+FS 2 1
+WS 2 1
+MD 2
+“...... Uwaa, I have a bad feeling about
+this......”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ A chill runs through me.\
+
+WS 2 0
+BS 
+
+GB 42 20
+
+GB 99
+GB 104
+GB 99
+GB 42 20
+GB 82 90 1
+GB 82
+GB 82 20
+GB 42 60 1
+GB 42
+
+GB 13 60 2
+BP 83
+WS 2 1
+
+MD 2
+ Explaining things was rather quick.\
+
+MD 2
+ About how Sion was wanting to cure vampirism and
+how we needed to negotiate with Arcueid.\
+
+MD 2
+ And how I was looking for the rumored vampire.\
+
+MD 2
+ And how our goals overlapped so we patrolled the
+town.\
+
+
+FC 1 1 0
+FS 1 1
+WS 1 1
+MD 1
+“I understand. Certainly, you do seem to need
+Nii-san’s help.”\
+
+MD 1
+“If there is any fault here, it is only with
+Nii-san for doing things on his own. I must also
+scold Hisui for allowing this behavior.”\
+
+FC 2 2 1
+FS 2 1
+MD 2
+“Hisui has nothing to do with this. I snuck out
+from under her watch to go outside.”\
+
+
+FC 1 1 1
+MD 1
+“That may be true, but she does check up on your
+room periodically, right? She had to have realized
+you were not there.”\
+
+
+FC 2 2 17
+MD 2
+“...... Uh, that’s because I masterfully crafted a
+fake Shiki-kun doll and wrapped cardboard around
+it to help camouflage it...”\
+
+FC 1 1 4
+MD 1
+“There are no servants in our house who would be
+fooled by such a teddy bear. In the first place,
+how did you ever get such a thing, Nii-san?”\
+
+
+FC 2 2 21
+MD 2
+“Uh, it was Miyako-chan’s birthday present, but
+for some reason I ended up getting it.”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ It happened a little bit ago.
+ I heard from Keiko-san that Miyako-chan wanted
+some elegant glasses, but Miyako-chan didn’t say
+anything.\
+
+MD 2
+ And when it was time to go, Miyako-chan suddenly
+appeared carrying the large bear, saying “just
+take it, okay?”\
+
+MD 2
+ That is how my room ended up with a half-dead
+teddy bear looking like it was on the receiving
+end of a Hachimon Kaida.\
+
+
+FC 1 1 1
+FS 1 1
+WS 1 1
+MD 1
+“Is that so? Even though she is not too bright,
+sometimes she is quick on the uptake.”\
+
+
+FC 2 2 15
+FS 2 1
+WS 2 1
+MD 2
+“It’s because the Arimas did take care of me.
+ ...... Well, it was Keiko-san who told me to come
+over because it was Miyako-chan’s birthday
+though.”\
+
+FC 1 1 1
+MD 1
+“That is true. You do not appear to be one who
+would remember a girl’s birthday.”\
+
+
+FC 2 2 21
+MD 2
+“Uh───well, I do remember, but...”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ It usually ends up being the day after.\
+
+
+FC 1 0 0
+FS 1 1
+WS 1 1
+MD 1
+“Are the two of you finished?”\
+
+
+FC 2 2 11
+MD 2
+“Eh!? Ah, uh, yeah, whenever is good.”\
+
+FC 2 1 3
+MD 2
+“Yes, forgive me. We were carried away in our
+conversation.”\
+
+MD 1
+“Then we will return to the main topic. Tohno
+Akiha, why are you wandering the streets at
+night?”\
+
+
+FC 2 1 4
+MD 2
+“The same reason as Nii-san. I wanted to confirm
+the rumor of the vampire in town.”\
+
+
+FC 2 2 1
+MD 2
+“I thought so, but why? Since it’s you, um...”\
+
+
+FC 2 1 1
+MD 2
+“You think I would use others? Yes, normally I
+would not do this myself, but because of what
+happened last year, it is something I must do
+myself.”\
+
+FC 2 2 14
+MD 2
+“What’s that about?”\
+
+FC 2 1 11
+MD 2
+“Wh-‘what’s that about?’ That’s────”\
+
+
+FC 1 0 0
+FS 1 1
+WS 1 1
+MD 1
+“It deals with the dark side of the Tohno family.
+The events of last year dealt with the concealment
+of Tohno SHIKI’s existence.\
+
+MD 1
+ The managing of this region’s darkness falls upon
+the Tohno family; if they were seen as incapable,
+it would destroy the equilibrium of the area.”\
+
+
+FC 2 1 4
+MD 2
+“...... As you say. Such investigation is normally
+delegated to branch families. But if it deals with
+Tohno SHIKI, it cannot be given to them to handle.\
+
+MD 2
+ After all, Tohno SHIKI was my brother. If it was
+known he was not punished for succumbing to the
+Tohno blood───”\
+
+
+MD 1
+“There would be no standing for the founding Tohno
+family or for the eldest son Shiki.\
+
+MD 1
+ Is that why the Tohno family stood aside during
+the abnormal incident last year?\
+
+MD 1
+ Which is why it has no choice to act itself if
+this vampire is an extension of the events last
+year.”\
+
+
+MD 2
+“Yes, but the only people to be trusted are Hisui
+and Kohaku. We cannot have them encounter a
+vampire, correct? That is why I have to face this
+problem myself.”\
+
+
+FC 2 2 1
+MD 2
+“...... Oh, is that it? I understand perfectly
+well.”\
+
+MD 2 1
+“But Akiha, aren’t you being a little rash? If you
+knew it was a vampire from the beginning, isn’t it
+dangerous by yourself?\
+
+MD 2
+ I’ll deal with the vampire, so you should go back
+to the mansion.”\
+
+
+FC 2 1 1
+MD 2
+“That is unacceptable. It is the duty of the Tohno
+family to deal with non-humans in this town.
+ ...... We lost the initiative last year, but we
+must settle this before any victims appear.”\
+
+FC 2 2 0
+MD 2
+“Of course, so let me and Sion handle it. It’s
+okay if you just watch things at the mansion.”\
+
+
+FC 2 1 4
+MD 2
+“Nii-san, if you are worried about me, then I will
+be angry. This is my duty as the head of the Tohno
+family, not some cheap sense of justice. I am
+just-”\
+
+
+FC 1 0 3
+MD 1
+“Could you leave the argument at that?
+ Shiki, I think Tohno Akiha’s actions are
+correct.”\
+
+
+FC 2 2 1
+MD 2
+“...... I know that. But she is by herself. If
+anything happened, I-”\
+
+MD 1
+“Both of you are by yourselves, correct? So you
+should work together.”\
+
+MD 1
+“How is this? Since our goals are the same, we
+should all work together.\
+
+MD 1 1
+ Frankly, her abilities in combat are easier to
+understand than yours, Shiki. You are a wild card,
+but your strength is not reliable.\
+
+MD 1
+ Tohno Akiha is a queen when it comes to getting
+results.”\
+
+
+FC 2 2 1
+MD 2
+“.....................”\
+
+
+MD 1
+“Tohno Akiha. Your opinion of this is?”\
+
+
+FC 2 1 2
+MD 2
+“It goes without saying, right? I find no flaws in
+your plan.”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ Akiha smiles and extends her hand.\
+
+FC 1 0 0
+FS 1 1
+WS 1 1
+MD 1
+“────”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ After freezing for a moment, Sion returns Akiha’s
+handshake with some difficulty.\
+
+
+FC 2 2 17
+FS 2 1
+WS 2 1
+MD 2
+“...... Man. More than anything else, I wanted to
+avoid getting you all involved.”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ Akiha, Hisui, and Kohaku-san are my symbols of
+peaceful living.
+ So I didn’t want them to be involved in this
+bloody affair.\
+
+
+FC 2 2 1
+FS 2 1
+WS 2 1
+MD 2
+“Oh well. But that’s enough for tonight. It’ll
+soon be dawn, so the vampire won’t be around.”\
+
+FC 1 1 0
+FS 1 1
+WS 1 1
+MD 1
+“That is true. ...... Yes, let’s end here for
+now.”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ And then,
+ Akiha whispers something in Sion’s ear.\
+
+
+FC 1 1 2
+FS 1 1
+WS 1 1
+MD 1
+“...... By the way. It seems you did something to
+Nii-san. What was it?”\
+
+
+FC 2 0 3
+FS 2 1
+WS 2 1
+MD 2
+“...... The Etherlite? It......”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ They start to talk between themselves.
+ It’s hard to hear them, but it appears she is
+explaining how she persuaded (coerced) me to help
+her.\
+
+FC 1 1 1
+FS 1 1
+WS 1 1
+MD 1
+“...... Yes, yes, I see......”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ The Lady Akiha seems to be eagerly paying
+attention.\
+
+
+FS 1 1
+WS 1 1
+MD 1
+“Then, that means────”\
+
+
+FS 2 1
+WS 2 1
+MD 2
+“You cannot take away their free will, but you can
+restrain and oversee their actions.”\
+
+
+FC 1 1 2
+FS 1 1
+WS 1 1
+MD 1
+“────That is absolutely wonderful!”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ A resounding shout.
+ Akiha-san tightens her fists as she says
+“wonderful”.\
+
+
+FC 1 1 5
+FS 1 1
+WS 1 1
+MD 1
+“Sion, do you have a place to stay!?”\
+
+FS 2 1
+WS 2 1
+MD 2
+“No, I do not have a fixed location.”\
+
+
+FC 1 1 2
+MD 1
+“Then it’s decided. From now on, please feel free
+to use our mansion. We can talk as much as we
+please there!”\
+
+FS 1 0 4
+WS 1 0
+FS 2 0 4
+WS 2 0
+
+WS 2 1
+
+MD 2
+ Akiha pulls and tugs at Sion insistently.\
+
+
+FC 2 2 17
+FS 2 1
+WS 2 1
+MD 2
+“............ *Sigh*”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ I guess it can’t be helped.
+ Sighing, I follow the two of them back.\
+
+WS 2 0
+GB 42 120 1
+BS 1
+
+GB 42
+GB 42
+
+BP 82
+
+GB 16 60 1
+
+WS 2 1
+MD 2
+ And it’s night again.
+ The three of us go looking around town.
+ It seems Sion and Akiha have hit it off,
+because...\
+
+FC 1 1 4
+FS 1 1
+WS 1 1
+MD 1
+“So you’re saying the rumors in town are centered
+in three areas, Sion?”\
+
+
+FC 2 0 3
+FS 2 1
+WS 2 1
+MD 2
+“Yes. There are three models for the ‘Return of
+Last Year’s Serial Killer’.\
+
+MD 2
+ There is one rumor which involves a blonde,
+female vampire.”\
+
+
+FC 1 1 1
+MD 1
+“Hmph, that is not a rumor, but reality. Rumors
+happen because she willfully walks around town.”
+ \
+
+
+FC 2 0 6
+MD 2 1
+“However, you cannot speak of others. The long,
+black-haired killer must be based upon you.\
+
+MD 2
+ Even though you have not appeared before as many
+people as Shiki or the True Ancestor, your actions
+have carried a lot of weight.”\
+
+
+FC 1 1 3
+MD 1
+“Ah...... certainly, I must be cautious. I will
+take care from now on, so let us leave that
+aside.”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ Their conversation seems very harmonious.\
+
+MD 2
+ Speaking of harmonious, Sion has removed her
+Etherlite from me.\
+
+MD 2
+ Sion nodded in understanding after Akiha said,
+“he is my Nii-san, so...”\
+
+
+FC 2 2 1
+FS 2 1
+WS 2 1
+MD 2
+“Hey you two, let’s go. The back alley and the
+main street seem pretty empty, so next will be the
+park.”\
+
+
+FS 1 1
+WS 1 1
+MD 1
+“Yes, if we cannot find anything out of the
+ordinary, we should try something else.”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+WS 2 0
+
+GB 42 60 2
+GB 11
+WS 2 1
+
+MD 2
+ The town is just as usual.
+ After baking during the day, heat still rises
+from the streets at night.\
+
+MD 2
+ There is no wind; there are neither cars nor
+people on the street.
+ The only things to be seen are the solitary
+lights of various vending machines.\
+
+MD 2
+ Come to think of it, it’s almost like a picture
+someone drew.
+ Just like a photograph.\
+
+MD 2
+ The sunshine and the insubstantial rumors these
+past few days.
+ Thanks to that, the silent town riddled with
+fiction barely seems real────\
+
+WS 2 0
+GB 42
+BS 1
+
+GB 33
+GB 13
+
+FC 2 1 4
+FS 2 1
+WS 2 1
+MD 2
+“I do not detect anything out of place here.
+ ...... It seems to have ran away. Perhaps the
+rumored vampire does not want to hunt people like
+us.”\
+
+
+FC 1 0 0
+FS 1 1
+WS 1 1
+MD 1
+“...... Akiha. There is some merit to using
+someone as a decoy, but you are not suited for it.
+ It would have to be someone who does not possess
+such solid air of unearthliness about them.”\
+
+FC 2 1 1
+MD 2 1
+“Oh my, that’s a little rude, Sion. Could you not
+say I have an air of wisdom instead? Furthermore,
+you are not one to speak so of others.\
+
+MD 2
+ You may have a point, but the way I see it────”
+ \
+
+
+SE 13
+
+FC 2 2 9
+MD 2
+“────! Look out, Sion!”\
+
+
+FC 1 0 20
+MD 1
+“!?”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+WS 2 0
+
+SE 15
+EF 0 1 1
+EF 0 0 1
+SE 15
+EF 0 1 1
+EF 0 0 1
+
+BP 81
+
+FC 2 2 15
+FS 2 1
+WS 2 1
+MD 2
+“Who────”\
+
+
+FC 1 3 1
+FS 1 1
+WS 1 1
+MD 1
+“That is my line. Why are you with her?”\
+
+
+FC 2 0 7
+FS 2 1
+WS 2 1
+MD 2
+“────”\
+
+FC 2 1 4
+MD 2
+“────”\
+
+FC 2 2 17
+MD 2
+“Se-Senpai......!?”\
+
+
+MD 1 1
+“...... And Akiha-san, too? That means this cannot
+be the worst possible situation───unless of course
+if this Tohno Akiha is a fake, then it will be
+even worse.\
+
+MD 1
+ Are you the real Akiha-san?”\
+
+FC 2 2 9
+MD 2
+“? Real? Why are you asking for something so
+obvious? No, more importantly, why did you throw
+your Black Keys all of a sudden!?”\
+
+
+FC 2 1 4
+MD 2
+“...... Sion. Nii-san bursting in is a little
+troublesome. Could you please silence him a
+little?”\
+
+
+FC 2 0 3
+MD 2
+“...... (nod)”\
+
+FC 2 2 11
+MD 2
+“────!, ────, ────!”\
+
+
+FC 2 1 2
+MD 2
+“Very well done. ───Now then, shall we talk things
+over, Senpai?”\
+
+
+FC 1 3 1
+MD 1
+“...... (It seems Tohno-kun is just wrapped up in
+this......)”\
+
+FC 1 3 3
+MD 1
+“Very well. It seems only Tohno-kun doesn’t know
+what is going on.
+ Do you have anything to add, Akiha-san?”\
+
+
+FC 2 1 4
+MD 2
+“It goes without saying. I am none other than
+Tohno Akiha. And what of you, are you the real
+Senpai?\
+
+MD 2
+ I always knew you were a little wild, but I never
+pictured you to be a rogue that would attack
+people for no reason.”\
+
+
+MD 1
+“...... I see. Then you are simply protecting
+Tohno-kun. Then I will leave you alone. You two,
+please do not interfere with this.”\
+
+
+FC 2 1 4
+MD 2
+“────(Clench)”\
+
+
+MD 1
+“Now then, Sion Eltnam Atlasia.
+ An order has been issued by The Church to take
+you into protective custody, or failing that, to
+capture you by any means necessary.\
+
+MD 1
+ A similar request has been issued by the Atlas
+Association. Do you have anything to say in your
+defense?”\
+
+
+FC 2 0 7
+MD 2
+“──I have nothing to say. But I will not let you
+capture me. If you try, you will be destroyed.”\
+
+
+MD 1 1
+“You will not comply with The Church’s orders?
+...... Very well──As an agent of The Church, I am
+placing you under arrest.\
+
+MD 1
+ I have no intention of currying favor with the
+Magi Association, but you are an existence which
+must be punished.”\
+
+
+FC 2 0 22
+MD 2
+“────”\
+
+FC 2 1 2
+MD 2
+“Is that all? You made a big speech, but that’s
+all you want to do? I have to remember that you
+have not progressed at all.
+ In the end, you are just a dog of The Church.”\
+
+FC 1 3 1
+MD 1
+“───What does that mean, Akiha-san?”\
+
+
+MD 2
+“Is it not true? You all view things only in black
+and white. If someone is ‘black’, no matter how
+good they are, you ignore it and kill them.
+ Really, just what century are you all from?\
+
+MD 2
+ All the same, I thought you were different.
+ After all, were you not ‘black’ once?”\
+
+
+MD 1
+“───Are you grouping me with yourself, Tohno
+Akiha?”\
+
+
+MD 2
+“Yes. No matter what the present, you cannot
+change the past.”\
+
+FC 1 3 3
+MD 1
+“...... Very well, this makes matters more
+expedient. I will take time to cross-examine you
+about what you have been doing these past few
+days.”\
+
+
+FC 2 1 4
+MD 2
+“────Oh? And what does that mean, Senpai?”\
+
+MD 1
+“Is it not obvious? All rumors have some grain of
+truth.\
+
+MD 1
+ In the rumors about vampires, a girl with long
+black hair appears. As an agent of The Church, it
+is my duty to investigate the truth of this
+matter.”\
+
+MD 2
+“Yes. I am completely innocent, but please feel
+free to investigate all you want, Senpai.\
+
+MD 2
+ ───However,
+ If you so much as try and come near me, it will
+cost you.”\
+
+
+MD 1
+“I look forward to it. Between my cost and your
+humiliation, I will make yours the greater───!”\
+
+FS 1 0 4
+WS 1 0
+
+FC 2 1 5
+MD 2
+“She’s coming, Sion. Be careful!”\
+
+FC 2 0 20
+MD 2
+“I understand. Shiki, I have released you, so
+please fight!”\
+
+
+FC 2 2 15
+MD 2
+“───Oh, I can move...... Wait, what is this!?
+ You’re all just making a big fuss, do you want to
+fight so badly──!?”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+
+MS 2 3 7 0 3
+ Who will fight────
+    Shiki
+    Sion
+    Akiha\
+
+WS 2 0
+
+GB 43
+BS
+
+BT 255 2 8 12
+
+
+ED
+

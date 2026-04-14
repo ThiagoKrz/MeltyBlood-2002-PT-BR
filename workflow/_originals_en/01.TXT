@@ -1,0 +1,793 @@
+// 画面白
+EF 0 3 1
+GW 0
+
+//ウインドウ文字位置設定
+WI 0 64 24 28
+
+WI 1 156 32 23
+WI 2 156 336 23
+
+WS 1 0
+WS 2 0
+
+FI 1 24 0
+FI 2 24 296
+
+
+//顔の番号
+// 0 シオン
+// 1 アルクェイド
+// 2 シエル
+// 3 遠野秋葉
+// 4 翡翠＆琥珀（事実上未使用になります）
+// 5 翡翠
+// 6 琥珀
+// 7 遠野志貴
+// 8 都古有間
+// 9 ネロ
+//10 ワラキアの夜
+//11 弓塚さつき
+//12 レン
+
+
+// 顔ロード 顔管理番号0に顔０（シオン）をロード
+GF 0 0
+// 顔ロード 顔管理番号１に顔３（秋葉）をロード
+GF 1 3
+// 顔ロード 顔管理番号２に顔７（志貴）をロード
+GF 2 7
+
+// BGロード
+GB 42
+
+// ６０フレームかけてホワイトイン
+EF 0 2 60
+
+FS 0 0
+WS 0 0
+
+GB 99
+GB 100
+GB 99
+GB 42 20
+GB 77 90 1
+GB 77
+GB 77 20
+GB 42 60 1
+GB 42
+
+WS 0 1
+FS 2 0
+WS 2 0
+
+GB 42
+BP 84
+GB 27 90 2
+MD 0
+
+
+
+
+
+
+
+      “Sion Eltnam Sokaris.
+       Hereby decreed as candidate for Academy Director.”\
+
+
+MD 0 1
+
+
+
+ The grim face of the university president reading the edict.
+\
+MP 0 1
+ The students and the teachers look at each other, wide-eyed.
+\
+MP 0 1
+ Unhushed whispers rise and hundreds of eyes face me.
+\
+MP 0 1
+ Surprise. I’m astonished, I never would have thought it.
+\
+MP 0 1
+ Blame. Unforgivable.
+\
+MP 0 1
+ Denial. I can’t believe it.
+\
+MP 0
+ Other words I can’t make out, blending together into sounds as
+arcane as the syllables of a spell.\
+
+MD 0
+
+
+
+
+
+
+“Henceforth, Sion Eltnam will be Sion Eltnam Atlasia.
+ She will be accorded the privileges and respect of an
+instructor and have the same status as ambassador-at-large.”\
+
+
+MD 0 1
+
+
+
+ The words of the university president are absolute.
+\
+MP 0 1
+ Not just because of the authority of his position, but because
+the words make it clear it is a command.
+\
+MP 0
+ There is no protest from the audience, only more glares
+directed at me.\
+
+
+MD 0 1
+
+
+
+“────”
+\
+MP 0 1
+ It’s not as though I’ve suddenly changed.
+\
+MP 0 1
+ Of all those gathered in the great hall, only the university
+president and I seem calm.
+\
+MP 0 1
+ As for everyone else──the students and even the teachers are
+dumbfounded with surprise.
+\
+MP 0 1
+ I suppose it is natural.
+\
+MP 0 1
+ I am now Sion Eltnam Atlasia.
+\
+MP 0 1
+ Those given the name of Atlas are chosen to represent this
+Academy.
+\
+MP 0
+ No one guessed that out of all the students and faculty, it
+would be an Eltnam.\
+
+MD 0 1
+
+
+
+“────────”
+\
+MP 0 1
+ Of course, I was calm.
+\
+MP 0 1
+ Not that I was informed beforehand I would be given the name
+Atlasia.
+\
+MP 0 1
+ Simply that among the Atlas Association, I was the only one
+with the requisite power.
+\
+MP 0
+
+ Instead of being surprised, it was rather natural to be bored.\
+
+MD 0 1
+
+
+
+ ...... Just what has changed in my life since then?
+\
+MP 0 1
+ I do not look any different in the mirror.
+\
+MP 0 1
+ Since I was an Eltnam, a once-noble house, the others treated
+me with contempt.
+\
+MP 0 1
+ I excelled as a student to erase the sin of my ancestor.
+\
+MP 0 1
+ The others wanted only to have me removed.
+\
+MP 0 1
+ As long as I was the top student in the class, all they could
+do was ignore me.
+\
+MP 0
+ Once I became Atlasia, I had the power to remove them.\
+
+MD 0 1
+
+
+
+ They were afraid of my retribution.
+\
+MP 0 1
+ They probably believed I would treat them in the same manner
+they treated me.
+\
+MP 0 1
+
+ They did not want to receive any contempt.
+\
+MP 0 1
+ I am a noble.
+\
+MP 0 1
+ The blood of the sinner Eltnam runs through me, but I am not
+ruled by my emotions.
+\
+MP 0
+ In the first place, I do not feel any emotions towards them
+anyway.\
+
+MD 0 1
+
+
+
+ If they wished to distance me, then I will keep them distant.
+\
+MP 0 1
+ That will not change from before.
+\
+MP 0 1
+ I do not need anyone, so I do not need to associate with them.
+\
+MP 0
+
+ I already had the needed laboratory, so I just continued to
+excel in my studies.\
+WS 0 0
+GB 42
+WS 0 1
+MD 0 1
+
+
+
+
+
+
+         It was eight years ago.
+         What was correct? What was mistaken?
+\
+MP 0
+
+         ────Even now I don’t really know for certain.\
+
+
+WS 0 0
+GB 42
+BS
+EF 0 3 30
+GB 11
+EF 0 2 60
+BP 83
+
+WS 0 0
+WS 2 1
+
+
+
+FC 2 0 18
+FS 2 1
+WS 2 1
+MD 2
+“...... Not good. It’s already this late.”\
+
+FS 2 0
+MD 2
+ I open my eyes.
+ Was it because I was so exhausted? I saw a
+meaningless dream.\
+
+MD 2
+ No, because I was dreaming, you could say I was
+not completely exhausted.
+ If my mind were truly burdened, I would not have
+seen anything.\
+
+
+FS 2 0
+WS 2 0
+GB 42 60 1
+GB 16 60 1
+
+FC 2 0 18
+FS 2 1
+WS 2 1
+MD 2
+“...... Probably because of overexertion during
+the day. There is something wrong with this much
+heat.”\
+
+FS 2 0
+MD 2
+ I had heard that Japanese summers were hot, but I
+had not thought it would be this bad.
+ The heat shining back from this town is too
+strong even for me, a child of the desert.\
+
+MD 2
+ I thought I would sleep through the heat of the
+day, but it seems I could not control the time of
+my awakening.\
+
+
+FC 2 0 18
+FS 2 1
+WS 2 1
+MD 2
+“...... A cold night. I must have slept too long?”
+ \
+
+FS 2 0
+MD 2
+ Whatever the case, confusion is for certain.
+ Not sleeping properly and not ordering all this
+information is setting myself up for failure.\
+
+FC 2 0 18
+FS 2 1
+WS 2 1
+MD 2
+“...... But before that, I must confirm where the
+next incident will occur.”\
+
+FS 2 0
+MD 2
+ As long as I can move, I must finish the
+preparations.\
+
+MD 2
+ Fortunately, I have data on this town I
+downloaded from Tohno Shiki. I can find the source
+of all these incidents without needless roaming.
+ \
+
+
+FC 2 0 5
+FS 2 1
+MD 2
+“Ah, come to think of it...... Tohno Shiki.
+Securing him is also a priority.”\
+
+FS 2 0
+MD 2
+ It is before midnight.
+ There are three possible routes he will take.
+ It should be easy enough to determine his current
+location.\
+WS 2 0
+
+GB 42 60 2
+
+BS 1
+
+
+
+
+EF 0 3 60
+GB 34
+EF 0 2 30
+GB 14
+BP 81
+
+
+WI 2 156 336 23
+WS 2 1
+FC 2 2 1
+FS 2 1
+MD 2
+“...... Then, all that’s left is this?”\
+
+FS 2 0
+MD 2
+ I come out to an unfamiliar clearing.
+ A small clearing apart from the office buildings.
+ \
+
+MD 2
+ Until a short while ago everything was another
+large city park but it now transitions into
+private property.\
+
+FC 2 2 17
+FS 2 1
+MD 2
+“Wow. From down here it really looks impressive.”
+ \
+
+FS 2 0
+MD 2
+ I look up at the building under construction.\
+
+MD 2 1
+ I heard the monumental architecture would be
+finished next spring. Nobody seems to be sure
+exactly what it’s going to be, but it’s something
+important.\
+
+MD 2
+ I’ve heard everything from a big department store
+to the corporate office of a powerful electronics
+company.\
+
+FC 2 2 15
+FS 2 1
+MD 2
+“The area around it is also being landscaped.
+Maybe I don’t have to go this far.”\
+
+FS 2 0
+MD 2
+ The land all around the building is perfectly
+flat like a mirror.
+ The name of the building, Shrine, may be
+appropriate... but it’s going a little too far.\
+
+FC 2 2 1
+FS 2 1
+MD 2
+“────Well...”\
+
+FS 2 0
+MD 2
+ I hold my breath and scan the area.
+ No sign of anyone else around.\
+
+MD 2
+ Of course there are less and less people as night
+falls, thanks to the rumors of the vampire murders
+starting up again, but...\
+
+MD 2
+ I can understand why no one would be in the park,
+or the back alley, but this place is empty of
+people for another reason.\
+
+FC 2 2 1
+FS 2 1
+MD 2
+“...... Well, after all, this is private property.
+ The only people around would be trespassing, so
+why should I expect to see anybody......?”\
+
+SE 4
+GB 41 15
+GB 14 15
+FS 2 0
+MD 2
+ ───And then,
+ I suddenly get assailed by nausea.
+ My fingers are numb and my throat is parched.\
+
+MD 2 1
+ My pulse quickens.
+ A feeling like poison creeping from the back of
+my brain.\
+
+MD 2
+ Without even realizing it, my right hand reaches
+into my pocket and soundlessly takes out my knife.
+ \
+
+FC 2 2 7
+FS 2 1
+MD 2
+“────This... sensation.”\
+
+FS 2 0
+MD 2 1
+ ...... I’ve felt these chills so many times
+before.
+ Am I just disposed to this?\
+
+MD 2
+ Before I meet up with something unworldly, I
+always get assailed by this sensation.\
+
+FS 2 1
+MD 2
+“............”\
+
+FS 2 0
+MD 2
+ ...... I sense someone.
+ Someone standing right behind me.\
+
+MD 2
+ Someone (a human?) on this private property where
+no one should be.
+ A faint chill.
+ And...... the vampire has returned────!\
+
+FC 2 2 1
+FS 2 1
+MD 2
+“...... But, something is......”\
+
+FS 2 0
+MD 2
+ It feels a little different.
+ Are my reactions weak? It simply feels “different
+from usual”, a discomfort that indicates the
+presence of an outsider.\
+
+FC 2 2 1
+FS 2 1
+MD 2
+“──Well, show yourself......!”\
+
+FS 2 0
+WS 2 0
+
+BS BGMStop
+
+GB 42 60 1
+GB 14 30 1
+
+
+WS 2 1
+FC 2 2 1
+FS 2 1
+MD 2
+“Hello? Is someone there?”\
+
+FS 2 0
+MD 2
+ I speak with my knife hidden behind my back.
+ ───And then,\
+
+BP 83
+
+FC 1 0 0
+FS 1 1
+WS 1 1
+MD 1
+“Good evening. Do you have business with me?”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ Even though it was all so sudden, the girl speaks
+so calmly.\
+
+FC 2 2 11
+FS 2 1
+MD 2
+“────”\
+
+FS 2 0
+MD 2
+ Seeing her, I was startled.\
+
+MD 2
+ That distinctive dress and hat.
+ Definitely a foreign look, and I’m almost afraid
+to say it, but she looks really cute.\
+
+
+FC 1 0 3
+FS 1 1
+WS 1 1
+MD 1
+“What is it?”\
+
+FC 2 2 1
+FC 2 2 11
+FS 2 1
+MD 2
+“Oh, ah... well, no, nothing really.”\
+
+FC 2 2 1
+FS 2 1
+MD 2
+“Um──Sorry, I mistook you for someone else. Sorry
+to be so rude.”\
+
+FC 1 0 3
+FS 1 1
+WS 1 1
+MD 1
+“You do not have to apologize. But that is not the
+way to greet someone, is it?”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ Her tone is so smooth.
+ ...... Now that she mentions it, it makes total
+sense.
+ Lately, I seem to be off-kilter.\
+
+FC 2 2 3
+FS 2 1
+MD 2
+“...... You’re right. It’s a little late, but,
+good evening.”\
+
+FC 1 0 0
+FS 1 1
+WS 1 1
+MD 1
+“Yes, nice to meet you.”\
+
+
+FC 1 0 3
+FS 1 1
+WS 1 1
+MD 1
+“So, what are you doing here?
+Are you looking for something at this hour?”\
+
+FC 2 2 1
+FS 2 1
+MD 2
+“Eh? ...... Ah, yeah, something like that.
+ And what about you?
+ You couldn’t have not heard about how dangerous
+it is at night──”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2 1
+ Oh, right.
+ If she’s a foreigner, she wouldn’t have heard the
+rumors circulating this town.\
+
+MD 2
+ Since she’s probably just sightseeing, she
+wouldn’t know anything about the vampire murders
+last year, either......\
+
+FC 2 2 19
+FS 2 1
+MD 2
+“It’s nothing...... Um, I don’t know why you are
+here, but it’s better to not hang around places
+where no one is around. You never know what might
+happen.”\
+
+FC 1 0 7
+FS 1 1
+WS 1 1
+MD 1
+“────”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ She just stares at me.
+ ...... It’s only natural. There’s no way she can
+understand me if I keep suddenly blurting out all
+this stuff.\
+
+BS 1
+
+FC 1 0 6
+FS 1 1
+WS 1 1
+MD 1
+“No, you cannot say I don’t know what will happen.
+Whatever shape he takes, the vampire will appear.
+Even you are patrolling in order to find him, are
+you not, Tohno Shiki?”\
+
+FC 2 2 1
+FS 2 1
+MD 2
+“W────what?”\
+
+BP 81
+
+FC 1 0 3
+MD 1
+“You could say we are looking for the same thing,
+Tohno Shiki. ...... Although our reasons are very
+different.”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ She speaks devoid of any expression.
+ Those chills return.
+ Pain in my temples like a stabbing needle...\
+
+FC 1 0 3
+FS 1 1
+WS 1 1
+MD 1
+“An irregularity like you throws the equation out
+of balance. Unless I move quickly to root out any
+problems, the results this time will also be
+undesirable.”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ Her arms swings forth and I hear an unfamiliar
+click.
+ She holds a black gun in her hand.\
+
+FC 1 0 3
+FS 1 1
+WS 1 1
+MD 1
+“────Please, resist if you wish.
+ My name is Sion Eltnam Atlasia.
+ Your freedom now belongs to me.”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ And with that, she jumps towards me.
+ This foreign girl I’d never met before attacks me
+with almost unspeakable speed.\
+BS
+
+WS 2 0
+GB 43
+
+
+BT 7 0 1 3
+
+ED
+
+
+//■Character Number Summary
+//Sion　　　　０
+//Arc　　　　１
+//Ciel　　　　２
+//Akiha　　　　　３
+//Hisui & Kohaku　　４
+//Hisui　　　　　５
+//Kohaku　　　　　６
+//Shiki　　　　　７
+//Miyako　　　　　８
+//Walachia　　　９
+//Nrvnqsr　　　　１０
+//Vampire Sion　１１
+//Waruceid　　　１２
+//Red Akiha　　　１３
+//Mech-HISUI　　１４
+//Nanaya　　　　１５
+
+
+//■Background Number Summary
+//00 Unused
+//01 Shrine - Front
+//02 Tohno Mansion - Lobby (Lit)
+//03 Tohno Mansion - Lobby (Dark)
+//04 Shadow Town Town
+//05 Tohno Mansion - Garden
+//06 Shrine Roof - Blue
+//07 Shrine Roof - Red
+//08 Park - Night
+//09 Earthen Hell
+//10 Back Alley
+//11 Bloodstained Back Alley
+//12 School
+//13 Millennium Castle
+//14 
+
+
+
+
+

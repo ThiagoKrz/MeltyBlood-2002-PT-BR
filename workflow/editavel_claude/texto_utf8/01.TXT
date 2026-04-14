@@ -1,0 +1,793 @@
+// 画面白
+EF 0 3 1
+GW 0
+
+//ウインドウ文字位置設定
+WI 0 64 24 28
+
+WI 1 156 32 23
+WI 2 156 336 23
+
+WS 1 0
+WS 2 0
+
+FI 1 24 0
+FI 2 24 296
+
+
+//顔の番号
+// 0 シオン
+// 1 アルクェイド
+// 2 シエル
+// 3 遠野秋葉
+// 4 翡翠＆琥珀（事実上未使用になります）
+// 5 翡翠
+// 6 琥珀
+// 7 遠野志貴
+// 8 都古有間
+// 9 ネロ
+//10 ワラキアの夜
+//11 弓塚さつき
+//12 レン
+
+
+// 顔ロード 顔管理番号0に顔０（シオン）をロード
+GF 0 0
+// 顔ロード 顔管理番号１に顔３（秋葉）をロード
+GF 1 3
+// 顔ロード 顔管理番号２に顔７（志貴）をロード
+GF 2 7
+
+// BGロード
+GB 42
+
+// ６０フレームかけてホワイトイン
+EF 0 2 60
+
+FS 0 0
+WS 0 0
+
+GB 99
+GB 100
+GB 99
+GB 42 20
+GB 77 90 1
+GB 77
+GB 77 20
+GB 42 60 1
+GB 42
+
+WS 0 1
+FS 2 0
+WS 2 0
+
+GB 42
+BP 84
+GB 27 90 2
+MD 0
+
+
+
+
+
+
+
+"Sion Eltnam Sokaris. Fica decretada candidata a Diretora da Academia."
+
+
+
+MD 0 1
+
+
+
+O rosto austero do reitor lendo o edito.
+\
+MP 0 1
+Alunos e professores se entreolham, arregalados.
+\
+MP 0 1
+Sussurros se erguem e centenas de olhos me encaram.
+\
+MP 0 1
+Surpresa. Estou aturdida, jamais pensei.
+\
+MP 0 1
+Culpa. Imperdoavel.
+\
+MP 0 1
+Negacao. Nao acredito.
+\
+MP 0
+Palavras que nao distingo, feito silabas de feitico.
+
+
+MD 0
+
+
+
+
+
+
+"A partir de agora, Sion sera Sion Eltnam Atlasia. A ela os privilegios de instrutora e status de embaixadora plenipotenciaria."
+
+
+
+
+MD 0 1
+
+
+
+As palavras do reitor sao absolutas.
+\
+MP 0 1
+Nao so pela autoridade, mas porque as palavras deixam claro que e uma ordem.
+
+\
+MP 0
+Nao ha protesto, so mais olhares pra mim.
+
+
+
+MD 0 1
+
+
+
+"----"
+\
+MP 0 1
+Nao e que eu tenha mudado.
+\
+MP 0 1
+De todos no salao, so o reitor e eu parecemos calmos.
+
+\
+MP 0 1
+Quanto ao resto--alunos e professores estao pasmos.
+
+\
+MP 0 1
+E natural, suponho.
+\
+MP 0 1
+Agora sou Sion Eltnam Atlasia.
+\
+MP 0 1
+Os que recebem o nome Atlas representam a Academia.
+
+\
+MP 0
+Ninguem imaginou que seria uma Eltnam.
+
+
+MD 0 1
+
+
+
+"--------"
+\
+MP 0 1
+Claro, eu estava calma.
+\
+MP 0 1
+Nao fui avisada que receberia o nome Atlasia.
+
+\
+MP 0 1
+Na Associacao de Atlas, eu era a unica com o poder.
+
+\
+MP 0
+
+Em vez de surpresa, era natural sentir tedio.
+
+MD 0 1
+
+
+
+... O que mudou na minha vida desde entao?
+\
+MP 0 1
+Nao pareco diferente no espelho.
+\
+MP 0 1
+Sendo Eltnam, casa outrora nobre, me tratavam com desprezo.
+
+\
+MP 0 1
+Me destaquei como aluna pra apagar o pecado.
+\
+MP 0 1
+Os outros so queriam me ver removida.
+\
+MP 0 1
+Enquanto fosse a melhor, tudo que podiam era me ignorar.
+
+\
+MP 0
+Quando me tornei Atlasia, tinha poder pra remove-los.
+
+MD 0 1
+
+
+
+Eles temiam minha retribuicao.
+\
+MP 0 1
+Achavam que eu os trataria como me trataram.
+
+\
+MP 0 1
+
+Nao queriam receber desprezo.
+\
+MP 0 1
+Sou nobre.
+\
+MP 0 1
+O sangue de Eltnam corre em mim, mas nao sou guiada por emocoes.
+
+\
+MP 0
+Nao sinto nada por eles, afinal.
+
+
+MD 0 1
+
+
+
+Se queriam me afastar, os manterei longe.
+\
+MP 0 1
+Isso nao mudara.
+\
+MP 0 1
+Nao preciso de ninguem, nao preciso me associar.
+\
+MP 0
+
+Eu ja tinha o laboratorio, segui me destacando.
+
+WS 0 0
+GB 42
+WS 0 1
+MD 0 1
+
+
+
+
+
+
+Foi oito anos atras. Certo ou errado?
+
+\
+MP 0
+
+----Ate agora nao sei ao certo.
+
+
+WS 0 0
+GB 42
+BS
+EF 0 3 30
+GB 11
+EF 0 2 60
+BP 83
+
+WS 0 0
+WS 2 1
+
+
+
+FC 2 0 18
+FS 2 1
+WS 2 1
+MD 2
+"... Ruim. Ja esta tarde assim."
+
+FS 2 0
+MD 2
+Abro os olhos. Exaustao? Tive um sonho sem sentido.
+
+
+
+MD 2
+Nao, porque sonhei, pode-se dizer que nao
+estava totalmente exausta.
+Se minha mente estivesse sobrecarregada,
+nao veria nada.\
+
+
+FS 2 0
+WS 2 0
+GB 42 60 1
+GB 16 60 1
+
+FC 2 0 18
+FS 2 1
+WS 2 1
+MD 2
+"... Deve ser esforco do dia. Ha algo errado com este calor."
+
+
+
+FS 2 0
+MD 2
+Eu ouvira que veroes japoneses eram quentes, mas nao assim. O calor daqui e demais ate pra mim, filha do deserto.
+
+
+
+
+MD 2
+Pensei em dormir no calor do dia, mas nao controlei a hora de despertar.
+
+
+
+
+FC 2 0 18
+FS 2 1
+WS 2 1
+MD 2
+"... Uma noite fria. Dormi demais?"
+
+
+FS 2 0
+MD 2
+Seja como for, confusao e certa. Nao dormir e nao organizar e me preparar pro fracasso.
+
+
+
+FC 2 0 18
+FS 2 1
+WS 2 1
+MD 2
+"... Mas antes, devo confirmar onde sera o proximo incidente."
+
+
+FS 2 0
+MD 2
+Enquanto me mover, devo acabar os preparativos.
+
+
+MD 2
+Felizmente, tenho dados de Tohno Shiki. Posso achar a origem disso sem vagar a toa.
+
+
+
+
+
+FC 2 0 5
+FS 2 1
+MD 2
+"Ah, pensando bem... Tohno Shiki. Assegura-lo tambem e prioridade."
+
+
+FS 2 0
+MD 2
+E antes da meia-noite. Ha tres rotas possiveis. Nao deve ser dificil achar sua posicao.
+
+
+
+WS 2 0
+
+GB 42 60 2
+
+BS 1
+
+
+
+
+EF 0 3 60
+GB 34
+EF 0 2 30
+GB 14
+BP 81
+
+
+WI 2 156 336 23
+WS 2 1
+FC 2 2 1
+FS 2 1
+MD 2
+"... Entao, so falta isso?"
+
+FS 2 0
+MD 2
+Saio para uma clareira desconhecida. Uma clareira afastada dos predios.
+
+
+
+MD 2
+Ate pouco atras era um parque, mas agora transiciona pra propriedade privada.
+
+
+
+FC 2 2 17
+FS 2 1
+MD 2
+"Uau. Daqui debaixo parece impressionante."
+
+
+FS 2 0
+MD 2
+Olho pro predio em construcao.
+
+MD 2 1
+Ouvi que ficaria pronto na primavera. Ninguem sabe o que sera, mas e importante.
+
+
+
+
+MD 2
+Ouvi de tudo, de uma grande loja a sede de empresa de eletronicos.
+
+
+
+FC 2 2 15
+FS 2 1
+MD 2
+"A area ao redor tambem esta arrumada. Talvez eu nao precise ir tao longe."
+
+
+FS 2 0
+MD 2
+O terreno ao redor e plano como espelho. O nome, Santuario, pode ser adequado... mas e ir longe demais.
+
+
+
+
+FC 2 2 1
+FS 2 1
+MD 2
+"----Bom..."
+
+FS 2 0
+MD 2
+Prendo a respiracao e examino. Nenhum sinal de ninguem.
+
+
+MD 2
+Claro que ha menos gente a noite, pelos rumores do vampiro, mas...
+
+
+
+MD 2
+Entendo por que ninguem estaria no parque ou beco, mas aqui esta vazio por outro motivo.
+
+
+
+FC 2 2 1
+FS 2 1
+MD 2
+"... Bem, e propriedade privada. Quem estivesse aqui estaria invadindo, entao por que esperar ver alguem...?"
+
+
+
+SE 4
+GB 41 15
+GB 14 15
+FS 2 0
+MD 2
+---E entao, sou assaltada por nausea. Dedos dormentes e garganta seca.
+
+
+
+MD 2 1
+Pulsacao acelera. Veneno rastejando atras do meu cerebro.
+
+
+
+MD 2
+Sem perceber, minha mao entra no bolso e tira a faca sem barulho.
+
+
+
+FC 2 2 7
+FS 2 1
+MD 2
+"----Essa... sensacao."
+
+FS 2 0
+MD 2 1
+... Ja senti esses calafrios antes. Sou propensa a isso?
+
+
+
+MD 2
+Antes de encontrar algo sobrenatural, sempre essa sensacao.
+
+
+FS 2 1
+MD 2
+"............"
+
+FS 2 0
+MD 2
+... Sinto alguem. Alguem parado logo atras.
+
+
+MD 2
+Alguem (humano?) aqui onde ninguem deveria estar. Calafrio. E... o vampiro voltou----!
+
+
+
+
+FC 2 2 1
+FS 2 1
+MD 2
+"... Mas, algo esta..."
+
+FS 2 0
+MD 2
+A sensacao e diferente. Reacoes fracas? Parece "diferente", desconforto que indica um estranho.
+
+
+
+
+FC 2 2 1
+FS 2 1
+MD 2
+"--Apareca...!"
+
+FS 2 0
+WS 2 0
+
+BS BGMStop
+
+GB 42 60 1
+GB 14 30 1
+
+
+WS 2 1
+FC 2 2 1
+FS 2 1
+MD 2
+"Ola? Tem alguem ai?"
+
+FS 2 0
+MD 2
+Falo com a faca nas costas. ---E entao,
+
+
+BP 83
+
+FC 1 0 0
+FS 1 1
+WS 1 1
+MD 1
+"Boa noite. Tem assunto comigo?"
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+Mesmo sendo repentino, a garota fala com calma.
+
+
+FC 2 2 11
+FS 2 1
+MD 2
+"----"
+
+FS 2 0
+MD 2
+Ao ve-la, fiquei aturdida.
+
+MD 2
+Vestido e chapeu distintos. Visual estrangeiro, e quase tenho receio, mas e muito bonita.
+
+
+
+
+FC 1 0 3
+FS 1 1
+WS 1 1
+MD 1
+"O que foi?"
+
+FC 2 2 1
+FC 2 2 11
+FS 2 1
+MD 2
+"Ah, eh... nao, nada demais."
+
+FC 2 2 1
+FS 2 1
+MD 2
+"Er--desculpe, te confundi. Desculpe a grosseria."
+
+
+FC 1 0 3
+FS 1 1
+WS 1 1
+MD 1
+"Nao precisa se desculpar. Mas nao e assim que se cumprimenta, ne?"
+
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+Tom suave. ... Faz todo sentido. Ando desajustada.
+
+
+
+
+FC 2 2 3
+FS 2 1
+MD 2
+"... Tem razao. E tarde, mas, boa noite."
+
+
+FC 1 0 0
+FS 1 1
+WS 1 1
+MD 1
+"Sim, prazer."
+
+
+FC 1 0 3
+FS 1 1
+WS 1 1
+MD 1
+"Entao, o que faz aqui? Procurando algo a essa hora?"
+
+
+FC 2 2 1
+FS 2 1
+MD 2
+"Eh? ... Ah, sim, algo assim. E voce? Nao pode nao ter ouvido como e perigoso a noite--"
+
+
+
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2 1
+Ah, e mesmo. Se estrangeira, nao ouviria os rumores desta cidade.
+
+
+
+MD 2
+Como deve estar passeando, nao saberia dos assassinatos vampiricos do ano passado...
+
+
+
+FC 2 2 19
+FS 2 1
+MD 2
+"Nao e nada... Er, nao sei por que esta aqui, mas e melhor nao ficar onde nao ha ninguem. Nunca se sabe o que pode acontecer."
+
+
+
+
+FC 1 0 7
+FS 1 1
+WS 1 1
+MD 1
+"----"
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+Ela so me fita. ... E natural. Nao ha como entender se fico soltando tudo de repente.
+
+
+
+
+BS 1
+
+FC 1 0 6
+FS 1 1
+WS 1 1
+MD 1
+"Nao, nao diga que nao sabe. Seja qual for a forma, o vampiro vira. Ate voce esta patrulhando pra acha-lo, nao, Tohno Shiki?"
+
+
+
+
+FC 2 2 1
+FS 2 1
+MD 2
+"Q----que?"
+
+BP 81
+
+FC 1 0 3
+MD 1
+"Pode-se dizer que buscamos a mesma coisa,
+Tohno Shiki. ... Embora nossos motivos sejam
+muito diferentes."\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+Ela fala sem expressao. Calafrios voltam. Dor nas temporas como agulha...
+
+
+
+FC 1 0 3
+FS 1 1
+WS 1 1
+MD 1
+"Uma irregularidade como voce desequilibra
+a equacao. A menos que eu aja rapido pra
+eliminar problemas, os resultados desta vez
+tambem serao indesejaveis."\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+O braco se estende e ouco um clique. Segura uma arma preta.
+
+
+
+FC 1 0 3
+FS 1 1
+WS 1 1
+MD 1
+"----Resista se desejar. Meu nome e Sion Eltnam Atlasia. Sua liberdade agora me pertence."
+
+
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+E com isso, ela salta. Essa garota ataca com velocidade quase indescritivel.
+
+
+BS
+
+WS 2 0
+GB 43
+
+
+BT 7 0 1 3
+
+ED
+
+
+//■Character Number Summary
+//Sion　　　　０
+//Arc　　　　１
+//Ciel　　　　２
+//Akiha　　　　　３
+//Hisui & Kohaku　　４
+//Hisui　　　　　５
+//Kohaku　　　　　６
+//Shiki　　　　　７
+//Miyako　　　　　８
+//Walachia　　　９
+//Nrvnqsr　　　　１０
+//Vampire Sion　１１
+//Waruceid　　　１２
+//Red Akiha　　　１３
+//Mech-HISUI　　１４
+//Nanaya　　　　１５
+
+
+//■Background Number Summary
+//00 Unused
+//01 Shrine - Front
+//02 Tohno Mansion - Lobby (Lit)
+//03 Tohno Mansion - Lobby (Dark)
+//04 Shadow Town Town
+//05 Tohno Mansion - Garden
+//06 Shrine Roof - Blue
+//07 Shrine Roof - Red
+//08 Park - Night
+//09 Earthen Hell
+//10 Back Alley
+//11 Bloodstained Back Alley
+//12 School
+//13 Millennium Castle
+//14 
+
+
+
+
+

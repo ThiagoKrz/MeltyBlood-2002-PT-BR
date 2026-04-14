@@ -1,0 +1,976 @@
+//（ブロック１３ｂ）
+EF 0 1 1
+GW 0
+
+//ウインドウ文字位置設定
+WI 0 64 24 28
+
+WI 1 156 32 23
+WI 2 156 336 23
+
+WS 1 0
+WS 2 0
+
+FI 1 24 0
+FI 2 24 296
+
+
+//顔の番号
+// 0 シオン
+// 1 アルクェイド
+// 2 シエル
+// 3 遠野秋葉
+// 4 翡翠＆琥珀（事実上未使用になります）
+// 5 翡翠
+// 6 琥珀
+// 7 遠野志貴
+// 8 都古有間
+// 9 ネロ
+//10 ワラキアの夜
+//11 弓塚さつき
+//12 レン
+
+// 顔ロード 顔管理番号0に顔０（シオン）をロード
+GF 0 0
+// 顔ロード 顔管理番号１に顔３（秋葉）をロード
+GF 1 3
+// 顔ロード 顔管理番号２に顔７（志貴）をロード
+GF 2 7
+//ネロ
+GF 3 9
+//ワラキア
+GF 5 10
+
+
+// BGロード
+GB 1
+BP 81
+
+
+// ６０フレームかけてホワイトイン
+EF 0 0 60
+
+WS 0 0
+FS 2 0
+WS 2 1
+
+MD 2
+ The fight is over.
+ The Dead Apostle Tatari in the guise of Nrvnqsr
+from last year crumbles away.\
+
+
+FC 2 2 6
+MD 2
+“............”\
+
+FS 2 0
+MD 2
+ It really was incomplete.
+ If it was truly Nrvnqsr, it would not have been
+this easy.\
+
+
+FC 2 1 7
+MD 2
+“It is over and the battle is decided, vampire.”\
+
+FS 2 0
+MD 2
+ Akiha walks closer.
+ Probably to finish it off.
+ The black vampire...\
+
+
+SE 1
+FC 1 5 4
+FS 1 1
+WS 1 1
+MD 1
+“─────────────────────
+──────────────────────
+────────────────────KI”\
+
+SE 2
+FC 1 5 2
+MD 1
+“KIKI, KIKIKI────”\
+
+SE 2
+FC 1 5 4
+MD 1
+“KIKIKIKIkiKIKKIKIKIKIKIKIKIKIki
+KIKIKIKIKIKIKIKIKIKIKIKIKIKIKIKI
+KIKIKIKIKIKIkiKIKIKIKIKIKIki!”\
+
+FC 1 5 7
+WS 1 0
+FS 2 0
+MD 2
+ It starts to laugh as if broken.\
+
+
+FC 2 0 20
+FS 2 1
+MD 2
+“────Don’t tell me...”\
+
+
+SE 2
+FC 1 5 4
+FS 1 1
+WS 1 1
+MD 1
+“Hah, what a farce. Even after these favorable
+conditions, for my body to be defeated...”\
+
+MD 1 1
+“But, that is only temporary. Nothing can stop
+Tatari. Even if I am destroyed completely here,
+Tatari will recur.\
+
+MD 1
+ Circumstantially reliant eternity. That is what I
+am.”\
+
+
+MD 2
+“...... I knew it...... just destroying you would
+not end your phenomenon, Walachia.”\
+
+SE 2
+MD 1
+“Indeed. Too bad, girl. You cannot heal yourself.
+You should just wait until my unpredictable return
+on the edge of night, dragging your dirty, filthy
+limbs behind you!”\
+
+
+FC 2 0 18
+MD 2
+“............ Then, there is one thing left to
+do.”\
+
+
+SE 1
+MD 1
+“Most assuredly. But can you do it, Eltnam?”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ Sion approaches Nrvnqsr slowly.\
+
+
+FC 2 2 8
+FS 2 1
+WS 2 1
+MD 2
+“Stop it, Sion. Let Akiha finish it. You won’t
+know what’ll happen if you get close......!”\
+
+
+FC 2 1 7
+MD 2
+“Nii-san is right. It is best to destroy something
+like this from afar.”\
+
+
+FC 2 0 18
+MD 2
+“...... I appreciate your thoughts, but I──”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ Sion speaks,
+ but at the same time, that thing rises up.\
+
+WS 2 0
+BS BGMStop
+BP 91
+GB 43 1
+
+
+FS 2 0
+WS 2 1
+MD 2
+“!?”\
+
+
+MD 2
+“Get down, Akiha!”\
+
+MD 2
+ A sudden flash.
+ It has to be the fading Nrvnqsr’s last
+resistance.\
+
+
+MD 2
+“Sion, you too────”\
+
+MD 2
+ I look for Sion, but I can’t see her.\
+
+MD 2
+ But still,
+ in the sea of whiteness,
+ Nrvnqsr’s body is breaking apart.\
+
+MD 2
+ And towards it, someone’s figure moving with a
+speed I’ve never seen before.\
+
+MD 2
+ It runs towards Nrvnqsr,
+ and without any hesitation,
+ bites the black vampire───\
+
+WS 2 0
+EF 0 3 60
+GB 42
+BS
+GB 1
+EF 0 2 60
+BP 83
+
+
+FC 2 2 1
+FS 2 1
+WS 2 1
+MD 2
+“────”\
+
+MD 2 1
+ The light fades.
+ Eyes closed, Akiha is crouched in a ready
+posture.\
+
+MD 2
+ Sion is──right where she was, as if
+shielding Akiha.\
+
+
+FC 1 1 4
+FS 1 1
+WS 1 1
+MD 1
+“It seems it is over. That was probably its death
+throes earlier.”\
+
+
+FC 2 0 0
+FS 2 1
+WS 2 1
+MD 2
+“Yes, it must have been the release of stored
+data. After the diffusion of data, Tatari no
+longer has a form, at least in this town.”\
+
+
+MD 1
+“This town? Then it hasn’t learned its lesson and
+will come back again?”\
+
+
+MD 2
+“Because Tatari is a phenomenon, there is no way
+to completely vanquish it. It exists as long as
+there is human anxiety.\
+
+MD 2
+ That is the nature of Tatari’s system to take the
+form of human anxiety, so completely stopping
+Tatari requires the destruction of the human
+race.”\
+
+FC 1 1 3
+MD 1
+“...... I see. But it will not appear in this town
+again? Then this incident is over. If it occurs in
+another town, it will have to be settled there.”
+ \
+
+
+MD 2
+“Yes. The vampire you and Shiki need to worry
+yourselves over is gone. The town will return to
+normal and the false summer is over.”\
+
+FC 1 1 2
+MD 1
+“Hearing that is a relief. Then shall we return to
+the mansion? Both you and Nii-san must be tired,
+right?
+ Let us rest for the rest of the night.”\
+
+
+MD 2
+“No. After the destruction of Tatari, the agent
+will not leave me alone. So I must leave this
+country as soon as possible.”\
+
+FC 1 1 0
+MD 1
+“Oh yes, that person is still around, now that you
+mention it. But do not worry. If you are a guest
+of the Tohno family, she cannot do anything.”\
+
+
+MD 2
+“I thank you for that. But I came here to pursue
+Tatari. Once gone, I must prepare for the next
+time.”\
+
+FC 1 1 3
+MD 1
+“...... I see. If you say so, I will not stop
+you.”\
+
+
+MD 2
+“Yes. It was only for a little while, but you have
+done a lot for me.”\
+
+FC 1 1 2
+MD 1
+“That couldn’t be helped. If you need anything,
+please feel free to contact us. I... have no
+reason to dislike you.”\
+
+
+MD 2
+“I am grateful. It is also hard for me to part
+ways here.”\
+
+
+MD 1
+“I feel the same way. To be honest, I wanted you
+at least to stay until I became good at using
+that, but that is just my selfishness.”\
+
+
+MD 2
+“There is no need to worry. I have shown you the
+basics, so all that is left is practice.”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ Sion hands Akiha something.
+ ...... Uwaa, she is giving her the Etherlite.\
+
+
+FC 1 1 2
+FS 1 1
+WS 1 1
+MD 1
+“...... Well, take care, Sion.”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ As if embracing the Etherlite given to her, Akiha
+shakes Sion’s hand.\
+
+
+FC 1 0 15
+FS 1 1
+WS 1 1
+MD 1
+“.....................”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ Is she not good with shaking hands? Sion stiffens
+momentarily before returning the handshake with
+some difficulty.\
+
+
+FC 1 0 0
+FS 1 1
+WS 1 1
+MD 1
+“────”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ After the handshake, Sion looks over at me.\
+
+
+FC 2 2 1
+FS 2 1
+WS 2 1
+MD 2
+“...............”\
+
+
+FC 1 0 13
+FS 1 1
+WS 1 1
+MD 1
+“...............”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ She looks away, and,\
+
+FC 1 0 3
+FS 1 1
+WS 1 1
+MD 1
+“Then, this is it. The two of you be nice to each
+other.”\
+
+FS 1 0 4
+WS 1 0
+FS 2 0
+MD 2
+ With a quick bow, she disappears from the back
+alley.\
+
+
+FC 2 2 1
+FS 2 1
+MD 2
+“────────”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ I watch her leave silently.\
+
+
+FC 1 1 0
+FS 1 1
+WS 1 1
+MD 1
+“Quiet until the end, Nii-san?”\
+
+
+FC 2 2 1
+FS 2 1
+MD 2
+“───Hm? Oh, I was just thinking.”\
+
+
+FC 1 1 1
+FS 1 1
+WS 1 1
+MD 1
+“But what was that about? She seemed to want to
+shake hands with you too. Nii-san, were you not a
+little cold?”\
+
+MD 2
+“────Hm? Oh, maybe I was a little cold.”\
+
+
+FC 1 1 4
+MD 1
+“I am surprised. It seems I have misjudged you.”
+ \
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ Akiha protests my absent-minded response.
+ But that’s not what it is, really.
+ Actually, assailed by my thoughts, my body feels
+very numb right now.\
+
+FS 1 0
+WS 1 0
+FS 2 0
+WS 2 0
+GB 42
+BS
+
+GB 42
+
+GB 99
+GB 114
+GB 114
+GB 42 20
+GB 94 90 1
+GB 94
+GB 94 20
+GB 42 60
+GB 42
+
+GB 42
+
+
+BP 89
+
+WS 0 1
+SE 4
+MD 0 1
+
+
+
+
+
+
+
+ ...... Dark.
+\
+MP 0
+ Even though the sun has risen, it is dark.\
+
+SE 4
+MD 0 1
+
+
+ The darkness permeates.
+\
+MP 0 1
+ This hallucination that my skin is painted black.
+\
+MP 0 1
+ This sensation like my veins are sharp as thorns.
+\
+MP 0 1
+ The nausea fades.
+\
+MP 0 1
+ This painful heat...
+\
+MP 0 1
+ This dry throat...
+\
+MP 0 1
+ I have never felt it this bad before.
+\
+MP 0 1
+
+ I have recovered.
+\
+MP 0 1
+ This body will no longer degrade.
+\
+MP 0
+ The body which until yesterday was on the brink of death has
+ now become coveted and will receive long, long life.\
+
+SE 4
+MD 0 1
+
+
+ Nothing can threaten me.
+\
+MP 0 1
+ My body has healed.
+\
+MP 0 1
+ That which tried to control me is gone.
+\
+MP 0 1
+ Things have resolved themselves according to my worst case
+predictions.
+\
+MP 0 1
+ So there is nothing more to be troubled about.
+\
+MP 0 1
+
+ ...... There is no need to be troubled.
+\
+MP 0
+
+ No, I have no right to be.\
+
+SE 4
+MD 0 1
+
+ I have already taken into account being stained black and
+predicted a better future.
+\
+MP 0 1
+ ...... And.
+\
+MP 0 1
+ Aimlessly, I think of wanting to go outside.
+\
+MP 0 1
+
+“...............”
+\
+MP 0 1
+
+ This is not a better future.
+\
+MP 0 1
+ Black as I am, I cannot go outside.
+\
+MP 0 1
+ At the very least, I cannot bathe in sunlight.
+\
+MP 0
+ Before, it made me weak, but I at least could stand it.
+Now───sunlight is instant death.\
+
+SE 4
+MD 0 1
+
+
+“...... I have to wait until night.”
+\
+MP 0 1
+ Wait until night and go into town.
+\
+MP 0 1
+ Then it will be over.
+\
+MP 0 1
+ What happened in this town, what I gained, everything.
+\
+MP 0 1
+ I came here to deal with Tatari.
+\
+MP 0 1
+ After becoming like this, there is no point in searching for a
+cure for vampirism.
+\
+MP 0 1
+ So I have to get up and leave quickly.
+\
+MP 0
+ After the sun sinks and night begins, I must immediately go to
+a place where nobody is.\
+
+
+SE 4
+MD 0 1
+
+
+
+
+
+
+
+ ...... But, that is strange.
+\
+MP 0
+ Leaving town like this, it makes me feel like I am running
+away from someone────\
+
+WS 0 0
+BS
+
+GB 42
+GB 42
+GB 12
+GB 34
+GB 14
+BP 84
+
+
+WS 2 1
+MD 2
+ And, she came here.\
+
+
+FC 2 2 1
+FS 2 1
+WS 2 1
+MD 2
+“Good evening. Before you left town, I thought you
+would come here.”\
+
+
+FC 1 0 4
+FS 1 1
+WS 1 1
+MD 1
+“───────”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ She looks at me with red eyes.
+ She seems to be something entirely different than
+before.\
+
+WS 2 0
+SE 4
+GB 41 10
+GB 14 10
+
+FC 2 2 25
+FS 2 1
+WS 2 1
+MD 2
+“I see. I thought I was just imagining things.”\
+
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ My headache acts up again.
+ The feeling of something not quite right when I
+first met her is now magnified many times over.\
+
+MD 2
+ Sion’s shadow seems like a curse that is haunting
+her.\
+
+
+FC 2 2 25
+FS 2 1
+WS 2 1
+MD 2
+“So that was you right before Tatari disappeared.
+ So, you...”\
+
+FC 1 0 4
+FS 1 1
+WS 1 1
+MD 1
+“Yes. I bit Tatari.”\
+
+
+FC 2 2 1
+MD 2
+“───Why would you do that?”\
+
+
+MD 1
+“That is a meaningless question.
+ You know why. That is why you were waiting for me
+here.”\
+
+
+FC 2 2 7
+MD 2
+“Sorry, I’m a little slow. If I did know, I
+would’ve stopped you then.”\
+
+
+MD 1
+“That is true. But, did you think I would really
+tell you?”\
+
+
+MD 2
+“Yeah. You always tell me things whenever I ask
+about them.”\
+
+
+MD 1
+“I see. Then it cannot be helped.”\
+
+MD 1
+“To say it simply, I was bitten by Tatari three
+years ago. Since then, my body has been slowly
+turning vampiric and I arrived at this town.”\
+
+MD 1
+“That is why I was researching a cure for
+vampirism. But, my research has reached its end.\
+
+MD 1 1
+ Tatari is a vampire that can appear for only one
+night. After appearing once, it will be a number
+of years before it appears again, and just for one
+night.\
+
+MD 1
+ ...... Thanks to that, I remained human for that
+long.\
+
+MD 1
+ But, the change was continual and constant.\
+
+MD 1
+ Nearly half a vampire already, I could not resist
+Tatari’s orders.
+ The next time Tatari appeared, I would become a
+vampire completely.\
+
+MD 1
+ Unable to research a cure any longer───unable to
+defeat Tatari, I had no choice but to take in
+Tatari and become Tatari myself.\
+
+MD 1
+ If I became Tatari, I would not be controlled by
+Tatari.”\
+
+
+FC 2 2 1
+MD 2
+“So you became Tatari yourself?”\
+
+
+MD 1
+“While this is the worst outcome possible, it
+falls within my calculations.
+ I... have no regrets.”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ There is no emotion in her voice.
+ As if to imitate her, I nod and respond with “I
+see” in an equally emotionless voice.\
+
+
+FC 2 2 7
+FS 2 1
+WS 2 1
+MD 2
+“But, it’s not too late, right? That black haze
+has not subsumed you. It is just around you.”\
+
+
+FC 1 0 4
+FS 1 1
+WS 1 1
+MD 1
+“Yes. Tatari’s night was not last night, but this
+one. When this night begins, I will become
+Tatari.”\
+
+MD 2
+“Are you okay with that, Sion?”\
+
+MD 1
+“Yes. When the next Tatari occurs I will have my
+answer.\
+
+MD 1
+ ...... Twenty years from now in Australia, or
+perhaps thirty years from now in Transylvania.\
+
+MD 1
+ In whichever case, I would not have been likely
+to survive.
+ As an alchemist, it is natural to choose the
+certain solution.”\
+
+MD 2
+“............”\
+
+MD 1
+“Will you kill me, Shiki?”\
+
+MD 2
+“No. But I will kill that black thing.”\
+
+MD 1
+“That means you will kill me.
+ The part of me that is not Tatari is afflicted
+and dying.”\
+
+MD 2
+“I see. A hard choice either way.
+ In that case────”\
+
+FC 1 0 14
+MD 1
+“Please do not say this is for my sake.
+ You have no right to interfere.”\
+
+MD 2
+“I do. You are my friend, so I don’t want to see
+you mistaken like this.”\
+
+FC 1 0 25
+MD 1
+“────────”\
+
+FC 1 0 1
+MD 1
+“...... I was mistaken to leave town like this. If
+I am Tatari’s successor───then I must first prove
+it.”\
+
+FC 1 0 4
+MD 1
+“Tatari has no need for human emotion.
+ I do not have any emotions.
+ There can’t be any left.”\
+
+
+MD 2
+“────”\
+
+MD 1
+“I am still just a young girl.
+ In just these past few days, I received something
+I never had before and that made me human.”\
+
+
+MD 2
+“...... I knew it. You don’t seem to realize it,
+so I’ll say it out loud.
+ You might think you are ruthless and cruel, but
+you really are a good person.\
+
+MD 2
+ You can’t lie.
+ You’re terrible at lying, Sion.
+ You can’t even fool yourself.”\
+
+FC 1 0 25
+MD 1
+“────Yes. You are definitely correct, Shiki.”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ The black haze wavers.
+ Power courses throughout her.\
+
+MD 2
+ Quietly, I take out my knife.\
+
+
+FC 1 0 4
+FS 1 1
+WS 1 1
+MD 1
+“To make falsehood into reality, I will kill you.
+ ────Farewell, Shiki.
+ If I kill my first friend, I will certainly
+become more like a Dead Apostle.”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ Sion’s body disappears.
+ With a calmness that surprises even me, I direct
+my gaze towards Sion as she approaches.\
+
+FS 1 0
+WS 1 0
+FS 2 0
+WS 2 0
+GB 42
+BS
+
+BT 7 11 1 6
+
+
+ED
+
+

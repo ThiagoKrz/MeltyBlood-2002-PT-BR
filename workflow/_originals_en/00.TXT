@@ -1,0 +1,983 @@
+// 画面白
+EF 0 1 1
+GW 0
+
+//ウインドウ文字位置設定
+WI 0 64 24 28
+
+//WI 1 72 32 23
+//WI 2 156 336 23
+WI 1 156 32 23
+WI 2 156 336 23
+
+WS 1 0
+WS 2 0
+
+//FI 1 488 0
+//FI 2 24 296
+FI 1 24 0
+FI 2 24 296
+
+//Portrait number
+// 0 Sion
+// 1 Arcueid
+// 2 Ciel
+// 3 Tohno Akiha
+// 4 Hisui & Kohaku (unused)
+// 5 Hisui
+// 6 Kohaku
+// 7 Tohno Shiki
+// 8 Miyako Arima
+// 9 Nrvnqsr
+//10 Night of Walachia
+//11 Satsuki Yumizuka
+//12 Ren
+
+
+// 顔ロード 顔管理番号0に顔０（シオン）をロード
+GF 0 0
+// 顔ロード 顔管理番号１に顔３（秋葉）をロード
+GF 1 3
+// 顔ロード 顔管理番号２に顔７（志貴）をロード
+GF 2 7
+
+// BGロード
+GB 42
+// BGM
+BP 0
+
+// ６０フレームかけてホワイトイン
+EF 0 0 60
+
+WS 0 1
+FS 1 0
+WS 1 0
+FS 2 0
+WS 2 0
+
+BP 83
+GB 43
+GB 0
+
+MD 0 1
+
+
+
+
+
+
+       The beginning of August.
+\
+MP 0 1
+       Traffic density: Five cars per hour.
+\
+MP 0 1
+       Daily estimate of approximately 100 people using
+      electric railways.
+\
+MP 0
+       Temperature: 38 Degrees Centigrade.\
+
+
+MD 0 1
+
+
+
+
+
+
+                      ───This summer.
+\
+MP 0 1
+
+        The humid weather makes it painful to breathe.
+Someone said we looked like fish in a tank, gasping for breath.\
+
+
+WS 0 0
+GB 42
+GB 119 80
+GB 42
+
+GB 0
+WS 0 1
+
+
+MD 0 1
+
+
+
+ I heard that as I passed by on the street.
+\
+MP 0 1
+ I had to laugh to myself.
+\
+MP 0 1
+ A fish in a tank gasping for breath?
+\
+MP 0
+ It’s true a fish out of water will suffocate, but not fish in
+a tank, like us surrounded by moisture.\
+
+MD 0 1
+
+
+
+ ...... Then I thought about it a little more.
+\
+MP 0 1
+ A fish left all alone.
+\
+MP 0 1
+ It drifts, motionless, to the top, belly-up.
+\
+MP 0 1
+ The water stagnates.
+\
+MP 0 1
+ It grows dark with algae.
+\
+MP 0
+ The dead fish opens and closes its mouth.\
+
+MD 0 1
+
+
+
+ ───Ah,
+ that’s what they meant.
+\
+MP 0 1
+ Yes, those words describe this summer perfectly.
+\
+MP 0 1
+ The roasting air feels like you could hold it in your hand.
+It’s impossible to see more than ten meters ahead.
+\
+MP 0 1
+ Even though it’s the middle of the day, no one is around.
+The silence of abandoned ruins hangs over the town.
+\
+MP 0 1
+ In the streets, there aren’t even the shadows of cars.
+You could sleep in the middle of the road without any worries.
+\
+MP 0
+ It’s like I’m walking through the ruins of an ancient city,
+lost beneath the sea.\
+
+MD 0 1
+
+
+
+
+
+
+
+ So what they said about the fish was dead on.
+\
+MP 0
+ I, Tohno Shiki, aimlessly drift through this bright darkness.\
+
+WS 0 0
+GB 42
+
+GB 120 120
+GB 42
+GB 43
+
+GB 07
+WS 0 1
+
+
+MD 0 1
+
+
+ A strange summer.
+\
+MP 0 1
+ It’s not that no one is here, it’s just that no one is on the
+streets.
+\
+MP 0 1
+ The platforms by the trains are empty. All that passes by are
+the trains full of people.
+\
+MP 0 1
+ On the other hand, you can see where the people are if you
+look carefully.
+\
+MP 0 1
+ Inside the department stores, things are as busy as ever. The
+cafes are as full as any other day.
+\
+MP 0
+ It‘s only outside that looks empty and abandoned. It’s a
+normal summer day inside the buildings.\
+
+MD 0 1
+
+
+
+
+
+
+
+ Right, everyone is inside.
+\
+MP 0
+ It isn‘t because it’s so hot outside. Rather, that rumor is
+the cause.\
+
+
+MD 0 1
+
+
+
+
+
+ “───Did you hear?
+  There was another murder in the park yesterday───”
+\
+MP 0
+
+
+ “───You mean that rumored vampire serial killer?
+  I guess it hasn’t ended yet───”\
+
+MD 0 1
+
+
+
+ I hear voices discussing the same story yet again.
+\
+MP 0 1
+ The sound of the voices behind me, a group of girls eagerly
+sharing the latest gossip as they walk.
+\
+MP 0 1
+
+“───Um, hey.”
+\
+MP 0
+
+ I turn around to talk to them about it.\
+
+WS 0 0
+GB 43
+GB 0
+WS 0 1
+
+MD 0 1
+
+
+
+ There is no one there.
+\
+MP 0 1
+ The city is abandoned.
+\
+MP 0 1
+ As if the voices were just the wind and those girls passing by
+were just a mirage.
+\
+MP 0
+ Maybe to those girls, I was also just a mirage as I passed by.\
+
+
+WS 0 0
+EF 0 1 30
+GB 7
+EF 0 0 30
+WS 0 1
+
+MD 0 1
+
+
+
+ I realize my legs brought me to the park.
+\
+MP 0 1
+ There is no one here either: only the silence of deep night.
+\
+MP 0
+ Perhaps this is what they mean by “midnight sun”.\
+
+MD 0 1
+
+
+
+
+“───that? You know, like before? All those murders?
+The killer who murdered all those women for no reason───”
+\
+MP 0
+
+
+“───I know, I know. He‘s back! I heard they found bodies ripped
+apart in an alley───”\
+
+MD 0
+
+
+
+
+
+
+
+ The voices catch me and I turn around.
+ Schoolboys hazy in the light of the midnight sun fade away.\
+
+
+WS 0 0
+EF 0 1 30
+GB 42
+EF 0 0 30
+WS 0 1
+
+
+MD 0 1
+
+
+
+
+
+
+
+ That is the reason why Tohno Shiki walks through the town
+alone.
+\
+MP 0
+ When did all these rumors start to spread throughout town?\
+
+
+MD 0 1
+
+
+
+
+
+
+
+        They say the murderer is back.
+\
+MP 0 1
+        They say the victims die from blood loss.
+\
+MP 0
+        They say the killer is a vampire, Death itself.\
+
+
+MD 0 1
+
+
+
+ The incidents from one year ago had almost been forgotten.
+\
+MP 0 1
+ But I know it isn‘t possible for that vampire to have
+returned.
+\
+MP 0 1
+ That killer died.
+\
+MP 0
+ And no other vampires have appeared.\
+
+MD 0 1
+
+
+
+ But that hasn‘t stopped the rumors from spreading.
+\
+MP 0 1
+ All across the city they whisper the stories, the body count
+rising with each telling.
+\
+MP 0 1
+ Yesterday it was the park. Today it’s the alley. Will it be
+the school tomorrow?
+\
+MP 0 1
+
+ The body count is still rising.
+\
+MP 0 1
+
+ More and more people believe in the rumors, until no one will
+go out at night.
+\
+MP 0
+ ...... This is exactly what happened one year ago.\
+
+
+MD 0 1
+
+
+
+
+
+
+                     The suffocating heat.
+\
+MP 0 1
+              The town where traffic has ceased.
+\
+MP 0
+
+                 But, the strangest thing is...\
+
+
+MD 0
+
+
+
+
+
+
+
+
+ ────There are no strange murders this time. Just the rumors.\
+
+FS 0 1
+WS 0 0
+GB 42 30
+
+GB 121 80
+GB 42
+
+GB 0
+GB 43 15 0
+GB 0 15 0
+
+WS 0 1
+
+MD 0 1
+
+
+
+ I feel dizzy.
+\
+MP 0 1
+ Not surprising, since I‘ve been walking all over town since
+morning.
+\
+MP 0 1
+ My parched throat wants a drink from the machine, but it seems
+I don‘t have my wallet.
+\
+MP 0 1
+
+“Ah, man───just don‘t have any luck these days.”
+\
+MP 0 1
+
+ I complain softly, but it‘s true.
+\
+MP 0 1
+ That phrase seems to be popular this summer.
+\
+MP 0
+ Actually, everyone I pass seems to be saying that.\
+
+MD 0 1
+
+
+
+
+
+
+ Bad luck.
+\
+MP 0 1
+ I feel so uneasy.
+\
+MP 0 1
+ Only bad things happen.
+\
+MP 0
+ I’m heading in a bad direction; accidents just keep happening.\
+
+MD 0 1
+
+
+ Like the time my foot slipped on the stairs.
+\
+MP 0 1
+ Or when I accidentally saw Hisui changing and Akiha and Kohaku
+kept teasing me.
+\
+MP 0 1
+ Or that misunderstanding with Arcueid where she got so upset.
+\
+MP 0 1
+ Or when I broke that dish Senpai liked so much.
+ So much unhappiness at each little thing.
+\
+MP 0 1
+ The heat makes it hard to think, but...... maybe there‘s
+nothing strange about it all. 
+ Other people are having bad luck too.
+\
+MP 0 1
+ But then again, it seems to skip over the faultless Arcueid,
+the calm and composed Ciel-senpai, the perfectionist Akiha, and
+Cleaning Master Hisui...
+\
+MP 0
+
+ Then in other words, is it just all these coincidences that
+give me such a bad feeling?\
+
+WS 0 0
+GB 42 20 0
+WS 0 1
+
+MD 0
+
+
+
+
+
+
+
+
+        “────Is it not coincidence, but inevitability?”\
+
+FS 0 0
+WS 0 0
+GB 0 20 0
+WS 0 1
+
+MD 0 1
+
+“Eh......?”
+\
+MP 0 1
+
+ Again, the words of someone passing by.
+\
+MP 0 1
+
+“───────”
+\
+MP 0
+
+ I sense someone turn around behind me.\
+
+FS 0 0
+WS 0 0
+GC 0 0
+WS 0 1
+MD 0
+
+
+
+
+
+
+
+
+                       “──────Excuse me.”\
+WS 0 0
+GC 0 -1
+FS 0 1
+WS 0 1
+
+
+MD 0 1
+
+
+
+ A girl I‘ve never seen before bows curtly and walks away.
+\
+MP 0 1
+
+“...... That‘s rare, a foreigner.”
+\
+MP 0 1
+
+ Well, not exactly rare.
+\
+MP 0
+ After all, Arcueid and Ciel-senpai are both foreigners.\
+
+
+MD 0 1
+
+“────────”
+\
+MP 0 1
+ The hair on the back of my neck starts to stand on end.
+\
+MP 0 1
+ I stop walking and try to think why. After a few minutes, it
+hits me.
+\
+MP 0 1
+
+“Oh, is that it?”
+\
+MP 0 1
+
+ Simple, really.
+\
+MP 0 1
+ I started wandering the town like this two days ago.
+\
+MP 0
+ That girl is the first person I‘ve seen clearly────\
+
+
+WS 0 0
+GB 43
+WS 0 1
+
+MD 0 1
+
+
+
+
+
+
+
+ Dizzy again.
+\
+MP 0
+ Probably because I‘ve been standing in the heat too long.\
+
+MD 0 1
+
+
+
+
+
+
+
+               ...... You know, it‘s true.
+\
+MP 0
+
+                This summer is like a bad dream────\
+
+FS 0 0
+WS 0 0
+
+BS 1
+
+GB 122 240
+
+GB 42
+
+GB 123 120
+GB 42
+GB 42
+GB 42
+
+GB 0 90 2
+BP 89
+
+
+WS 0 0
+FS 2 0
+WS 2 1
+MD 2
+ Severing contact with Tohno Shiki.
+ Successfully withdrew Etherlite from his brain
+while passing by, have moved to a sufficient
+distance.\
+
+MD 2
+ ...... Strange.
+ Did I fail? Tohno Shiki had a strange expression
+on his face when he saw me.\
+
+MD 2
+ I do not think anyone can detect a filament only
+a micron thick.\
+
+
+WS 0 0
+FC 1 2 4
+FS 1 1
+WS 1 1
+MD 1
+“────Oh, is that it?”\
+
+WS 1 0
+FS 1 0
+
+WS 0 0
+FS 2 0
+WS 2 1
+MD 2
+ Tohno Shiki spoke those ambiguous words and sat
+down beside a flowerbed.\
+
+MD 2
+ He was probably dizzy.
+ His data indicates that he is not in favorable
+health.\
+
+WS 1 0
+FS 1 0
+WS 2 0
+FS 2 0
+BS 1
+
+GB 42 60 2
+GB 42
+BP 88
+GB 1 60 1
+
+WS 2 1
+FS 2 0
+MD 2
+ ...... This is the alley.
+ No sign of anyone being here for at least a week.
+ \
+
+
+FC 2 0 3
+FS 2 1
+WS 2 1
+MD 2
+“This is where Tohno Shiki entered into his
+contract with the ‘True Ancestor’ Arcueid and thus
+fought with Chaos.”\
+
+FS 2 0
+WS 2 1
+MD 2
+ Tohno Shiki‘s “Mystic Eyes of Death Perception”
+allow him to see the life span, the end of
+existence for any object.\
+
+MD 2
+ Here he first met the ‘True Ancestor’ Arcueid
+Brunestud.\
+
+MD 2
+ No, it really was their second meeting.
+ The first time, Tohno Shiki was a dangerous
+killer ruled by his taste for death who barged
+into her plans.\
+
+MD 2
+ ...... Yes. According to memory files I can read,
+Tohno Shiki is normally a kind-hearted individual.
+ \
+
+MD 2
+ However, homicidal impulses may emerge. He cannot
+be classified as harmless.\
+
+FC 2 0 3
+WS 2 1
+MD 2
+“Able to perceive an existence’s ‘death’, Tohno
+Shiki can dismantle anything using his knife. He
+is the only one who can kill the immortal True
+Ancestors.”\
+
+FS 2 0
+WS 2 1
+MD 2 1
+ True Ancestors.
+ A legend which has been handed down through the
+ages and never fades.\
+
+MD 2
+ Vampires, destroyed by the light of the sun, the
+living dead which drink the blood of others in
+exchange for immortality.\
+
+MD 2
+ And the beginning of the vampire race, the True
+Ancestors.\
+
+MD 2
+ Humans whose blood was sucked by the True
+Ancestors become blood-drinking monsters
+themselves.\
+
+MD 2
+ Those who became vampires because of True
+Ancestors are called Dead Apostles.\
+
+MD 2
+ Most vampires today fall in this subspecies of
+Dead Apostles. The oldest and most powerful of
+these are called the 27 Ancestors.\
+
+
+GB 44
+
+
+FC 2 0 18
+WS 2 1
+MD 2 1
+“Nrvnqsr, one of the 27 Ancestors was annihilated
+here.\
+
+MD 2
+ Shortly thereafter, The Serpent of Akasha, who
+had his blood sucked by an Ancestor, had his cycle
+of reincarnation ended here.”\
+
+FS 2 0
+WS 2 1
+MD 2
+ #10 of the 27 Ancestors, Nrvnqsr Chaos.
+ Unnumbered, The Serpent of Akasha: Michael Roa
+Valdamjong.\
+
+MD 2
+ Even the Knights of The Church were unable to
+defeat the two of them. Did no one predict they
+would meet their end in this Far East country?\
+
+
+FC 2 0 18
+WS 2 1
+MD 2
+“...... No, there was one person who predicted
+it.”\
+
+FS 2 0
+WS 2 1
+MD 2
+ Predicted. There was one who saw the possibility
+of the outcome.\
+
+MD 2
+ It wasn’t a very detailed prediction.
+ His equations formulated that “the ancestor will
+fall to ruin in this land.”\
+
+
+GB 1
+
+FC 2 0 3
+WS 2 1
+MD 2 1
+“The ancestor has fallen, but the True Ancestor
+still remains.\
+
+MD 2
+ Of course, the agent of The Church is still
+watching and other factors continue to interfere
+with further calculations.”\
+
+FS 2 0
+WS 2 1
+MD 2
+ The power structure of the country Japan is
+different than ours. There are peculiar rules
+followed in the island country.\
+
+MD 2
+ One of those rules is to let demons take care of
+demons.\
+
+MD 2
+ The ones unifying the demons in this area is the
+Tohno family. The current head’s mixed blood
+resulted in abilities closely resembling the
+vampiric race.\
+
+
+FC 2 0 5
+WS 2 1
+MD 2
+“...... Tohno Akiha? I am interested in her as
+well, but he and the True Ancestor are my primary
+concern.”\
+
+FS 2 0
+WS 2 1
+MD 2
+ There is no time left.
+ I have spent too much time observing this place.
+ \
+
+MD 2 1
+ If it escapes this time, there may not be a
+second chance.
+ Three years ago that vampire escaped the hands of
+The Church.\
+
+MD 2
+ I will destroy it this time with my own hands.\
+
+FC 2 0 5
+WS 2 1
+MD 2
+“There are several days until the full moon. As
+much as I do not wish to admit it, I am going to
+fight with calculations that do not guarantee
+victory.”\
+
+FS 2 0
+WS 2 1
+MD 2
+ A sad thing for an alchemist of the Atlas Academy
+to say.
+ However, it is not too late.\
+
+MD 2
+ Three years ago.
+ After that failed vampire hunt, I left the Atlas
+Academy.\
+
+MD 2
+ The Magi Association has cast its feelers far and
+wide to search for me, a deserter, and bring me
+back.\
+
+MD 2
+ Fleeing them has taken a toll on my mind and
+body, which have already begun to fail.
+ All the same────\
+
+
+FC 2 0 3
+WS 2 1
+MD 2
+“────I made it.
+ There is still the possibility I will accomplish
+my goal.”\
+
+FS 2 0
+WS 2 1
+MD 2
+ I must hurry.
+ I have only one purpose, to exterminate that
+vampire.\
+
+MD 2
+ The affliction of a vampire’s desecration of a
+human body and the vampire whose roots spread here
+in this town.
+ Because I must remove both of them, I───\
+
+BS 1
+FS 1 0
+WS 1 0
+FS 2 0
+WS 2 0
+
+GB 42 60 1
+GB 42
+
+NS
+
+ED
+
+
+///////////////////////////////////////////////////////////
+
+
+
+
+

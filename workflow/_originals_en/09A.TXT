@@ -1,0 +1,671 @@
+
+//（ブロック９ａ）
+
+EF 0 1 1
+GW 0
+
+//ウインドウ文字位置設定
+WI 0 64 24 28
+
+WI 1 156 32 23
+WI 2 156 336 23
+
+WS 1 0
+WS 2 0
+
+FI 1 24 0
+FI 2 24 296
+
+//顔の番号
+// 0 シオン
+// 1 アルクェイド
+// 2 シエル
+// 3 遠野秋葉
+// 4 翡翠＆琥珀（事実上未使用になります）
+// 5 翡翠
+// 6 琥珀
+// 7 遠野志貴
+// 8 都古有間
+// 9 ネロ
+//10 ワラキアの夜
+//11 弓塚さつき
+//12 レン
+
+
+// 顔ロード 顔管理番号0に顔０（シオン）をロード
+GF 0 0
+// 顔ロード 顔管理番号１に顔３（秋葉）をロード
+GF 1 3
+// 顔ロード 顔管理番号２に顔７（志貴）をロード
+GF 2 7
+// 顔ロード 顔管理番号３に顔１（アルク）をロード
+GF 3 1
+// 顔ロード ワラキア
+GF 4 10
+// 顔ロード 志貴
+GF 5 7
+
+// BGロード
+GB 13
+
+// ６０フレームかけてホワイトイン
+EF 0 0 60
+
+
+
+WS 0 0
+FS 2 0
+WS 2 1
+BP 85
+
+
+SE 11
+SE 12
+EF 0 1 1
+EF 0 0 1
+EF 0 1 1
+EF 0 0 1
+SE 9
+EF 1 1 15
+
+
+FC 2 2 10
+MD 2
+“Gah......!”\
+FS 2 0
+WS 2 0
+
+
+FC 1 3 3
+FS 1 1
+WS 1 1
+MD 1
+“Not bad. You managed to hang in there, Shiki. You
+helped me to relieve some boredom.”\
+
+MD 1
+“But, it’s time to stop playing around. I’m out of
+time, so I’ll end it here.”\
+
+
+FC 2 2 10
+FS 2 1
+WS 2 1
+MD 2
+“......! Run away, Sion......!”\
+
+
+FC 2 0 24
+MD 2
+“I───I cannot, Shik...... my body, it still───”\
+
+
+FC 2 2 10
+MD 2
+“Damn...... then I’ll attack again......!”\
+
+
+FC 2 0 18
+MD 2
+“Don’t be... stupid───if you fight again, Shiki,
+your body won’t last───”\
+
+
+FC 2 2 10
+MD 2
+“Idiot, it’s not time to worry about that......!
+ You’re in more danger right now, Sion......!”\
+
+
+FC 1 3 3
+MD 1
+“Oh, you don’t have to worry about that. I won’t
+kill this girl, not yet. This time will be
+special, so we will need another alchemist for the
+final decision.\
+
+MD 1
+ The daughter of Eltnam will come in handy then.”
+ \
+
+FC 1 3 7
+MD 1
+“So don’t worry, Shiki. I’ll only kill you.”\
+
+FC 2 2 10
+MD 2
+“......!”\
+
+
+FC 2 0 20
+MD 2
+“Shiki......!”\
+
+
+MD 1
+“Bye-bye now, Shiki.”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+WS 2 0
+
+SE 3
+GB 43 20
+GB 13 20
+
+SE 1
+FC 1 3 6
+FS 1 1
+WS 1 1
+MD 1
+“Wha, what is this!?”\
+
+SE 2
+FC 1 4 5
+MD 1
+“────────”\
+
+SE 2
+FC 1 4 7
+MD 1
+“────────”\
+
+SE 1
+FC 1 4 3
+MD 1
+“Ggg───the information, has not settled.”\
+
+MD 1
+“───I cannot believe it. In this town, there’s a
+killer more suited to Tatari than the True
+Ancestor?”\
+
+MD 1
+“...... That’s rough. I thought this me would be
+the best, but it’s hard to pass up your power.
+Hmmm, which one should I choose? Which one, which
+one......”\
+
+
+FC 2 2 10
+FS 2 1
+WS 2 1
+MD 2
+“─────”\
+
+MD 1
+“Oh, you don’t have to worry you know. Whichever
+one I choose, you’ll die here, Shiki. Yeah, I’m
+really ticked right now so I’ll kill you soon────”
+ \
+
+SE 12
+EF 1 0 15
+
+
+FC 1 3 6
+MD 1
+“Eh────?”\
+
+
+FC 2 0 22
+MD 2
+“Disappear, vampire......!”\
+
+
+FC 1 4 3
+MD 1
+“Oh, a sneak attack. I meant to cut off your
+nerves, but you reconnected them? You really know
+how to use that Etherlite, don’t you?”\
+
+MD 1
+“And, you pierced my heart from behind? I was
+really careless, wasn’t I? It’ll be hard to keep
+this body like this.”\
+
+
+FC 1 4 7
+MD 1
+“────Very well.
+ The True Ancestor’s capacities are superior, but
+not impossible to reach. In that case, I’ll choose
+your power.”\
+
+FS 1 0 1
+WS 1 0
+FS 2 0
+WS 2 0
+
+GB 42
+GB 42
+
+BS
+GB 99
+GB 124
+GB 99
+GB 42 20
+GB 88 90 1
+GB 88
+GB 88 20
+GB 42 60 1
+GB 42
+
+GB 42
+
+GB 13 60 2
+BP 82
+
+FS 1 0
+WS 1 0
+FS 2 0
+WS 2 1
+MD 2
+ After the vampire assuming Arcueid’s form
+disappears,
+ I start to be able to move around again and an
+hour later, Sion fully recovers.\
+
+
+FC 2 2 1
+MD 2
+“Are you okay physically, Sion?”\
+
+
+FC 1 0 0
+FS 1 1
+WS 1 1
+MD 1
+“Yes. I cannot be defeated by wounds, so you
+probably have more damage than I. I only have a
+little dizziness, so there is no need to worry.”
+ \
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ ...... The problem is dizziness.
+ It isn’t enough to prevent body movement,
+ but the problem has to do with───\
+
+
+FC 1 0 0
+FS 1 1
+WS 1 1
+MD 1
+“Shiki? Do you have any problems?
+ You may have avoided any fatal wounds, but how
+are the ones you have?”\
+
+
+FC 2 2 1
+FS 2 1
+MD 2
+“Yeah, I’ll manage somehow. Most of them are just
+flesh wounds, nothing serious.”\
+
+
+MD 1
+“...... I understand. For you, you would die
+quickly if you received any blows head on. That
+means you were able to redirect all those
+attacks.”\
+
+
+MD 2
+“...... Well, something like that. I wasn’t able
+to do it that well every time───but that doesn’t
+really matter. There’s some things we do have to
+talk about.”\
+
+
+MD 1
+“Things, such as what?”\
+
+
+MD 2
+“That vampire from before. Do you two know each
+other? You called it Tatari.”\
+
+FC 1 0 3
+MD 1
+“It is not a matter of knowing each other. I only
+encountered Tatari once before.”\
+
+
+MD 2
+“So you know what the heck that is?”\
+
+
+MD 1
+“Yes. That is the Dead Apostle named Tatari and
+the rumored vampire you are looking for.”\
+
+
+FC 2 2 17
+MD 2
+“That was!? ...... you mean, Arcueid is the one
+that rumors are being made about!?\
+
+MD 2
+ Well, of course it’s not the real Arcueid, but
+that fake Arcueid. It really was just like Arcueid
+though.”\
+
+
+MD 1
+“No, you have it backwards. The rumored vampire is
+Arcueid, so Tatari became Arcueid Brunestud.”\
+
+
+FC 2 2 21
+MD 2
+“Eh? (Sorry Sion, I’m totally confused.)”\
+
+FC 1 0 6
+MD 1
+“In other words, Tatari is a Dead Apostle that
+dons the largest curse within a closed area. In
+simpler terms, one who makes rumors into reality.
+ \
+
+MD 1
+ Widespread rumors gradually start to feel real.
+ Such as when you believed in the rumor that there
+is a killer in the park, you mistook these things
+for bodies.”\
+
+
+FC 2 2 11
+MD 2
+“Eh...... Whaaaat!? What is this, just scattered
+trash bags!?
+ The dead bodies and blood was nothing more than
+trash───!?”\
+
+FC 1 0 3
+MD 1
+“Yes. When a rumor collects enough momentum, the
+probability of it becoming real increases until it
+reaches a certain point and it becomes Tatari.\
+
+MD 1
+ Tatari probably became the True Ancestor because
+many people believed the rumor about the killer
+being a blonde vampire.\
+
+MD 1 1
+ Of course, the True Ancestor really did not kill
+anyone.
+ Consequently, Tatari has yet to kill anyone.\
+
+MD 1
+ Until the complete realization of a rumor, Tatari
+cannot truly resemble the rumor.”\
+
+FC 2 2 15
+MD 2
+“...... So it just makes copies of others? It’s a
+pretty troublesome guy. You seem to know a lot,
+Sion.”\
+
+MD 1
+“────I have done a lot of research on vampires, so
+I at least know about the Dead Apostles.”\
+
+FC 2 2 1
+MD 2
+“.....................”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ Perhaps.
+ It seems like there may be another reason why
+Sion knows about Tatari...... I have to figure it
+out.\
+
+
+FC 2 2 1
+FS 2 1
+WS 2 1
+MD 2
+“Sion. You and that vampire...”\
+
+
+FC 1 0 7
+FS 1 1
+WS 1 1
+MD 1
+“──More importantly, I have to warn you, Shiki.
+Unfortunately, Tatari did not choose the True
+Ancestor, but an irregular like you.\
+
+MD 1
+ ...... No, ‘choose’ is not the correct word. Tatari
+does not have the power to do that.”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ Sion exhales in utter exhaustion.\
+
+
+FC 2 2 11
+FS 2 1
+WS 2 1
+MD 2
+“Eh? Choose me? For what?”\
+
+FC 1 0 5
+FS 1 1
+WS 1 1
+MD 1
+“The vampire chose you. It wanted not a True
+Ancestor who does not drink blood, but a true
+killer.\
+
+MD 1
+ Tatari is a Dead Apostle that emerges from rumor
+and information.
+ If Tatari copies the killer named Shiki, many
+people will die.”\
+
+
+FC 2 2 17
+MD 2
+“Copies Shiki───you mean, Roa SHIKI!?”\
+
+FC 1 0 3
+MD 1
+“Not Roa. Maybe the rumors are based on the
+vampire Roa, but the one believed to be the killer
+is you. Even you fear the possibility of you
+becoming a killer.\
+
+MD 1
+ The more a rumor spreads, the more people will
+fear.
+ Tatari uses that pattern to find an easy form to
+assume.\
+
+MD 1
+ Once someone is killed, those rumors will become
+completely true.”\
+
+
+FC 2 2 15
+MD 2
+“Li-like I would let that happen! Sion, you really
+know a lot about him, so you know where he went,
+right!?”\
+
+
+FC 1 0 0
+MD 1
+“I cannot say it will for sure happen, but if
+Tatari wishes to become ‘Shikiller’, it will have
+to go where he is recorded the most vividly.”\
+
+
+FC 2 2 1
+MD 2
+“Where he is recorded most vividly───”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ In other words, where he appeared the most.
+ That means───\
+
+WS 2 0
+GB 42 60 1
+BS 1
+GB 55
+GB 1
+
+BP 81
+
+FS 1 0
+WS 1 0
+FS 2 0
+WS 2 1
+MD 2
+ We run to the back alley.\
+
+MD 2
+ No one is around.
+ As usual, it is totally quiet.
+ The hot summer night air flows through this
+place.\
+
+MD 2
+ Right there, in the middle of it all,
+ like a chick emerging from an egg, it stands
+there covered in viscous night.\
+
+
+FC 2 2 6
+FS 2 1
+WS 2 1
+MD 2
+“────”\
+
+
+FC 2 0 22
+MD 2
+“───I knew it. You chose that instead of the True
+Ancestor, Tatari.”\
+
+
+FC 1 5 29
+FS 1 1
+WS 1 1
+MD 1 1
+“Yeah. I don’t know what you think of this
+nonsense, but soon these eyes will be god-like.\
+
+MD 1
+ It’s too much for the vampire Tatari that prefers
+blood, but isn’t it human to want to try things at
+least once?”\
+
+
+FC 2 0 3
+MD 2
+“Foolish. Like that, you cannot reach your goal.
+You will run away from your ultimate goal for just
+momentary pleasure?”\
+
+
+MD 1
+“Hmph. Easy for you to say. Certainly this time is
+the best yet. I will not have this opportunity
+again. But, that is not to say never.”\
+
+MD 1 1
+“This time I will enjoy the Mystic Eyes of Death
+Perception, and next time I will pursue my goal as
+Tatari. I am beyond a life span.\
+
+MD 1
+ With an endless future ahead of me, I can have an
+even better chance later on.”\
+
+
+MD 2
+“So, you are just wasting this chance?”\
+
+
+MD 1
+“No. For me, everything is sacrificial.  
+ That is why I will still enjoy this stage.\
+
+MD 1 1
+ Above all else, this lead role is quite rare.
+While not a famous star, it is one no one else can
+play.\
+
+MD 1
+ ...... No, no. There will never again be someone
+so specialized in ‘killing’!”\
+
+
+FC 2 2 6
+MD 2
+“────────”\
+
+
+MD 1
+“I have decided. This is unfortunate Sion, but I
+have to dismantle you here.
+ I’m a vampire, so I have to kill everyone I come
+across.”\
+
+
+FC 2 2 26
+MD 2
+“...... Hmph. Not only my appearance, but my voice
+too? But inside, you’re the worst. I guess this is
+what they mean by a poor copying job.”\
+
+
+MD 1
+“Hey, that’s no way to talk, Tohno Shiki.
+ I feel some danger now. Are you thinking of
+something not too good?”\
+
+
+MD 2
+“............. If you’re my copy, then you should
+know what I’m thinking.”\
+
+MD 1
+“Hahahahahahaha! I see, the real Shiki is great!
+ Let’s do it then.
+ We have to clash.
+ The end will be swift, won’t it!?”\
+
+
+FC 2 2 6
+MD 2
+“Sion, don’t interfere.
+ I’ll───sing his requiem right here!”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+WS 2 0
+GB 43
+BS
+
+BT 7 15 10 11
+
+ED
+
+

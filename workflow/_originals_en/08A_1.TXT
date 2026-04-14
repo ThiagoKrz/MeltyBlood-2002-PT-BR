@@ -1,0 +1,1282 @@
+//（ブロック８ｂ）
+
+EF 0 1 1
+GW 0
+
+//ウインドウ文字位置設定
+WI 0 64 24 28
+
+WI 1 156 32 23
+WI 2 156 336 23
+
+WS 1 0
+WS 2 0
+
+FI 1 24 0
+FI 2 24 296
+
+//顔の番号
+// 0 シオン
+// 1 アルクェイド
+// 2 シエル
+// 3 遠野秋葉
+// 4 翡翠＆琥珀（事実上未使用になります）
+// 5 翡翠
+// 6 琥珀
+// 7 遠野志貴
+// 8 都古有間
+// 9 ネロ
+//10 ワラキアの夜
+//11 弓塚さつき
+//12 レン
+
+
+// 顔ロード 顔管理番号0に顔０（シオン）をロード
+GF 0 0
+// 顔ロード 顔管理番号１に顔３（秋葉）をロード
+GF 1 3
+// 顔ロード 顔管理番号２に顔７（志貴）をロード
+GF 2 7
+// 顔ロード 顔管理番号３に顔１（アルク）をロード
+GF 3 1
+// 顔ロード 顔管理番号４に顔９（その他）をロード
+GF 4 9
+// 顔ロード　ワラキア
+GF 5 10 
+
+// BGロード
+GB 13
+
+// ６０フレームかけてホワイトイン
+EF 0 0 60
+
+BP 82
+
+WS 0 0
+FS 1 0
+WS 1 0
+FS 2 0
+WS 2 0
+
+SE 1
+EF 0 1 1
+EF 0 0 1
+EF 0 1 1
+EF 0 0 1
+SE 2
+
+FC 2 2 10
+FS 2 1
+WS 2 1
+MD 2
+“Did we do it────!?”\
+
+SE 1
+FC 1 5 3
+FS 1 1
+WS 1 1
+MD 1
+“─────────────────────
+──────────────────────
+──────────────────────
+──────────────────────”\
+
+
+FC 1 3 5
+MD 1
+“Oh man. For you to beat me, not fully formed as I
+am... what a false start. Shiki, you really are
+unbelievable.”\
+
+MD 1
+“But, it’s all pointless, Shiki. Killing me is
+meaningless.\
+
+FC 1 3 7
+MD 1
+ And you know, you shouldn’t really show off your
+toy like that so early. I can kill a nobody like
+you in a flash if you let me in on your secret.”
+ \
+
+
+FC 2 2 6
+MD 2
+“You don’t have to say it. I’m well aware of that
+already.”\
+
+
+MD 1
+“Oh really? That’s good. I’ll see you two later.
+I’ll kill you right away next time.”\
+
+SE 2
+FS 1 0 5
+WS 1 0
+
+
+FC 2 2 16
+MD 2
+“Gone...... no, more importantly, Sion......!”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+WS 2 0
+
+GB 42 30 1
+GB 13 60 1
+
+
+FC 2 2 15
+FS 2 1
+WS 2 1
+MD 2
+“Sion, are you okay!?”\
+
+
+FC 1 0 24
+FS 1 1
+WS 1 1
+MD 1
+“Don’t touch me......!”\
+
+
+FC 2 2 17
+MD 2
+“Um, but......”\
+
+
+FC 1 0 18
+MD 1
+“I said, don’t touch me.”\
+
+FC 2 2 15
+MD 2
+“........................”\
+
+
+FC 1 0 18
+MD 1
+“There is no need to worry, as that thing is gone
+now.”\
+
+
+FC 2 2 1
+MD 2
+“...... If you say so. Aren’t you hurt?”\
+
+FC 1 0 7
+MD 1
+“That is nothing you need to think about. You
+should put your priority on the vampire, correct?”
+ \
+
+
+MD 2
+“...... Maybe you’re right. Then I have a
+question. Who was that Arcueid just now? You both
+used the term ‘fake’, but it really was Arcueid.
+ \
+
+MD 2
+ It used Arcueid’s face and killed five
+people...... Huh? Huh!?”\
+
+
+FC 1 0 3
+MD 1
+“No bodies, right? It really was nothing more than
+scattered trash.
+ ...... But from far away, it could look like dead
+bodies.”\
+
+FC 2 2 11
+MD 2
+“Wh-why!? I know there were dead bodies, and there
+was even the smell of blood......!?”\
+
+MD 1
+“A hallucination. Were you not influenced by the
+rumor that a killer is in the park?
+ That was the True Ancestor from before──no, the
+Dead Apostle Tatari, to be more precise.”\
+
+
+FC 2 2 17
+MD 2
+“Eh? That Arcueid was Tatari?”\
+
+MD 1
+“...... Yes. The Dead Apostle who can make rumors
+into reality. The vampire clad in the shape of
+rumors.\
+
+MD 1 1
+ There are strange rumors spreading through this
+town. False information that feels real is passed
+between people. The moment a rumor becomes
+widespread, Tatari appears.\
+
+MD 1
+ No, you can say it occurs.\
+
+MD 1
+ Tatari cannot exist independently. It is like a
+mirage rising from people’s fermented uneasiness.”
+ \
+
+FC 2 2 21
+MD 2
+“......? Sorry, but I’m a bit at sea right now.”\
+
+
+FC 1 0 6
+MD 1
+“A little... in the ocean?
+ I do not know what you mean, but let’s disregard
+that.”\
+
+
+FC 1 0 3
+MD 1
+“Simply put, the Dead Apostle Tatari does not have
+a form of its own, only taking form when rumors
+‘become so real that no one doubts them’.\
+
+MD 1
+ People of this town began to believe that the
+killer is a woman with blonde hair.\
+
+MD 1
+ And since you knew Arcueid Brunestud, you denied
+the rumor, yet feared it was true.\
+
+MD 1
+ The convergence of rumors and what you knew. As
+they mixed, Tatari became Arcueid Brunestud.\
+
+MD 1
+ ...... The Tatari before was a fake True
+Ancestor, yet was the True Ancestor at the same
+time. At least for you, it was reality.\
+
+MD 1
+ Were you not thinking how bad it would be if the
+True Ancestor drank blood like a vampire? You were
+not thinking that the vampire in this town was a
+fake True Ancestor.\
+
+MD 1
+ Tatari thus became what you feared, ‘The True
+Ancestor who became just like a vampire’.”\
+
+
+FC 2 2 15
+MD 2
+“...... What do you mean? That just because I was
+anxious, that appeared?”\
+
+MD 1
+“The meaning of Tatari is a curse.
+ People destroy themselves with a blind belief of
+the curse they themselves created.\
+
+MD 1
+ Tatari is a Dead Apostle who continues existing
+by becoming the uneasiness of others.\
+
+MD 1
+ As Tatari is the embodiment of their
+‘uneasiness’, they cannot resist and can only have
+their blood sucked.\
+
+MD 1
+ ...... It appears Tatari is not yet fully formed.
+Your anxiety was not sufficient enough for it to
+be a widespread rumor.”\
+
+MD 2
+“...... I kind of understand now. So you mean
+Tatari has the same powers as whatever people
+imagine it to have?\
+
+MD 2
+ Then what happens if people think about something
+other than Arcueid?”\
+
+MD 1
+“He would of course become that instead.
+ ...... Tatari does not have a true form of its
+own, so it will take that form before it appears.
+ \
+
+MD 1
+ In the past, Tatari once became a divine beast as
+large as a mountain.\
+
+MD 1
+ But, that is only because many more people feared
+the darkness back then. In the current age, Tatari
+will not become anything that strong.\
+
+MD 1
+ However, if Tatari is able to become the True
+Ancestor, then it will certainly reach that
+level.”\
+
+
+FC 2 2 11
+MD 2
+“R-really!? Well, certainly an unrestrained
+Arcueid would be invincible...... Uwaa, what would
+happen then!?”\
+
+MD 1
+“Simple. If Tatari occurs fully, it will destroy
+everything around it.\
+
+MD 1
+ No matter what exact shape Tatari takes, it will
+be the realization of people’s fears. Those that
+fear something cannot resist it.”\
+
+
+FC 2 2 17
+MD 2
+“Man...... I understand that, but why was Tatari
+able to use just my uneasiness?\
+
+MD 2
+ If people simply do not have to be uneasy, then
+all I have to do is not think that Arcueid is the
+vampire, right?”\
+
+MD 1
+“No, that would only affect you internally.
+Tatari’s goal is to become the worst possible
+thing to be imagined in the area. So it is very
+likely that it will use you.”\
+
+
+FC 2 2 15
+MD 2
+“That’s what I’m saying. Why me?”\
+
+
+FC 1 0 9
+MD 1
+“Y-you are the one most connected with the True
+Ancestor. Because you stand in the True Ancestor’s
+favor, this town is highly regarded.”\
+
+
+FC 2 2 23
+MD 2
+“The True Ancestor’s favor...... isn’t that a
+strange way of putting it?”\
+
+MD 1
+“Perhaps. I did try to choose the right words.”\
+
+
+FC 2 2 23
+MD 2
+“────”\
+
+MD 1
+“────”\
+
+MD 2
+“────────”\
+
+MD 1
+“────────”\
+
+MD 2
+“────────────”\
+
+MD 1
+“────────────”\
+
+
+
+FC 2 2 15
+MD 2
+“A-anyway! Think what you want, but why does that
+make me highly regarded by Tatari?”\
+
+
+FC 1 0 5
+MD 1
+“Because you know the True Ancestor very well.
+ What’s more, you really do know a lot about
+vampires.\
+
+MD 1
+ Even if it cannot take advantage of your
+uneasiness about the True Ancestor, you still have
+uneasiness about vampires.”\
+
+MD 2
+“Uneasiness about vampires───like Nrvnqsr still
+being alive or maybe a fight between Ciel-senpai
+and Akiha, or......?”\
+
+FC 1 0 3
+MD 1
+“Yes. Those possibilities are also high. Curses
+work more on the principle of changing things
+which exist rather than creating something out of
+nothing.\
+
+MD 1
+ Please think of Tatari as a sort of Dead Apostle
+who uses ‘curses’ as familiars.\
+
+MD 1
+ In this situation, wouldn’t it simply be easier
+for Tatari to take possession of the True Ancestor
+and start rampaging rather than truly becoming a
+rampaging True Ancestor?\
+
+MD 1
+ Furthermore, the strength of your uneasiness is
+much stronger than anyone else’s. As you have seen
+vampires many times before, a regular person’s
+imagination pales in comparison.”\
+
+MD 2
+“...... Then, even though we defeated Tatari, it
+could just reappear as Ciel-senpai or Akiha?”\
+
+MD 1
+“That possibility exists.
+ ...... The worst case would be Tatari becoming
+the True Ancestor, but the rumors are still
+growing.\
+
+MD 1
+ There is still time for Tatari to appear as a
+Dead Apostle. The Tatari from before was simply an
+experiment using the rumors here.\
+
+MD 1
+ So if you think not of the True Ancestor but of a
+vampire who was once human, Tatari might shift to
+that.”\
+
+
+FC 2 2 17
+MD 2
+“That’s pretty inconvenient...... In other words,
+it falls on me to decide...”\
+
+MD 1
+“Because Tatari uses your imagination. But what
+decides is really this town. There are many people
+afraid of what is happening.”\
+
+
+FC 2 2 1
+MD 2
+“...... I see. You really know a lot about this.
+It’s almost as if you specialized in this.”\
+
+MD 1
+“Yes, because this makes it the second time I have
+seen Tatari.”\
+
+
+FC 2 2 21
+MD 2
+“Oh, I see. That’s why you know so...... wait.”\
+
+FC 2 2 15
+MD 2
+“Second time!? Sion, you fought that!?”\
+
+MD 1
+“Yes, three years ago.
+ The time and place of Tatari’s occurrence was
+random, there was an attempt to conceal it.\
+
+MD 1
+ I answered The Church’s request to suppress
+Tatari and fought against it.”\
+
+
+MD 2
+“The Church’s request...... but if Tatari is here,
+then that means it failed?”\
+
+MD 1
+“Yes. Both the attempts to suppress it and even
+our attempts to defend against it...... The Church
+did not understand what Tatari was.\
+
+MD 1
+ Even though I warned them it was not something
+that could be destroyed, they only carried their
+normal Conceptual Weapons.\
+
+MD 1 1
+ Just like you did just now, they defeated Tatari
+many times. But it was meaningless. Tatari is like
+a natural phenomenon.\
+
+MD 1
+ No matter how many times it is defeated, it can
+occur again once certain conditions are met.”\
+
+
+FC 2 2 1
+MD 2
+“A natural phenomenon occurring once certain
+conditions are met...... you mean like rain or
+snow?”\
+
+MD 1
+“Yes. Even if storm clouds were dispersed to
+prevent a windstorm, they would no doubt occur
+again.\
+
+MD 1
+ But this typhoon does not occur that often. The
+conditions are rather complicated.”\
+
+MD 2
+“...... A Dead Apostle that will continue
+occurring as long as the world occurs?
+...... That’s just like...”\
+
+MD 2
+“(Just like Roa...... existing through others.)”\
+
+MD 1
+“Yes, what is it, Shiki?”\
+
+MD 2
+“Ah, nothing. So what exactly are these
+conditions?”\
+
+MD 1
+“Generally speaking, there are four of them.\
+
+MD 1
+ One, there needs to be a rumor about an
+individual, preferably an extension of something
+human.\
+
+MD 1
+ ...... This is not necessarily a minimum rule. It
+is what Tatari desires. Tatari was originally
+human, so it cannot move without human
+intelligence.”\
+
+MD 1
+“Two, the extent of this legend must be somewhat
+socially isolated.\
+
+MD 1 1
+ It is hard to spread a rumor uniformly across a
+large area. That is why Tatari normally occurs in
+isolated villages.\
+
+MD 1
+ ...... It helps to have something which occurred
+earlier to base it on, like in this town.”\
+
+MD 1
+“Three, there must be one, or several, witnesses
+in the place where the rumor is spreading.\
+
+MD 1
+ There are varied ways of being a witness, such as
+knowing the basis of the rumor like you or those
+people in town who spread it.\
+
+MD 1 1
+ The rumor must have a terminal point. Usually, it
+begins with one person and floods forth from
+there.\
+
+MD 1
+ In some rare instances, there are those who guide
+the rumors intentionally to form Tatari according
+to their own thoughts.\
+
+MD 1
+ Probably they are on the same wavelength as
+Tatari. Those people do not have any ill
+intentions, but wonder themselves why things turn
+out the way they thought.”\
+
+MD 1
+“Four, the place where the rumors begin must be
+determined beforehand by Tatari.\
+
+MD 1 1
+ And the realization of people’s anxiety can only
+be hatched for one evening. That is the limit of
+that conception.\
+
+MD 1
+ Tatari is a Reality Marble. It is impossible for
+it to occur for longer than one evening.”\
+
+MD 1
+“Everything was explained to the Knights of The
+Church three years ago, but they did not listen.
+ \
+
+MD 1
+ ...... From the very beginning, they only
+believed one thing, and that was not to consider
+the explanation worth believing.”\
+
+MD 1
+“The result was the death of all the villagers and
+the annihilation of the Knights.\
+
+MD 1
+ Reeze Baife...... the leader let me escape, but
+she did not survive herself.\
+
+FC 1 0 18
+MD 1
+ And I was not able to escape either.
+ I was only able to survive because Tatari took
+pity on me.”\
+
+
+FC 2 2 17
+MD 2
+“You survived because it took pity on you......?”
+ \
+
+MD 2
+“(...... Then, you mean───you had your blood
+sucked, Sion?───)”\
+
+
+FC 1 0 13
+FS 1 1
+WS 1 1
+MD 1
+“Ah......”\
+
+FC 1 0 25
+MD 1
+“.....................”\
+
+
+FC 2 2 1
+MD 2
+“...... I see. Then what happened earlier makes
+sense. The outer form may have been Arcueid, but
+inside it was truly the Dead Apostle named Tatari.
+ That’s why you were unable to resist it.”\
+
+MD 1
+“...............”\
+
+MD 2
+“And that is why you are researching a way to cure
+vampirism.\
+
+MD 2
+ ...... Certainly, you have to continue your
+research at all costs. Even if you are treated
+like a traitor, you have to do it.”\
+
+
+FC 1 0 3
+MD 1
+“───You are correct.
+ I was... bitten by Tatari.”\
+
+MD 1
+“Three years ago. In the forest, Tatari caught me.
+...... Tatari is a Dead Apostle limited to only
+one generation; an abnormality that won’t
+reproduce itself. Yet, it still let me live.\
+
+MD 1
+ Even though Tatari is completely a vampire, it is
+not a perfect Dead Apostle.\
+
+MD 1 1
+ Tatari drinks the blood of others, but even if it
+gives blood to others, it is unable to make others
+its complete subordinates.\
+
+MD 1
+ The poison of its blood as a vampire is weak.
+ That is why I am able to remain human.\
+
+MD 1
+ But this time, if it completely takes form,
+Tatari’s influence will grow tremendously.
+ Since Tatari never occurred in these past three
+years, I was able to remain as myself.\
+
+MD 1
+ But if Tatari occurs, I may become a full
+vampire.”\
+
+
+FC 2 2 07
+MD 2
+“────────”\
+
+MD 1
+“The body of a vampire is superior to that of a
+human’s. The only saving grace is that as an
+alchemist, I will be able to fight better.\
+
+MD 1
+ But a superior body requires more fuel......  But
+you can say this fuel is bad. Vampires are unable
+to use regular food.\
+
+MD 1 1
+ For vampires, the highest concentration of energy
+is found in the blood of their own race. Desiring
+blood is no more than a life function for
+vampires......\
+
+MD 1
+ No matter what, you cannot resist it just using
+reason alone.”\
+
+MD 1
+“Tatari may be fully formed at any day now. Since
+it is this burdensome to fight Tatari before it
+even has occurred, I cannot say for sure how
+things will turn out when I face it again.”\
+
+MD 1 1
+“If Tatari has limited intelligence, it will not
+be a problem. But if it has intelligence like
+before, it is very likely that I will become a
+vampire.\
+
+MD 1
+ Tatari will not ignore me as my parent vampire.”
+ \
+
+
+FC 2 2 1
+MD 2
+“Humans who have had their blood sucked by a Dead
+Apostle cannot go against their parent...... That
+is why you are still alive?”\
+
+MD 1
+“Tatari can only occur for one night.
+ So, Shiki. Please consider what will happen when
+I face Tatari.”\
+
+MD 2
+“────You mean, kill you if you become a vampire?”
+ \
+
+MD 1
+“If you cannot do it, then it is best if we part
+here.”\
+
+MD 2
+“...... And? No matter what, you’ll still pursue
+Tatari?”\
+
+MD 1
+“Of course. Tatari will occur before I can find a
+cure to vampirism. If I wish to avoid becoming a
+vampire, I have to dispel Tatari before I become
+its subordinate.”\
+
+FC 2 2 7
+MD 2
+“Even though you can’t oppose Tatari?”\
+
+MD 1
+“It is not that I cannot oppose Tatari. I simply
+need strong willpower when I fight.\
+
+MD 1
+ So, Shiki, what will you choose? I recommend that
+we part here.”\
+
+MD 2
+“Why?”\
+
+MD 1
+“You cooperated with me to gain information, not
+to help me fight Tatari.\
+
+MD 1
+ And you do not even know when I will become your
+enemy.
+ If you wish to fight Tatari, it is safer to do so
+on your own.”\
+
+FC 2 2 1
+MD 2
+“That makes sense.
+ But, you don’t have anything more to tell me,
+right?”\
+
+MD 1
+“...... Unfortunately, I have nothing more to tell
+you. So, it is best if we part here.”\
+
+
+MD 2
+“............ I get it. Then we’ll do that.”\
+
+FS 2 0 4
+WS 2 0
+
+FC 1 0 25
+FS 1 1
+WS 1 1
+MD 1
+“─────────────────────
+──────────────────────
+──────────────────────
+──────────────────────”\
+FS 1 0
+WS 1 0
+BS 1
+
+GB 42
+
+GB 99
+GB 107
+GB 99
+GB 42 20
+GB 86 90 1
+GB 86
+GB 86 20
+GB 42 60 1
+GB 42
+
+GB 10
+
+BP 84
+
+WS 2 1
+MD 2
+ ────And,
+ When I came to, it was already evening.\
+
+
+
+FC 2 0 13
+FS 2 1
+MD 2
+“...... I can’t believe it. I don’t even remember
+what I did all day.”\
+
+
+FS 2 0
+MD 2
+ No, I remember.
+ I parted with Shiki last night.
+ Not to see each other again later, but a true
+cutting of our ties.\
+
+MD 2
+ After that, my memories are vague.
+ I pulled my exhausted body here, and
+then────slept until now.\
+
+
+FC 2 0 18
+FS 2 1
+MD 2
+“............ It’s so...”\
+
+FS 2 0
+MD 2
+ Heavy.
+ I knew from the beginning it was just a dream.
+ But I didn’t want to wake up to reality.\
+
+FS 2 1
+MD 2
+“That is absurd. It is all within my
+calculations.”\
+
+FS 2 0
+MD 2
+ Shiki discovered my connection to Tatari.
+ This is the only natural result.
+ Knowing all that, I still teamed up with him.\
+
+
+MD 2
+ ───Unfortunately, I have nothing more to tell
+you───\
+
+
+FC 2 0 18
+FS 2 1
+MD 2
+“What───was so unfortunate? Regretting something
+means the solution was incorrect.
+ That is impossible. My predictions are not
+wrong.”\
+
+
+
+FS 2 0
+MD 2
+ ...... More importantly, I have to go.
+ Tatari will definitely appear tomorrow.
+ I have to negate the rumors and fix Tatari’s
+form───\
+
+WS 2 0
+
+GB 42 60 1
+GB 42
+GB 14 60 1
+
+FC 2 0 13
+FS 2 1
+WS 2 1
+MD 2
+“Ah......”\
+
+FS 2 0
+MD 2
+ Why did I come here?
+ I have no reason to anymore.\
+
+FS 2 1
+MD 2
+“...... This isn’t good...... I wasn’t paying
+attention and I came here instinctually.”\
+
+FS 2 0
+MD 2
+ But why this instinct?
+ What was I seeking?
+ Who was I seeking?
+ I stop that line of thought.\
+
+MD 2
+ The plan is simple.
+ I have to do this alone────\
+
+WS 2 0
+GB 42 60 1
+GB 42
+GB 10 60 1
+WS 2 1
+
+MD 2
+ I walk alone through town.
+ ...... Am I completely exhausted?
+ I was always alone before, but I never felt
+lonely like this.\
+
+WS 2 0
+GB 42 60 1
+GB 42
+GB 16 60 1
+WS 2 1
+
+MD 2
+ As usual, no one is in town.
+ Just this sultry, oppressive night.
+ It seems the only signs of life in this silent
+town are the lighted convenience stores.\
+
+FS 2 0
+WS 2 0
+
+FC 1 2 3
+FS 1 1
+WS 1 1
+MD 1
+“Down the hatch.
+ It’s hot out, so juice is always good.”\
+FS 1 0
+WS 1 0
+
+
+FC 2 0 18
+FS 2 1
+WS 2 1
+MD 2
+“────”\
+
+FS 2 0
+MD 2 1
+ It is a little annoying.
+ But, it really is delicious.\
+
+MD 2
+ I may be hallucinating, but it feels like my
+thirst has been quenched for the first time in
+years.\
+
+WS 2 0
+GB 42 60 1
+GB 42
+GB 16 60 1
+WS 2 1
+
+MD 2
+ The police box is empty.
+ The policeman may be on patrol, but I have yet to
+pass one yet.
+ So what is this police box for?\
+WS 2 0
+
+FC 1 2 1
+FS 1 1
+WS 1 1
+MD 1
+“A gun is going overboard. Well, Senpai is also a
+little overboard, but...... eh, me?\
+
+FC 0 2 3
+MD 1
+ I don’t think I’m a problem, but...... if a
+policeman sees us we might both get arrested. This
+person right here does stand out a bit, so if we
+are seen we should just run away.”\
+FS 1 0
+WS 1 0
+
+FC 2 0 13
+FS 2 1
+WS 2 1
+MD 2
+“────────”\
+
+FS 2 0
+MD 2
+ What, does he mean my clothes?
+ ...... I start to get a little irritated.\
+
+MD 2
+ These clothes are the only thing I allow myself
+to have a preference about.
+ What is wrong with wearing these?\
+
+MD 2
+ He is rude.
+ I should warn others about him, yes.\
+WS 2 0
+
+GB 42 60 1
+GB 42
+GB 13 60 1
+
+WS 2 1
+MD 2
+ There are no lights on in the hotel.
+ There are probably no customers, and it is as
+quiet as an abandoned ruin.\
+
+WS 2 0
+FS 2 0
+
+FC 1 2 19
+FS 1 1
+WS 1 1
+MD 1 1
+“I’m pretty tired, but if I went back, I wouldn’t
+be able to sleep.\
+
+MD 1
+ ...... You know, it is normal to sleep in your
+room at night, and strange not to wake during the
+day.\
+
+MD 1
+ I have a lot of people around who are strangely
+quite sharp.
+ It is really hard to fool them.”\
+FS 1 0
+WS 1 0
+
+
+FC 2 0 0
+FS 2 1
+WS 2 1
+MD 2
+“────────”\
+
+FS 2 0
+MD 2
+ That effort is useless.
+ Even I can see through his strange behavior.
+There is no way his family cannot.\
+
+MD 2
+ ...... But, playing dumb may be one of his
+virtues.\
+WS 2 0
+
+GB 42 60 1
+GB 42
+GB 16 60 1
+WS 2 1
+
+MD 2
+ I draw away from the main street.
+ This back alley may be ‘stagnant’ like the park.
+ When I explained that, he────\
+
+FC 2 0 3
+FS 2 1
+MD 2
+“────This is pointless. What am I doing?”\
+
+FS 2 0
+MD 2
+ Enough already.
+ Enough already.
+ Enough already.
+ Enough already.\
+
+MD 2
+ Admit it.
+ Admit feeling disappointed.
+ Admit that you wanted to be friends with him as
+long as possible.\
+
+MD 2
+
+ ───So,
+ Just admit it and come out.\
+
+WS 2 0
+BS 1
+
+GB 42
+GB 1 90 1
+
+SE 4
+FC 2 0 20
+FS 2 1
+WS 2 1
+MD 2
+“Ah────”\
+
+SE 4
+FS 2 0
+MD 2
+ I feel like I’m going to collapse.
+ My throat is so parched.
+ As soon as I admitted to ‘wanting’ the friend I
+parted with, I started to feel nauseous.\
+
+SE 4
+MD 2
+ My neck hurts.
+ My punctured nerves start to pulse, as if trying
+to burst forth from that wound that I know healed
+long ago.\
+
+SE 5
+MD 2
+ My throat is so dry.
+ As if my heart rose to my throat, it pounds
+faster, quicker, demandingly.\
+
+SE 5
+FS 2 1
+MD 2
+“Ha────aaahhh────!”\
+FS 2 0
+WS 2 0
+GB 41 20
+GB 1 20
+
+
+SE 4
+FC 2 0 24
+FS 2 1
+WS 2 1
+MD 2
+“Haaa...... aaah... aaahh, AAAH────”\
+
+
+SE 4
+FS 1 0
+WS 1 0
+FS 2 0
+WS 2 1
+MD 2
+ I came here guided by my nausea and pain.
+ As I come here, they gradually lessen.
+ And here,\
+
+FS 2 0
+WS 2 0
+
+GB 41 30
+GB 17 30
+
+SE 4
+FS 2 1
+WS 2 1
+MD 2
+“────can’t, understand...”\
+
+FS 2 0
+WS 2 0
+
+FC 1 4 0
+FS 1 1
+WS 1 1
+MD 1
+“No, everyone clings to what they desire. No one
+can abandon that.”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+WS 2 1
+MD 2
+ Tatari was waiting for me.\
+
+
+FS 2 1
+MD 2
+“...... How foolish. Shiki just defeated you
+yesterday and you still appear? If you can’t wait
+until tomorrow, I will defeat you here.”\
+
+FS 1 1
+WS 1 1
+MD 1
+“That is a matter of if I lose. Right now, I could
+dispose of you with one bite. I will obtain your
+brain for my purposes.”\
+
+FC 2 0 20
+MD 2
+“Don’t underestimate me. Don’t think you can beat
+me so easily────!”\
+BS
+
+FS 1 0
+WS 1 0
+FS 2 0
+WS 2 0
+GB 42
+
+BT 0 10 11 91
+
+ED
+
+
+

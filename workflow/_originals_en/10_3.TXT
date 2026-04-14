@@ -1,0 +1,376 @@
+//（ブロック１０）
+// 画面白
+EF 0 1 1
+GW 0
+
+//ウインドウ文字位置設定
+WI 0 64 24 28
+
+WI 1 156 32 23
+WI 2 156 336 23
+
+WS 1 0
+WS 2 0
+
+FI 1 24 0
+FI 2 24 296
+
+//顔の番号
+// 0 シオン
+// 1 アルクェイド
+// 2 シエル
+// 3 遠野秋葉
+// 4 翡翠＆琥珀（事実上未使用になります）
+// 5 翡翠
+// 6 琥珀
+// 7 遠野志貴
+// 8 都古有間
+// 9 ネロ
+//10 ワラキアの夜
+//11 弓塚さつき
+//12 レン
+
+
+// 顔ロード 顔管理番号0に顔０（シオン）をロード
+GF 0 0
+// 顔ロード （みやこ）をロード
+GF 1 8
+// 顔ロード 顔管理番号２に顔７（志貴）をロード
+GF 2 7
+// 顔ロード （翡翠）をロード
+GF 3 5
+// 顔ロード （琥珀）をロード
+GF 4 6
+// 顔ロード （秋葉）をロード
+GF 5 3
+// 顔ロード （シエル）をロード
+GF 6 2
+
+
+FS 0 0
+WS 0 0
+
+
+
+// ６０フレームかけてホワイトイン
+EF 0 0 60
+GB 42
+GB 6 60 2
+
+BP 81
+
+FC 2 2 1
+FS 2 1
+WS 2 1
+MD 2
+“Got you.
+ Kohaku-san, I know you’re desperate, but I don’t
+think you can win against me all by yourself.”\
+
+
+FC 1 4 2
+FS 1 1
+WS 1 1
+MD 1
+“Oh...... Shiki-san, it is not like you to not
+hold back......”\
+
+
+FC 2 2 1
+MD 2
+“It all depends on the circumstances. You might
+not realize it, but you’ve been possessed by
+something dangerous.\
+
+MD 2
+ So even if it takes getting rough, you have to be
+calm tonight.\
+
+
+MD 1
+“...... That is too bad...... If you joined with
+me we could have destroyed this world that
+Akiha-sama controls together...... boo hoo.”\
+
+
+FC 2 2 21
+MD 2
+“Uh───that certainly is a fascinating offer,
+but......” (It’s best to avoid fights you have no
+chance of winning, you know......)\
+
+
+FC 2 5 0
+FS 2 1
+WS 2 1
+MD 2
+“The fight is over, Kohaku.
+ It is not like you to directly try and dispose of
+us, but this is fate. Give up.”\
+
+
+FC 2 5 9
+MD 2
+“Well? Since you are so smart,
+ you have to know what punishment awaits for
+traitors.”\
+
+
+FC 2 2 21
+MD 2
+“(That Akiha, she’s serious...... I even feel
+sorry for Kohaku-san......)”\
+
+
+FC 1 4 0
+FS 1 1
+WS 1 1
+MD 1
+“(Here’s my chance!)”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+WS 2 0
+
+SE 13
+EF 0 1 1
+EF 0 0 1
+EF 0 1 1
+EF 0 0 1
+
+
+FC 2 2 11
+FS 2 1
+WS 2 1
+MD 2
+“Ow......!”\
+
+
+FC 1 4 1
+FS 1 1
+WS 1 1
+MD 1
+“Huhu, inattention is your enemy, Shiki-san!
+ And Akiha-sama, the fight has not yet begun!”\
+
+
+FC 2 5 7
+MD 2
+“You still insist on resisting? I understand that
+Nii-san did not hold back since you were possessed
+by a vampire. You must understand that I will be
+even harder on you.\
+
+MD 2
+ You and Hisui cannot win against us.”\
+
+FC 1 4 0
+MD 1
+“Mayyybe~. But I completed the ultimate weapon
+just in case this happened~!”\
+
+FS 1 0 4
+WS 1 0
+
+FC 2 2 13
+FS 2 1
+WS 2 1
+MD 2
+“Hey, she escaped.”\
+
+
+FC 2 5 5
+MD 2
+“Go after her, Nii-san!
+ This is our chance to thoroughly beat it into her
+just who is the master around here!”\
+
+FS 2 0 4
+WS 2 0
+
+FC 2 2 21
+FS 2 1
+WS 2 1
+MD 2
+“...... Akiha, you should hold back at least a
+little......”\
+
+FS 2 0 4
+WS 2 0
+
+FC 2 0 0
+FS 2 1
+WS 2 1
+MD 2
+“...... Strange...... when did things become like
+this......?”\
+
+FS 2 0 4
+WS 2 0
+
+GB 42 60 1
+BS BGMStop
+
+GB 56
+GB 4 60
+
+
+FC 1 4 4
+FS 1 1
+WS 1 1
+MD 1
+“Huhuhu, you have come far,
+ Shiki-san, Akiha-sama and somebody I do not
+know!”\
+
+
+FC 2 2 13
+FS 2 1
+WS 2 1
+MD 2
+“────Who, huh?”\
+
+MD 1
+“But, you are a little too late.
+ While you were walking around clueless, I
+completed the ultimate weapon for the Tohno House
+Subjugation Plan!!”\
+
+
+FC 2 2 17
+MD 2
+“Wha──? ‘Ultimate weapon’......!? Kohaku, don’t
+tell me you have biochem weapons......!?”\
+
+MD 1
+“Huhuhu, I will not use those kinds of methods.
+‘Medicine is for helping people.’ Please remember
+that unwritten law of mine~”\
+
+
+FC 2 5 7
+MD 2
+“Heh. Enough, hurry up and use your ultimate
+weapon or whatever. It’s probably some muscle
+enhancer, so even if you become slightly stronger,
+you cannot────”\
+
+SE 18
+FS 1 0
+MD 1
+“─────────────────────
+──────────────────────
+──────────────────────
+─────────Firing Laser.”\
+
+SE 19
+EF 0 1 1
+EF 0 0 1
+EF 0 1 1
+EF 0 0 1
+
+
+FC 2 2 23
+MD 2
+“Uwaaa, look out!
+ That was a laser, a laser!”\
+
+
+FC 2 0 6
+MD 2
+“You look like you are having fun, Shiki.”\
+
+
+FC 2 2 11
+MD 2
+“But it’s a laser! There’s no guy out there not
+excited by cameras or fighters or optical
+weapons!”\
+
+
+FC 2 0 6
+MD 2
+“Enjoy it all you want, but you should take a look
+at that.”\
+
+
+FC 2 2 17
+MD 2
+“That? ────────Tha────whaaaaaaaaaaaat!?”\
+
+BP 86
+
+SE 18
+FC 1 3 1
+MD 1
+“Three targets, confirmed.
+ Initiating attack program.”\
+
+
+FC 2 2 11
+MD 2
+“Hi, Hihihi, Hisuiiiiiiii!?”\
+
+
+FC 1 4 5
+MD 1 1
+“Wrong!
+ This is the Latent City Subjugation Weapon,
+Pleasant Type, developed in secret from Akiha-sama
+by the Tohno Group Weapons Division.\
+
+MD 1
+ It is also known as Mech-HISUI-chan!\
+
+MD 1
+ Hey, Mech-HISUI-chan.”\
+
+
+SE 18
+FC 1 3 1
+MD 1
+“Discard your weapons.”\
+
+
+FC 1 4 5
+MD 1
+“Kyaaaa, lovelyーーーーー!!!!!
+ Okay, okay. All systems go!
+ Please inflict an amount of pain that will not be
+fatal!”\
+
+
+SE 18
+FC 1 3 3
+MD 1
+“Executing.”\
+SE 19
+EF 0 1 1
+EF 0 0 1
+EF 0 1 1
+EF 0 0 1
+EF 0 1 1
+EF 0 0 1
+GB 43 30
+FS 1 0
+WS 1 0
+FS 2 0
+
+MS 2 3 7 13 0
+ Who will fight────
+    Shiki
+    Akiha (serious)
+    Sion\
+
+WS 2 0
+
+
+BS
+
+BI 2 0 1
+BT 255 14 2 9
+ED
+
+
+

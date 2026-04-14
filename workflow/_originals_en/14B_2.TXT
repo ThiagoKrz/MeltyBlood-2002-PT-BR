@@ -1,0 +1,486 @@
+//（ブロック１４ｂ）
+//（画面・影絵の街）
+//（画面フラッシュ、効果音・ノイズ）
+EF 0 1 1
+GW 0
+
+//ウインドウ文字位置設定
+WI 0 64 24 28
+
+WI 1 156 32 23
+WI 2 156 336 23
+
+WS 1 0
+WS 2 0
+
+FI 1 24 0
+FI 2 24 296
+
+//顔の番号
+// 0 シオン
+// 1 アルクェイド
+// 2 シエル
+// 3 遠野秋葉
+// 4 翡翠＆琥珀（事実上未使用になります）
+// 5 翡翠
+// 6 琥珀
+// 7 遠野志貴
+// 8 都古有間
+// 9 ネロ
+//10 ワラキアの夜
+//11 弓塚さつき
+//12 レン
+
+// 顔ロード 顔管理番号0に顔０（シオン）をロード
+GF 0 0
+// 顔ロード 顔管理番号１に顔３（秋葉）をロード
+GF 1 3
+// 顔ロード 顔管理番号２に顔７（志貴）をロード
+GF 2 7
+// ワラキア
+GF 5 10
+
+// ６０フレームかけてホワイトイン
+EF 0 0 60
+
+//（戦闘終了。画面・影絵の街）
+GB 5
+
+SE 2
+FC 1 1 9
+FS 1 1
+WS 1 1
+MD 1
+“Hah───It is amazing, but expected that you would
+keep up with me even after I am free from
+restraint.”\
+
+BP 82
+
+FC 2 2 10
+FS 2 1
+WS 2 1
+MD 2
+“────────”\
+
+MD 1
+“But, that is your limit, right?
+ Even knowing that I am Tatari, Tohno Shiki cannot
+kill Tohno Akiha.\
+
+FC 1 1 12
+MD 1
+ You have done all you can, Nii-san.
+ Since all you can do is stop me, then────”\
+
+
+FC 2 0 3
+FS 2 1
+WS 2 1
+MD 2
+“Those are Shiki’s circumstances. No matter who
+you are, I will not feel that way.”\
+
+SE 1
+FC 1 5 6
+WS 1 1
+FS 1 1
+MD 1
+“Ha, useless. Even if I am faded, do you still
+think that will work with me?”\
+
+
+MD 2
+“Certainly, normal weapons cannot destroy you.
+Even this Barrel Replica can only destroy you one
+part at a time.”\
+
+MD 2
+“But, this will soon be finished.  No matter what
+information and form you possess, you will be
+negated by a conceptual weapon with a strong, old
+meaning.\
+
+MD 2
+ ───Such as, the apocrypha of that woman you
+buried three years ago. Such simple substance
+cannot interfere with you, but if it is enhanced
+with an abnormal Conceptual Weapon──”\
+
+SE 1
+FC 1 5 2
+MD 1
+“────Wait. You, CAN’T HAVE──”\
+
+MD 2
+“I collected a fragment from the Official
+Apocrypha of the Knights of the Shield to forge a
+bullet.\
+
+MD 2 1
+ A pure conceptual Lance Key made to annihilate
+vampires, and an imitation of the Conceptual
+Weapon of Longevity gun barrel.\
+
+MD 2
+ The merger of these two will destroy one who has
+no shape such as you.”\
+
+SE 2
+MD 1
+“ThAT is Also USEless! DesTROYing me DOes NOT meaN
+I WIll DisSapeAr! To maKe mE disappear juST once
+you WouLD use YOUR PrECiOus apocryphA,
+Eltnam......!?”\
+
+MD 2
+“───Yes. This is meaningless revenge.
+ It is an action to put at rest both her, the one
+you killed, and me, the one you caused to fall.\
+
+MD 2
+ You should laugh.
+ An alchemist should find a way to stabilize her
+mind.\
+
+MD 2
+ But I could not...... Even if I was given the
+name Atlasia, I was mistaken from the very start.
+ \
+
+MD 2
+ And───even here, even with this, I still do not
+understand.”\
+
+SE 2
+MD 1 1
+“ST0P───What will you do after destroying me? You
+have been pursuing me to stop your vampiric
+transformation, right?\
+
+MD 1
+ If you destroy me without doing that, will you
+NOT be IN The SAme cycLe as before?”\
+
+MD 2
+“I will find a cure myself.
+ Fortunately, I am imperfect.
+ There is one in this country afflicted the same
+way I am, and she can manage herself very well.\
+
+MD 2
+ If I learn how she does so, I can last for many
+years.”\
+
+SE 1
+MD 1
+“────THEN”\
+
+MD 2
+“I will not die here with you.
+ Disappear, Tatari. The next time you occur, I
+will face you as one who can suppress you.”\
+
+MD 1
+“────Very WELL. THOSe words, I will REMemBEr
+them.”\
+FS 1 0
+WS 1 0
+FS 2 0
+WS 2 0
+BS BGMStop
+GB 43
+SE 16
+
+GB 42
+GB 42
+GB 42
+GB 42
+GB 42
+GB 42
+GB 42
+GB 42
+GB 43 60 2
+
+
+WS 2 1
+MD 2
+ ────Well then.
+ To speak of how things went after that.\
+
+WS 2 0
+GB 4
+BP 86
+
+
+FC 2 1 1
+FS 2 1
+WS 2 1
+MD 2
+“Sion! Have you seen Nii-san!?”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ Dashing into the lobby, Akiha runs up to Sion.
+ Did she just wake up? Sion squints her eyes as if
+not feeling well.\
+
+
+FC 1 0 0
+FS 1 1
+WS 1 1
+MD 1
+“No, I have not seen him today. At this time,
+should he not be in the dining room? There are
+only a few minutes until dinner.”\
+
+
+FC 2 1 1
+FS 2 1
+WS 2 1
+MD 2
+“He is not there, that is why I am looking!
+ ...... Goodness, this is the only thing he seems
+sharp about, or maybe he’s just good at running
+away──”\
+
+
+FC 1 0 5
+MD 1
+“Did Shiki do something again?”\
+
+
+FC 2 1 5
+MD 2
+“Something? He bribed Kohaku and started a job!
+Hisui should have found out earlier, so that means
+she is in on it too.”\
+
+FC 1 0 7
+MD 1
+“I see. It seems they are quite crafty, as is
+Shiki.”\
+
+FC 2 1 3
+MD 2
+“Aren’t they? But he chose to sell flowers!
+Flowers!
+ Why must the oldest son of the Tohno family sell
+flowers!?”\
+
+
+FC 1 0 5
+MD 1
+“...... I see. It seems he is just being nice
+enough to help Kohaku.”\
+
+
+FC 2 1 1
+MD 2
+“It seems that way.
+ But I warned Kohaku and Hisui to be cautious and
+prepare before dinner, but Nii-san still───”\
+
+FC 1 0 0
+MD 1
+“He must have sensed danger and hid himself......
+In that case, he is probably not even here in the
+mansion anymore. Fearing your anger, he may stay
+at his friend’s house for a day or two.”\
+
+FC 2 1 11
+MD 2
+“That’s right, the entrance!”\
+
+MD 1
+“You must hurry if you wish to catch him. Once
+outside, Shiki will have the advantage.”\
+
+FC 2 1 2
+MD 2
+“That’s true. Thanks for the tip.”\
+
+FS 1 0 4
+WS 1 0
+FS 2 0
+MD 2
+ ...... Akiha strides forth with amazing energy.
+ \
+
+FC 1 0 0
+FS 1 1
+WS 1 1
+MD 1
+“Akiha, you should not run in the hallway.”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ Sion mumbles to herself.
+ ...... Well then.\
+
+
+FC 1 0 6
+FS 1 1
+WS 1 1
+MD 1
+“Shiki. That place does not have an escape route.
+It may not be the best place to hide.”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ She noticed? Sion calls out to me.\
+
+
+FC 2 2 21
+FS 2 1
+WS 2 1
+MD 2
+“You’re right. If you hadn’t have helped me, I
+would’ve been caught.”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ I get out from behind the stairs and enter the
+lobby.
+ As if dissatisfied, Sion stares at me both in
+amazement and in concern.\
+
+
+FC 1 0 0
+WS 1 1
+FS 1 1
+MD 1
+“...... I will not be your lifeline every time.
+ I helped Akiha yesterday, so today I helped you.
+As I live in this mansion, there must be a
+balance.”\
+
+
+FC 2 2 17
+FS 2 1
+WS 2 1
+MD 2
+“Really? This mansion is Akiha’s, so you don’t
+need to defend me.”\
+
+FC 1 0 3
+FS 1 1
+WS 1 1
+MD 1
+“It is not that I am a freeloader. I do pay a
+price to stay here.
+ There must be an average score between you,
+Akiha, Hisui and Kohaku.”\
+
+FC 2 2 4
+MD 2
+“...... Ah, strangely strict as always. Well, it
+helped me this time, so it’s alright.”\
+
+MD 1
+“I am a guest after all.
+ ───I will be returning to my room after dinner,
+but is there a way you could ask the True Ancestor
+to negotiate once more?”\
+
+
+FC 2 2 21
+MD 2
+“Arcueid? ...... Hmm, she said she was fed up with
+it last time...... but, I’ll still ask even if it
+is useless.”\
+
+MD 1
+“Please. Oh, and Shiki?”\
+
+
+FC 2 2 1
+MD 2
+“Yeah, what?”\
+
+FC 1 0 0
+MD 1
+“There are less than five minutes until Akiha
+returns. Whether you choose to eat dinner or
+disappear, you need to choose quickly.”\
+
+
+FC 2 2 3
+MD 2
+“───! Thanks, Sion. I have to grab dinner and make
+this a war of attrition!”\
+
+FS 1 0
+WS 1 0
+FS 2 0 4
+MD 2
+ I wave to Sion and hurry to the dining room.\
+
+
+FC 1 0 0
+FS 1 1
+WS 1 1
+MD 1 1
+“If you are hiding, the game room in the east wing
+would be ideal.\
+
+MD 1
+ There is plenty of wind circulation which means
+you will not be assailed by the heat if you
+barricade yourself.”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+WS 2 0
+
+GB 43 60 1
+
+WS 2 1
+MD 2
+ I leave the lobby and go towards the dining room.
+ It’s been about a month since Sion started living
+here and recently, it’s been just like this.\
+
+MD 2
+ I don’t know how long she intends on staying, but
+having someone to help me out isn’t a bad thing.
+ \
+
+MD 2
+ And, with the end of summer, it’ll soon be fall.
+ I still don’t know what happened or what
+should’ve happened during that white summer.\
+
+MD 2
+ The only thing I know is that Sion’s fight isn’t
+over yet.\
+
+MD 2
+ Even though I can’t help her any longer,
+ I have to make her days here peaceful────\
+
+FS 1 0
+WS 1 0
+FS 2 0
+WS 2 0
+GB 42
+BS 1
+ED 7
+
+
+(エンド。ノーマルエンド?)
+
+
+
+
+
+

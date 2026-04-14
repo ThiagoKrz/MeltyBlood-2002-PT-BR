@@ -1,0 +1,947 @@
+//（ブロック１３ａ）
+EF 0 1 1
+GW 0
+
+//ウインドウ文字位置設定
+WI 0 64 24 28
+
+WI 1 156 32 23
+WI 2 156 336 23
+
+WS 1 0
+WS 2 0
+
+FI 1 24 0
+FI 2 24 296
+
+//顔の番号
+// 0 シオン
+// 1 アルクェイド
+// 2 シエル
+// 3 遠野秋葉
+// 4 翡翠＆琥珀（事実上未使用になります）
+// 5 翡翠
+// 6 琥珀
+// 7 遠野志貴
+// 8 都古有間
+// 9 ネロ
+//10 ワラキアの夜
+//11 弓塚さつき
+//12 レン
+
+// 顔ロード 顔管理番号0に顔０（シオン）をロード
+GF 0 0
+// 顔ロード 顔管理番号１に顔３（秋葉）をロード
+GF 1 3
+// 顔ロード 顔管理番号２に顔７（志貴）をロード
+GF 2 7
+//　ネロ
+GF 3 9
+//　アルク
+GF 4 1
+//　ワラキア
+GF 5 10
+
+
+// BGロード
+GB 1
+
+// ６０フレームかけてホワイトイン
+EF 0 0 60
+
+
+WS 0 0
+FS 2 0
+WS 2 1
+
+
+
+
+MD 2
+ ────And so, he defeats the vampire.\
+
+SE 2
+FC 1 5 4
+FS 1 1
+WS 1 1
+MD 1
+“UFJK? 214uI[[[? KCFKD
+SGHSOPGJ%$’(&!??????”\
+
+FS 1 0
+WS 1 0
+MD 2
+ The death throes echo in the air.
+ One of the lords of the Dead Apostles which once
+appeared in this town starts to fade.\
+
+SE 2
+FS 1 1
+WS 1 1
+MD 1
+“YUdfg,,AGAAAAX!!!!!!”\
+
+FS 1 0
+WS 1 0
+MD 2
+ Tatari fades.
+ I open my eyes to see it off, but my body does
+not respond well.\
+
+
+FC 2 2 6
+FS 2 1
+MD 2
+“────”\
+
+FS 2 0
+MD 2
+ He is saying something.
+ And with that, I discern this is a dream.\
+
+WS 2 0
+
+GB 42 30
+
+WS 2 1
+MD 2
+ I seem to be in a more girlish situation than I
+thought possible.
+ I seem to be desired by this dashing hero who
+saved me, the damsel in distress.\
+
+MD 2
+ ...... But, this is a dream.
+ There’s no reason for him to come help me.\
+
+MD 2
+ In fact, since he is patrolling town, there is an
+even less likelihood of him being here. More than
+anything else, he knows my true form.\
+
+MD 2
+ It would be a contradiction for him to help me,
+since he hates vampires so much.\
+
+MD 2
+ That’s why this is a dream.
+ In the instant before death, a fantasy I watch
+because I am unable to look death in the face.\
+
+MD 2
+ ......... Yeah.
+ But, it isn’t bad.\
+
+MD 2
+ My lips become loose.
+ Seeing such a great dream causes me to want to
+give myself a lot of credit────\
+WS 2 0
+
+GB 42
+GB 42
+
+GB 99
+GB 113
+GB 113
+GB 42 20
+GB 93 90
+GB 93
+GB 93 20
+GB 42 60
+GB 42
+
+GB 28
+BP 83
+
+
+FC 2 0 18
+FS 2 1
+WS 2 1
+MD 2
+“...... Morning?”\
+
+FS 2 0
+MD 2
+ When I wake up, I find myself in bed.
+ There is nothing wrong with my body.
+ Well, nothing more than usual. I do not appear to
+be at my limit like yesterday.\
+
+FS 2 1
+MD 2
+“...... I have gotten thirstier, but my wounds
+have healed......”\
+
+FS 2 0
+MD 2
+ ...... My memories are muddled.
+ How much of what happened last night was real?\
+
+MD 2
+ I fought Tatari which assumed the shape of
+Nrvnqsr Chaos, and lost.
+ After that, I was brought here, half-dead.\
+
+FS 2 1
+MD 2
+“Did we both defeat each other? Tatari beat me,
+but was unable to carry it to completion?”\
+
+FS 2 0
+MD 2
+ ..........
+ ................
+ ......................\
+
+
+FC 2 0 13
+FS 2 1
+MD 2
+“───I am a failure.”\
+
+FS 2 0
+MD 2
+ What wishful thinking.
+ After being defeated, there was no way I could
+have escaped.\
+
+
+FC 2 0 13
+MD 2
+“...... Then, maybe...”\
+
+FS 2 0
+MD 2
+ As soon as I wish that, I feel nauseous.
+ Is that not also wishful thinking?
+ There’s no chance of that. Never.\
+
+
+FC 2 0 13
+FS 2 1
+MD 2
+“Never? But saying never like this...”\
+
+FS 2 0
+MD 2
+ It seems I have to admit I am not as strong as I
+thought.
+ How many days have I been broken?\
+
+
+FC 2 0 18
+MD 2
+“...... I know it already. Tatari simply let me
+go. Just like three years ago, I was pitied
+again.”\
+
+FS 2 0
+WS 2 0
+
+GB 41 20
+
+FS 2 0
+WS 2 1
+MD 2
+ With that outpouring of emotion, my vision turns
+red.
+ Probably from anger.\
+
+MD 2
+ Once again I was pitied by that vampire.
+ Allowed to escape as if I was a friend.\
+
+
+FC 2 0 22
+FS 2 1
+MD 2
+“───Unforgivable.”\
+
+FS 2 0
+MD 2 1
+ I will have my revenge on the one who dirtied the
+name of Eltnam.
+ Tatari will emerge completely tonight.\
+
+MD 2
+ There is no time. I have to prepare myself to
+fight and cut away all useless thoughts.\
+
+MD 2
+ ...... Like last night.
+ Such lingering thoughts dulled my mind, and I
+have to discard all dreams.\
+
+WS 2 0
+
+GB 42 60 1
+BS BGMStop
+
+GB 42
+GB 42
+GB 14
+BP 88
+
+FS 2 0
+WS 2 1
+MD 2
+ The tall, partially-constructed skyscraper.
+ I knew from the beginning where Tatari would
+occur.\
+
+MD 2
+ I did not come here because I sensed the vampire
+here.
+ I knew Tatari’s rules and calculated that this
+would be the next site of occurrence.\
+
+MD 2
+ All I knew was that Tatari would be in the same
+place as the True Ancestor.
+ This town, the one who cooperated with me, they
+were not important factors.\
+
+
+FC 2 0 22
+FS 2 1
+MD 2
+“────Time to go. It is almost midnight.”\
+
+FS 2 0
+MD 2
+ Forcing my mind to move past my pain and thirst,
+I advance forward.\
+
+MD 2
+ And then,\
+
+
+FC 1 2 1
+FS 1 1
+WS 1 1
+MD 1
+“───Where are you going in that condition, Sion?”
+ \
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ At the building’s entrance, Shiki stands there,
+astonished.\
+
+
+FC 2 0 10
+FS 2 1
+MD 2
+“............... Shiki?”\
+
+FC 1 2 1
+FS 1 1
+WS 1 1
+MD 1
+“Yeah. I thought if I waited here we’d meet up.”
+ \
+
+
+FC 2 0 0
+MD 2
+“───But, why?”\
+
+
+FC 1 2 1
+MD 1
+“Hey now. You should know without me saying it.”
+ \
+
+MD 2
+“────────”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ I don’t understand.
+ It isn’t his behavior that I don’t understand, it
+is myself not able to think about anything before
+him that I don’t understand.\
+
+
+FC 2 0 10
+MD 2
+“Ah────”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ But, I have to think.
+ It’s strange for him to be here.
+ It’s strange for him to be in front of me.\
+
+MD 2
+ So, there has to be a reason.
+ A logical, inevitable, verifiable reason.\
+
+
+FC 2 0 13
+FS 2 1
+MD 2
+“───That’s, right.
+ Forgive me, Shiki. I forgot something, right?”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ I reach out my fingers.
+ I remove the Etherlite which was still attached
+to his head.\
+
+FC 2 0 0
+FS 2 1
+MD 2
+“I removed the Etherlite. Now you are free.”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ Yes, certainly the Etherlite was still attached.
+ Even if it is Shiki, he didn’t need to keep his
+life in my hands without saying anything.\
+
+MD 2
+ ...... I did forget it until he pointed it out.
+ \
+
+
+FC 1 2 7
+FS 1 1
+WS 1 1
+MD 1
+“...........................”\
+
+FS 2 1
+MD 2
+“Shiki......? It is finished, so why are you
+still...”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ Standing there, just looking at me quietly?
+ As if you were mad at what I just said.\
+
+
+FC 1 2 1
+FS 1 1
+WS 1 1
+MD 1
+“*Sigh* It seems you won’t understand unless I say
+it.
+ ...... Well, that makes two of us.”\
+
+MD 1
+“I waited for you yesterday, but I went out
+running through town since you didn’t come. Unlike
+you, I don’t know anything, so all I can do is run
+around.”\
+
+FC 2 0 10
+FS 2 1
+MD 2
+“...... I don’t understand. Shiki, what are you
+trying to say?”\
+
+MD 1
+“What am I trying to say? You should know already.
+We made a promise to work for both of our goals,
+right?\
+
+MD 1
+ Both our goals have not been met. So───our joint
+front is not over.”\
+
+
+FC 2 0 3
+FS 2 1
+MD 2
+“...... I am disappointed. You seem not to have
+understood what I said earlier, Shiki.\
+
+MD 2
+ See, you wish to defend the town from Tatari, so
+being by me is dangerous.\
+
+MD 2 1
+ I am the same as one of his subordinates. I may
+be overwhelmed by the vampiric impulse and attack
+you any moment now.\
+
+MD 2
+ Trying to exterminate the vampire with such a
+thorn in your side is off the mark.”\
+
+MD 1
+“Maybe it is a little dangerous. But without you
+around I can’t pursue this Dead Apostle Tatari.\
+
+MD 1
+ And if you get controlled by Tatari, it’ll be bad
+if no one is around to call out to you.
+ Without someone cheering you on, won’t you just
+lose to Tatari?”\
+
+
+FC 2 0 15
+MD 2
+“─────────────────────
+──────────────────────
+──────────────────────”\
+
+FC 2 0 3
+MD 2
+“That is an overestimation. I do not have enough
+strength to resist Tatari. If someone is nearby, I
+still have no choice but to become his
+subordinate. So──”\
+
+
+FC 1 2 3
+MD 1
+“I don’t think that’s true.
+ ...... And if that does happen, there’s always
+running away. I’m pretty good at that.”\
+
+MD 2
+“────”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ ...... Ah, this is the worst.
+ I cannot beat him in an argument.
+ In the first place, explanations are just wasted
+on him.\
+
+MD 2
+ In theory, that can be a plus or a minus.
+ However, his mind doesn’t have anything to do
+with advantage or disadvantage, so you can’t shoot
+down what he says.\
+
+MD 2
+ ...... Also,
+ Having no power to resist, I am felled by his
+words.\
+
+
+FC 2 0 0
+MD 2
+“...... I am a vampire. Do you still plan on
+accompanying me?”\
+
+
+FC 1 2 3
+FS 1 1
+WS 1 1
+MD 1
+“What’s wrong with helping vampires who don’t
+smell of blood? Besides, we’re friends.”\
+
+FC 2 0 7
+MD 2 1
+“───Very well.
+ If you go that far, then I will not refuse.
+Tatari will take shape at the top of this building
+soon.\
+
+MD 2
+ Are you really prepared?”\
+
+
+FC 1 2 0
+MD 1
+“Yeah. Let’s take him out together.”\
+
+FS 1 0 4
+WS 1 0
+FC 2 0 15
+MD 2
+ After saying “together”, Shiki starts walking.
+ I stare blankly at his back.\
+
+
+FC 1 2 1
+FS 1 1
+WS 1 1
+MD 1
+“Sion? What’s wrong? Don’t we have to hurry?”\
+
+
+FS 2 0
+MD 2
+ Of course.
+ ...... But why do I suddenly think about that?\
+
+MD 2
+ ...... What if, it was possible...
+ If we could leave Tatari alone and just the two
+of us go off somewhere. What would────\
+
+FS 1 0
+WS 1 0
+FS 2 0
+WS 2 0
+
+SE 4
+GB 41 -1
+GB 14 -1
+
+FC 2 0 24
+FS 2 1
+WS 2 1
+MD 2
+“Agh...... ah”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ My throat hurts.
+ This is the pain I brought upon myself.
+ These past three years, I have only sought
+revenge against Tatari.\
+
+MD 2
+ This pain is warning me, Sion Eltnam, about how
+weak I’ve become.\
+
+
+FC 2 0 3
+MD 2
+“─────────Yes. Let’s hurry, Shiki.”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ Hiding my neck with my hand, I follow after
+Shiki.\
+
+WS 2 0
+GB 42 60 1
+BS BGMStop
+GB 42
+GB 24 60 2
+SE 6
+BP 90
+
+FS 1 0
+WS 1 0
+FS 2 0
+WS 2 1
+MD 2
+ ...... The elevator rises.
+ In the tight box, the two of us say nothing.\
+WS 2 0
+
+
+GB 42
+GB 42
+GB 42
+BS
+SE 7
+GB 24
+
+
+FC 1 2 1
+FS 1 1
+WS 1 1
+MD 1
+“It seems like we’ve reached the top.”\
+
+
+FC 2 0 3
+FS 2 1
+WS 2 1
+MD 2
+“Shiki. Confirm once more. If I fall and come
+under Tatari’s control, kill me before I kill
+anyone else. Because you accompanied me this far,
+you now have that duty.”\
+
+
+FC 1 2 1
+MD 1
+“............ I’ll do my best, so you should too,
+Sion.”\
+
+MD 2
+“Of course. I will fight Tatari with all my
+power.”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ After we nod wordlessly, the elevator door opens.
+ \
+
+WS 2 0
+
+EF 0 3 60
+GB 39
+EF 0 2 60
+GB 47
+BP 91
+
+
+
+FC 2 0 20
+FS 2 1
+WS 2 1
+MD 2
+“───Already......! It has already formed this
+much......”\
+
+
+FC 1 2 16
+FS 1 1
+WS 1 1
+MD 1
+“That is Tatari’s true form...... Damn it, I can’t
+see any lines.”\
+
+FC 2 0 3
+MD 2
+“...... Yes, as you say, you cannot see any lines
+of death there. Not even you can kill words.
+Inside there, it is still nothing but words.\
+
+MD 2
+ You cannot kill that which has yet to exist.
+ All we can do is wait for Tatari to hatch.”\
+
+
+FC 1 2 16
+MD 1
+“...... I see. But, there doesn’t really seem to
+be any need for that, because he’s already...”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+WS 2 0
+
+SE 1
+FS 1 1
+WS 1 1
+MD 1
+“... become Arcueid.”\
+
+
+FC 2 0 7
+FS 2 1
+WS 2 1
+MD 2
+“I knew it───you would use the mind of the one who
+knows most about vampires in this town to draw out
+your curse, Tatari.”\
+
+SE 1
+FC 1 4 7
+MD 1
+“Of course, Sion. I was a Dead Apostle who wanted
+to become a True Ancestor after all. I failed and
+became this phenomenon, but this safeguard was
+really fortunate.\
+
+MD 1
+ I didn’t believe there would be so many ups and
+downs though.”\
+
+FC 2 0 3
+MD 2
+“...... Perhaps you are right. Since the 15th
+Century, there was really no chance of the True
+Ancestor Royalty being conciliated with humans.\
+
+MD 2
+ ...... The only thing you did of worth was to
+believe in your ability to predict the future.
+ ...... If it was me, I would not have believed
+this to be possible.”\
+
+SE 1
+MD 1
+“That is your limit, isn’t it? Even if you have a
+superior mind, exercising only in theory leads to
+a lack of experience.\
+
+SE 1
+MD 1
+ Well...... maybe you have grown a little bit.
+Bringing Shiki along with you since you can’t
+defeat me by yourself; the old you would never
+have even thought of it.”\
+
+
+MD 2
+“He is here as a witness, and will take my head if
+I cave in to you.”\
+
+
+SE 1
+FC 1 4 5
+MD 1
+“Oh really? I bet Shiki doesn’t like that. Right
+Shiki?”\
+
+
+FC 2 2 2
+MD 2
+“...... Yeah, you’re right. But this is between
+you and Sion. If she tells me not to fight, I’ll
+stay out of it unless she loses.”\
+
+
+SE 2
+FC 1 4 3
+MD 1
+“Ahaha, that’s so like you, Shiki!\
+
+FC 1 4 7
+MD 1 1
+ Hm, maybe it’ll be alright to play around a
+little.\
+
+MD 1
+ If I transferred my vampiric impulse to Sion,
+she’d fall way too quickly and that would be
+boring, right?\
+
+SE 2
+MD 1
+ Instead, I’ll let you watch Sion suffer in pain,
+Shiki.”\
+
+MD 1
+“Of course, then you’re next, Shiki.
+ Since it’s you, it’ll be a great warm up before I
+drain everyone in this town of blood.\
+
+SE 2
+FC 1 4 8
+MD 1
+ I actually have a little confession to make. I
+always wondered what I should do to you for
+slicing a True Ancestor like me apart.”\
+
+
+FC 2 2 8
+MD 2
+“───Shut up, vampire.
+ Don’t use her face and her voice to smile like
+that.”\
+
+
+MD 1
+“Oh, does it bother you?
+ You’ll be even more delicious than Sion.”\
+
+
+FC 2 2 10
+MD 2
+“────”\
+
+
+FC 2 0 7
+MD 2
+“Shiki, I know how you feel but you have to
+control yourself......!
+ You will have your turn if I am defeated,
+right......!?”\
+
+
+FC 2 2 10
+MD 2
+“............ Tch.”\
+
+
+FC 2 0 3
+MD 2
+“This nonsense has gone on long enough, Tatari. I
+am the only one connected to you. I will take care
+of you without Shiki’s help.”\
+
+
+MD 1
+“...... Heh. You think you can defeat me alone?
+ You seem to be really trying hard, but let me
+show you a little of my power.”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+WS 2 0
+
+SE 2
+EF 0 1 1
+EF 0 0 1
+EF 0 1 1
+EF 0 0 1
+SE 10
+GB 43 20
+///（ステージ紹介・千年城ブリュンスタッド）
+GB 22
+
+
+FC 2 2 16
+FS 2 1
+WS 2 1
+MD 2
+“───! This is, Arcueid’s castle......!?”\
+
+
+FC 1 4 7
+FS 1 1
+WS 1 1
+MD 1
+“Yes, I am Arcueid Brunestud, Princess of the True
+Ancestors. It is easy to shape my world as I see
+fit.”\
+
+MD 1 1
+“And there are no restrictions on me here.\
+
+MD 1
+ I wonder how much of a Demon Lord Brunestud can
+become when freed from her chains───Under this
+false moon, I will show you until you
+scream......!”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+
+MS 2 2 7 0
+ Who will fight────
+    Shiki
+    Sion\
+
+
+WS 2 0
+GB 43
+BS
+
+BI 2 0 1
+BT 255 12 13 13
+
+ED
+
+

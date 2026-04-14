@@ -1,0 +1,76 @@
+// 画面白
+EF 0 1 1
+GW 0
+
+//ウインドウ文字位置設定
+WI 0 64 24 28
+
+WI 1 156 32 23
+WI 2 156 336 23
+
+WS 1 0
+WS 2 0
+
+FI 1 24 0
+FI 2 24 296
+
+//顔の番号
+// 0 シオン
+// 1 アルクェイド
+// 2 シエル
+// 3 遠野秋葉
+// 4 翡翠＆琥珀（事実上未使用になります）
+// 5 翡翠
+// 6 琥珀
+// 7 遠野志貴
+// 8 都古有間
+// 9 ネロ
+//10 ワラキアの夜
+//11 弓塚さつき
+//12 レン
+
+// 顔ロード 顔管理番号0に顔０（シオン）をロード
+GF 0 0
+// 顔ロード 顔管理番号１に顔10（ワラキア）をロード
+GF 1 10
+// 顔ロード 顔管理番号２に顔７（志貴）をロード
+GF 2 7
+// 顔ロード ネロ
+GF 3 1
+// 顔ロード ワラキア
+GF 5 10
+
+// ６０フレームかけてホワイトイン
+EF 0 0 60
+
+GB 52
+FS 0 0
+WS 0 0
+SE 8
+FC 1 5 1
+FS 1 1
+WS 1 1
+MD 1
+“───The Night of Walachia is indestructible.
+ It is time for you to leave the stage.”\
+
+FS 1 0
+WS 1 0
+
+GB 9
+GB 41
+
+WS 2 1
+MD 2
+ My breathing stops.
+ Not knowing the fate of the others, my mind sinks
+into darkness────\
+
+WS 2 0
+
+GB 42
+
+RT 42
+
+ED
+

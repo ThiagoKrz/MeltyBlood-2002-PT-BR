@@ -1,0 +1,774 @@
+//（ブロック８ｂ）
+
+EF 0 1 1
+GW 0
+
+//ウインドウ文字位置設定
+WI 0 64 24 28
+
+WI 1 156 32 23
+WI 2 156 336 23
+
+WS 1 0
+WS 2 0
+
+FI 1 24 0
+FI 2 24 296
+
+//顔の番号
+// 0 シオン
+// 1 アルクェイド
+// 2 シエル
+// 3 遠野秋葉
+// 4 翡翠＆琥珀（事実上未使用になります）
+// 5 翡翠
+// 6 琥珀
+// 7 遠野志貴
+// 8 都古有間
+// 9 ネロ
+//10 ワラキアの夜
+//11 弓塚さつき
+//12 レン
+
+
+// 顔ロード 顔管理番号0に顔０（シオン）をロード
+GF 0 0
+// 顔ロード 顔管理番号１に顔３（秋葉）をロード
+GF 1 3
+// 顔ロード 顔管理番号２に顔７（志貴）をロード
+GF 2 7
+// 顔ロード 顔管理番号３に顔２（シエル）をロード
+GF 3 2
+// ワラキア
+GF 4 10
+
+// BGロード
+GB 13
+
+// ６０フレームかけてホワイトイン
+EF 0 0 60
+
+WS 0 0
+FS 2 0
+BP 81
+
+
+
+FS 2 0
+FC 1 3 3
+FS 1 1
+WS 2 0
+WS 1 1
+MD 1
+“...... That is far enough. We should stop; at
+this rate, we will both be defeated.”\
+
+
+FC 2 1 5
+FS 2 1
+WS 2 1
+MD 2
+“Don’t be saying that now.
+ Once started, things should be carried through to
+the end......!”\
+
+
+MD 1
+“Your spirit is admirable, but do you truly feel
+that way, Akiha-san? Are you saying you want to
+fight until the end?”\
+
+
+MD 2
+“Sst......!”\
+
+
+FC 2 0 18
+MD 2
+“Akiha, the agent is correct. If we continue like
+this, we will be defeated. I will cease combat.”
+ \
+
+
+FC 2 1 5
+MD 2
+“Sion......!
+ Fine, Nii-san and I will────”\
+
+FC 2 2 7
+MD 2
+“I am also against it. You know already, don’t
+you, Akiha? Senpai wasn’t fighting seriously.\
+
+MD 2
+ Even though she wishes to take Sion alive and it
+is three against one, it is still uneven. If she
+does get serious, we will lose.”\
+
+
+FC 2 1 4
+MD 2
+“────”\
+
+
+MD 1
+“It seems you understand.
+ ...... But, it would take too much time to pursue
+you.\
+
+MD 1
+ My priority assignment is to take care of the
+vampire in this town. I cannot waste any of my
+strength dealing with you all.”\
+
+
+FC 2 0 3
+MD 2
+“Then you are overlooking me until you stop this
+vampire?”\
+
+
+FC 1 3 0
+MD 1 1
+“My orders from The Church are to dispose of the
+vampire Tatari. Catching you is simply a request
+from the Association.\
+
+MD 1
+ It is simple to guess my priorities as an agent.”
+ \
+
+MD 1
+“Certainly I can’t leave you alone. But as long as
+you are with Tohno-kun, you will not attack
+anyone. Being with him means you can’t do anything
+bad.”\
+
+MD 1
+“And since Akiha-san is with him, then that means
+you can’t trick him, either. Can I trust you on
+that point, Akiha-san?”\
+
+
+FC 2 1 1
+MD 2
+“Of course. Besides, Sion is not one to trick
+others.”\
+
+
+MD 1
+“So you do trust her.
+ I don’t really mind, but I wash my hands of this
+affair.\
+
+MD 1
+ The signs of the vampire grow stronger each day.
+ It will definitely appear at any moment now.
+ After I deal with it, catching her will be my
+priority.\
+
+MD 1
+ If you interfere with me before then, I will not
+show you any mercy.”\
+
+FS 1 0 4
+WS 1 0
+FS 2 0
+WS 2 0
+
+GB 42
+BS 1
+
+GB 99
+GB 108
+GB 99
+GB 42 20
+GB 87 90 1
+GB 87
+GB 87 20
+GB 42 60 1
+GB 42
+
+GB 13
+BP 83
+
+FC 2 2 1
+FS 2 1
+WS 2 1
+MD 2
+“───Sion.
+ About what Senpai said earlier......”\
+
+
+
+FC 1 0 3
+FS 1 1
+WS 1 1
+MD 1
+“Yes. What is it, Shiki?”\
+
+
+FC 2 2 1
+MD 2
+“...... How she would have to take you into
+protective custody and barring that, use force. I
+imagine that wouldn’t be so gentle.”\
+
+
+FC 1 1 4
+MD 1
+“Nii-san, aren’t there more important things we
+need to worry about, such as────”\
+
+
+FC 1 0 7
+MD 1
+“It is alright, Akiha. There are some things I
+intentionally have kept quiet about, and it is the
+bare minimum for partners to answer when asked
+questions.”\
+
+MD 1
+“As the agent says, I am a wanted criminal.
+ Shiki. I told you how I belonged to the Atlas
+Academy, right?”\
+
+
+MD 2
+“(Nod)”\
+
+
+MD 1
+“I became estranged from Atlas. Those who learn in
+Atlas must stay their entire lives...... well, it
+is not anything official...\
+
+MD 1
+ Leaving would be a violation of an unwritten law.
+ I have been breaking that law for three years.”
+ \
+
+FC 2 2 7
+MD 2
+“...... So all that protective custody is just to
+return you. But still, that doesn’t mean Senpai
+had to attack you.”\
+
+MD 1
+“...... Yes. Atlas is one part of the Magi
+Association. Even if she says there was a request
+of The Church, the two organizations have always
+been antagonistic.\
+
+MD 1
+ For The Church to accept such a request means
+they both agree I must be caught.”\
+
+
+FC 2 2 1
+MD 2
+“Then vampires are involved?”\
+
+FC 1 0 0
+MD 1 1
+“───It all happened three years ago.
+ I fulfilled the request by The Church for an
+advisor from Atlas to deal with a Dead Apostle.\
+
+MD 1
+ ...... This Dead Apostle was once an alchemist.\
+
+MD 1
+ Representing Atlas, I joined in the punitive
+expedition of The Knights.\
+
+MD 1 1
+ ...... It ended tragically. All the Knights were
+destroyed and the entire village the Apostle took
+root in was destroyed.\
+
+MD 1
+ As the only survivor, I did not report back to
+The Church nor did I return to Atlas. I have been
+pursuing that Apostle since then.”\
+
+MD 2
+“So that’s why you’re being chased?
+ Then, the vampire in this town is...”\
+
+MD 1
+“Three years ago, the vampire I failed to catch.
+ The Dead Apostle named Tatari.”\
+
+MD 2
+“..................”\
+
+MD 2
+ In that case, things are simple.
+ Even a dense guy like me can see how things are.
+ \
+
+MD 2
+“Sion. You already took part in The Church’s
+effort to exterminate the vampire. So why are you
+still pursuing it?”\
+
+FC 1 0 13
+MD 1
+“That is......”\
+
+MD 2
+ Sion stops.
+ This is the first time I’ve seen her hesitate
+like this.\
+
+MD 2
+ ...... But, that must be why.
+ What’s been nagging me since I first met her.
+ The girl who walks around only at night.\
+
+MD 2
+ Senpai said she can’t leave Sion alone.
+ And the reason she seeks a cure for vampirism...
+ That has to be────\
+
+
+FC 1 1 5
+MD 1 1
+“Enough already, this is no time to ask
+questions, right!? If what Ciel-senpai says is
+correct, the vampire will appear soon, right?\
+
+MD 1
+ Then we have to hurry before there are any
+victims!”\
+
+FC 1 0 15
+MD 1
+“Akiha, you...”\
+
+FC 1 1 5
+MD 1
+“Talking just wastes time! Sion, if you need to
+tell us something, isn’t it something else? We
+don’t even know what the vampire looks like!”\
+
+
+FC 2 2 1
+MD 2
+“───That’s right. Akiha’s right.
+ What we were talking about doesn’t really
+matter.”\
+
+
+FC 1 1 1
+MD 1
+“Of course.
+ Goodness, you always get so off-track, Nii-san.
+Please be more careful in the future.”\
+
+
+FC 2 2 21
+MD 2
+“Sorry, I’ll keep that in mind.”\
+
+FC 1 1 2
+MD 1
+“As long as you understand, it is alright. So,
+Sion?”\
+
+
+FC 1 0 15
+MD 1
+“Ah────yes, Akiha?”\
+
+
+FC 1 1 4
+MD 1
+“Could you tell us about this Tatari? It is hard
+to fight without knowing what kind of enemy we
+face.”\
+
+
+FC 1 0 3
+MD 1
+“...... Yes. Tatari is the alias of a Dead
+Apostle. This individual does not have a specific
+name, so it was given the nickname Tatari.”\
+
+
+FC 2 2 1
+MD 2
+“Tatari...... You mean, like a curse?”\
+
+
+FC 1 0 7
+MD 1
+“Yes. It comes from the language of this country.
+ A custom within a small, enclosed community. A
+curse which occurs from breaking a taboo.\
+
+MD 1
+ The Dead Apostle in this town is one which is ‘a
+curse born from human anxiety’.”\
+
+FC 2 1 3
+MD 2
+“So it doesn’t have a true form?”\
+
+FC 1 0 3
+MD 1
+“It takes form, but only for one night.\
+
+MD 1
+ Tatari embodies the uneasiness of others.
+ It uses widespread rumors to accomplish this.\
+
+MD 1
+ The Dead Apostle Tatari has no form.
+ Because it has no form, it does not exist.
+ The container used by Tatari is just a rumor
+until given reality.”\
+
+
+FC 2 2 15
+MD 2
+“...... I don’t really get it, but you mean the
+Dead Apostle makes rumors real?”\
+
+
+FC 1 0 7
+MD 1
+“That is the end result.
+ There are some conditions, such as the rumor’s
+basis needing to be humanoid.\
+
+MD 1
+ As Tatari was originally human, it cannot act
+without human intelligence.\
+
+MD 1
+ There are not many communities in which Tatari
+can occur. In civilized society, rumors of killer
+vampires are usually not believed.”\
+
+
+FC 2 2 1
+MD 2
+“Humanoid...... Is that because a rumor about a
+vampire is something anyone can know?”\
+
+FC 1 0 3
+MD 1 1
+“It is because the rumor needs some basis in
+reality.\
+
+MD 1
+ A woman with blonde hair who appears every night,
+last year a young man wandering the streets with a
+knife, a girl swaggering in town with long,
+fluttering hair.\
+
+MD 1
+ It is obvious they are based on all of you. And
+the incident with the vampire was also real.\
+
+MD 1
+ Tatari uses those rumors to possess those people
+already there.\
+
+MD 1 1
+ If the rumors of ‘a woman with blonde hair who
+appears every night’ start to become coherent, \
+
+MD 1
+ Tatari will collect those rumors and truly possess
+the form of the rumored ‘woman with blonde hair
+who appears every night’.”\
+
+
+MD 2
+“...... So that’s why Senpai asked about real and
+fake...... Then, there’s a chance a fake me or a
+fake Akiha could appear?”\
+
+
+MD 1
+“Yes. But you know there is ‘a killer other than
+yourselves’.
+ Even if Tatari can assume your form, it cannot
+possess you.”\
+
+
+FC 2 1 1
+MD 2
+“...... Hmm. I have a question. This town has
+changed; is it the work of the vampire?”\
+
+
+MD 1
+“Yes, it is a Reality Marble. With smaller,
+isolated communities becoming less common, it is
+difficult to create abnormalities in large areas.”
+ \
+
+
+FC 2 1 2
+MD 2
+“I see. Then if we defeat Tatari, we can say
+goodbye to this sweltering summer.
+ ───I feel very motivated now.”\
+
+FS 2 0
+MD 2
+ Akiha smiles rather fearlessly.
+ Despite her cool appearances, she has been
+affected by the heat as well.\
+
+MD 2
+ Man, it’s because she insists on being tough and
+not using the air conditioner.\
+
+
+FC 2 2 1
+MD 2
+“Okay, we’ve got an idea of what our opponent is.
+So, Sion, has this Tatari guy appeared yet?”\
+
+
+MD 1
+“Tatari occurs on the full moon.
+ Whether that is tonight or tomorrow, it intends
+to make a massacre.”\
+
+
+MD 2
+“Do you know where it will appear?”\
+
+MD 1
+“The options are narrowing. If it occurred today,
+it would without a doubt be the back alley.”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+WS 2 0
+
+GB 42 60 1
+BS BGMStop
+
+GB 55
+GB 1
+WS 2 1
+
+MD 2
+ ────We arrive at the back alley.\
+
+MD 2
+ Everything is silent.
+ The air is saturated with oppressive heat and a
+sense of foreboding.\
+
+
+FC 2 2 1
+FS 2 1
+MD 2
+“...... Appear here? What shape will Tatari take?”
+ \
+
+
+FC 1 0 3
+FS 1 1
+WS 1 1
+MD 1
+“...... It is not determined yet. Perhaps the True
+Ancestor, or something close to her.
+ The rumor which causes the most uneasiness is
+Tatari’s goal.\
+
+MD 1
+ The strongest form in this town is the True
+Ancestor, so Tatari may take that form.
+ That was the originally planned curse.”\
+
+
+FC 2 1 0
+MD 2
+“Taking the shape of human rumors. That means it
+cannot manipulate them.\
+
+MD 2
+ Even if Tatari desires to become Arcueid, if the
+people in town fear something else, it cannot
+become a True Ancestor.”\
+
+FC 1 0 5
+MD 1
+“Exactly. Tatari becomes not the strongest
+existence, but the most ominous. With that in
+mind, it may become a Dead Apostle that murdered
+much in the past.”\
+
+
+FC 2 2 1
+MD 2
+“...... I see.”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ That helps. I wouldn’t want to fight even a fake
+Arcueid.
+ That wouldn’t feel right, and it would be hard to
+win.\
+
+
+FC 2 2 15
+FS 2 1
+WS 2 1
+MD 2
+“...... A Dead Apostle from the past?”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ A truly unfortunate image.
+ Certainly SHIKI──Roa was a vampire.
+ But, I can’t equate him with a killer. He did
+both good and bad.\
+
+MD 2
+ So a killer that was a true butcher would be────
+ \
+
+FS 1 0
+WS 1 0
+FS 2 0
+WS 2 0
+
+SE 4
+GB 43 20
+GB 45 60
+GB 43 20
+GB 1 30
+
+FC 2 0 20
+FS 2 1
+WS 2 1
+MD 2
+“It is coming. It would have been the strongest
+tomorrow; perhaps the calculations were off......
+The two of you, please be careful.”\
+
+SE 1
+FC 1 4 4
+FS 1 1
+WS 1 1
+MD 1
+“─────────────────────
+──────────────────────
+──────────────────────
+──────────────────────”\
+
+BP 81
+
+FC 2 2 10
+FS 2 1
+MD 2
+“────!?
+ Wait, why is he......!”\
+
+FC 2 0 20
+FS 2 1
+MD 2
+“Shiki, you thought of that here!?”\
+
+
+FC 2 2 12
+FS 2 1
+MD 2
+“Eh───What, it’s my fault!?”\
+
+
+FC 2 0 20
+FS 2 1
+MD 2
+“Did I not say Tatari receives the influences of
+others rather than possessing them!? An impossible
+‘monster’ emerging is the result of people’s
+anxiety.\
+
+MD 2
+ For you, the reappearance of Nrvnqsr Chaos is the
+worst curse possible. That is why Tatari could not
+even wait until a full moon to appear!”\
+
+FC 2 2 10
+FS 2 1
+WS 2 1
+MD 2
+“Tss───”\
+
+
+FC 2 0 20
+MD 2
+“───I have no way of capturing Chaos.
+ At this rate, it will be like three years
+ago───!”\
+
+
+FC 2 1 5
+MD 2
+“This is no time to be bickering! I don’t know
+what that is, but if it is an enemy, we must
+defeat it! If you two don’t feel like fighting,
+then stand back!”\
+
+
+FC 2 0 20
+MD 2
+“...... Y-you are right. As you say, we should not
+be distracted.
+ Whatever Tatari becomes, we will capture it
+here───!”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ Sion faces the vampire with her thread in hand.
+ \
+
+MD 2
+ After the black chaos forms, it takes the shape
+of that butcher from last year.\
+
+
+FC 2 0 22
+FS 2 1
+WS 2 1
+MD 2
+“Tatari, I will show you what it means to escape
+your fate for so long......!”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+
+MS 2 3 7 0 3
+ Who will fight────
+    Shiki
+    Sion
+    Akiha\
+WS 2 0
+GB 43 20
+BS
+
+BT 255 10 10 11
+
+
+
+
+

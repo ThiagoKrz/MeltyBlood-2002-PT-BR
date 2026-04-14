@@ -1,0 +1,148 @@
+//（ブロック１０）
+// 画面白
+EF 0 1 1
+GW 0
+
+//ウインドウ文字位置設定
+WI 0 64 24 28
+
+WI 1 156 32 23
+WI 2 156 336 23
+
+WS 1 0
+WS 2 0
+
+FI 1 24 0
+FI 2 24 296
+
+//顔の番号
+// 0 シオン
+// 1 アルクェイド
+// 2 シエル
+// 3 遠野秋葉
+// 4 翡翠＆琥珀（事実上未使用になります）
+// 5 翡翠
+// 6 琥珀
+// 7 遠野志貴
+// 8 都古有間
+// 9 ネロ
+//10 ワラキアの夜
+//11 弓塚さつき
+//12 レン
+
+
+// 顔ロード 顔管理番号0に顔０（シオン）をロード
+GF 0 0
+// 顔ロード （みやこ）をロード
+GF 1 8
+// 顔ロード 顔管理番号２に顔７（志貴）をロード
+GF 2 7
+// 顔ロード （翡翠）をロード
+GF 3 5
+// 顔ロード （琥珀）をロード
+GF 4 6
+// 顔ロード （秋葉）をロード
+GF 5 3
+// 顔ロード （シエル）をロード
+GF 6 2
+
+
+// BGロード
+GB 42
+BP 81
+
+// ６０フレームかけてホワイトイン
+EF 0 0 60
+
+GB 42
+GB 42
+GB 6 60 2
+
+BP 81
+
+FC 2 2 17
+FS 2 1
+WS 2 1
+MD 2
+“...... I managed to escape ahead of them, but I
+wonder if Akiha and Sion are going to be
+okay...... what is this killing aura......!?”\
+
+
+
+FC 1 4 3
+FS 1 1
+WS 1 1
+MD 1
+“Eiii, administering anesthesia.”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+WS 2 0
+
+EF 0 1 1
+EF 0 0 1
+EF 0 1 1
+EF 0 0 1
+
+
+FC 2 2 15
+FS 2 1
+WS 2 1
+MD 2
+“Uwaa, that was close!”\
+
+
+FC 1 4 2
+FS 1 1
+WS 1 1
+MD 1
+“Oh no, you escaped...... You were right in front
+of me, but I failed. It’s a little embarrassing.”
+ \
+
+
+FC 2 2 25
+MD 2
+“...... Kohaku-san, that isn’t what you should be
+embarrassed about.”\
+
+
+FC 1 4 0
+MD 1
+“Oh, now what? Since I have been caught like this,
+I just have to give an even stronger injection?”
+ \
+
+
+FC 2 2 15
+MD 2
+“Uh, no, that’s not it either.”\
+
+
+FC 1 4 3
+MD 1
+“Um, sorry, Shiki-san. This will hurt a little
+bit, so please bear with it......!”\
+
+FS 1 0 4
+WS 1 0
+
+
+FC 2 2 11
+MD 2
+“Hey! Please stop it with the needle attacks!”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+WS 2 0
+GB 43
+BS
+
+BI 2 0 1
+BT 7 6 5 5
+ED
+
+

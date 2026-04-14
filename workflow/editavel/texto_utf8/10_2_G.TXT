@@ -1,0 +1,128 @@
+
+// 画面白
+EF 0 1 1
+GW 0
+
+//ウインドウ文字位置設定
+WI 0 64 24 28
+
+WI 1 156 32 23
+WI 2 156 336 23
+
+WS 1 0
+WS 2 0
+
+FI 1 24 0
+FI 2 24 296
+
+//顔の番号
+// 0 シオン
+// 1 アルクェイド
+// 2 シエル
+// 3 遠野秋葉
+// 4 翡翠＆琥珀（事実上未使用になります）
+// 5 翡翠
+// 6 琥珀
+// 7 遠野志貴
+// 8 都古有間
+// 9 ネロ
+//10 ワラキアの夜
+//11 弓塚さつき
+//12 レン
+
+
+// 顔ロード 顔管理番号0に顔０（シオン）をロード
+GF 0 0
+// 顔ロード （みやこ）をロード
+GF 1 8
+// 顔ロード 顔管理番号２に顔７（志貴）をロード
+GF 2 7
+// 顔ロード （翡翠）をロード
+GF 3 5
+// 顔ロード （琥珀）をロード
+GF 4 6
+
+
+GB 6
+
+// ６０フレームかけてホワイトイン
+EF 0 0 60
+
+WS 0 0
+BP 81
+
+FC 2 2 15
+FS 2 1
+WS 2 1
+MD 2
+“Uwaaa, crap......! Ko, Kohaku-san, please tell me
+this isn’t muscle relaxant!”\
+
+FC 1 4 0
+FS 1 1
+WS 1 1
+MD 1
+“Huhuhu, this should be enough to calm you down.
+ Now then, please go to sleep.”\
+FS 1 0
+WS 1 0
+FS 2 0
+WS 2 0
+GB 42
+
+FC 1 4 0
+FS 1 1
+WS 1 1
+MD 1
+“C’mon ****HISUI-chan. Please carry Shiki-san to a
+safe place.”\
+
+FS 1 0
+MD 1
+“Private conversation during transportation will
+be punished by death.”\
+
+
+WS 2 1
+MD 2
+ ...... And then, mysterious steel wings appear
+from the darkness.\
+
+FC 2 2 11
+FS 2 1
+MD 2
+“Wha────eh, ehhh, eehーーーーー!?”\
+
+MD 1
+“Private conversation. Executing.”\
+WS 1 0
+FS 2 0
+WS 2 0
+
+SE 19
+EF 0 1 1
+EF 0 0 1
+EF 0 1 1
+EF 0 0 1
+SE 21
+GB 43
+GB 43
+
+WS 2 1
+MD 2
+ A flash of light.
+ Then everything goes dark,
+ I see a vision of Misaki Town being subjugated by
+a mysterious magical girl.\
+
+MD 2
+ ...... Please, let that not become real.\
+
+BS
+WS 2 0
+GB 42
+
+RT 42
+
+ED
+

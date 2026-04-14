@@ -1,0 +1,713 @@
+//（ブロック９ｂ）
+
+EF 0 1 1
+GW 0
+
+//ウインドウ文字位置設定
+WI 0 64 24 28
+
+WI 1 156 32 23
+WI 2 156 336 23
+
+WS 1 0
+WS 2 0
+
+FI 1 24 0
+FI 2 24 296
+
+
+//顔の番号
+// 0 シオン
+// 1 アルクェイド
+// 2 シエル
+// 3 遠野秋葉
+// 4 翡翠＆琥珀（事実上未使用になります）
+// 5 翡翠
+// 6 琥珀
+// 7 遠野志貴
+// 8 都古有間
+// 9 ネロ
+//10 ワラキアの夜
+//11 弓塚さつき
+//12 レン
+
+
+// 顔ロード 顔管理番号0に顔０（シオン）をロード
+GF 0 0
+// 顔ロード 顔管理番号１に顔３（秋葉）をロード
+GF 1 3
+// 顔ロード 顔管理番号２に顔７（志貴）をロード
+GF 2 7
+// 顔ロード （シエル）をロード
+GF 3 2
+// 顔ロード 志貴
+GF 4 7
+
+// BGロード
+GB 13
+
+BP 81
+
+
+// ６０フレームかけてホワイトイン
+EF 0 0 60
+
+
+
+WS 0 0
+FS 2 0
+WS 2 1
+
+
+
+SE 15
+EF 0 1 1
+EF 0 0 1
+EF 0 1 1
+EF 0 0 1
+SE 9
+EF 1 1 15
+
+
+FC 2 0 24
+FS 2 1
+MD 2
+“...............!”\
+
+FC 1 3 3
+FS 1 1
+WS 1 1
+MD 1
+“That is far enough. By the authority of The
+Church, I will restrain you, Sion Eltnam Altasia.”
+ \
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ Senpai draws near the collapsed Sion.
+ I want to help her but I have no strength left.
+ \
+
+MD 2
+ Between them stands Akiha. She has strength left?
+ \
+
+
+FC 2 1 4
+FS 2 1
+WS 2 1
+MD 2
+“Goodness, how rigid. Do you really intend on
+capturing Sion, Senpai? How about being a little
+more flexible?”\
+
+
+FS 1 1
+WS 1 1
+MD 1
+“How rude. I am not going as far as taking you
+two.”\
+
+
+FC 2 1 2
+MD 2
+“Oh my. You were not planning on attacking us as
+we withdrew?”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ Akiha still seems ready for action.\
+
+FC 2 1 7
+FS 2 1
+WS 2 1
+MD 2
+“...... Nii-san, I will occupy this person, so
+please take care of Sion.”\
+
+
+FC 2 2 16
+MD 2
+“───Got it. Escape as soon as you can, too!”\
+
+
+FC 2 1 2
+MD 2
+“Yes, even I know enough not to face this brute
+monster directly.”\
+FS 1 0
+WS 1 0
+FS 2 0
+
+SE 15
+EF 0 1 1
+EF 0 0 1
+SE 11
+EF 0 1 1
+EF 0 0 1
+
+
+MD 2
+ I nod to Akiha and run with Sion.
+ As I carry her, Akiha and Senpai face off.\
+
+WS 2 0
+
+BS
+
+
+GB 42 30 1
+GB 42
+
+GB 99
+GB 109
+GB 99
+GB 42 20
+GB 89 90 1
+GB 89
+GB 89 20
+GB 42 60 1
+GB 42
+
+GB 57
+GB 5
+BP 85
+
+WS 2 1
+MD 2
+ ───I run with her all the way to the main street.
+ \
+
+MD 2
+ Akiha must be doing a good job at stopping her,
+because Senpai hasn’t been following us.\
+
+
+FC 2 2 15
+FS 2 1
+WS 2 1
+MD 2
+“Whew...... we made it. It was tiring, but I get a
+chance to rest some.”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ Getting tired from running is different than
+getting tired from fighting.\
+
+MD 2
+ Fights with Ciel-senpai are especially draining
+on the body.\
+
+MD 2
+ Compared to that, running is a nice break.\
+
+
+FC 2 2 1
+FS 2 1
+WS 2 1
+MD 2
+“Sion, are you better now?
+ Senpai wasn’t holding back so your wounds may be
+pretty bad......”\
+
+
+FC 1 0 0
+FS 1 1
+WS 1 1
+MD 1
+“No, I have already sutured these wounds so there
+is not much damage.
+ ...... More importantly, I wonder if Akiha is
+alright.”\
+
+
+FC 2 2 0
+MD 2
+“Yeah, no need to worry. Akiha is handy with her
+abilities, and even Senpai won’t truly fight her.
+They will hold themselves back and it will be
+over.”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2 1
+ Senpai only truly fights vampires.
+ Certainly Akiha needs donated blood to preserve
+her mind, but it isn’t like being a vampire that
+attacks other people.\
+
+MD 2
+ You can’t group her with that kind.\
+
+
+FC 2 2 0
+FS 2 1
+WS 2 1
+MD 2
+“Akiha is not a vampire The Church would attack. I
+know Senpai realizes that.”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ I nod to myself as I think aloud.\
+
+
+FC 1 0 3
+FS 1 1
+WS 1 1
+MD 1
+“────”\
+
+
+FC 2 2 17
+FS 2 1
+WS 2 1
+MD 2
+“...... What? Did I say something weird?”\
+
+
+FC 1 0 5
+MD 1
+“No, you just do not know, Shiki.”\
+
+
+FC 2 2 15
+MD 2
+“Huh?”\
+
+MD 1
+“I have misgivings over whether the Akiha from
+before was real or not. If she loses to the agent,
+there will be no need to worry.”\
+
+
+FC 2 2 17
+MD 2
+“??? Whether Akiha was real or not? What’s that
+all about?”\
+
+
+FC 1 0 3
+MD 1
+“Beyond what the agent said, there can be no
+mistake that there is an Akiha that is part of
+Tatari.\
+
+MD 1
+ If that was Tatari before, I worry about Akiha’s
+safety.
+ If Tatari makes a pleasing copy, it will destroy
+the original.”\
+
+
+FC 2 2 15
+MD 2
+“Wait───What are you saying? It sounds very
+ominous.”\
+
+MD 1
+“I am just speaking about vampires.
+ You and Akiha are searching for a rumored
+vampire, right?”\
+
+
+FC 2 2 1
+MD 2
+“About vampires...... Sion, you know about this
+rumored vampire?”\
+
+MD 1
+“I know more of the facts than you. I told you my
+goal was to find a cure for vampirism, but there
+were some things I did not tell you.”\
+
+
+FC 2 2 15
+MD 2
+“Then you do know! Why didn’t you tell me until
+now!?”\
+
+MD 1
+“I predicted there was another day left.\
+
+MD 1
+ It was my plan to explain things tomorrow,
+but...... If your and Akiha’s actions are
+influenced by Tatari, it throws things out of
+order.”\
+
+MD 2
+“Our actions......? I don’t quite get it, but
+Tatari is this rumored vampire?”\
+
+MD 1
+“Yes. The vampire you are searching for exists.
+ ...... No, saying it is present is perhaps more
+accurate.\
+
+MD 1
+ The Dead Apostle in this town has no true form.
+ It does not even have its own body and can exist
+only by clothing itself in rumors.\
+
+MD 1
+ We call it Tatari, having no true form and
+arising from ill rumors.”\
+
+MD 2
+“Tatari...... a Dead Apostle without form......?”
+ \
+
+MD 1 1
+“Simply, something which can bring isolated
+legends into reality.\
+
+MD 1
+ These legends most often deal with some sort of
+taboo, so as they spread between people it picks
+up a hint of reality.\
+
+MD 1
+ Tatari occurs in the form of what people hold to
+be ‘the worst possible fate, that which we can
+never stand up against’.\
+
+MD 1
+ So Tatari appearing in this town would use the
+True Ancestor, Akiha, or you as its foundation.”
+ \
+
+
+FC 2 2 1
+MD 2
+“...... I don’t understand. It’s like this Dead
+Apostle Tatari takes the form of a rumor along
+with its ability...... Oh, so maybe that’s why
+Senpai was asking about real and fake.”\
+
+MD 1
+“Yes. The models for the rumors this time are
+people alive today, so it imitates those models,
+possesses them, and changes into them.”\
+
+
+FC 2 2 15
+MD 2
+“────! Then, if rumors about Arcueid spread, this
+Tatari guy will make a copy of her and then prep
+her to be the rumored vampire?”\
+
+MD 1
+“Yes. It takes time to select a rumor and have it
+ripen. Tatari takes the most prevalent rumor.\
+
+MD 1
+ ...... I do not know which one Tatari will choose
+this time. Only no matter what form it takes, it
+can only occur for one night.\
+
+MD 1
+ The ‘rumored vampire’ until now has only been a
+forerunner of Tatari. Tatari is originally just an
+illusion, so the victims have also been illusions.
+ \
+
+MD 1
+ Until Tatari becomes a true curse, until it
+occurs at the night of the full moon, there will
+be no real victims.”\
+
+
+FC 2 2 1
+MD 2
+“R─right. If there’s no victims then how can a
+rumor spread...... huh? Isn’t tonight a full
+moon......?”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ I look overhead.
+ The moon in the night sky looks perfectly round.
+ \
+
+
+FC 1 0 3
+FS 1 1
+WS 1 1
+MD 1
+“The full moon is tomorrow, but the conditions are
+already set.\
+
+MD 1
+ ...... I am sure there are those who saw us
+fighting Akiha yesterday.
+Rumors of ‘a vampire girl with red hair’ must have
+spread quickly and added to its probability.\
+
+MD 1
+ And if that was Tatari before, Akiha may be
+killed soon. In that case, the agent from before
+will also be killed.\
+
+MD 1
+ Akiha unconsciously suppresses her strength, but
+a Tatari which became Akiha would not do so.”\
+
+
+FC 2 2 15
+FS 2 1
+WS 2 1
+MD 2
+“...... Akiha getting serious?
+ If that happened───even Senpai probably wouldn’t
+be safe.”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ No. Let’s not think about that.\
+
+
+FC 2 2 1
+FS 2 1
+WS 2 1
+MD 2
+“That won’t happen. Akiha is Akiha. She’s not some
+Tatari fake.”\
+
+
+FC 1 0 0
+FS 1 1
+WS 1 1
+MD 1
+“Forgive me, my words were inadequate. There is no
+true or fake regarding Tatari. If Tatari becomes
+Akiha, then that is Akiha. There is no point in
+making a distinction.”\
+
+
+FC 2 2 15
+MD 2
+“────?”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ Sion is hard to follow.
+ In any case, we have to go back to the park.\
+
+MD 2
+ If Akiha is real, we have to go back for her
+sake.
+ If Akiha is fake, we have to go back for Senpai’s
+sake.\
+
+
+FC 2 2 1
+FS 2 1
+WS 2 1
+MD 2
+“Sion, let’s go back to the park. I’m worried
+about Akiha and Senpai.”\
+
+
+FC 1 0 0
+FS 1 1
+WS 1 1
+MD 1
+“...... That is true. Akiha has done enough for
+us. We have to make sure she is safe.”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+WS 2 0
+
+GB 42 60 1
+BS
+
+WS 2 1
+MD 2
+ We quickly head back towards the park.\
+
+MD 2
+ ───Before we reach it,
+ there’s someone at the start of the road.\
+FS 2 0
+WS 2 0
+
+
+WS 1 1
+MD 1
+“────No need for that.
+ There was not enough universality to become her.
+ It really is unfortunate.”\
+FS 1 0
+WS 1 0
+
+GB 5　10　1
+BP 81
+FC 2 2 15
+FS 2 1
+WS 2 1
+MD 2
+“Wha───y, y, you──”\
+
+FC 1 4 29
+FS 1 1
+WS 1 1
+MD 1
+“Don’t be so shocked, killer. In this town, this
+shape is the strongest ‘rumor’.”\
+
+
+FC 2 0 3
+MD 2
+“───I see.
+ The rumor of something wandering the night and
+attacking people... it is most fitting for it to
+be Shiki.”\
+
+
+FC 2 2 15
+MD 2
+“‘I see’───Doesn’t that make it your fault!? This
+is all because you were forcing me to fight!”\
+
+
+FC 2 0 3
+MD 2
+“Rebuttals will have to wait until later. Please
+focus on the Shiki───Tatari in front of you.”\
+
+
+MD 1
+“Yeah. You can’t approve of a killer like me,
+Shiki. As your sin, as the end you fear in the
+depths of your consciousness.”\
+
+
+FC 2 2 7
+MD 2
+“────You. Just who’s going to end who?”\
+
+
+MD 1
+“I will be the end of Tohno Shiki.
+ Aren’t you afraid of ending up like this if you
+mess up even slightly?\
+
+MD 1 1
+ You are a natural-born killer. Nothing else suits
+you better than being a God of Death.\
+
+MD 1
+ ───Hmph. Even if this is only on a small economy
+of scale, this body is extremely rare for Tatari.”
+ \
+
+MD 1
+“But, a man’s body is not good.
+ To be honest, I really wanted to become Tohno
+Akiha.\
+
+MD 1
+ It is disappointing. The probability of me
+becoming what I want is low. It has been a long
+time since I experienced the pleasure of a woman.”
+ \
+
+
+FC 2 0 20
+MD 2
+“...... Tatari. You wanted to become Tohno Akiha?”
+ \
+
+MD 1
+“Of course. But it seems rumors of me are more
+concentrated than rumors of her. I’m a little
+regretful, but Tatari can never choose. I can only
+assume the shape of what people want.”\
+
+MD 1
+“Well, I do have another chance. Before that, I
+have to finish some business.”\
+
+
+FC 2 2 7
+MD 2
+“Business───?”\
+
+MD 1
+“Didn’t that girl tell you?
+ Tatari is a rumor.
+ The definite truth is only an obstacle.”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ Saying that,
+ My mirror image smiles and grips his knife.\
+
+FC 1 4 29
+FS 1 1
+WS 1 1
+MD 1
+“I have no need for the real thing. All I need is
+the rumored serial killer. I don’t need an
+incomplete Tohno Shiki......!”\
+
+FS 1 0 4
+WS 1 0
+
+FC 2 0 20
+FS 2 1
+WS 2 1
+MD 2
+“Shiki, you are fighting that thing, so don’t be
+distracted......!”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ I hear Sion’s voice behind me.
+ I answer by meeting the attack of the killer
+Tatari────\
+
+FS 1 0
+WS 1 0
+FS 2 0
+
+MS 2 2 7 0
+ Who will fight────
+    Shiki
+    Sion\
+
+WS 2 0
+GB 43 30
+BS
+
+BT 255 15 4 4
+
+ED
+
+
+
+
+

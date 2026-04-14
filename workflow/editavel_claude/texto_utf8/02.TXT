@@ -1,0 +1,2012 @@
+// 画面白
+EF 0 1 1
+GW 0
+
+//ウインドウ文字位置設定
+WI 0 64 24 28
+
+//WI 1 72 32 23
+//WI 2 156 336 23
+WI 1 156 32 23
+WI 2 156 336 23
+
+WS 1 0
+WS 2 0
+
+//FI 1 488 0
+//FI 2 24 296
+FI 1 24 0
+FI 2 24 296
+
+
+//顔の番号
+// 0 シオン
+// 1 アルクェイド
+// 2 シエル
+// 3 遠野秋葉
+// 4 翡翠＆琥珀（事実上未使用になります）
+// 5 翡翠
+// 6 琥珀
+// 7 遠野志貴
+// 8 都古有間
+// 9 ネロ
+//10 ワラキアの夜
+//11 弓塚さつき
+//12 レン
+
+
+// 顔ロード 顔管理番号0に顔０（シオン）をロード
+GF 0 0
+// 顔ロード 顔管理番号１に顔３（秋葉）をロード
+GF 1 3
+// 顔ロード 顔管理番号２に顔７（志貴）をロード
+GF 2 7
+// 顔ロード 顔管理番号２に顔７（シエル）をロード
+GF 3 2
+
+
+
+
+// BGロード
+//GB 42
+GB 14
+BP 83
+
+
+// ６０フレームかけてホワイトイン
+EF 0 0 60
+
+WS 0 0
+WS 1 0
+WS 2 1
+FS 1 0
+FS 2 0
+
+EF 0 0 30
+EF 1 0 30
+
+FC 1 0 24
+FS 1 1
+WS 1 1
+MD 1
+"Ahh..."
+
+
+
+FC 2 2 7
+FS 2 1
+WS 2 1
+MD 2
+"Ja basta. Nao sei o que tenta, mas e inutil."
+
+
+FC 1 0 13
+FS 1 1
+WS 1 1
+MD 1 1
+"Sim. Admito a derrota. Coletei seus dados mas nao consegui le-los.
+
+
+MD 1
+... Mesmo na corda bamba, nao acredito que acabou antes de eu sequer comecar."
+
+
+
+FC 2 2 1
+FS 2 1
+WS 2 1
+MD 2
+"..............."
+
+FC 1 0 9
+FS 1 1
+WS 1 1
+MD 1
+"Qual o problema? Nao tenho forca pra resistir. Pode ser egoismo, mas acabe com isso da forma mais limpa."
+
+
+\
+
+FC 2 2 15
+FS 2 1
+WS 2 1
+MD 2
+"... Limpa? Olha... Parece saber algo de mim, mas nao esta errada? Nao sou assassino atras de sangue. Mesmo pedindo, nao te mataria."
+
+
+
+
+FC 1 0 10
+FS 1 1
+WS 1 1
+MD 1
+“Not... a killer?”\
+
+FC 2 2 1
+FS 2 1
+WS 2 1
+MD 2 1
+"E. Nao vou bater em quem esta no chao. Sem rixa, nao preciso ir ate o fim.
+
+
+
+MD 2
+Se prometer nao atacar, te deixo ir. --Nao parece vampiro."
+
+
+FC 1 0 13
+FS 1 1
+WS 1 1
+MD 1
+"... Dificil. Posso calar, mas nao minto. Nao posso prometer que nao vou te atacar."
+
+
+\
+
+FC 2 2 17
+FS 2 1
+WS 2 1
+MD 2
+"Eh? ... Nao pode... entao quer dizer... er..."
+
+
+FC 1 0 3
+FS 1 1
+WS 1 1
+MD 1
+"Isso. Quando me curar, vou te prender."
+
+
+FC 2 2 1
+FS 2 1
+WS 2 1
+MD 2
+"----"
+
+FS 1 1
+WS 1 1
+MD 1
+"Se nao gosta, me mate. Pra voce seria facil."
+
+
+
+FC 2 2 7
+FS 2 1
+WS 2 1
+MD 2
+"......... Idiota, como assim, facil?"
+
+FS 1 1
+WS 1 1
+MD 1
+"Eh? Disse algo, Tohno Shiki?"
+
+FC 2 2 9
+FS 2 1
+WS 2 1
+MD 2
+"Disse sim. To reclamando de me meter em coisa estranha! ... Pelo amor, se nao e uma coisa e outra----"
+
+
+
+
+FC 1 0 10
+FS 1 1
+WS 1 1
+MD 1
+"----Nao consigo entender. Parece te causar dor."
+
+
+FC 2 2 15
+FS 2 1
+WS 2 1
+MD 2
+"Voce que e incompreensivel. Mas nao parece que vai voltar atras."
+
+
+\
+
+FC 1 0 3
+FS 1 1
+WS 1 1
+MD 1
+"Sim. Enquanto nao estiver errada, nao mudo."
+
+\
+
+FC 2 2 1
+FS 2 1
+WS 2 1
+MD 2
+"Entendo. Sua expressao fala por si. (Porque so conheco esse tipo?)"
+
+\
+
+FC 2 2 19
+FS 2 1
+WS 2 1
+MD 2
+"Bom, enfim... Er, pode me contar? Ficou dando ordens, ao menos diga por que."
+
+
+\
+
+FC 1 0 3
+FS 1 1
+WS 1 1
+MD 1
+"... Minha situacao... Meu motivo aqui?"
+
+
+FS 2 1
+WS 2 1
+MD 2 1
+"E. Voce nao parece ma pessoa. Se contar, eu ouco...
+
+
+
+
+MD 2
+Er, tambem estou curioso por que me atacou."
+
+
+FC 1 0 0
+FS 1 1
+WS 1 1
+MD 1
+"... Entendo. Disseram que nao era ma pessoa, e confirma. Devia ter explicado desde o inicio, Tohno Shiki."
+
+
+
+
+FC 2 2 1
+FS 2 1
+WS 2 1
+MD 2
+"?"
+
+FS 1 1
+WS 1 1
+MD 1
+"Meu objetivo e achar a cura pro vampirismo. Pesquiso como devolver humanos mordidos ao normal."
+
+
+
+FS 2 1
+WS 2 1
+MD 2
+"Cura pro vampirismo...?"
+
+FC 1 0 7
+FS 1 1
+WS 1 1
+MD 1
+"Sim. Voce que viu alguem deixar de ser humano apos uma mordida, pode entender, certo?
+
+
+
+MD 1 1
+O resultado da profanacao vampirica e a morte.
+
+
+MD 1
+Sabemos como humanos viram vampiros, mas nao se vampiros voltam a ser humanos.
+
+
+
+MD 1
+Muitos magos tentaram e falharam, mas nao pretendo falhar. Tornar o impossivel possivel. Isso e Atlasia."
+
+
+
+
+FS 2 1
+WS 2 1
+MD 2
+"..............."
+
+FC 1 0 3
+FS 1 1
+WS 1 1
+MD 1
+"Tohno Shiki, creio que entende. Como eu, viu um amigo virar vampiro diante dos olhos."
+
+
+\
+
+FC 2 2 25
+FS 2 1
+WS 2 1
+MD 2
+"------- Parece saber bastante."
+
+
+FC 1 0 15
+FS 1 1
+WS 1 1
+MD 1
+"Ah... Fui indelicada. Te incomoda."
+
+
+FC 2 2 1
+FS 2 1
+WS 2 1
+MD 2
+"... Nao, tudo bem. Estou sendo infantil."
+
+
+FC 2 2 19
+FS 2 1
+WS 2 1
+MD 2
+"Entendo. Quer a cura pro vampirismo--nao posso odiar voce por isso."
+
+
+\
+
+FC 2 2 1
+FS 2 1
+WS 2 1
+MD 2
+"Mas por que me atacou? Nao estou virando vampiro, e nao sei muito sobre eles."
+
+
+
+FC 1 0 3
+FS 1 1
+WS 1 1
+MD 1
+"Claro. Nao vim te usar como cobaia. Vim pedir a cooperacao da Ancestral."
+
+
+
+FC 2 2 17
+FS 2 1
+WS 2 1
+MD 2
+"Eh---Ancestral, tipo Arcueid?"
+
+FS 1 1
+WS 1 1
+MD 1
+"Sim. Se quero a cura, devo estudar a fonte dos Apostolos Mortos, uma Ancestral.
+
+
+
+MD 1
+Se so precisasse de dados, a Igreja compilou muitos. Porem e insuficiente. Preciso investigar uma Ancestral inalterada."
+
+
+
+
+
+FC 2 2 19
+FS 2 1
+WS 2 1
+MD 2
+"... Entendo. Mas Arcueid pode nao topar. Ela e meio volatil."
+
+\
+
+FS 1 1
+WS 1 1
+MD 1
+"Eu sei. Uma nobre Ancestral nao atende mortais. Preciso que negocie por mim."
+
+
+\
+
+FC 2 2 17
+FS 2 1
+WS 2 1
+MD 2
+"Eu? Negociar?"
+
+FS 1 1
+WS 1 1
+MD 1
+“(Nod)”\
+
+FC 2 2 11
+FS 2 1
+WS 2 1
+MD 2
+"Idi-Nao vai funcionar! Acha que ela me ouviria? De onde tirou isso!?"
+
+
+
+FC 1 0 9
+FS 1 1
+WS 1 1
+MD 1
+"B-bom, voce... a Ancestral... voces nao... sao n-namorados?"
+
+
+FC 2 2 23
+FS 2 1
+WS 2 1
+MD 2
+"----"
+
+FS 1 1
+WS 1 1
+MD 1
+"Com voce mediando, talvez eu falasse com ela. Por isso quis assegura-lo... Tudo por meu descuido."
+
+
+
+\
+
+FC 2 2 15
+FS 2 1
+WS 2 1
+MD 2
+"Co... descuido? Quer dizer antes?"
+
+FC 1 0 3
+FS 1 1
+WS 1 1
+MD 1 1
+"Sim. Coletei seus dados. Indicavam equilibrio, mas meu conhecimento me dava vantagem.
+
+
+
+
+MD 1
+Porem, perder significa que era uma fracao inferior."
+
+
+FC 2 2 21
+FS 2 1
+WS 2 1
+MD 2
+"...? Er, entao nao e descuido... quer dizer que sua habilidade e---"
+
+
+
+FC 1 0 8
+FS 1 1
+WS 1 1
+MD 1 1
+"O-o que esta dizendo! So perdi por descuido! Descuido excessivo! Rendimento abaixo do padrao!
+
+
+
+MD 1
+Admito que calculei mal sua forca, mas normalmente eu venceria!
+
+
+FS 1 1
+WS 1 1
+MD 1
+Veja, calculei cada manobra. Meus dados de evasao erraram em menos de 0.5%!?
+
+
+\
+
+FS 1 1
+WS 1 1
+MD 1
+Se nao fosse aquele erro, posicoes invertidas! Nao entende algo tao simples!?"
+
+
+
+FC 2 2 11
+FS 2 1
+WS 2 1
+MD 2
+“Eh───right. Sorry I doubted you.”\
+
+FC 1 0 9
+FS 1 1
+WS 1 1
+MD 1
+"Ah... nao, fui rude. Se mudassemos de assunto."
+
+
+FC 2 2 15
+FS 2 1
+WS 2 1
+MD 2
+"(... Hmm. Bem diferente de antes.)"
+
+\
+
+FC 2 2 1
+FS 2 1
+WS 2 1
+MD 2
+"Voltando ao tema, so quer que eu traga Arcueid?"
+
+
+FC 1 0 3
+FS 1 1
+WS 1 1
+MD 1
+"Sim. Pedir formalmente a cooperacao da Ancestral."
+
+
+FS 2 1
+WS 2 1
+MD 2
+"Entendo. Nao vai desistir? ... Certo... tudo bem."
+
+
+
+FS 1 1
+WS 1 1
+MD 1
+"? Tudo bem? Como assim?"
+
+FC 2 2 3
+FS 2 1
+WS 2 1
+MD 2
+"Digo, posso ser intermediario. ... Ela vai dizer nao, mas voce nao desistiria sem tentar, certo?"
+
+
+
+\
+
+FS 1 1
+WS 1 1
+MD 1
+“(Nod)”\
+
+FS 2 1
+WS 2 1
+MD 2
+"E so pedir cooperacao, certo? Entao te ajudo. Gostaria de apoiar quem faz essa pesquisa."
+
+
+
+
+FC 1 0 10
+FS 1 1
+WS 1 1
+MD 1
+"Eh... apoiar...?"
+
+FC 2 2 1
+FS 2 1
+WS 2 1
+MD 2
+"E. Me atacar do nada surpreendeu, mas estamos quites. ... Se der certo, eu---poderia finalmente ajuda-la."
+
+
+
+
+FC 1 0 0
+FS 1 1
+WS 1 1
+MD 1
+".................."
+
+FC 2 2 3
+FS 2 1
+WS 2 1
+MD 2 1
+"Dou um jeito com Arcueid. To procurando ela. Achei que saberia algo dessas perturbacoes.
+
+
+
+
+MD 2
+Fui ao lugar dela, mas---"
+
+
+FC 1 0 3
+FS 1 1
+WS 1 1
+MD 1
+"Ela escondeu sua localizacao."
+
+FS 2 1
+WS 2 1
+MD 2
+"E. Patrulhando a cidade, pensei em achar o vampiro dos rumores, ou Sua Alteza inconstante."
+
+
+
+FS 1 1
+WS 1 1
+MD 1
+"... Posso te ajudar. Se rastreia os rumores, acho o vampiro mais rapido."
+
+
+
+
+FS 2 1
+WS 2 1
+MD 2
+"Eh? Serio?"
+
+FC 1 0 5
+FS 1 1
+WS 1 1
+MD 1
+"Sim, se o vampiro existir. Coletar dados e minha area. Com um apoio, escaneio as mentes de todos em um dia."
+
+
+
+\
+
+FC 2 2 15
+FS 2 1
+WS 2 1
+MD 2
+"---Hmm, nao entendo bem, mas nao precisa ir tao longe, ne?" (... Olhar assustador.)
+
+
+
+FC 2 2 1
+FS 2 1
+WS 2 1
+MD 2
+"Mas, sim. Agradeco. Tava sem esperanca sozinho."
+
+
+FC 1 0 3
+FS 1 1
+WS 1 1
+MD 1
+"Entao vou atras dos rumores. E voce?"
+
+FS 2 1
+WS 2 1
+MD 2
+"Tudo bem eu procurar Arcueid e levar ate voce? Mas tem uma coisa antes."
+
+
+\
+
+FS 1 1
+WS 1 1
+MD 1
+"Antes disso?"
+
+FC 2 2 0
+FS 2 1
+WS 2 1
+MD 2
+"E Sion, ne? Se somos parceiros, nos chamemos pelo nome."
+
+
+
+
+FC 1 0 10
+FS 1 1
+WS 1 1
+MD 1
+"---------------------"
+
+FC 1 0 3
+FS 1 1
+WS 1 1
+MD 1
+"Tem razao. Pode me chamar de Sion. E voce---"
+
+
+
+FC 2 2 3
+FS 2 1
+WS 2 1
+MD 2
+"Ah, Shiki ta bom."
+
+FS 1 1
+WS 1 1
+MD 1
+"--------"
+
+FC 1 0 9
+FS 1 1
+WS 1 1
+MD 1
+"... Shi-Shiki."
+
+FS 2 1
+WS 2 1
+MD 2
+"Isso. Melhor, ne?"
+
+FC 1 0 9
+FS 1 1
+WS 1 1
+MD 1
+"... Shiki..."
+
+FS 2 1
+WS 2 1
+MD 2
+"E."
+
+FS 1 1
+WS 1 1
+MD 1
+"Shiki."
+
+FC 2 2 21
+FS 2 1
+WS 2 1
+MD 2
+"E, eu disse que ta bom."
+
+FC 1 0 15
+FS 1 1
+WS 1 1
+MD 1
+"..................... ....................."
+
+
+FC 1 0 0
+FS 1 1
+WS 1 1
+MD 1 1
+"............... Entao vou coletar dados sobre o vampiro.
+
+
+
+MD 1
+Prepare-se pras negociacoes com a Ancestral, Shiki."
+
+
+FC 2 2 1
+FS 2 1
+WS 2 1
+MD 2
+"Certo. Mas nao precisamos ir agora, ne."
+
+
+FC 1 0 3
+FS 1 1
+WS 1 1
+MD 1
+"Seria o melhor. Nos encontramos amanha a noite, aqui, na frente deste predio."
+
+
+
+FC 2 2 0
+FS 2 1
+WS 2 1
+MD 2
+"Ok. Acho que consigo algo ate la."
+
+FS 1 1
+WS 1 1
+MD 1
+"Shiki. Pode... esperar um minuto?"
+
+EF 0 1 1
+EF 0 0 1
+
+FC 2 2 11
+FS 2 1
+WS 2 1
+MD 2
+"Eh...? Tinha algo na minha cabeca?"
+
+FC 1 0 3
+FS 1 1
+WS 1 1
+MD 1
+"... Algo assim. Bom, ate amanha."
+
+\
+
+FC 2 2 0
+FS 2 1
+WS 2 1
+MD 2
+"E, ate amanha---Hm. Familiar. Lembra um ano atras.
+
+
+FS 1 1
+WS 1 1
+MD 1
+"?"
+
+FS 2 1
+WS 2 1
+MD 2
+"Nada. Ate amanha, Sion!"
+\
+FS 2 0 4
+WS 2 0
+
+FC 1 0 0
+FS 1 1
+WS 1 1
+MD 1
+"... Sim. Ate amanha, Shiki."
+
+FS 1 0
+WS 1 0
+
+
+GB 42 90 2
+BS 1
+
+
+GB 42
+
+FS 0 0
+WS 0 0
+
+GB 99
+GB 101
+GB 99
+GB 42 20
+GB 78 90 1
+GB 78
+GB 78 20
+GB 42 60 1
+GB 42
+
+
+FS 1 0
+WS 1 0
+FS 2 0
+WS 2 0
+GB 42
+BP 82
+
+
+WS 0 1
+FS 2 0
+WS 2 0
+MD 0
+
+
+
+
+
+
+
+
+---Naquela noite, o ar era de enlouquecer.
+
+WS 0 0
+EF 0 3 0
+GB 15
+EF 0 2 60
+WS 0 1
+
+MD 0 1
+
+"Agua..."
+\
+MP 0 1
+Corro, buscando umidade.
+\
+MP 0 1
+Corro pela floresta escura.
+\
+MP 0 1
+Corro pelo inferno da passagem.
+\
+MP 0 1
+Comparado aos desertos da infancia, a trilha cheia de arvores e como agulhas.
+
+
+\
+MP 0 1
+Todos os cavaleiros morreram.
+\
+MP 0 1
+Ninguem sobrou vivo.
+\
+MP 0 1
+Volto a aldeia.
+\
+MP 0 1
+Todos os aldeoes mortos.
+\
+MP 0 1
+O poco secou.
+\
+MP 0 1
+O rio esta cheio de corpos.
+\
+MP 0
+
+Mesmo assim, me arrasto, na esperanca de agua.
+
+MD 0 1
+
+"Ah... hah... ah!"
+\
+MP 0 1
+
+Engasgando, bebo e bebo.
+\
+MP 0 1
+Como se voltasse a vida.
+\
+MP 0 1
+Algo parece entrelacar.
+\
+MP 0 1
+Como um grande pano, entrelacar sem fim.
+\
+MP 0 1
+Atrapalha, puxo varias vezes.
+\
+MP 0
+Rasgo e puxo mas o pano insiste.
+
+MD 0 1
+
+
+Cada vez que me curvo, fico mais envolta.
+\
+MP 0 1
+Puxo e o pano enrola nos dedos.
+\
+MP 0 1
+ Again and again.
+\
+MP 0 1
+ Rustle.
+\
+MP 0 1
+ Rustle. Rustle.
+\
+MP 0 1
+ Rustle. Rustle. Rustle.
+\
+MP 0 1
+ Rustle. Rustle. Rustle. Rustle.
+\
+MP 0
+Farfalhar. Farfalhar. Farfalhar. Farfalhar. Farfalhar. Farfalhar. Farfalhar. Farfalhar...! Pele. Corpos moldados num lencol. Cascas vazias. A pele de centenas empilhadas ate que a escuridao e a umidade apodreceu e tudo fundiu num horrendo lencol lencol lencol lencol lencol lencol lencol...!!!!
+
+
+
+
+
+
+
+
+WS 0 0
+GB 41
+WS 0 1
+
+
+MD 0 1
+
+
+"Ha... ah!"
+\
+MP 0 1
+
+----Mesmo vendo isso, preciso de agua, entao bebo.
+\
+MP 0 1
+
+Atrapalham, mas bebo.
+\
+MP 0 1
+Os rostos de desenho sao comicos.
+\
+MP 0 1
+Sim, mutilados, sem carne, sem orgaos.
+\
+MP 0 1
+Os corpos empilhados aqui.
+\
+MP 0 1
+Todos drenados.
+\
+MP 0
+O vampiro bebeu cada gota de sangue. ---Que pesadelo. Como uma maldicao.
+
+
+
+MD 0 1
+
+
+"Atlasia. Mesmo que so voce, sobreviva."
+\
+MP 0 1
+
+O falante era um Cavaleiro, o unico conhecido.
+\
+MP 0 1
+Cavaleiro do Escudo. Mulher.
+\
+MP 0 1
+Igual a mim. Por isso sobrevivi.
+\
+MP 0 1
+
+Deixada escapar.
+\
+MP 0
+Ela e... com certeza----
+
+WS 0 0
+GB 9
+WS 0 1
+
+MD 0 1
+
+Corro pela trilha.
+\
+MP 0 1
+
+                        I run until dawn.
+\
+MP 0 1
+
+Mas nao ha saida.
+\
+MP 0 1
+
+A maldicao rebateu em si.
+\
+MP 0 1
+
+Amaldicoando a mim, nao fujo de mim.
+\
+MP 0 1
+
+                            And before my eyes
+\
+MP 0
+
+
+---Algo surge, negro como a noite.
+
+
+MD 0 1
+
+
+Bebe e bebe.
+\
+MP 0 1
+Cheio ate a borda, sangue vaza dos olhos.
+\
+MP 0 1
+Nao e suficiente.
+\
+MP 0 1
+Por mais que beba, nao se sacia.
+\
+MP 0 1
+
+"H... ha... hahahahaha!"
+\
+MP 0 1
+
+Chorando lagrimas de sangue, ri.
+\
+MP 0 1
+O bater de asas negras.
+\
+MP 0 1
+ The black eyes draw near.
+\
+MP 0
+Gota, gota. O sangue rubro flui.
+
+MD 0 1
+
+
+
+
+     ────Dawn approaches.
+\
+MP 0 1
+Nos tornozelos rastejando, algo molhado e escorregadio.
+
+
+\
+MP 0
+
+O monstro que chora, ri e bebe sangue----
+
+WS 0 0
+FS 0 0
+BS
+GB 41 20
+GB 42 30
+GB 21 45
+
+GB 42 45
+GB 42
+GB 42
+
+GB 28
+
+WS 2 1
+FS 2 0
+BP 89
+
+MD 2
+E entao acordo. ... Ainda e dia. Como no sonho, hoje esta abafado.
+
+
+
+MD 2 1
+Nao sou feita pra andar de dia. Afinal, vivo em ambientes fechados como alquimista.
+
+
+
+
+MD 2
+Minha pele nao esta acostumada ao sol.
+
+
+MD 2
+Mesmo assim, fiz promessa. A Shiki. Coletar dados sobre o vampiro pra ele.
+
+
+
+
+WS 2 0
+GB 42 60 1
+GB 60 60 1
+GB 61
+GB 61 720
+GB 60
+GB 126
+GB 126
+WS 2 1
+
+MD 2
+A cidade nao mudou. Ruas vazias. O calor irradia como fumaca.
+
+
+GB 62 10
+GB 63 60
+GB 63 540
+GB 130
+GB 128
+GB 128
+
+MD 2
+Mesmo que passem, se olho pra tras, ninguem... so vazio.
+
+
+GB 64 60
+GB 64 720
+GB 130
+GB 129
+GB 129
+
+MD 2
+"--------"
+GB 65 60
+GB 65 480
+GB 130
+GB 131
+GB 131
+
+MD 2
+Tao quente. Demais ate pra filha do deserto.
+
+GB 66 60
+GB 66 600
+GB 130
+GB 132
+GB 132
+
+MD 2
+Entro num predio pra baixar dados das mentes la.
+
+
+GB 67 60
+GB 67 600
+GB 130
+GB 133
+GB 133
+
+FS 1 0
+MD 2
+E por isso que me chamam de Hacker de Almas. Este filamento, Etherlite, compele o sistema nervoso.
+
+
+
+GB 68 60
+GB 68 900
+GB 130
+GB 134
+GB 134
+
+MD 2
+Como nao e destruir a mente, nao e invasao.
+
+GB 69 60
+GB 69 540
+GB 130
+GB 135
+GB 135
+
+MD 2
+... Nao preciso disso. Em primeiro lugar...
+
+GB 70
+GB 70
+GB 60
+GB 71 40
+GB 72 20
+GB 72
+MD 2 1
+----Caos total. Silencio. Cortar. Nao, nao cortar! Pesadelo ainda influencia. Calma. Calma. Cortar. Cortar.
+
+
+
+
+MD 2
+Devo bloquear esses pensamentos.
+WS 2 0
+GB 43 30
+GB 0 30
+BS
+GB 0 5
+EF 0 1 1
+EF 0 0 1
+GB 73 20 1
+EF 0 1 1
+EF 0 0 1
+
+GB 74 15 2
+EF 0 1 1
+EF 0 0 1
+GB 75 10 1
+EF 0 1 1
+EF 0 0 1
+GB 76 5 2
+EF 0 1 1
+EF 0 0 1
+GB 43 10
+GB 0
+BP 89
+
+
+
+WS 2 1
+MD 2
+"............ Ah..."
+
+
+MD 2
+De repente, exausta. Garganta seca, corpo cansado desmorona.
+
+
+
+
+MD 2
+"Ha--ah."
+
+MD 2
+Expulso o ar. E como cuspir fogo.
+
+
+MD 2
+“Can’t...... breathe...”\
+
+MD 2
+Visao turva. Sem descanso, nao aguento. Restam dois ou tres dias.
+
+
+
+
+MD 2
+"Mas, posso me mover."
+
+MD 2
+Se posso me mover, estou viva. Ferida da batalha, mas nao vai me atrasar.
+
+
+
+
+FC 2 0 13
+FS 2 1
+MD 2
+"Ah... fui descuidada ontem, ne?"
+
+
+FS 2 0
+MD 2
+Sabia das habilidades de Shiki. Mas nao de sua experiencia.
+
+
+
+MD 2
+Talvez so lutou poucas vezes, mas foram contra os 27 Ancestrais e agente da Igreja.
+
+
+
+MD 2
+Se era forte pra enfrentar seres assim, nao me veria como inimiga.
+
+
+
+FC 2 0 0
+FS 2 1
+WS 2 1
+MD 2
+"E um pouco... lamentavel."
+
+FS 2 0
+MD 2
+...? Que desabafo? Shiki concordou. Nao ha problema. O que e lamentavel?
+
+
+
+
+FC 2 0 0
+FS 2 1
+MD 2
+"Minha Etherlite esta nele. Se recuar, calculo sua posicao."
+
+
+
+FS 2 0
+MD 2
+Apos cooperar, toquei sua cabeca e fixei minha Etherlite.
+
+\
+
+MD 2
+Nao controle remoto, mas contato direto no sistema nervoso. Portanto----
+
+
+
+FC 2 0 18
+FS 2 1
+MD 2
+"Mas, e so por precaucao."
+
+FS 2 0
+MD 2 1
+... Comeco a me sentir mal. Devo parar de pensar extras.
+
+
+
+MD 2
+De todo modo, devo cumprir a promessa.
+
+
+
+FS 2 0
+WS 2 0
+
+GB 42 60 2
+BS 1
+
+GB 0 60 1
+WS 2 1
+BP 83
+MD 2
+Coleta de dados terminou. A maioria ouviu do retorno do "vampiro".
+
+
+
+MD 2
+Mas e so rumor vago, nao muito diferente do que Shiki sabe.
+
+
+FC 2 0 5
+FS 2 1
+MD 2
+"Mesmo assim, ninguem nega. Mesmo sem credibilidade, e aceito naturalmente."
+
+
+
+FS 2 0
+MD 2 1
+Todos sentem que algo ruim vem. O vazio da cidade rastejou por seus coracoes.
+
+
+
+
+MD 2
+Hoje vai assar, e provavelmente amanha.
+
+
+MD 2 1
+O palco montado: cidade sob calor recorde. Paradoxos estranhos de origem ignota.
+
+
+
+
+MD 2
+Ideias terriveis, maus presagios, visitas ao templo.
+
+
+MD 2 1
+Coincidencia? Noite sombria onde a inquietude vira real.
+
+
+MD 2
+Sem nenhum assassinato, todos dizem que "aconteceu", o vampiro voltou.
+
+
+
+MD 2
+E. Na noite profunda da cidade vazia, uma sombra espreita.
+
+
+
+FC 2 0 18
+FS 2 1
+MD 2
+"... Logo a lua formara um circulo na noite escaldante, em agonia. Ate la, eu..."
+
+
+
+FS 2 0
+MD 2
+Devo guiar este "rumor" para forma definida.
+
+\
+
+WS 2 0
+
+GB 42
+BS 1
+GB 42
+
+
+WS 2 0
+
+GB 14 60 1
+
+BP 83
+
+FS 2 0
+WS 2 1
+MD 2
+Sion chega no horario.
+
+
+FC 1 0 0
+FS 1 1
+WS 1 1
+MD 1
+"Boa noite. Pontual, Shiki."
+
+
+FC 2 2 3
+FS 2 1
+MD 2
+“Same for you. A big difference from someone I
+know.”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+... Ela chegaria cedo e ia se esconder.
+
+\
+
+FS 1 1
+WS 1 1
+MD 1
+"Shiki. Como foi com a Ancestral?"
+
+
+FC 2 2 1
+FS 2 1
+MD 2
+"Bom, e dificil acha-la. Deixei bilhete. Talvez amanha."
+
+
+\
+
+FC 1 0 5
+FS 1 1
+WS 1 1
+MD 1
+"E? Esconde bem os rastros. Nao sera facil."
+
+
+
+FC 2 2 1
+FS 2 1
+MD 2
+"Pois e. Volatil, capaz de ter ido brincar por ai."
+
+
+
+
+FC 1 0 3
+FS 1 1
+WS 1 1
+MD 1
+"Talvez. Nao acha que te deixou de proposito, Shiki?"
+
+\
+
+FC 2 2 15
+FS 2 1
+WS 2 1
+MD 2
+"---De proposito? Como, Sion?"
+
+FS 1 1
+WS 1 1
+MD 1
+"O vampiro que voltou poderia ser a Ancestral."
+
+
+FS 2 1
+WS 2 1
+MD 2
+"Impossivel. Arcueid jamais faria isso."
+
+
+FC 1 0 15
+FS 1 1
+WS 1 1
+MD 1
+"... Jamais? Voce e uma pessoa boa, negando assim."
+
+
+
+FC 2 2 23
+FS 2 1
+WS 2 1
+MD 2
+"Er, obrigado..."
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+Gaguejo. As palavras dela quase tem admiracao.
+
+
+
+FC 2 2 15
+WS 2 1
+FS 2 1
+MD 2
+"D-de qualquer forma, Arcueid nao bebe sangue. Voce pode nao saber, Sion, mas---"
+
+\
+
+FC 1 0 3
+FS 1 1
+WS 1 1
+MD 1
+"Nao e o vampiro dos rumores, certo? Se diz, tudo bem."
+
+\
+
+FC 1 0 5
+FS 1 1
+WS 1 1
+MD 1 1
+"Porem, se o vampiro voltou, nao e estranho nao haver outro alem da Ancestral?
+
+
+
+MD 1
+Deve existir algo como modelo desses rumores."
+
+
+FC 2 2 15
+FS 2 1
+WS 2 1
+MD 2
+"Modelo dos rumores...? Nao seria o ano passado?"
+
+
+FS 1 1
+WS 1 1
+MD 1
+"Nao e modelo, e fonte. Os rumores sao claros. Ninguem viu nada.
+
+
+
+MD 1
+Verdade ou nao, nao deveria haver uma 'figura sombria na noite' como base?"
+
+
+
+FS 2 1
+WS 2 1
+MD 2
+"...?"
+
+FS 2 1
+WS 2 1
+MD 2
+Sion e dificil de acompanhar. Nao, alias---
+
+
+FC 2 2 1
+FS 2 1
+WS 2 1
+MD 2
+"Sion, me pergunto. Pesquisa, vampiros... quem e voce?"
+
+
+\
+
+FC 1 0 3
+FS 1 1
+WS 1 1
+MD 1
+"Sou alquimista. Sabe sobre magos? Ciel pertence a Igreja, mas ha outra, a Associacao dos Magos."
+
+
+
+\
+
+MD 1
+"Sou membro da Associacao. Ha tres ramos. Pertenco a Atlas."
+
+\
+
+MD 1
+"A Igreja ve vampiros como inimigos, mas tem acordo conosco.
+
+
+\
+
+MD 1
+... Pode-se dizer que somos uma forca nem preta, nem branca."
+
+
+FS 2 1
+WS 2 1
+MD 2
+"... Associacao dos Magos..."
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+... Hmm. Talvez Sensei esteja nessa Associacao. Talvez Sion a conheca.
+
+
+\
+
+FC 1 0 6
+FS 1 1
+WS 1 1
+MD 1
+"Nao. Sua Sensei e a crianca-problema de Londres, natural eu nao conhecer."
+
+
+\
+
+FC 2 2 17
+FS 2 1
+WS 2 1
+MD 2
+"C-como, Sion? Como voce..."
+
+FC 1 0 5
+FS 1 1
+WS 1 1
+MD 1
+"Sei o que pensa. Seu rosto e facil de ler."
+
+
+FS 1 0
+WS 1 0
+MD 2
+... Hmph. Acostumado com Akiha dizendo isso, mas e um choque ouvir de Sion.
+
+
+
+FC 2 2 19
+FS 2 1
+WS 2 1
+MD 2
+"... Tanto faz. O que fazemos? Nao e justo se nao contar o que coletou."
+
+
+
+
+FC 1 0 3
+FS 1 1
+WS 1 1
+MD 1
+"Tudo bem. Mas nao foi diferente dos rumores. Nada a dizer."
+
+
+\
+
+FC 2 2 15
+FS 2 1
+WS 2 1
+MD 2
+"Puxa. Um pouco problematico."
+
+FS 1 1
+WS 1 1
+MD 1
+"Ne? Entao teremos que ver com nossos olhos. Pra achar o vampiro e a fonte, vasculhar a cidade a noite."
+
+
+
+
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+... Voltamos a isso. Nao esperava melhor. Lembra o ano passado.
+
+
+
+
+FS 1 1
+WS 1 1
+MD 1
+"Entao... Meu plano, Shiki. Vamos juntos? Nao conheco a cidade. Perderia tempo sem guia.
+
+
+
+
+FC 2 2 1
+FS 2 1
+WS 2 1
+MD 2
+"Eh? ... Duas cabecas pensam melhor, mas tudo bem? Seu objetivo e pesquisar vampiros..."
+
+
+\
+
+FC 1 0 6
+FS 1 1
+WS 1 1
+MD 1
+"Nao podemos afirmar que a fonte nao e a Ancestral. Se cumprirmos seu objetivo, seria mais facil acha-la."
+
+
+
+
+MD 1
+"Seria inutil se so eu a achasse, e voce ficaria livre rapido. Nem precisa dizer."
+
+
+
+FC 2 2 15
+FS 2 1
+WS 2 1
+MD 2
+"----"
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+Entendo. E o que ela pensa. Veremos.
+
+
+FC 2 2 3
+FS 2 1
+WS 2 1
+MD 2
+"Certo. Toma la, da ca."
+
+FC 1 0 0
+FS 1 1
+WS 1 1
+MD 1
+"Sim. No que puder, ajudo com sua agenda."
+
+
+BS 1
+
+FS 1 0
+WS 1 0
+FS 2 0
+WS 2 0
+
+GB 42 90 1
+
+GB 33
+GB 13
+
+BP 81
+
+FC 2 2 1
+FS 2 1
+WS 2 1
+MD 2
+"Andamos tanto e nada. A cidade esta calma, mas nao ha nada estranho no ar."
+
+
+
+FC 1 0 0
+FS 1 1
+WS 1 1
+MD 1
+"Ainda nao fomos as areas dos rumores. Mais vitimas virao com o tempo."
+
+
+
+FS 2 1
+WS 2 1
+MD 2
+"Hein? Sion, o que----"
+
+FS 1 0
+FC 2 2 09
+FS 2 1
+WS 2 1
+MD 2
+"Epa!"
+
+SE 15
+EF 0 1 1
+EF 0 0 1
+EF 0 1 1
+EF 0 0 1
+
+WS 1 1
+MD 1
+"Pare!"
+
+FC 2 2 9
+FS 2 1
+WS 2 1
+MD 2
+“Who────!?”\
+
+FC 2 2 17
+FS 2 1
+WS 2 1
+FC 1 3 1
+FS 1 1
+MD 2
+"Se... Sen, pai...?"
+
+FC 1 3 1
+FS 1 1
+WS 1 1
+MD 1
+"Tohno-kun...!? P-por que esta com ela--"
+
+
+FC 1 3 3
+FS 1 1
+WS 1 1
+MD 1
+"--Sion Eltnam. Nao me diga que..."
+
+FC 2 0 3
+FS 2 1
+WS 2 1
+MD 2
+"Ha um engano, agente. Pedi ajuda a Shiki, ele me acompanhou."
+
+
+
+FS 2 1
+WS 2 1
+MD 2
+"Ninguem o forcou. Quanto ao que pensa, nao."
+
+\
+
+FS 1 1
+WS 1 1
+MD 1
+"... E mesmo? Nada a ver com voce. Nao pedira ajuda dele quando lutarmos."
+
+
+\
+
+FC 2 0 7
+FS 2 1
+WS 2 1
+MD 2
+"----"
+
+FC 2 2 11
+FS 2 1
+WS 2 1
+MD 2
+"Se, Senpai, espere! Pode parecer algo, mas nao precisa sacar Black Keys assim."
+
+
+
+
+FC 1 3 1
+FS 1 1
+WS 1 1
+MD 1
+"Tohno-kun, fique quieto! ... Ceus, por que aparece nessas situacoes?
+
+
+
+MD 1
+Ou nao resiste ao pedido de garota bonita?"
+
+\
+
+FC 2 2 17
+FS 2 1
+WS 2 1
+MD 2
+"D-claro que nao!"
+
+MD 1
+"De todo modo, saia, Tohno-kun. Nao ouco mais. Se atrapalhar, sera punido."
+
+
+\
+
+FC 1 3 3
+FS 1 1
+WS 1 1
+MD 1
+"Sion Eltnam Atlasia. A Igreja emitiu ordem de custodia, ou captura por qualquer meio."
+
+
+
+
+MD 1
+"Pedido similar de Atlas. Algo a dizer em defesa?"
+
+
+
+
+FC 2 0 7
+FS 2 1
+WS 2 1
+MD 2
+"--Nada a dizer. Mas nao serei capturada. Se tentar, sera destruida."
+
+\
+
+FC 2 2 17
+FS 2 1
+WS 2 1
+MD 2
+"E, dizer isso de repente e--
+
+
+FC 2 2 11
+FS 2 1
+WS 2 1
+MD 2
+E-espere, Sion... O que disse!?"
+\
+
+MD 1
+"Nao cumprira as ordens da Igreja? Muito bem. Como agente, te prendo."
+
+
+
+MD 1
+"Farei voce refletir. Seu parceiro tambem sofrera."
+
+
+
+FC 2 2 15
+FS 2 1
+WS 2 1
+MD 2
+"Uwaaa! Senpai, por que ficou tao seria!?"
+
+
+
+FS 1 0
+WS 1 0
+FS 2 0
+
+MS 2 2 7 0
+Quem deve lutar? Shiki Sion
+
+
+
+WS 2 0
+
+GB 42
+
+BT 255 2 8 10
+
+ED
+

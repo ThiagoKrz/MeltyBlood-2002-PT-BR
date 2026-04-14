@@ -1,0 +1,111 @@
+EF 0 1 1
+GW 0
+
+//ウインドウ文字位置設定
+WI 0 64 24 28
+
+WI 1 156 32 23
+WI 2 156 336 23
+
+WS 1 0
+WS 2 0
+
+FI 1 24 0
+FI 2 24 296
+
+//顔の番号
+// 0 シオン
+// 1 アルクェイド
+// 2 シエル
+// 3 遠野秋葉
+// 4 翡翠＆琥珀（事実上未使用になります）
+// 5 翡翠
+// 6 琥珀
+// 7 遠野志貴
+// 8 都古有間
+// 9 ネロ
+//10 ワラキアの夜
+//11 弓塚さつき
+//12 レン
+
+// 顔ロード 顔管理番号0に顔０（シオン）をロード
+GF 0 0
+// 顔ロード 顔管理番号１に顔３（秋葉）をロード
+GF 1 3
+// 顔ロード 顔管理番号２に顔７（志貴）をロード
+GF 2 7
+//　ネロ
+GF 3 9
+//　アルク
+GF 4 1
+//　ワラキア
+GF 5 10
+
+GB 19
+
+// ６０フレームかけてホワイトイン
+EF 0 0 60
+
+BP 88
+WS 0 0
+FS 0 0
+
+
+WS 2 1
+MD 2
+“Tch────!”\
+
+MD 2
+ My knife falls.
+ My collapsed body can no longer even move a
+single finger.\
+
+
+FC 1 0 25
+FS 1 1
+WS 1 1
+MD 1
+“Agh────ahh────That’s why, I told, you to─”\
+FS 1 0 3
+WS 1 0
+WS 2 0
+
+GB 42
+
+WS 2 1
+MD 2 1
+ ...... I hear footsteps getting closer.
+ ...... Is it the Etherlite that’s commanding my
+limbs?\
+
+MD 2
+ My five senses are fading, and I don’t even know
+if I’m alive.\
+
+GB 41
+
+MD 2
+ ...... A sharp pain in my neck.
+ The pain cuts through even my dulled senses, and
+it seems like the bones in my neck have snapped.
+ \
+WS 2 0
+
+GB 42
+
+WS 2 1
+MD 2
+ ...... Sorry, Sion.
+ In the very end,
+ I wasn’t able to save you────\
+
+WS 2 0
+
+BS
+GB 42
+
+RT 42
+
+ED
+
+

@@ -1,0 +1,917 @@
+//（ブロック６）
+// 画面白
+EF 0 1 1
+GW 0
+
+//ウインドウ文字位置設定
+WI 0 64 24 28
+
+WI 1 156 32 23
+WI 2 156 336 23
+
+WS 1 0
+WS 2 0
+
+FI 1 24 0
+FI 2 24 296
+
+//顔の番号
+// 0 シオン
+// 1 アルクェイド
+// 2 シエル
+// 3 遠野秋葉
+// 4 翡翠＆琥珀（事実上未使用になります）
+// 5 翡翠
+// 6 琥珀
+// 7 遠野志貴
+// 8 都古有間
+// 9 ネロ
+//10 ワラキアの夜
+//11 弓塚さつき
+//12 レン
+
+
+// 顔ロード 顔管理番号0に顔０（シオン）をロード
+GF 0 0
+// 顔ロード 顔管理番号１に顔３（秋葉）をロード
+GF 1 3
+// 顔ロード 顔管理番号２に顔７（志貴）をロード
+GF 2 7
+// 顔ロード 顔管理番号３に顔８（みやこ）をロード
+GF 3 8
+
+
+
+// BGロード
+GB 5
+
+// ６０フレームかけてホワイトイン
+EF 0 0 60
+
+
+
+WS 0 0
+FS 2 0
+WS 2 1
+BP 81
+
+EF 0 1 1
+EF 0 0 1
+EF 0 1 1
+EF 0 0 1
+
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ With a crash, I knock Akiha down.\
+
+FC 1 1 6
+FS 1 1
+WS 1 1
+MD 1
+“Ahh......!”\
+FS 1 0
+WS 1 0
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ I────I did itーーーーーー!\
+
+MD 2
+ Foolishly caught up in the moment, I begin to
+wonder if I might be able to repay her endless
+bullying like this!\
+
+FS 1 1
+WS 1 1
+MD 1
+“Kuh... so, it seems you really intend to dispose
+of me, Nii-san!”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ My high spirits fade away; Akiha still seems to
+completely misunderstand the situation.\
+
+
+FC 2 2 11
+FS 2 1
+WS 2 1
+MD 2
+“No! You, you don’t understand, Akiha!
+ I didn’t want to fight you, but Sion just────”\
+
+FC 1 1 3
+FS 1 1
+WS 1 1
+MD 1
+“I understand; I’m just a nuisance to you. If I
+were not in the way, the Tohno family would pass
+to you as the eldest son; I had hoped Kohaku’s
+fears were unjustified.”\
+
+
+FC 2 2 13
+MD 2
+“Wow, that Kohaku-san... still messing around and
+spreading rumors for fun...?”\
+
+FC 1 1 2
+MD 1
+“But it won’t be that easy, Nii-san!
+ If you want the Tohno family, you will have to
+get through me first!”\
+
+FS 1 0 4
+WS 1 0
+FS 2 0
+MD 2
+ “Huhuhuhuhu!” With a chuckle like a battle cry,
+Akiha turns and flees.
+ Her destination is of course the Tohno mansion.
+ \
+
+
+FS 2 1
+MD 2
+“────────”\
+
+
+FC 1 0 3
+FS 1 1
+WS 1 1
+MD 1
+“What are you waiting for, Shiki?
+ Follow her!”\
+
+
+FC 2 2 15
+MD 2
+“Eh? Sion, are you serious?”\
+
+
+MD 1
+“I am serious. I do not know why, but I strongly
+feel we should follow that girl right now.”\
+
+MD 2
+“A feeling, huh....... that doesn’t seem like you.
+Don’t you usually base your actions on more
+precise information?”\
+
+
+FC 1 0 8
+MD 1
+“You don’t have to tell me that!
+ That feeling was just a feeling! Now, let’s hurry
+up and chase her!”\
+
+
+FS 1 0 4
+WS 1 0
+FS 2 0
+MD 2
+ With dashing footsteps, Sion runs off.\
+
+
+FC 2 2 17
+MD 2
+“You know, I’m beginning to get a bad feeling
+about this......”\
+
+FS 1 0 4
+WS 1 0
+FS 2 0
+MD 2
+ Complaining won’t do any good.
+ As long as I’m connected to Sion’s thread, I’ve
+no choice but to go along with her.\
+
+
+FS 1 0
+WS 1 0
+FS 2 0
+WS 2 0
+GB 42 60 1
+BS 1
+
+GB 99
+GB 105
+GB 99
+GB 42 20
+GB 83 90 1
+GB 83
+GB 83 20
+GB 42 60 1
+GB 42
+
+GB 6 90 2
+BP 86
+
+WS 2 1
+MD 2
+ The Tohno mansion is always so biiig.
+ I think my house is big, but compared to here I
+think it’s just teeny.\
+
+FC 2 3 0
+FS 2 1
+MD 2
+“────────”\
+
+FS 2 0
+MD 2
+ I go up on tiptoes to press the doorbell.
+ But, after thinking a little bit, walking
+straight in is a bad idea.\
+
+FS 2 1
+MD 2
+“...... This is the enemy camp. If I’m not
+careful, I’ll definitely get hurt.”\
+
+FS 2 0
+MD 2
+ Whatever the School might think, today isn’t a
+duel, so I’m not being cowardly.\
+
+MD 2
+ Anyway, if we’re talking about cowardice, the
+people who’ve imprisoned Onii-chan here for so
+long are much worse!\
+
+
+FS 2 1
+MD 2
+“Ah, I can get in here.”\
+
+FS 2 0
+MD 2
+ I squeeze between the railings.
+ Although my hand goes through easily, my cheek
+gets stuck. “Mugyuu...”\
+
+
+FC 2 3 1
+FS 2 1
+MD 2
+“Ehehe, I messed up.”\
+
+FS 2 0
+MD 2
+ Yeah, the School is right after all;
+straightforward use of force is best.\
+
+
+FC 2 3 0
+FS 2 1
+MD 2
+“Should I bend the railings or jump over them...?”
+ \
+
+FS 2 0
+WS 2 0
+EF 1 2 15
+WS 2 1
+
+MD 2
+ “Teya!” I punch the railings.
+ ...... Disappointing. The next round will
+certainly be jumping, as soon as my fingers stop
+hurting.\
+
+FC 2 3 0
+FS 2 1
+MD 2
+“...... Hmph. The enemy’s strength is three times
+greater than mine.”\
+
+FS 2 0
+MD 2
+ I look up at the tall railings.
+ A master would just be able to leap over these no
+sweat.\
+
+
+FC 2 3 2
+FS 2 1
+MD 2
+“Eyaaahーーーー!!”\
+
+FS 2 0
+WS 2 0
+GB 42 50 2
+
+WS 2 1
+MD 2
+ Yes.
+ Thinking is a weakness, so just act.\
+
+WS 2 0
+SE 9
+GB 6 30 2
+
+EF 1 0 15
+WS 2 1
+
+MD 2
+ I fall to the ground with a crash.\
+
+MD 2
+“Owwww.....”\
+
+FS 2 0
+MD 2
+ I stand up, rubbing my butt.
+ To my amazement, I see the wonderful mansion
+before me.\
+
+
+FC 2 3 0
+FS 2 1
+MD 2
+“...... Hey, that wasn’t so hard.”\
+
+FS 2 0
+MD 2
+ My eternal confusion helped out here, too.\
+
+FC 2 3 0
+FS 2 1
+MD 2
+“Uhm... the entrance has to be over there, right?”
+ \
+
+FS 2 0
+MD 2
+ I gradually edge over.
+ ...... Even though going in uninvited is wrong, I
+don’t feel bad about it at all.\
+
+MD 2
+ After all, the people here are the bad ones!
+ Onii-chan is my onii-chan; I think it’s weird for
+him to go off with a strange woman.\
+
+MD 2 1
+ After that, Onii-chan didn’t come to eat
+watermelon in summer any more.\
+
+MD 2
+ I spent so long taking out all the seeds so it
+would be perfect to eat, but this year he didn’t
+eat at the dojo with us.\
+
+FS 2 1
+MD 2
+“Onii-chan, I’m sure you’ve been locked up.
+ Mother says this house is full of scary people.”
+ \
+
+FS 2 0
+MD 2
+ Huh? Wasn’t it Onii-chan that said that?\
+
+WS 2 0
+
+GB 42 60 1
+GB 4 60 1
+
+WS 2 1
+MD 2
+ Cautiously, I peek in through the window.
+ ..... In the castle-like entrance, there are
+three women.\
+
+MD 2
+ The first one’s Akiha. Onii-chan says she’s the
+strongest person in the household.\
+
+MD 2
+ I’ve met her loads of times. She’s
+person-I-have-to-beat number one.\
+
+MD 2
+ The second one’s Kohaku. Onii-chan says she’s the
+craftiest person in the household.\
+
+MD 2
+ She seems to always be wearing a kimono.
+ She has all sorts of medicine, and it seems like
+she always manages to take the spoils for herself
+at the very end.\
+
+MD 2
+ When I got Grandpa Sougen to talk about it, he
+said something about her being a step away from
+human experimentation.\
+
+MD 2 1
+ When I asked what “human experimentation” was,
+Grandpa told me it’s like what nurses do.
+...... I’m not sure why, but I feel she will be
+the most formidable enemy.\
+
+MD 2
+ A master can sense another master.\
+
+MD 2
+ Anyway, she’s person-I-have-to-beat number two.
+ \
+
+MD 2
+ The third one’s Hisui. Onii-chan says she’s the
+most determined person in the household.\
+
+MD 2
+ ...... She doesn’t look very strong, but I’m sure
+she’s built like iron. I’m not sure how my usual
+punch will do against her...\
+
+MD 2
+ Anyway, she’s person-I-have-to-beat number three.
+ \
+
+FS 2 1
+MD 2
+“What are they talking about...”\
+
+FS 2 0
+MD 2
+ The three of them seem to be arguing about
+something.\
+
+MD 2
+ Akiha’s shouting at Kohaku and Hisui,
+ Hisui’s shocked,
+ and Kohaku’s smiling.\
+
+MD 2
+ Now that she’s angry at them, the usually-scary
+Akiha is even more scary.\
+
+MD 2
+ ............ Huh?
+ With a thump, the floor opens and Akiha falls
+through.\
+
+
+FC 1 1 11
+FS 1 1
+WS 1 1
+MD 1
+“You planned this, didn’t you, Kohakuーーーー!”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ Thump.
+ The floor is back to normal. Kohaku giggles.\
+
+MD 2
+ ...... Yes.
+ I was right. Kohaku will be the most formidable
+enemy.\
+
+WS 2 0
+GB 42 90 2
+
+BS BGMStop
+
+GB 42
+GB 42
+GB 6 60 1
+BP 81
+
+FS 1 0
+WS 1 0
+FS 2 0
+WS 2 1
+MD 2
+ We returned to the mansion.\
+
+
+FC 2 2 17
+MD 2
+“Ahh... Why did things turn out like this?”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ I don’t understand very well, this seems to be a
+natural turn of events rather than because of
+Sion.\
+
+MD 2
+ ...... But, it’s a big problem that I beat Akiha
+earlier, and I have to be crazy to pick a fight by
+coming back.\
+
+MD 2
+ Despite knowing that much, I had to come back to
+this place that drips with a certain atmosphere.
+ \
+
+
+FC 1 0 3
+FS 1 1
+WS 1 1
+MD 1
+“Tohno Akiha must be inside. Come on, Shiki.”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ ...... And Sion’s personality has changed
+completely.......\
+
+WS 2 0
+
+GB 42 90 1
+GB 42
+GB 56
+GB 4
+
+FS 0 0
+WS 0 0
+FS 1 0
+WS 1 0
+FS 2 0
+WS 2 0
+
+// 顔ロード 顔管理番号１に顔５（翡翠）をロード
+GF 1 5
+// 顔ロード 顔管理番号３に顔６（琥珀）をロード
+GF 3 6
+
+
+FC 1 3 0
+FS 1 1
+WS 1 1
+MD 1
+“Welcome back, Shiki-san. Oh, we have a guest?”\
+
+
+FC 1 1 6
+MD 1
+“........................”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+WS 2 1
+MD 2
+ Kohaku and Hisui are in the lobby.
+ ...... There’s no sign of Akiha.
+ Also, for some reason Hisui is glaring at me.\
+
+
+FC 2 2 1
+FS 2 1
+MD 2
+“I’m home───sorry, but where’s Akiha?”\
+
+
+FC 1 1 7
+FS 1 1
+WS 1 1
+MD 1
+“Akiha-sama is not here. She was feeling tired,
+and so she went to bed.”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ ...... Wow, Hisui really is angry.\
+
+
+FC 1 3 0
+FS 1 1
+WS 1 1
+MD 1
+“Yes, Akiha-sama was unusually agitated... so, I
+had to use just a little force to put her to sleep
+in a secret location”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ And, that’s a strangely uncouth Kohaku-san.\
+
+
+FC 2 2 17
+FS 2 1
+WS 2 1
+MD 2
+“Uh, I hate to ask, but, did something happen?”\
+
+FC 1 1 2
+FS 1 1
+WS 1 1
+MD 1 1
+“...... We have heard that you raised a hand
+against Akiha-sama. Furthermore, you have a
+questionable plot to take the position of Tohno
+family head.\
+
+MD 1
+ ...... Shiki-sama, this madness has gone too
+far.”\
+
+FC 1 3 1
+MD 1
+“That’s right, Shiki-san! I understand how you
+feel, but you mustn’t have such an obvious plan!
+ \
+
+MD 1
+ Taking over the position of Tohno family head
+would be a lot of trouble, right? So, isn’t it
+much better to let Akiha-sama be the head, and
+manipulate her from behind the scenes?\
+
+MD 1
+ Yes, that’s my project, the Perfect Tohno House
+Takeover Plan!”\
+
+
+FC 2 2 17
+MD 2
+“No, that was just a misunderstanding, but......
+Kohaku-san, didn’t you just say something crazy?”
+ \
+
+
+FC 1 1 7
+FS 1 1
+WS 1 1
+MD 1
+“Shiki-sama, please do not be taken in by what
+Nee-san is saying.”\
+
+
+FC 2 2 21
+MD 2
+“Ah, of course not.”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+WS 2 0
+
+FC 2 0 3
+FS 2 1
+WS 2 1
+MD 2
+“............ Shiki, these two are of no interest.
+Tohno Akiha is our priority right now.”\
+
+
+FC 2 2 17
+MD 2
+“But even if you say that, they say Akiha isn’t
+here, so isn’t it alright?”\
+
+
+FC 2 0 7
+MD 2
+“No. Tohno Akiha is in this mansion. Are those two
+not just sheltering her?”\
+
+
+FC 2 2 19
+MD 2
+“Well, yeah. They are servants of the Tohno family
+after all.”\
+
+
+FC 1 3 4
+FS 1 1
+WS 1 1
+MD 1
+“Huhuhu... that’s just like what was said five
+minutes ago, you know―”\
+
+FS 1 0
+WS 1 0
+
+FC 2 2 10
+MD 2
+“Wha, what was that...!?”\
+
+
+FC 1 3 0
+FS 1 1
+WS 1 1
+MD 1
+“Yes? What is it, Shiki-san?”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ ...... Just my imagination?
+ For a moment, it seemed like Kohaku became some
+sort of magical girl... something that definitely
+shouldn’t happen in the real world.\
+
+
+FC 2 2 1
+FS 2 1
+WS 2 1
+MD 2
+“......? Shouldn’t happen? Where’s all this
+anxiety coming from?”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ Huh? Speaking of which, haven’t a lot of
+incredible things been happening?
+ No, there’s no basis for that... but...\
+
+
+FC 2 0 7
+MD 2
+“───Anyway, I have no use for either of you.
+ Shiki, let’s find Tohno Akiha.”\
+
+
+FC 1 1 7
+FS 1 1
+WS 1 1
+MD 1
+“...... Please stop. If you are going to look for
+Akiha-sama, it would be rude to bring a guest.”\
+
+
+FC 1 3 1
+MD 1
+“That’s right! Even if you are planning a Tohno
+House Takeover, you have a rival.
+ As Akiha-sama commands, we shall punish you
+here!”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ Saying thus, the two strike a pose.\
+
+
+FC 2 2 15
+MD 2
+“Stupid, what are you saying! I get it, but Sion
+doesn’t understand jokes, if you keep on like this
+she might really kill...!”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ But then again...
+ Somehow, their posture has no openings... and why
+do I get the feeling that they’re stronger than
+me...?\
+
+FC 2 2 21
+FS 2 1
+WS 2 1
+MD 2
+“Uh... do you two... know martial arts?”\
+
+
+FC 1 1 2
+FS 1 1
+WS 1 1
+MD 1
+“If I may be so bold, I achieved enlightenment
+quite some time ago.”\
+
+
+FC 1 3 3
+MD 1 1
+“Yes, some time ago I too became a shining-backed
+master with a ‘kaching!’.\
+
+MD 1
+ As Akiha-sama isn’t without her limits, shouldn’t
+we at least be able to help with fights on the
+level of driving away burglars?”\
+
+FC 2 2 1
+FS 2 1
+WS 2 1
+MD 2
+“────────”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ That can’t be true.
+ But then again, maybe it is.\
+
+MD 2
+ Life has its perfect days, times when everything
+you do goes well.
+ Maybe today is that “somehow everything happens
+according to plan” day for Kohaku-san.\
+
+
+FC 2 2 9
+WS 2 1
+FS 2 1
+MD 2
+“That’s a load of nonsense!
+ They’re just being weird, Sion, saying stupid
+things for no reason!”\
+
+
+FC 2 0 7
+MD 2
+“────I see. It seems that somehow, Tatari has
+replaced these girls.”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ Sion immediately pulls out her gun.\
+
+
+FC 1 1 6
+FS 1 1
+WS 1 1
+MD 1
+“...... Nee-san, this person is a bad influence on
+Shiki-sama. Shall we give her a proper welcome?”
+ \
+
+
+FC 1 3 3
+MD 1
+“Yeah! Why is Shiki-san with a woman who carries a
+gun? Let’s punish this playboy Shiki-san together
+right here!”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+WS 2 1
+MD 2
+ Saying this, the two strike a pose.\
+
+WS 2 0 5
+WS 2 1
+FS 2 1
+MD 2
+“...... Hmph. You think there exists the slightest
+possibility you could approach my level? It seems
+that I must adjust my calculations.”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ With a click, Sion releases the Etherlite from
+her bracelet.\
+
+FC 2 2 11
+FS 2 1
+WS 2 1
+MD 2
+“Ahh! Why did it end up like thisーーーー!”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+
+MS 2 2 7 0
+ Who will fight────
+    Shiki
+    Sion\
+
+WS 2 0
+GB 43
+BS
+
+BT 255 4 2 2
+
+ED
+
+
+
+

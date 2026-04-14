@@ -1,0 +1,855 @@
+//（ブロック１１）
+// 画面白
+EF 0 1 1
+GW 0
+
+//ウインドウ文字位置設定
+WI 0 64 24 28
+
+WI 1 156 32 23
+WI 2 156 336 23
+
+WS 1 0
+WS 2 0
+
+FI 1 24 0
+FI 2 24 296
+
+//顔の番号
+// 0 シオン
+// 1 アルクェイド
+// 2 シエル
+// 3 遠野秋葉
+// 4 翡翠＆琥珀（事実上未使用になります）
+// 5 翡翠
+// 6 琥珀
+// 7 遠野志貴
+// 8 都古有間
+// 9 ネロ
+//10 ワラキアの夜
+//11 弓塚さつき
+//12 レン
+
+// 顔ロード 顔管理番号0に顔０（シオン）をロード
+GF 0 0
+// 顔ロード 顔管理番号１に顔10（ワラキア）をロード
+GF 1 10
+// 顔ロード 顔管理番号２に顔７（志貴）をロード
+GF 2 7
+// 顔ロード ネロ
+GF 3 1
+// 顔ロード ワラキア
+GF 5 10
+
+// ６０フレームかけてホワイトイン
+EF 0 0 60
+
+WS 2 0
+EF 0 0 60
+GB 52
+BP 91
+
+FS 1 0
+WS 1 0
+FS 2 0
+WS 2 1
+MD 2
+ The time has come to lower the curtain.\
+
+
+FC 1 5 1
+FS 1 1
+WS 1 1
+MD 1
+“Ki────”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ Like a silver stake, Shiki’s knife drives into
+Walachia’s chest.
+ Walachia simply stares down at the knife,
+puzzled.\
+
+FS 1 1
+WS 1 1
+MD 1
+“Kiki, kikiki, ki.”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ Splat.
+ He spits forth the blood he gathered over these
+hundreds of years.\
+
+///ここ、ワラキアフェイス足すなら。
+FC 1 5 1
+FS 1 1
+WS 1 1
+MD 1 1
+“Kiki, kikiki,\
+
+MD 1
+ kikikikikikikikikikikikikikikikikikikikikikikiki
+kikikikikikikikikikikikikikikikikikikikikikikikiki
+kikikikikikikikikikikikikikikikikikikikikikikikiki
+kikikikikikikikikikikikikikikikiki!!!!!!!!!!!”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ Brimming forth.
+ With the waves of life so obstinately, so
+blindly, so uselessly gathered until now.\
+
+
+FC 1 5 1
+FS 1 1
+WS 1 1
+MD 1 1
+“I see, it was a waste, it was ALL a
+waste――――!!\
+
+MD 1
+ After all, eVEn iF A beAst weaRS shOes, IT WilL
+STilL bE CasT ASidE aND TramPLED TORN Apart LiKE a
+BAD Piece of SHit foRTuNE by THosE SeEkINg thE
+EtERNal PRiZe.\
+
+MD 1 1
+CRy Out YOu FLiES, FOr ThE WorLD wilL EluDe YoU
+MagGoTS! Ki, MiSSing, LOSs, VaGuE, iGnoraNt aS
+exPeCTEd, alreADY ChaNGed, ALReaDy low, AlrEady
+DeAD! Ki, kiki, kikiki, kikikikikikikiki!\
+
+MD 1
+ Oh! WhaT-wHAt-whAT WAs I sEeKiNg!!?”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ Blood pours forth from the sunken caves of the
+eyes on Walachia’s mask-like face.\
+
+MD 2
+ Soon, it will no longer even have a human shape.
+ Just a mask smiling tearfully as an endless
+pillar of blood flows out.\
+
+FC 1 5 1
+FS 1 1
+WS 1 1
+MD 1
+“Blood. Gushing gushing. Blood. Pouring pouring.
+Blood. Oozing oozing. Blood. Pumping pumping.
+Blood. Blood? Blood! BLOODーーーーーーーーーー!”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ With sickeningly wet sounds, Walachia becomes
+smaller and smaller.
+ All that’s left is a mask.
+ Soon the pillar of blood subsides as well.\
+
+
+FC 2 3 2
+FS 2 1
+MD 2
+“...... The smell of blood is really strong.
+Shiki, let’s go. Walachia’s already gone, and
+there’s nothing more to do here, right?”\
+
+
+FC 2 2 1
+MD 2
+“────Ah, but before that.”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ Shiki looks at me.
+ All I can do is look at Walachia disappear.\
+
+
+FC 2 0 3
+FS 2 1
+MD 2
+“......... Walachia. Why did...”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ Those vague, unnecessary words leave my mouth.\
+
+MD 2
+“... you become a vampire?”
+ I couldn’t ask why he left Atlas.\
+
+
+FC 1 5 1
+FS 1 1
+WS 1 1
+MD 1
+“────?”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ Like a small animal, it turns almost lovingly
+towards me.\
+
+
+FC 2 0 0
+MD 2
+“...... How foolish of me. To expect Walachia to
+answer me in that state────”\
+
+BS
+FC 1 5 1
+FS 1 1
+WS 1 1
+MD 1
+“──────────────────────────────────────────────
+───────────────────────────────────────────────
+───────────────────────────────────────────────
+────Well, Sion, that’s because I saw my answer.”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ From the tearfully smiling mask,
+ comes that exceedingly kind voice.\
+
+FC 2 0 10
+MD 2
+“Eh────”\
+
+FC 1 5 1
+FS 1 1
+WS 1 1
+MD 1
+“I saw my answer, Sion.
+ I saw my answer. You will probably find it
+someday as well.”\
+
+MD 1 1
+“Any highly-skilled alchemist can find the path to
+it after hard work. We have none of the qualms a
+sorcerer would.\
+
+MD 1
+ Anyone could find the answer after knowing
+everything about this world and making precise
+calculations.\
+
+MD 1
+ That unchangeable end.\
+
+MD 1
+ Atlas is a warehouse of madmen.
+ Even knowing that there is an inescapable end,
+they come up with ways to try and resist it.\
+
+MD 1
+ But the more they come up with these ways, the
+worse the future destruction becomes.\
+
+MD 1
+ There is no salvation. Working to achieve a world
+of equality, we try to read the future and manage
+it. But from the very beginning, there was nothing
+but destruction waiting.\
+
+MD 1
+ I thought. And thought. And thought.
+And thought. And thought. And thought.
+And thought. And thought. And thought.
+And thought. And thought. And thought......!!\
+
+
+MD 1
+ Yes, I simulated all the different ways!
+ But no matter what method is used, the future is
+steered only towards a more grotesque fate!\
+
+MD 1
+ I went mad. All alchemists who foresee the
+impending destruction go mad. Defying the future
+as if crazed. That is truly going crazy.\
+
+MD 1
+ ───Ah, since you bear the name Atlasia, you will
+eventually fall into that pit.\
+
+MD 1
+ Successor Atlasia, you will go crazy while
+falling into hell and calculating new destruction!
+ \
+
+MD 1 1
+ I───challenged that.
+ Making the impossible possible is what it means
+to be Atlasia.\
+
+MD 1
+ I became a vampire to increase my own abilities
+to obtain that miracle.”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ The tearfully smiling mask says all that.\
+
+MD 2
+ ...... Yes, it truly is crying while smiling.
+ Even that face has been warped.\
+
+MD 2
+ Is it because it realized the meaninglessness of
+our reading the future?\
+
+MD 2
+ Frantically denying our powerlessness and rushing
+forward, and going crazy in the end───\
+
+
+FC 2 0 0
+WS 2 1
+MD 2
+“...... Walachia, you......”\
+
+
+FC 1 5 1
+FS 1 1
+WS 1 1
+MD 1
+“Ki...... kiki, kikikikiki! Eat EAT EAT EAT EAT,
+EAT TILL even the BONES are Gone! There IS no
+SALVation there IS no PLEAsuRe HumAns are Trivial,
+tRiVIAl TRiviAL!\
+
+MD 1 1
+TRIVial TriViAl StruGGLing IN A figHT to THe
+DeAtH! AnD BriNginG SelF DestRUCtion Self
+DetruCTION trIVIal TRIvial self DestruCTION!\
+
+MD 1
+ Ki, kiki, kikiki, kikikikikikikikikikiki
+Kikikikiki───kikiki, ki, ki. Hee.\
+
+MD 1
+ Heeheeheee, ahahahahahah!
+ Yes, I, I, Yes───I just, wanted an incalculable
+future────”\
+
+FS 1 0
+FS 2 0
+WS 1 0
+WS 2 0
+
+GB 43
+GB 43
+GB 19
+BP 88
+
+FC 1 3 4
+FS 1 1
+WS 1 1
+MD 1
+“How foolish. You were born, so you have an end.
+Our terminal stop is always destruction. If you
+cannot accept that, then just accept your
+self-destruction.”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+WS 2 1
+MD 2
+ The True Ancestor’s words are correct.
+ I also agree.\
+
+
+FC 1 2 1
+FS 1 1
+WS 1 1
+MD 1
+“...... Yeah.  But, he knew.
+Even though that future existed, there is a way to
+avoid it.\
+
+MD 1
+ But, he didn’t want to admit it.
+ As long as you are looking at your escape route,
+you can keep testing that route as long as it
+lasts.”\
+
+
+FC 2 0 0
+FS 2 1
+MD 2
+“..................”\
+
+
+FC 1 2 1
+MD 1
+“Isn’t it hard to always look forward? I don’t
+really sympathize with him, but───maybe the
+beginning of The Night of Walachia wasn’t started
+with bad intentions.”\
+
+FC 2 0 7
+MD 2
+“Shiki, you are naive. No matter how it started,
+it killed countless people. No amount of
+punishment can change that.”\
+
+
+MD 1
+“I know that. But don’t you feel the same way? He
+even called you Sion at the very end.”\
+
+
+FC 2 0 0
+MD 2 1
+“───Hmph. But that doesn’t excuse all the people
+he killed.
+ Zepia, no, The Night of Walachia was a mass
+murderer.\
+
+MD 2
+ There’s no room for any sentimentality.”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ That is the certain truth.
+ Shiki’s words are just sentimentalism.
+ ............ But, to be completely honest,\
+
+MD 2
+
+ I would like to believe he could have been saved
+by that one word.\
+
+BS 1
+
+WS 1 0
+FS 1 0
+WS 2 0
+FS 2 0
+
+GB 42
+GB 42
+
+GB 26
+
+BP 83
+
+FS 1 0
+WS 1 0
+FS 2 0
+WS 2 1
+MD 2
+ Returning back to ground level, the sun is
+starting to rise.
+ As usual, there is no wind and the air is
+stiflingly hot.\
+
+MD 2
+ ───However,
+ When I left the building and started walking on
+the ground, I began to see the world in a
+different light.\
+
+
+FC 2 0 0
+MD 2
+“Then, this is as far as we will go. I really am
+grateful for your help, Shiki.”\
+
+
+FC 1 2 3
+FS 1 1
+WS 1 1
+MD 1
+“That makes me really happy. I’m glad I could be
+of help to you even if it was just me being
+there.”\
+
+
+FC 2 0 0
+MD 2
+“Yes. If you were not there, I could not have
+finished this journey.”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ And, I look around me.
+ The place where I first fought with him.
+ And the place where we must part.\
+
+MD 2
+ Come to think of it, back then───because I lost
+to Shiki, I am able to stand here like this.\
+
+MD 2
+ That fight back then was simply the result of him
+being superior.\
+
+MD 2
+ I did have greater prospects of victory, but
+thanks to chance, I was able to pair up with
+Shiki.\
+
+
+FC 2 0 0
+FS 2 1
+WS 2 1
+MD 2
+“............ Chance really isn’t a bad thing...”
+ \
+
+
+FC 1 2 1
+FS 1 1
+WS 1 1
+MD 1
+“? Did you say something, Sion?”\
+
+
+FC 2 0 0
+MD 2
+“Yes, I said even losing is okay.
+ Looking at the situation now, I was able to be
+with you because I wanted to find an opportunity
+to gloat since you defeated me.”\
+
+
+FC 1 2 15
+MD 1
+“Huh? Gloat? I wasn’t rubbing it in though.”\
+
+
+FC 2 0 6
+MD 2
+“Yes, you never did look down on me. But I was
+really offended many times.”\
+
+
+FC 1 2 17
+MD 1
+“Uhh───but it was all a misunderstanding.
+ Weren’t you hiding things to keep me ignorant?”
+ \
+
+FC 2 0 0
+MD 2
+“Then, a word of advice. Ignorance can be a sword,
+but never a shield. Please pay more attention to
+that in the future.”\
+
+
+FC 1 2 0
+MD 1
+“Ah────yeah. I’ll do that.”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ He nods seriously.
+ That is another one of his good points.
+ He listens so well to people.
+ ...... Well, that may also be a shortcoming.\
+
+
+FC 2 0 9
+FS 2 1
+MD 2
+“────────”\
+
+
+FC 1 2 3
+FS 1 1
+WS 1 1
+MD 1
+“? Did you recall some good memory, Sion?”\
+
+FC 2 0 0
+MD 2
+“No. I never had anything good to remember until
+now. I will have to make some good memories after
+we part, Shiki.”\
+
+MD 1
+“??? ...... Uh, I don’t really get it, but
+whatever. Moving on, Sion, are you okay with
+your conversation with Arcueid? I think she’d be
+willing to listen to you right now.”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ The True Ancestor...... Arcueid is waiting about
+20 meters away.\
+
+MD 2
+ Shiki told her he wished to speak to me and
+walked away from her.\
+
+MD 2
+ ...... From twenty meters away she can probably
+still hear us, but that doesn’t really matter.
+ Really,
+ I don’t have anything to hide.\
+
+
+FC 2 0 0
+FS 2 1
+MD 2
+“No, that matter is settled. With Walachia’s
+demise, the vampire in me is no longer getting
+stronger.\
+
+MD 2
+ My body is still part vampire, but I can resist
+the vampiric impulse well enough. It should not
+prevent me from living normally. I will go back to
+Atlas and research a cure for vampirism.\
+
+MD 2
+ Not alone like before, but by teaming up with the
+members of Atlas.”\
+
+
+FC 1 2 3
+FS 1 1
+WS 1 1
+MD 1
+“──────”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ Shiki seems really happy that I said I would team
+up with others.
+ ...... I feel like maybe I have changed a little
+since working with him.\
+
+MD 2
+ But, all the same,
+ I can’t change the fact that I steal information
+from others.\
+
+FC 2 0 0
+MD 2
+“Shiki. A lot happened, but I gained so much. I
+have made a lot of mistakes, but that’s because I
+wasn’t looking for an answer.\
+
+MD 2
+ ...... Yes, knowing my mistakes, I will continue
+to search.
+ Humans are full of contradictions. Please do not
+forget the example you just witnessed.”\
+
+
+FC 1 2 4
+FS 1 1
+WS 1 1
+MD 1
+“What’s that all about? Treating people like study
+cases still? Sion, you really haven’t changed at
+all.”\
+
+
+FC 2 0 19
+MD 2
+“────Thank you, that makes me feel a little more
+confident.”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ I reach out my right hand.\
+
+
+FC 2 0 0
+FS 2 1
+MD 2
+“Shiki,
+ before we go, shall we, ah, shake hands?”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ I still haven’t expressed my gratitude and
+friendship.
+ All I can rely on is my confidence in my
+memories.\
+
+MD 2
+ But, doing this,
+ by making this contact,
+ I want to remember absolutely everything.\
+
+
+FC 1 2 3
+FS 1 1
+WS 1 1
+MD 1
+“Yeah. Thanks for everything, Sion.
+ I really am grateful.”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ Shiki takes my hand and shakes it.
+ I return his handshake, squeezing his hand hard.
+ \
+
+
+FC 2 0 0
+FS 2 1
+WS 2 1
+MD 2
+“───You are a true friend. So, I want to make an
+unrealistic promise.
+ If you ever need me, I will come to help. Can you
+allow that?”\
+
+
+FC 1 2 3
+FS 1 1
+WS 1 1
+MD 1
+“What do you mean? It’s not a matter of allowing
+or not.
+ And whenever you’re in trouble, Sion, just call
+me. I’ll come and help you.”\
+
+
+FC 2 0 2
+MD 2
+“────Thank goodness.
+ Then, this is goodbye, Shiki.”\
+
+FC 1 2 3
+MD 1
+“Yeah, take care, Sion.”\
+
+
+MD 2
+“I hope you have the best of luck, Shiki.”\
+
+FS 1 0 4
+WS 1 0
+FS 2 0
+MD 2
+ Shiki runs lightly over to the True Ancestor.
+ She complains a little to him and he takes it all
+in stride as they both make their exits.\
+
+MD 2
+ After watching them until they disappear, I also
+start walking.\
+
+
+FC 2 0 2
+FS 2 1
+MD 2
+“────Thank goodness.
+ Then, this is goodbye, Shiki.”\
+
+FS 2 0
+MD 2
+ I repeat those words of farewell to myself.\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ Yes, it really was a good thing.
+ Because our promise still lasts.\
+
+MD 2
+ Thanks to that, neither of us will stray.
+ As long as that promise lasts, I will always feel
+this moment.
+ My first friend, my first partner.\
+
+MD 2
+
+ And, my first────\
+
+FC 2 0 3
+FS 2 1
+WS 2 1
+MD 2
+“Well then, first I have to return to Atlas and
+offer repentance to the president there. After
+that, I will probably have to persuade the faculty
+as well.”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ There is a lot to do.
+ I cannot let myself be carried away by these
+emotions forever.\
+
+FS 2 0
+WS 2 0
+
+GB 43 170
+GB 7 80
+
+WS 2 1
+MD 2
+ ───With skillful planning so as not to lose to
+him, I leave this place.\
+
+MD 2
+ What I leave behind is the hot summer,
+ and the completely fictitious night made by that
+alchemist.\
+
+MD 2
+ Turning away from the night that I will never
+have to experience again,
+ I start walking towards a brand new future────\
+
+FS 1 0
+WS 1 0
+FS 2 0
+WS 2 0
+GB 43
+BS 1
+
+ED 1
+///（画面暗転、スタッフロールへ）
+
+
+

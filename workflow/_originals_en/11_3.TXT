@@ -1,0 +1,553 @@
+//（ブロック１１）
+// 画面白
+EF 0 1 1
+GW 0
+
+//ウインドウ文字位置設定
+WI 0 64 24 28
+
+WI 1 156 32 23
+WI 2 156 336 23
+
+WS 1 0
+WS 2 0
+
+FI 1 24 0
+FI 2 24 296
+
+//顔の番号
+// 0 シオン
+// 1 アルクェイド
+// 2 シエル
+// 3 遠野秋葉
+// 4 翡翠＆琥珀（事実上未使用になります）
+// 5 翡翠
+// 6 琥珀
+// 7 遠野志貴
+// 8 都古有間
+// 9 ネロ
+//10 ワラキアの夜
+//11 弓塚さつき
+//12 レン
+
+// 顔ロード 顔管理番号0に顔０（シオン）をロード
+GF 0 0
+// 顔ロード 顔管理番号１に顔10（ワラキア）をロード
+GF 1 10
+// 顔ロード 顔管理番号２に顔７（志貴）をロード
+GF 2 7
+// 顔ロード ネロ
+GF 3 1
+// 顔ロード ワラキア
+GF 5 10
+
+// ６０フレームかけてホワイトイン
+EF 0 0 60
+
+EF 0 0 60
+GB 43
+GB 19
+BP 87
+
+
+FC 1 5 3
+FS 1 1
+WS 1 1
+MD 1
+“─────────────────────
+──────────────────────
+──────────────────────
+──────────────────────”\
+
+
+FC 2 0 0
+FS 2 1
+WS 2 1
+MD 2
+“It is over, Walachia.
+ It is not so easy to tie down Arcueid
+Brunestud...... The Princess of the True Ancestors
+using ‘Tatari’.\
+
+MD 2
+ For you, using her body is impossible.”\
+
+
+MD 1
+“...... I agree. After becoming Arcueid Brunestud,
+I finally understand. This body is limitless. I
+probably only drew upon thirty percent of her
+potential.\
+
+MD 1
+ For you to defeat me, it must be my failure.”\
+
+MD 1
+“But, this is only tonight’s sideshow.
+ As regrettable as it is, I will have to use it
+during my next opportunity.”\
+
+
+FC 2 0 0
+MD 2
+“!? Once a form of Tatari is defeated, it
+disappears......!
+ How────”\
+
+SE 1
+FC 1 5 2
+MD 1
+“Simple.
+ Are you not the ones who call me The Night of
+Walachia?\
+
+MD 1
+ Once Tatari occurs, it exists for the entire
+night.
+ Even if its form is defeated, Tatari will not
+pass away.\
+
+MD 1
+ The only time Tatari has disappeared before
+morning was when there was no one left to drink
+from.\
+
+MD 1
+ The only way for Tatari to leave is for everyone
+to be drained of blood.”\
+
+
+FC 2 0 20
+MD 2
+“────”\
+
+
+FC 2 2 8
+MD 2
+“Oh, then all we have to do is defeat you!”\
+FS 2 0
+FS 1 0
+WS 2 0
+WS 1 0
+
+SE 11
+GB 42 1
+GB 25 10
+GB 19 1
+
+
+FC 2 2 10
+FS 2 1
+WS 2 1
+MD 2
+“!?”\
+
+
+FC 1 5 2
+FS 1 1
+WS 1 1
+MD 1
+“It is useless. No longer Tatari, I am just a
+phenomenon. Even if you perceive death, you cannot
+defeat what doesn’t exist.\
+
+MD 1
+ The only thing which can force me to exit the
+stage is dawn.
+ That is in quite a long time. Now, let the night
+of drinking blood begin!”\
+
+
+FC 2 2 10
+MD 2
+“Damn────Sion, what do we do......!?”\
+
+
+FC 2 0 18
+MD 2
+“───Nothing. If The Night of Walachia is not
+formed as Tatari, then we cannot destroy it.\
+
+MD 2
+ Without form, Walachia does not exist. That is
+why The Church has been unable to even catch him
+these past centuries────”\
+
+
+FC 1 5 2
+MD 1
+“Correct, Sion Eltnam.
+ Normally, ‘fighters’ like you are best left till
+the end, but that goes against my whole existence.
+ \
+
+MD 1
+ No matter who, I will not allow anyone who
+dirties my stage to survive.”\
+
+
+FC 2 2 10
+MD 2
+“...............!”\
+
+
+MD 1
+“I will drink every last drop you have.
+ Hurry and fall into the abyss below my stage and
+forever behold my curse───!”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+WS 2 0
+GB 42
+GB 42
+BS BGMStop
+
+
+FS 1 0
+WS 1 1
+MD 1
+“No. Your curse will end tonight.”\
+FS 1 0
+WS 1 0
+
+
+GB 43 20
+GB 52 30
+
+FC 2 5 2
+FS 2 1
+WS 2 1
+MD 2
+“Who are you────!?”\
+
+BP 81
+FC 1 3 2
+FS 1 1
+WS 1 1
+MD 1
+“The arbiter of this game. Shall I use the name
+Crimson Moon?”\
+
+SE 1
+FC 2 5 7
+MD 2
+“......! What!? What is this, my thoughts────”\
+
+SE 2
+FC 2 5 0
+MD 2
+“Gg, ghaaa────!?”\
+
+
+FC 2 0 20
+MD 2
+“...... That is...... Zepia Eltnam Oberon...... Is
+this, really happening......?”\
+
+
+FC 2 2 16
+MD 2
+“Eh──? Th-then, that is the Dead Apostle before he
+became Walachia?”\
+
+
+FC 2 5 0
+MD 2
+“────This cannot be.
+ To return this body, to return me to myself────?
+ Such an irrational thing cannot occur.\
+
+MD 2
+ Even if you are a member of the True Ancestor
+royal family, to return a phenomenon like myself
+back to existence────!”\
+
+
+MD 1 1
+“This is ridiculous? Wake up from your dream
+already, Dead Apostle. You can never gain the
+miracle you desire.\
+
+MD 1
+ No matter how many thousands of years you try,
+you will never become The Sixth.\
+
+MD 1 1
+ Feel free to think you can obtain The Sixth after
+spending an infinite amount of time.
+ Go ahead and grasp onto that small hope.\
+
+MD 1
+ But, know what happens at the fulfillment of that
+miracle.
+ Know its shape will be the end of you.”\
+
+
+MD 2
+“───What did you do?”\
+
+
+MD 1
+“You don’t get it yet, you piece of dirt? Then
+look up at the Crimson Moon shining overhead────!”
+ \
+FS 1 0
+FS 2 0
+WS 1 0
+WS 2 0
+
+GB 43 20
+GB 23 20
+
+
+FC 2 5 0
+FS 2 1
+WS 2 1
+MD 2
+“────Red, moon. This is───the same as the night I
+became The Night of Walachia────”\
+
+FC 1 3 2
+FS 1 1
+WS 1 1
+MD 1
+“Do you remember now? The power you received from
+the red moon that made you a phenomenon───It
+expires when the red moon appears, doesn’t it?”\
+
+
+MD 2 1
+“Indeed. However, the red moon should be in the
+distant future. My cycle’s equation is measured in
+millennia.\
+
+MD 2
+ The conclusion of my predetermined cycle is after
+a thousand years.
+ Until then, I should remain as Tatari────”\
+
+
+MD 1 1
+“But once the cycle ends, you return to your
+normal self.\
+
+MD 1
+ After the end of your thousand-year long
+equation, if you cannot obtain even once the
+answer───The Night of Walachia may as well return
+to the Dead Apostle called Zepia.\
+
+MD 1
+ Was that not the contract you made with
+Altrouge?”\
+
+
+MD 2
+“────Wait. Then this is──”\
+
+MD 1
+“Yes, the end of your pointless journey, Walachia.
+ \
+
+MD 1
+ Aren’t you happy?
+ I made into reality right here and now your
+fruitless efforts over a thousand years.”\
+
+
+FC 2 0 20
+MD 2
+“I can’t believe it────With her Marble Phantasm
+she created the moon from a thousand years in the
+future...... !?”\
+
+
+FC 2 5 0
+MD 2
+“Impossible......! Time travel is on the order of
+sorcery, and to bring the moon from a thousand
+years in the future is just────!”\
+
+
+FC 1 3 8
+MD 1
+“This is my world.
+ Although it can only exist for one night like
+yours, there is no world I cannot make.\
+
+MD 1 1
+ To put it in your terms, you and I are both
+rulers of lies that can last only for one night.
+ \
+
+MD 1
+ It’s only obvious that an inferior imagination
+will fall into delusion when faced with a superior
+one, isn’t it?”\
+
+
+MD 2
+“────────Then, my wish──”\
+
+
+MD 1 1
+“Will never come true. The end of your equation’s
+cycle is the end of humanity.\
+
+MD 1
+ You may rule over a desolate land devoid of
+anyone, but knowing that result already must be
+painful.\
+
+FC 1 3 2
+MD 1
+ I no longer intend to use my power for your
+absurdity, and more than anything else, your play
+is rather annoying.\
+
+MD 1
+ Just end your life and existence here, Walachia.
+ You are nothing more than the rumors of people,
+anyway. If the world is less a few rumors, it’s no
+loss at all, is it?”\
+
+FC 2 2 16
+MD 2
+“...... (Hey, Sion. What is Arcueid saying?)”\
+
+
+FC 1 0 7
+MD 1
+“──(She is not the True Ancestor that we know, but
+I understand her words. She is essentially telling
+Walachia to die.)”\
+
+
+FC 2 2 18
+MD 2
+“...... (...... Pretty up front, isn’t
+she......... so, are we able to kill him now!?)”
+ \
+
+
+FC 1 0 3
+MD 1
+“──(Without a doubt. He is Tatari, but not
+Walachia. He is the vampire named Zepia before he
+became a phenomenon. If we defeat him now, the
+Dead Apostle Tatari will cease to exist───)”\
+
+
+FC 2 2 16
+MD 2
+“............!”\
+
+
+FC 1 5 0
+MD 1
+“────────Ha.”\
+
+MD 1
+“Haha, hahaha, hahahahahahahahaha!
+ I see, it is impossible. Are you saying that even
+if I am Tatari for thousands of years, I won’t be
+able to reach you, Crimson Moon!?”\
+
+
+FC 2 3 2
+MD 2
+“────”\
+
+
+MD 1
+“But, I will not vanish. I am The Night of
+Walachia, a phenomenon immune to
+destruction......!\
+
+MD 1
+ If you say this night is my end, then that lie
+will disappear if I kill you here and now.\
+
+MD 1
+ If I can’t attain my goal using this method, then
+this midsummer night’s dream is already over.
+ I will drain you here and think of the next
+step......!”\
+
+FS 1 0
+FS 2 0
+WS 1 0
+WS 2 0
+
+SE 8
+GB 43 20
+GB 23 20
+
+
+FC 2 2 10
+FS 2 1
+WS 2 1
+MD 2
+“...... He’s coming......! But, he────”\
+
+
+FC 2 0 20
+MD 2
+“...... It appears he is not one we can face......
+The True Ancestor is our only hope then......”\
+
+
+FC 1 3 5
+FS 1 1
+WS 1 1
+MD 1
+“Oh, me? Hmmm. Sorry, but I’m using all of my
+power to maintain this place. So, I’m counting on
+you to take Walachia out, Shiki.”\
+
+FC 2 2 12
+MD 2
+“C-counting on me!? What happened to your tough
+talk!? You made him serious, so stop being so
+easy-going around and take responsibility!”\
+
+SE 8
+FC 1 3 0
+MD 1
+“Oh look, look. He’s coming. We don’t have time to
+chit-chat, Shiki.”\
+
+
+FC 2 2 10
+MD 2
+“Uwaaa! You’re unbelievable!”\
+
+
+FC 2 0 20
+MD 2
+“I agree, but the only way is to fight with
+everything we have......!”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+
+MS 2 2 7 0
+ Who will fight────
+    Shiki
+    Sion\
+
+WS 2 0
+GB 43 20
+BS
+
+EF 0 1 60
+
+BT 255 9 7 7
+
+
+ED
+
+

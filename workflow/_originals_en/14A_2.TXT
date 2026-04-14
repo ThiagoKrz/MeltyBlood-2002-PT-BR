@@ -1,0 +1,312 @@
+//（ブロック１４ａ）
+//（画面・路地裏）
+//下志貴03
+EF 0 1 1
+GW 0
+
+//ウインドウ文字位置設定
+WI 0 64 24 28
+
+WI 1 156 32 23
+WI 2 156 336 23
+
+WS 1 0
+WS 2 0
+
+FI 1 24 0
+FI 2 24 296
+
+//顔の番号
+// 0 シオン
+// 1 アルクェイド
+// 2 シエル
+// 3 遠野秋葉
+// 4 翡翠＆琥珀（事実上未使用になります）
+// 5 翡翠
+// 6 琥珀
+// 7 遠野志貴
+// 8 都古有間
+// 9 ネロ
+//10 ワラキアの夜
+//11 弓塚さつき
+//12 レン
+
+
+// 顔ロード 顔管理番号0に顔０（シオン）をロード
+GF 0 0
+// 顔ロード 顔管理番号１に顔３（秋葉）をロード
+GF 1 3
+// 顔ロード 顔管理番号２に顔７（志貴）をロード
+GF 2 7
+//ネロ
+GF 3 9
+//志貴
+GF 4 7
+GF 5 10
+
+// BGロード
+GB 17
+BP 81
+
+// ６０フレームかけてホワイトイン
+EF 0 0 60
+
+SE 2
+FC 1 5 2
+FS 1 1
+WS 1 1
+MD 1
+“Hu───AILGU, gah, YuDoBwPLG”\
+
+
+FC 2 2 10
+FS 2 1
+WS 2 1
+MD 2
+“Did, did I do it this time────!?”\
+
+
+FC 2 0 20
+MD 2 1
+“...... It appears so. This Tatari no longer has
+enough strength to move information.\
+
+MD 2
+ As long as Tatari cannot occur in this town, all
+that can be done is to wait for the dispersed
+conditions to happen again.”\
+
+
+MD 1
+“A────, ────, ────!”\
+
+MD 2
+“...... Disappear, Tatari. Next time will be ten
+years from now. As long as I live, I will destroy
+you.”\
+
+
+SE 2
+MD 1
+“.....................
+......................
+.................. Ki.”\
+
+SE 2
+MD 1
+“Kikikikikikikikikikikikikikikikikikikikikikiki
+kikikikikikikikikikikikikikikikikikikikikikiki
+kikikikikikikikikikikikikikikikikikikikikikiki
+kikikikikikikikikikikikiki!!!!!!!!!!!!!!!!”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+WS 2 0
+SE 2
+EF 0 1 1
+EF 0 0 1
+SE 2
+EF 0 1 1
+EF 0 0 1
+SE 3
+
+GB 43
+BS 1
+GB 43
+GB 1
+BP 83
+
+FC 2 2 16
+FS 2 1
+WS 2 1
+MD 2
+“...... Gone. Is he dead?”\
+
+
+FC 1 0 3
+FS 1 1
+WS 1 1
+MD 1
+“Yes, it will never appear again in this town.
+And, neither will I.”\
+
+
+FC 2 2 18
+MD 2
+“Eh? Sion, did you say something────”\
+
+EF 0 1 1
+EF 0 0 1
+
+FC 2 2 10
+MD 2
+“Ah...... Sion, don’t tell me, you────”\
+
+
+FC 1 0 13
+MD 1
+“...... Forgive me. I used my Etherlite connected
+to you. You will lose consciousness for about one
+hour. During that time, I will take your
+memories.”\
+
+
+MD 2
+“Wha────wh, why......”\
+
+
+MD 1 1
+“...... I was unable to fulfill my purpose. I do
+not mind that, but it would be troubling if you
+revealed my connection to Tatari to anyone else.\
+
+MD 1
+ So I am removing the memories related to me and
+Tatari.”\
+
+
+MD 2
+“Idi───you don’t, have, to───”\
+
+MD 1 1
+“Yes, you will probably not say anything. I
+believe you, but I cannot rely on you, Shiki.\
+
+MD 1
+ There are those in this world that will peer into
+your memories no matter what you wish...... Those,
+like me.”\
+
+MD 1
+“This is goodbye. I really must thank you for your
+help and your courtesy, Shiki.”\
+
+FC 2 2 27
+MD 2
+“What────wait, Sion.
+ Then, what───”\
+WS 0 1
+
+FS 1 0
+WS 1 0
+FS 2 0
+WS 2 0
+BS
+GB 42 10 3
+
+GB 42
+GB 42
+GB 42
+BP 89
+GB 7
+
+FS 1 0
+WS 1 0
+FS 2 0
+WS 2 0
+
+WS 0 1
+MD 0 1
+
+
+
+ ───My eyes open to a frying sunshine.
+\
+MP 0 1
+
+ In the middle of summer, the warm air resumes its daily rise
+in temperature.
+\
+MP 0 1
+ The asphalt shimmers with mirages, and I am the only one
+around.
+\
+MP 0 1
+ Probably because it is so hot.
+\
+MP 0
+ That’s why even though things are as peaceful as always, there
+is not a soul to be seen.\
+WS 0 0
+
+GB 0
+WS 0 1
+MD 0 1
+
+
+
+
+ I walk to the park melting under the hot sun.
+\
+MP 0 1
+ Here, I can calm down.
+\
+MP 0 1
+ Why did I walk here?
+\
+MP 0 1
+
+ Was I just planning to walk under the fierce heat?
+\
+MP 0 1
+ Or was I going to meet someone?
+\
+MP 0
+ Or───maybe I was searching for something?\
+
+MD 0 1
+
+
+
+
+ No matter how hard I think, I just don’t know.
+\
+MP 0 1
+ I take a deep breath and look up at the sky.
+\
+MP 0 1
+ Overhead, the sun burns as if it went crazy.
+\
+MP 0 1
+ ...... I feel a little giddy.
+\
+MP 0
+ I’m probably just affected by the heat because I’ve stood here
+so long.\
+
+WS 0 0
+
+GB 43
+FS 0 1
+WS 0 1
+
+MD 0 1
+
+
+
+
+
+
+
+    Seriously.
+\
+MP 0
+    This summer really seems like a bad dream────\
+
+WS 0 0
+FS 0 0
+FS 1 0
+WS 1 0
+FS 2 0
+WS 2 0
+
+GB 42
+
+BS
+
+ED 5
+//（画面ブラック。バッドエンド）
+
+
+

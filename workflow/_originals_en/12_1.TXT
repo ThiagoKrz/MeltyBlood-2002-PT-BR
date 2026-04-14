@@ -1,0 +1,2308 @@
+//（ブロック１２）
+// 画面白
+EF 0 1 1
+GW 0
+
+//ウインドウ文字位置設定
+WI 0 64 24 28
+
+WI 1 156 32 23
+WI 2 156 336 23
+
+WS 1 0
+WS 2 0
+
+FI 1 24 0
+FI 2 24 296
+
+//顔の番号
+// 0 シオン
+// 1 アルクェイド
+// 2 シエル
+// 3 遠野秋葉
+// 4 翡翠＆琥珀（事実上未使用になります）
+// 5 翡翠
+// 6 琥珀
+// 7 遠野志貴
+// 8 都古有間
+// 9 ネロ
+//10 ワラキアの夜
+//11 弓塚さつき
+//12 レン
+
+// 顔ロード 顔管理番号0に顔０（シオン）をロード
+GF 0 0
+// 顔ロード 顔管理番号１に顔10（ワラキア）をロード
+GF 1 10
+// 顔ロード 顔管理番号２に顔７（志貴）をロード
+GF 2 7
+// 顔ロード ネロ
+GF 3 9
+// 顔ロード　ワラキア
+GF 5 10
+
+
+
+
+// BGロード
+GB 13
+
+// ６０フレームかけてホワイトイン
+EF 0 0 60
+
+//（画面暗転）
+WS 0 0
+FS 2 0
+WS 2 1
+
+SE 9
+EF 0 1 1
+EF 0 0 1
+EF 0 1 1
+EF 0 0 1
+
+
+FC 2 2 10
+FS 2 1
+MD 2
+“Gah......!”\
+
+
+FC 1 3 0
+FS 1 1
+WS 1 1
+MD 1
+“Not bad. As to be expected from Number 10.
+ It exceeds even my former potential.”\
+
+MD 1
+“But───in these circumstances, it will not be
+enough────”\
+
+
+FC 1 5 4
+
+
+FC 2 2 10
+MD 2
+“What’s going on? ...... He’s, fading......?”\
+
+
+FC 2 0 18
+MD 2 1
+“──Too early. After all, you are the only one for
+whom Nrvnqsr Chaos is a strongly held fear. There
+is not enough strength of rumor for full
+conceptualization.\
+
+MD 2
+ In that state, anyone could kill Tatari───”\
+
+
+
+FC 2 2 10
+MD 2
+“An opening............!”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+WS 2 0
+
+SE 11
+GB 42 1
+GB 25 10
+SE 12
+GB 13 1
+
+FC 1 5 4
+FS 1 1
+WS 1 1
+MD 1
+“Ah─”\
+
+
+FC 2 0 20
+FS 2 1
+WS 2 1
+MD 2
+“────”\
+
+FS 1 0
+WS 2 0
+FS 2 0
+WS 2 0
+
+SE 2
+FC 1 5 4
+FS 1 1
+WS 1 1
+MD 1
+“I am to be killed by you a second time?”\
+
+MD 1
+“I see. Myself or even our Ancestors are but frail
+beings before an exception like you.
+ Perhaps an irregularity like you can even summon
+the Princess and bestow upon me that form.”\
+
+MD 1
+“Very well. Being one of the 27 Dead Apostle
+Ancestors has lost its flavor. ───Being an
+original would be much more appropriate for my
+final form.”\
+
+SE 2
+FS 1 0 1
+WS 1 0
+
+
+GB 42
+GB 13
+
+BP 83
+
+FC 2 0 10
+FS 2 1
+WS 2 1
+MD 2
+“───I can’t believe it.”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2 1
+ Even if it is pointless, that statement escapes
+my lips.
+ The eyes of Tohno Shiki see Death.\
+
+MD 2
+ Not the death of substance, but the death of
+meaning, of existence itself.\
+
+MD 2
+ I knew that from reading his data.
+ But I didn’t understand it.\
+
+MD 2
+ He truly is a God of Death.\
+
+FC 2 0 20
+FS 2 1
+MD 2
+“...... Tatari’s incomplete form is information.
+To be able to attack and eliminate it like a
+tangible object is──”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ What a wild card.
+ For him───he can probably kill concepts beyond
+human comprehension.\
+
+
+FC 1 2 10
+FS 1 1
+WS 1 1
+MD 1
+“Gone...... did I defeat it?”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ Shiki says this in half-disbelief.
+ ...... It isn’t because it was simple compared to
+the long-gone Dead Apostle.\
+
+MD 2 1
+ In the first place, if Tatari is composed only of
+information, he cannot be a challenge.\
+
+MD 2
+ Shiki, being well-tuned to the life and death of
+an opponent he defeated before, is simply able to
+perceive the passing once more.\
+
+
+FC 1 2 6
+FS 1 1
+WS 1 1
+MD 1
+“Sion, just now...”\
+
+
+FC 2 0 0
+MD 2
+“...... Yes, it is finished. You have destroyed
+the vampire you were looking for, Shiki.”\
+
+
+FC 1 2 16
+MD 1
+“──For real?”\
+
+
+FC 2 0 3
+MD 2
+“Yes. Well done, Shiki. You destroyed Tatari
+before there were any victims.”\
+
+
+FC 1 2 6
+WS 1 1
+FS 1 1
+MD 1
+“────────”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ ...... I lied.
+ With such an obvious lie, he might be able to
+tell.
+ But, he really has no way of denying it.\
+
+MD 2
+ I am his only source of information regarding
+Tatari. If I say “it is finished”, then all he can
+do is nod.\
+
+
+FC 1 2 1
+FS 1 1
+WS 1 1
+MD 1
+“I see. Got it.”\
+
+MD 1
+“Well then, what are you going to do, Sion? That
+Dead Apostle Tatari... he’s gone now.”\
+
+
+FC 2 0 3
+FS 2 1
+MD 2
+“As the True Ancestor will not cooperate with me,
+I have no need for this town, or for you. I will
+soon be leaving.”\
+
+MD 1
+“? Is it really okay? About Arcueid?”\
+
+
+FC 2 0 0
+MD 2
+“Yes. In the first place, I knew my chances of
+gaining her cooperation were low. Our
+negotiations failed, so there is no second time.\
+
+MD 2
+ Rather than waste time negotiating, it would be
+better for me to return to my research.
+ That has always been my goal.”\
+
+MD 1
+“Oh. That’s fine, but in that case,”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ It would be better to just go back,
+ he says in a perfectly natural tone as he stops.
+ \
+
+
+FC 2 0 10
+FS 2 1
+WS 2 1
+MD 2
+“────────”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ His words, they are correct.
+ For me, it is meaningless to search for Tatari
+tonight.\
+
+MD 2
+ I understood it was meaningless for me to try to
+use Tatari in the negotiations with the True
+Ancestor.\
+
+MD 2
+ So,
+ that is why I agreed to search for the vampire
+with Shiki, even though it promised only a small
+chance of success.\
+
+
+FC 1 2 1
+FS 1 1
+WS 1 1
+MD 1
+“Sion? What’s wrong? You don’t look too well
+again.”\
+
+
+FC 2 0 15
+FS 2 1
+WS 2 1
+MD 2
+“No, there is no need to worry.”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ In other words, even if it was just briefly, I
+worked with Shiki unselfishly.
+ The reason is so simple, it almost does not come
+to mind.\
+
+MD 2
+
+ ────What is this?
+ Does this mean... I have a liking for him?\
+
+
+FC 2 0 9
+FS 2 1
+MD 2
+“────────”\
+
+
+FC 1 2 23
+FS 1 1
+WS 1 1
+MD 1
+“Wha-what is it, Sion? Suddenly staring at my face
+like that...”\
+
+MD 2
+“────────”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ Shiki is flustered.
+ Probably because my behavior is different than
+usual.\
+
+MD 2
+ Yeah, I feel the same way.\
+
+MD 2
+ Until now, I never really spoke with someone of
+the opposite gender close to my own age.
+ Until now, I never held a strong interest in
+that.\
+
+MD 2
+ I never knew it was this easy for people to start
+liking one another.\
+
+MD 2
+ It is troubling. My chest starts to get tighter,
+and my face starts to get hotter.
+ It is a failure of the fundamental control all
+alchemists learn.\
+
+MD 2
+ But, just as well.
+ It does not appear to be a negative sensation.\
+
+MD 2 1
+ Perhaps a dog running on the ground that suddenly
+became able to fly would feel this same
+exaltation.\
+
+MD 2
+ Thinking that, I suddenly feel a strange
+happiness.\
+
+BS
+WS 2 0
+
+SE 4
+GB 41 1
+GB 13 1
+
+
+FC 2 0 24
+FS 2 1
+WS 2 1
+MD 2
+“Sst............!!!!!”\
+
+FS 2 0
+MD 2
+ ───I’m suddenly overwhelmed by nausea.\
+
+FC 1 2 11
+FS 1 1
+WS 1 1
+MD 1
+“Sion? You’ve been acting a little strange for a
+while now. Isn’t it better to just rest after
+all?”\
+
+
+FC 2 0 18
+FS 2 1
+WS 2 1
+MD 2
+“...... I am feeling poorly, so I will return.
+Because the vampire causing disturbances in this
+town is now gone, our cooperative relationship is
+now finished.”\
+
+
+FC 1 2 1
+MD 1
+“Yeah, that’s true.”\
+
+MD 2
+“Then, we will part here. Farewell, Shiki.”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+
+MD 2
+ ...... I withdraw my Etherlite from Shiki.
+ The thread connecting us is now broken. The
+contract between us also reaches its end.\
+WS 2 0
+
+
+GB 42 60 1
+
+WS 2 1
+MD 2
+ I turn away from him.
+ My nausea vanishes, as does my feeling of
+exaltation.\
+
+MD 2
+
+ ──With that, the type of miracle occurring until
+now becomes elucidated.\
+
+MD 2
+ Because I never liked anyone,
+ I could only feel unhappy about myself.\
+
+MD 2
+ So, I endured it.
+ I endured it by my dry, empty, and meaningless
+actions.\
+
+MD 2 1
+ What moved me was emotions that I never truly
+felt before.
+ These emotions... No, the emotion of liking
+something was barely a part of my life.\
+
+MD 2
+ So these past three years, I just endured it.\
+
+MD 2
+ But, even that is at an end.  
+ Whether I like someone or not, this body has
+reached its limit.\
+
+MD 2
+ This body has reached a level where I can no
+longer maintain it without drinking blood.\
+
+MD 2
+ ...... But, maybe there is a plus side.\
+
+MD 2
+ A human before it transforms into a vampire.\
+
+MD 2
+ Being bitten by a vampire,
+ a human that can only become a vampire is brought
+down by one thing.\
+
+MD 2
+
+ “Wanting someone else.”
+ Just that simple emotion. I know that now.\
+
+WS 2 0
+BS 1
+
+GB 99
+GB 112
+GB 112
+GB 42 20
+GB 92 90 1
+GB 92
+GB 92 20
+GB 42 60 1
+GB 42
+
+GB 42
+
+
+BP 84
+
+WS 0 1
+GB 43
+
+MD 0 1
+
+
+
+
+
+
+
+ ...... Hot.
+\
+MP 0 1
+ My throat is parched.
+\
+MP 0
+ How long has it been since my thirst has been quenched?\
+
+MD 0 1
+
+
+ My body is harmed by the rising sun.
+\
+MP 0 1
+ In exchange, these abilities far surpass my previous ones.
+\
+MP 0 1
+ That is only natural.
+\
+MP 0 1
+ If your momentum increases, you must increase your intake of
+nutrients.
+\
+MP 0
+ Regular food will not suffice. It will not satisfy. This
+thirst will not leave me.\
+
+MD 0 1
+
+
+ Red, blood, screaming from anguish.
+\
+MP 0 1
+ This body which can only be healed by corruption.
+\
+MP 0 1
+
+ Always.
+ For these past three years, I have always resisted the
+temptation.
+\
+MP 0 1
+
+ ───That night.
+\
+MP 0
+ Ever since that summer when I was bitten by Tatari.\
+
+MD 0 1
+
+ ...... Hot. Hot. Hot.
+\
+MP 0 1
+
+ The walls of my throat stick together, as if to block off my
+head from the rest of my body.
+\
+MP 0 1
+ My head floats above my body, as if not even attached.
+\
+MP 0 1
+ There is only one way to bring everything together.
+\
+MP 0 1
+ There are no nerves connecting the limbs of a vampire.
+\
+MP 0 1
+ What connects a vampire is just red, red blood.
+\
+MP 0 1
+ Moreover, the blood of others.
+\
+MP 0 1
+ Vampires cannot survive without stealing the blood of others.
+\
+MP 0 1
+ ...... I won’t do it. I will never do it.
+\
+MP 0 1
+ I never want to be the same as that one.
+\
+MP 0
+ Because, an existence like mine that cannot survive without
+stealing from others is a mistake.\
+
+MD 0 1
+
+
+ ...... But at the same time, I know.
+\
+MP 0 1
+ It is only natural to require a greater intake of energy in
+order to maintain such a desired existence, an existence where
+such a supreme level of life force exists.
+\
+MP 0 1
+ The race of vampires is an existence far beyond that of
+humans.
+\
+MP 0 1
+ So a human diet could not compare to that of a vampire’s.
+\
+MP 0 1
+
+ In other words... red. Blood. Anguish. Despair.
+\
+MP 0
+
+ Of course, you cannot say that is normal.
+ But, the energy it provides is immense.\
+
+MD 0 1
+
+
+
+ I know that. I understand.
+\
+MP 0 1
+ As an alchemist, what makes sense is justified.
+\
+MP 0 1
+ So, does that make the race of vampires justified?
+\
+MP 0 1
+ For them, as living organisms, they are not doing anything
+wrong.
+\
+MP 0
+
+ Drinking blood is a totally natural phenomenon, without any
+shame.\
+
+MD 0 1
+
+ ...... But, I continue my refusal to do it.
+\
+MP 0 1
+ I don’t understand.
+\
+MP 0
+ Why do I keep clinging to my “humanity”?\
+
+MD 0 1
+
+
+ ...... It does not add up.
+\
+MP 0 1
+ Some numerical value must be incorrect.
+\
+MP 0 1
+ Otherwise, I would not still have these doubts.
+\
+MP 0 1
+
+ I can think of this all calmly.
+\
+MP 0
+
+ But just where, when, and what is mistaken?───\
+
+WS 0 0
+GB 42 120
+BS 1
+
+GB 42
+
+EF 3 60
+GB 12
+EF 2 60
+
+FC 2 0 25
+FS 2 1
+WS 2 1
+MD 2
+“...... What is mistaken?”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ ......
+ Mumbling that, I awaken.\
+
+FC 2 0 18
+FS 2 1
+MD 2
+“...... Night. It is finally a full moon.”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ That is the time limit.
+ All the ripening rumors will become Tatari
+tonight.\
+
+MD 2
+ My true goal.
+ Bringing vengeance to the one who initiated me
+into the race of vampires.
+ Attacking the enemy of Eltnam.\
+
+FC 2 0 18
+FS 2 1
+MD 2
+“It will end here. No matter what, by tomorrow...”
+ \
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2 1
+ I think I am finished.
+ ...... These past three years.
+ Never returning to Atlas, continuing my flight
+from The Church, and my relentless pursuit.\
+
+MD 2
+ All in these past three years.\
+
+MD 2
+ During that time, all I have gained is just an
+understanding that my vampiric impulse may cause
+me to develop a liking for others?\
+
+FC 2 0 13
+FS 2 1
+MD 2
+“...... In the end, I didn’t even discover what
+was wrong.”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ Not that I wanted an answer.
+ All I wanted to know was where I, Sion Eltnam,
+went wrong.\
+
+MD 2
+ I didn’t need an answer.
+ Because, that was...\
+
+FC 2 0 18
+WS 2 1
+MD 2
+“───After all,
+ Even if I found an answer, the dullness of my
+existence would not change.”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ ...... It isn’t that what is wrong is right.
+ Just, I only wanted to know what was wrong.\
+
+MD 2
+
+ ...... All the same,
+ I couldn’t even fulfill that simple desire.\
+
+FC 2 0 18
+WS 2 1
+MD 2
+“───Time to go. Tonight, will be the last night.”
+ \
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ I emerge from the back alley.
+ There is only one place to go.
+ That shrine where the whole town can be seen.
+Where he and I first met───\
+
+
+FS 2 0
+WS 2 0
+GB 42
+
+GB 42
+
+
+GB 14 60 1
+BP 83
+
+FS 1 0
+WS 1 0
+FS 2 0
+WS 2 1
+MD 2
+ The tall, partially constructed skyscraper.
+ This place, by some strange twist of fate called
+“Shrine”, will be my final stop tonight.\
+
+MD 2
+ I knew from the very beginning where Tatari would
+converge.
+ I didn’t come to this city because I could sense
+his presence like an agent or a hunter.\
+
+MD 2
+ I reached my conclusions through my calculations.
+ They projected a location, and this city matched
+it.\
+
+
+FC 2 0 18
+FS 2 1
+WS 2 1
+MD 2
+“Almost time? This time, I will...”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ Even if I am alone, I will defeat Tatari.\
+
+WS 2 0
+SE 5
+GB 21 10
+GB 14 10
+
+
+FC 2 0 18
+FS 2 1
+WS 2 1
+MD 2
+“────────”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ My entire body freezes.
+ Just thinking that I am unable to combat that
+monster causes my thoughts to halt.\
+
+MD 2
+ That is only natural.
+ Not knowing what shape it will take, I do not
+know if I can hold my own against it.\
+
+MD 2
+ An enemy who has not taken form cannot be
+analyzed for data.
+ Alchemists are those who fight using information.
+ Yet, I do not even have that to draw on.\
+
+FC 2 0 3
+FS 2 1
+WS 2 1
+MD 2
+“────I must go. It is almost midnight.”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ With shaking legs, I advance forward with my mind
+still encased in ice.\
+
+MD 2
+ And then,\
+
+
+FC 1 2 1
+FS 1 1
+WS 1 1
+MD 1
+“Ah, you finally came.”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ In the entrance to the building,\
+
+
+FC 1 2 3
+FS 1 1
+WS 1 1
+MD 1
+“Hey. You’re an hour late, Sion.”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ He’s there, raising his hand in easy greeting.\
+
+
+FC 2 0 10
+FS 2 1
+WS 2 1
+MD 2
+“......................
+................ Shiki?”\
+
+
+FC 1 2 1
+FS 1 1
+WS 1 1
+MD 1
+“Yeah...... but what’s with that expression? You
+look like you’ve seen a ghost.\
+
+MD 2
+“Because────you, why?”\
+
+MD 1
+“Why not? Didn’t we promise? Until we both met our
+objectives, that we would cooperate?
+ So, it’s not quite over yet. You haven’t found
+what you were looking for, Sion.”\
+
+MD 2
+“────”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ ...... I see.
+ In short, he saw through everything and was
+playing dumb.\
+
+MD 2
+ I am a little surprised.\
+
+MD 2
+ My Etherlite is detached, so I don’t know what he
+is thinking.
+ But I truly know just how good of a person he is.
+ \
+
+MD 2
+ Because he knew he didn’t destroy the vampire,
+and that I was hiding something from him.
+ Yet he still waited for Sion Eltnam just like
+before.\
+
+
+FC 2 0 6
+FS 2 1
+MD 2 1
+“...... Certainly, there still remains one of my
+objectives, but that is my problem.\
+
+MD 2
+ Your objective was met last night, so I do not
+think there is any reason for you to wait for me.”
+ \
+
+
+FC 1 2 1
+FS 1 1
+WS 1 1
+MD 1
+“Oh, yeah. Sorry, but please don’t worry about it.
+After all, I couldn’t quite rest easy unless it
+was completely confirmed. If the vampire was still
+here, it would be bad.”\
+
+MD 1
+“I’m not finished yet so there’s no reason for me
+to go back.\
+
+MD 1
+ ...... Well, since our goals are pretty similar,
+can’t we just team up like before?
+ So, let’s stay together a little longer.”\
+
+
+FC 2 0 3
+FS 2 1
+WS 2 1
+MD 2
+“I do not mind, but I cannot bear responsibility
+for what happens. It will get deadly, and I will
+look out for myself more than for you. Are you
+still okay with that?”\
+
+
+FC 1 2 3
+FS 1 1
+WS 1 1
+MD 1
+“Sure. I do the same thing, so I won’t mind one
+bit.”\
+
+FC 2 0 7
+MD 2
+“Hm, I wonder.”\
+
+FC 1 2 1
+MD 1
+“Hm? Did you say something, Sion?”\
+
+
+FC 2 0 5
+MD 2
+“I cannot believe what you just said, but I do not
+mind.”\
+
+FC 2 0 19
+MD 2
+“Because, I can believe in you, Shiki.”\
+
+
+FC 1 2 23
+MD 1
+“────”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ And, the two of us enter the building.
+ My legs which were shaking so hard earlier slip
+into an easy gait as if my trembling from before
+never happened.\
+
+MD 2
+ Probably because I am happy.
+ To not fool myself and say it bluntly, I am
+overjoyed.\
+
+MD 2
+ ...... I am less embarrassed than I thought I
+would be. Moreover, I feel splendid.\
+
+MD 2
+ ───Now, time to switch off my emotions.\
+
+MD 2
+ I have to try as hard as I can to hide my
+feelings from Shiki and act like the way I was
+before──\
+
+WS 2 0
+BS BGMStop
+GB 42 60 1
+SE 6
+BP 90
+GB 42
+GB 24 60 1
+
+
+
+FS 1 0
+WS 1 0
+FS 2 0
+WS 2 1
+MD 2
+ The elevator rises.
+ There wasn’t any electricity, but after a little
+fiddling by Sion, our trip to the rooftop began.\
+
+
+FC 2 2 1
+FS 2 1
+WS 2 1
+MD 2
+“Hey, Sion. Yesterday, we defeated the Tatari that
+became Nrvnqsr. Yet he’s still here. ...... Does
+that mean we have to defeat the true Tatari?”\
+
+
+FC 1 0 0
+FS 1 1
+WS 1 1
+MD 1 1
+“No. When it comes to Tatari, there is no such
+thing as ‘true Tatari’ or ‘fake Tatari’.
+...... Yes, not even you can completely kill
+Tatari.\
+
+MD 1
+ It is special among all the 27 Ancestors of the
+Dead Apostles.”\
+
+
+FC 2 2 17
+MD 2
+“Huh?”\
+
+MD 1
+“Tatari can exist forever through others. The same
+as Roa, the Infinite Reincarnator.”\
+
+
+FC 2 2 15
+MD 2
+“Wait, wait a minute, Sion......!
+ What did you say just now......!?”\
+
+FC 1 0 5
+MD 1
+“Hm? Ah, about Roa. You were connected to him,
+weren’t you?”\
+
+
+FC 2 2 15
+MD 2
+“Yeah, I was...... wait, that’s not it! What you
+said before!
+ Um, what did you say exactly about Tatari!?”\
+
+FC 1 0 3
+MD 1
+“Tatari is one of the 27 Ancestors of the Dead
+Apostles.
+ ...... Hm, come to think of it, I never did tell
+you.”\
+
+
+FC 2 2 11
+MD 2
+“No, you didn’t!───Those 27 Ancestors of the Dead
+Apostles are the strongest, aren’t they!?
+ I never knew he was one of those!”\
+
+MD 1
+“That was an omission on my part.
+ I will explain everything, so please do not be
+angry.”\
+
+MD 1
+“Simply put, Tatari is an unprecedented vampire.
+ \
+
+MD 1
+ The Dead Apostles are only humans who became
+vampires.\
+
+MD 1
+ They are second generation vampires who are their
+own breed of vampires apart from the True
+Ancestors.\
+
+MD 1
+ The highest among these are called the 27
+Ancestors.”\
+
+MD 1
+“Among these 27, there are those whose true form
+is unknown.\
+
+MD 1
+ Even other Dead Apostles do not know of them, and
+not even The Church pursues them. Because they are
+Ancestors, the others of the 27 do not face them
+either.\
+
+MD 1
+ Their existence is strange even among vampires.
+ Enigmas which stray from the norms of the 27.\
+
+MD 1
+ That is Tatari───Number 13.
+ The vampire called ‘The Night of Walachia’.”\
+
+
+FC 2 2 1
+MD 2
+“The Night of Walachia? ...... I’ve heard
+something about that from Senpai. The Church knows
+where the lairs of the 27 Ancestors are, with the
+exception of one of them......”\
+
+MD 1
+“Yes. Tatari──No, ‘The Night of Walachia’ does not
+have a lair. In the first place, it is something
+that does not even exist in this world.”\
+
+MD 2
+“...... Something that doesn’t even exist in this
+world......? You mean, he’s dead?”\
+
+MD 1 1
+“No. There are those among the Ancestors that
+exist even though their bodies have been
+destroyed.\
+
+MD 1
+ Simply, you cannot destroy the 27 Ancestors by
+destroying just their bodies.\
+
+MD 1
+ But that is not what I meant. ‘The Night of
+Walachia’ truly does not exist.\
+
+MD 1 1
+ A Dead Apostle that cannot exist unless certain
+conditions are met.
+ But as long as they are met, it is a Dead Apostle
+that can live forever.\
+
+MD 1
+ That is the form of the immortality possessed by
+‘The Night of Walachia’.”\
+
+MD 2
+“Immortality? ...... Not even Dead Apostles last
+forever, yet they still yearn for eternity......
+right?”\
+
+MD 1 1
+“Those are the words of the Infinite Reincarnator
+Roa.
+ Yes, ‘The Night of Walachia’ resembles him
+terribly.\
+
+MD 1
+ It does not independently exist eternally, only
+by others.”\
+
+MD 1
+“Dead Apostles are immortal, but not eternal. An
+immortality which requires them to drink the blood
+of others means they will not age, but does not
+mean they will not die.\
+
+MD 1
+ Most Ancestors work to perfect that incomplete
+immortality, but they all fall short.
+ Among them, there are those who seek eternity not
+from themselves, but from others.\
+
+MD 1
+ One was Michael Roa Valdamjong.
+ A Dead Apostle who reincarnated into those with
+ability.\
+
+MD 1
+ Another is ‘The Night of Walachia’, Zepia Eltnam
+Oberon.
+ He took another approach from Roa, but still
+obtains eternity through others.”\
+
+
+FC 2 2 15
+MD 2
+“Zepia Eltnam Oberon...... Wait, his name is the
+same as......!”\
+
+FC 1 0 6
+MD 1
+“Quiet. The details of his name have nothing to do
+with this explanation. It would take too long to
+explain that.”\
+
+FC 2 2 1
+MD 2
+“────”\
+
+FC 1 0 3
+MD 1
+“He had his eye on using others to obtain
+eternity. No, you must say a circumstantial
+eternity. His life does not reach eternity, but
+his ‘phenomenon’ does.”\
+
+MD 1
+“No matter how strong a life form is, it can only
+know defeat against a life form which exceeds it.
+ If its life is destroyed... if it dies, it will
+disappear.\
+
+MD 1
+ But, if its origin is a ‘phenomenon’ that occurs
+after a certain set of circumstances, then it
+cannot truly die. Because as soon as those
+conditions are met, it will occur once again.”\
+
+MD 1
+“Zepia chose his occurrence conditions to be based
+on human conceptions.\
+
+MD 1 1
+ ...... Yes, to carry this analogy to the
+extremes, he is like a typhoon.\
+
+MD 1
+ A typhoon stems from low pressure, and is a
+continual menace, occurring over and over as long
+as conditions are met.\
+
+MD 1
+ But even if you could destroy the phenomenon of a
+typhoon, it will still reoccur within this world.
+ That is what Tatari is like.\
+
+MD 1 1
+ ───A societal phenomenon, a rumor relying on
+information, which will continue as long as the
+human world continues.\
+
+MD 1
+ What is born from that is Tatari, the vampire
+called ‘The Night of Walachia’.”\
+
+
+FC 2 2 17
+MD 2
+“──Sorry, Sion. Could you explain it in terms a
+little easier to understand?”\
+
+MD 1
+“There truly is no such orientation, but please
+think of it as a kind of energy that gives things
+orientation.\
+
+MD 1
+ The Dead Apostle Zepia failed in his attempts to
+gain the arcane secret called The Sixth.
+ ...... But as expected from a Dead Apostle, he
+did not fail completely.\
+
+MD 1
+ He was unable to rewrite The System, but he was
+able to remain inside.\
+
+MD 1 1
+ After failing to gain The Sixth, Zepia’s body was
+dispersed.
+ But, it was dispersed according to his wishes.\
+
+MD 1
+ The diffusion of his strong spiritual elements
+caused them to remain in this world.\
+
+MD 1 1
+ Normally, the separation of these spiritual
+elements...... the soul’s seperation from the body
+causes it to fall into nothing.\
+
+MD 1
+ Whether it happens quickly or slowly, it is all
+the same. A natural process one cannot resist.\
+
+MD 1 1
+ Released from the prison of the flesh, the
+spiritual elements with no intent of their own or
+salvation to orient them,\
+
+MD 1
+ perhaps fall into nothingness until they are once
+again transformed.\
+
+MD 1
+ ...... But before that happened to Zepia, he
+mastered the ‘Tatari’ equation.\
+
+MD 1
+ As long as the certain conditions are met, his
+dispersed spiritual elements converge upon
+‘rumors’ and are born anew in this world.\
+
+MD 1 1
+ In the span it takes for a human to disappear,
+the alchemist Zepia calculated the place where
+Tatari would occur.\
+
+MD 1
+ All that was left was to chart his journey over a
+thousand year cycle and send his body along such a
+route.\
+
+MD 1
+ Of course, that route is an endless, one-way
+trip.\
+
+MD 1
+ Zepia placed himself into that cyclical route so
+that even after the intent called Zepia ceased to
+exist, his scattered parts would continue along
+that program.\
+
+MD 1 1
+ The Dead Apostle named Zepia no longer exists. So
+the 13th slot has no name.\
+
+MD 1
+ The Dead Apostle called Tatari isn’t actually a
+Dead Apostle, but is nothing more than a
+phenomenon.”\
+
+FC 2 2 1
+MD 2
+“Nothing more than a phenomenon......? But, a
+phenomenon that just enters reality from
+unpleasant rumors is just...”\
+
+MD 1
+“Yes. The dispersed Dead Apostle does not have
+anything left of its former self. No, in the first
+place, there is no way for such a thing to come
+back.\
+
+MD 1
+ Where the Dead Apostle called ‘The Night of
+Walachia’ went is simple. It has to do with
+mastering the system of authenticating rumors and
+realizing them in his own body.\
+
+MD 1
+ When a community of people imagines one thing at
+the same time, there emerges a consensus of the
+village, a legend.\
+
+MD 1
+ When such a legend becomes universally
+established, The Night of Walachia becomes that
+legend, and disappears in the same manner.\
+
+MD 1
+ ...... And it appears that the first appearance
+was in Romania───occurring in Walachia.”\
+
+
+FC 2 2 15
+MD 2
+“...... Occurring in Walachia?”\
+
+MD 1
+“...... Yes. The Walachia region of Romania was
+once home to the feudal lord Vlad Tepes.\
+
+MD 1
+ It is said that while he was lenient to his
+people, Vlad was incredibly brutal towards his
+enemies, the invading Turks.\
+
+MD 1 1
+ Doing the unthinkable to other people. Not only
+killing the enemy, but going even farther by using
+their flowing blood in his strategy.\
+
+MD 1
+ Despite going so far to protect his own people,
+rumors began to say he was a vampire.\
+
+MD 1 1
+ Of course, those were just rumors. Yet in a
+civilization blanketed in darkness, vampires did
+exist.\
+
+MD 1
+ And people feared that Vlad Tepes was a vampire.
+It had nothing to do with reality.”\
+
+MD 1
+“And after Vlad Tepes died, the town still
+circulated the rumor.\
+
+MD 1
+ ──If the lord is a vampire, then during the full
+moon he will return to drink our blood, won’t
+he?──\
+
+MD 1 1
+ Vlad, rumored to be a vampire even while he was
+alive, was still feared for being a vampire after
+he died.\
+
+MD 1
+ The rumor of a vampire in such an isolated place
+was very useful to Zepia.\
+
+MD 1
+ He chose Walachia, the place of the death of Vlad
+Tepes, as his best sample case to begin from.\
+
+MD 1
+ ...... On the night of the full moon.
+ He transformed into the rumored ‘Vlad the
+vampire’ and began massacring the people.\
+
+MD 1
+ After the Knights of The Church arrived, there
+was not a single body with any liquid left. From
+street to street, human skins were spread all over
+the ground.\
+
+MD 1
+Vlad, the vampire rumored to ‘drink until there is
+nothing left’ drank not only their blood, but all
+the water within their bodies.\
+
+MD 1
+ Every one of the Knights must have thought it was
+a true nightmare.\
+
+MD 1 1
+ That event, that massacre was so terrible, The
+Church could only call it one thing.\
+
+MD 1
+ ───The ultimate nightmare, the gathering of all
+terror,
+ Just, ‘The Night of Walachia’.”\
+
+
+FC 2 2 1
+MD 2
+“The Night of Walachia? ...... And? What happened
+to him after that?”\
+
+MD 1 1
+“He disappeared. With the death of all those who
+feared his curse, his curse could no longer
+spread.\
+
+MD 1
+ After The Night of Walachia kills all those who
+made him, he vanishes.\
+
+MD 1
+ Well, he was only able to appear for one night,
+so it is possible for people to survive.”\
+
+MD 2
+“I don’t get it. That Night of Walachia
+materializes curses, right? So if he left the
+people alone that first spawned him, wouldn’t he
+be able to last forever?”\
+
+MD 1
+“...... No. Tatari receives the form of a curse.
+Unless he acts according to that
+conceptualization, he will not be able to exist.
+ \
+
+MD 1
+ After crystallizing into the object of the
+people’s dreaded wishes, he kills them all and
+then vanishes according to those wishes.\
+
+MD 1
+ Appearing as a curse, Tatari must be above all
+else, a curse.”\
+
+MD 2
+“──I guess I understand a little. Then, it was
+humans who made The Night of Walachia into a
+curse, so────”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2 1
+ Tatari could be made into something bad or
+something good.\
+
+MD 2
+ Kind of like that story about the monkey’s paw,
+where it granted your wishes in all too simple of
+a manner.\
+
+MD 2
+ So───If humans thought of something good, then it
+wouldn’t turn into a vampire, right?\
+
+WS 2 0
+
+BS
+SE 7
+
+
+FC 1 0 7
+FS 1 1
+WS 1 1
+MD 1
+“We have arrived at the rooftop, Shiki.”\
+
+
+FC 2 2 1
+FS 2 1
+WS 2 1
+MD 2
+“...... Then, right here is where, um...”\
+
+MD 1
+“Yes. At midnight, The Night of Walachia will
+begin. ───You cannot die, Shiki, so please discard
+any useless thoughts right now.”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ Sion pushes the control panel.
+ The not-quite finished elevator groans as the
+door opens.\
+
+FS 1 0
+WS 1 0
+FS 2 0
+WS 2 0
+
+GB 42
+EF 0 3 60
+GB 39
+EF 0 2 60
+GB 19
+BP 91
+
+FC 2 2 1
+FS 2 1
+WS 2 1
+MD 2
+“The rooftop is still being constructed......”\
+
+FC 1 0 0
+FS 1 1
+WS 1 1
+MD 1
+“It seems no one is around...... hmm...... There
+probably has not been anyone around these past few
+days.”\
+
+
+FC 2 2 17
+MD 2
+“? Sion, what are you doing? Spinning around like
+that... is that ballet?”\
+
+FC 1 0 9
+MD 1
+“No! I am using my Etherlite to draw information
+from the surroundings. Joking around at a time
+like this, you really are────”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+WS 2 0
+
+SE 1
+GB 42 8
+GB 19 8
+
+
+FC 2 2 15
+FS 2 1
+WS 2 1
+MD 2
+“────!”\
+
+FC 1 0 20
+FS 1 1
+WS 1 1
+MD 1
+“────!”\
+FS 1 0
+FS 2 0
+WS 1 0
+WS 2 0
+
+SE 1
+GB 47
+SE 2
+
+
+FC 1 0 20
+FS 1 1
+WS 1 1
+MD 1
+“It has begun. ...... That is, Tatari......”\
+
+
+FC 2 2 6
+FS 2 1
+WS 2 1
+MD 2
+“This isn’t good───I can’t really see them.”\
+
+MD 1
+“Of course. Right now, you cannot see any lines of
+death there.
+ Even you cannot kill words. Inside there, it is
+still nothing but words.\
+
+MD 1
+ You cannot kill that which has yet to exist.
+ At this stage, the only thing which can kill it
+is something like Arcueid Brunestud.”\
+
+
+FC 2 2 18
+MD 2
+“Arcueid......?
+ You mean, only something that is so recklessly
+strong can break it?”\
+
+FC 1 0 5
+MD 1
+“───You really are quite direct.
+ ...... I have been wondering for quite a while,
+but how come you are only so direct when it comes
+to the True Ancestor?”\
+
+
+FC 2 2 5
+MD 2
+“No, that’s not it. She won’t understand unless
+you really spell it out for her.”\
+
+
+FC 1 0 7
+MD 1
+“────(Click).
+ ............ I see. That is how Akiha feels. It
+may be wishful thinking, but I may get along with
+her.”\
+
+
+FC 2 2 18
+MD 2
+“Um...... What are you saying over there, Sion?”
+ \
+
+
+FC 1 0 6
+MD 1
+“Can you not tell? I am just thinking aloud to
+myself.”\
+
+FC 1 0 3
+MD 1
+“Let us move on, Shiki.
+ ...... It seems Tatari is taking shape.”\
+
+FC 2 2 16
+MD 1
+“────!”\
+
+WS 1 0
+FS 1 0
+WS 2 0
+FS 2 0
+
+SE 2
+EF 0 1 1
+EF 0 0 1
+SE 1
+EF 0 1 1
+EF 0 0 1
+
+// 顔ロード アルク
+GF 3 1
+
+FC 1 5 3
+FS 1 1
+WS 1 1
+MD 1
+“────────────────”\
+
+FC 2 0 3
+FS 2 1
+WS 2 1
+MD 2
+“I knew it───You chose to take the strongest form
+by drawing upon the thoughts of the person who
+knew of vampires in this town.”\
+
+FC 1 3 8
+FS 1 1
+WS 1 1
+MD 1
+“But of course. The Night of Walachia’s goal has
+nothing to do with being a curse. Zepia’s goal was
+to become a True Ancestor.\
+
+MD 1
+ Zepia never knew things would turn out like this,
+but in this town the method to become a True
+Ancestor, the answer he was seeking, has emerged.
+ \
+
+MD 1
+ As a backup plan, Zepia investigated places where
+the Princess of the True Ancestors would appear,
+which is why I am now here.\
+
+MD 1
+ ───There’s been a lot of ups and downs, but
+Zepia’s goal is within my grasp.
+ Tonight, the name The Night of Walachia will
+end.”\
+
+
+FC 2 2 16
+FS 2 1
+MD 2
+“──────”\
+
+FS 2 0
+MD 2
+ Without even thinking, I hold my breath.
+ This is Tatari...... The Night of Walachia not
+only took her appearance, but took Arcueid’s
+personality and mannerisms.\
+
+
+FC 1 3 5
+MD 1
+“Oh, you’re here too, Shiki?”\
+
+FC 1 3 3
+MD 1
+“Wow───I thought you would have come by yourself,
+so I’m pretty surprised Shiki is with you, Sion.
+ You’ve gotten a little softer over these past
+three years.\
+
+MD 1
+ Yeah, Reeze Baife was the one to protect you back
+then.”\
+
+
+FC 2 0 22
+MD 2
+“Bastard......! Don’t speak so lightly about
+her......!”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ Sion’s whole body is shaking.
+ Arcueid────No, The Night of Walachia seems to
+enjoy seeing her like that.\
+
+
+FC 2 2 16
+FS 2 1
+WS 2 1
+MD 2
+“Wait, Sion. Can I try and talk for a little bit?”
+ \
+
+
+FC 2 0 20
+MD 2
+“Shiki......!? It’s dangerous. That may look like
+the True Ancestor, but is totally different on the
+inside! Trying to hold a conversation, that’s just
+being────”\
+
+
+FC 2 2 16
+MD 2
+“I know. But there’s something I want to ask.\
+
+FC 2 2 6
+MD 2
+ ...... The Night of Walachia, right? If you’re
+the vampire who truly takes the form of others,
+then answer me.\
+
+MD 2
+ You───have you even once not had the will to
+drink someone’s blood?”\
+
+
+FC 1 3 2
+FS 1 1
+WS 1 1
+MD 1
+“────”\
+
+FC 1 3 3
+MD 1
+“I see now. Shiki, even though it’s me, you’re
+really concerned about that.”\
+
+MD 2
+“...... I’m just asking you a question. You can
+take the form of people’s wishes, right?\
+
+MD 2
+ Then, maybe...
+ Maybe once, you can actually become something
+good.”\
+
+
+FC 1 3 7
+MD 1
+“Huhu...... Ahaha, Ahahahahahaha!
+ Oh, you’re so good. To ask me something so nice
+like that, it’s wonderful! Wonderful!”\
+
+
+FC 2 2 16
+MD 2
+“Don’t poke fun. If you’re in that form, then I
+know you’ll answer me. Well, then? Has that ever
+happened?”\
+
+FC 1 3 3
+MD 1
+“Yeah, it happened. Not once, but many times. When
+people wish for a bumper crop, or for arguing
+villagers to become friends, or for the god of a
+sacred tree, or to have a plague lifted.\
+
+MD 1
+ Of course, I grant each and every one of those.
+After all, I am the vampire who appeared according
+to everyone’s wishes, right? Then I have to at
+least grant their wishes, don’t I?”\
+
+
+FC 2 2 16
+MD 2
+“...... Then if you become something evil, it is
+because of people. You don’t have any will of your
+own, so you can only do what people wish upon
+themselves, right?”\
+
+MD 1
+“Yeah, that’s right. Even now, I am the result of
+your uneasiness, Shiki.
+ I never thought once from my own will to harm
+other people, you know.”\
+
+MD 2
+“────────”\
+
+
+FC 2 0 22
+MD 2
+“That is a lie. You, you have always killed people
+because you wanted to.”\
+
+
+FC 2 2 16
+MD 2
+“...... Sion?”\
+
+
+FC 1 3 8
+MD 1
+“Oh? That’s terrible, Sion.
+ I even let you go, so that’s news to me.”\
+
+
+FC 2 0 3
+MD 2
+“Then I’ll ask, Night of Walachia.
+ You said there was a village that wanted a bumper
+crop. How did you make that happen?”\
+
+MD 1 1
+“Simple. Without the proper agricultural
+conditions, you cannot have a great harvest,
+right? So I provided plenty of fertilizer.\
+
+MD 1
+ The dead bodies of everyone in the village, of
+course.”\
+
+FC 2 0 7
+MD 2
+“And for the quarrelling townspeople? How did you
+make them friends?”\
+
+MD 1
+“That was also simple. Everyone had a different
+opinion so that is why they were quarrelling,
+right? So I granted their wish. In the end, they
+all tried to escape from me together.”\
+
+FC 2 0 20
+MD 2
+“...... And the village wanting their local god?”
+ \
+
+MD 1
+“I became their god.
+ And because their god demanded it, I took the
+heart of each and every one of them.”\
+
+
+MD 2
+“And the town praying for release from the
+plague......!?”\
+
+MD 1
+“I helped them from the plague, too. The quickest
+way to end someone’s suffering from the plague is
+for them to die, you know.”\
+
+
+FC 2 2 16
+MD 2
+“────Why... you────”\
+
+
+MD 1
+“What are you so surprised about, Shiki? If you’re
+that rude, I’ll just kill you.”\
+
+FC 1 3 7
+MD 1
+ Well, I’ll kill you no matter what, actually.
+ I am a vampire, and according to you all, I will
+drink the blood of everyone in this entire town.”
+ \
+
+
+FC 2 0 7
+MD 2 1
+“That is how things are, Shiki.
+ The Night of Walachia grants nothing other than
+the sucking of blood.\
+
+MD 2
+ A vile demon that broadly interprets every desire
+of the people into ‘killing everyone and sucking
+their blood’.\
+
+FC 2 0 20
+MD 2
+ The Night of Walachia...... No, the man named
+Zepia who made it, will always kill everyone
+because he enjoyed it......!”\
+
+
+MD 1
+“Of course. I wouldn’t do it if it wasn’t
+interesting. I appear according to everyone’s
+desires, and then I leave in the manner that they
+wish.\
+
+MD 1
+ Huhu, the irony, the irony. Humans are so ironic!
+ It’s so wonderful that only humans are filled
+with this much irony, isn’t it?\
+
+MD 1
+ A perfect, beautiful setting where everything
+goes right would be a boring play.
+ What humans really enjoy is not a happy ending,
+but tragedy, right?\
+
+MD 1
+ What is beautiful is dirty, what is dirty is
+beautiful.
+ If you cannot understand that, then you really
+can’t take my place, Sion.”\
+
+FC 2 2 15
+MD 2
+“Eh───What did, he just say?”\
+
+
+FC 2 0 22
+MD 2
+“Don’t be ridiculous. I have nothing to do with
+you!”\
+
+FC 1 3 8
+MD 1
+“Is that so? But your body is already at its
+limit.
+ I don’t know why you keep resisting it, but you
+should just hurry up and dirty yourself.\
+
+MD 1
+ If you become the Night of Walachia, it’s alright
+if Tatari never occurs again.\
+
+MD 1
+ Zepia may not have gained anything, but if it is
+you and The Night of Walachia, you may achieve
+everything.
+ At least the rate of success will increase.”\
+
+
+FC 2 0 20
+MD 2
+“............”\
+
+FC 1 3 7
+MD 1
+“What I introduced you to and the fact that you
+understand me will not change.
+ I do not have to be the one in charge. As long as
+the Sixth is obtained, I will be satisfied.\
+
+MD 1
+ It isn’t a bad thing, is it?
+ With the two of us together, you could wield a
+veto over any orders from The Night of Walachia.
+ \
+
+MD 1
+ After all, you would be The Night of Walachia.
+ After that happens, all you would need to worry
+about is how you intake sustenance.\
+
+MD 1
+ If attacking humans is not to your liking, there
+are other ways.
+ You could find a compromise between your dignity
+and The Night of Walachia.”\
+
+
+FC 2 0 22
+MD 2
+“────I am amazed.
+ You have created quite the useless formula,
+Walachia.\
+
+FC 2 0 5
+MD 2
+ After all these hundreds of years, you’ve just
+managed to gain a strong host.
+ Your intelligence is being controlled by the
+intelligence of Arcueid Brunestud.\
+
+MD 2
+ ...... My. For one such as you, becoming a True
+Ancestor is impossible.”\
+
+FC 1 3 2
+MD 1
+“───What!?”\
+
+FC 2 0 3
+MD 2 1
+“I do not even need to consider your proposal.
+ I came here to destroy you by my own hand.
+It is entirely a matter of my own personal grudge.
+ \
+
+MD 2
+ Attempting to do business with me by appealing to
+emotion rather than calculation is the height of
+folly.”\
+
+FC 1 3 6
+MD 1
+“────”\
+
+MD 2
+“Now please disappear, Walachia. This night will
+not dance to the tune of your lies.
+ Before they can permeate this town, I will
+destroy you now that you have taken shape.”\
+
+FC 1 3 2
+MD 1
+“───Oh? As one of my kind, I thought you would
+have sympathized with me. But, I was mistaken.”\
+
+MD 1
+“The feeling is mutual, and you have ruined all
+the fun, Sion. Challenging me to fight when your
+odds of success are so low...”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+WS 2 0
+BS
+
+
+GB 43 30
+GB 22 20
+BP 81
+
+FC 2 2 16
+FS 2 1
+WS 2 1
+MD 2
+“This, this is Arcueid’s castle......!?”\
+
+
+FC 1 3 7
+FS 1 1
+WS 1 1
+MD 1
+“Yes. I am Arcueid Brunestud, Princess of the True
+Ancestors.
+ Materializing my world here is rather simple.\
+
+MD 1
+ Sion.
+ For you, defeating me is impossible.”\
+
+FC 1 3 8
+MD 1
+“Shiki, you’re very unfortunate. There are no
+restrictions to bind me here. Even if you killed
+Arcueid once, you will meet nothing but despair.”
+ \
+
+FC 1 3 7
+MD 1
+“Well then, this town is much bigger than usual.
+Time is very precious, you know.\
+
+MD 1
+ Welcome, both of you.
+ I will destroy everything without leaving a
+trace───!”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+
+
+
+
+MS 2 2 7 0
+ Who will fight───
+    Shiki
+    Sion\
+
+
+WS 2 0
+GB 43 10
+BS
+
+BT 255 12 13 13
+
+ED
+
+

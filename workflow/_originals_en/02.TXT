@@ -1,0 +1,2012 @@
+// 画面白
+EF 0 1 1
+GW 0
+
+//ウインドウ文字位置設定
+WI 0 64 24 28
+
+//WI 1 72 32 23
+//WI 2 156 336 23
+WI 1 156 32 23
+WI 2 156 336 23
+
+WS 1 0
+WS 2 0
+
+//FI 1 488 0
+//FI 2 24 296
+FI 1 24 0
+FI 2 24 296
+
+
+//顔の番号
+// 0 シオン
+// 1 アルクェイド
+// 2 シエル
+// 3 遠野秋葉
+// 4 翡翠＆琥珀（事実上未使用になります）
+// 5 翡翠
+// 6 琥珀
+// 7 遠野志貴
+// 8 都古有間
+// 9 ネロ
+//10 ワラキアの夜
+//11 弓塚さつき
+//12 レン
+
+
+// 顔ロード 顔管理番号0に顔０（シオン）をロード
+GF 0 0
+// 顔ロード 顔管理番号１に顔３（秋葉）をロード
+GF 1 3
+// 顔ロード 顔管理番号２に顔７（志貴）をロード
+GF 2 7
+// 顔ロード 顔管理番号２に顔７（シエル）をロード
+GF 3 2
+
+
+
+
+// BGロード
+//GB 42
+GB 14
+BP 83
+
+
+// ６０フレームかけてホワイトイン
+EF 0 0 60
+
+WS 0 0
+WS 1 0
+WS 2 1
+FS 1 0
+FS 2 0
+
+EF 0 0 30
+EF 1 0 30
+
+FC 1 0 24
+FS 1 1
+WS 1 1
+MD 1
+“Ahh......”\
+
+
+
+FC 2 2 7
+FS 2 1
+WS 2 1
+MD 2
+“That’s enough. I don’t know what you’re trying to
+do, but it’s meaningless to continue.”\
+
+FC 1 0 13
+FS 1 1
+WS 1 1
+MD 1 1
+“Yes. I admit defeat. Even though I collected all
+your data I could not finish reading it.\
+
+MD 1
+ ...... Even if everything was walking on a
+tightrope I can’t believe I’m finished before I
+even had a chance to start.”\
+
+FC 2 2 1
+FS 2 1
+WS 2 1
+MD 2
+“...............”\
+
+FC 1 0 9
+FS 1 1
+WS 1 1
+MD 1
+“What’s the matter? I have no strength to resist.
+This may be a selfish request, but please end it
+as cleanly as possible.”
+\
+
+FC 2 2 15
+FS 2 1
+WS 2 1
+MD 2
+“...... Cleanly as possible? Look...... You seem
+to know something about me, but aren’t you making
+a big mistake here? I’m no killer out for blood.
+ Even if you asked me I wouldn’t kill you.”\
+
+FC 1 0 10
+FS 1 1
+WS 1 1
+MD 1
+“Not... a killer?”\
+
+FC 2 2 1
+FS 2 1
+WS 2 1
+MD 2 1
+“Yeah. I’m not going to hit someone while they’re
+down. I don’t have a quarrel with you so there’s
+no need to take it all the way.\
+
+MD 2
+ If you promise you won’t attack me I’ll let you
+go. ──You don’t look like a vampire anyway.”\
+
+FC 1 0 13
+FS 1 1
+WS 1 1
+MD 1
+“...... This is troubling. I may keep quiet, but I
+will not lie. Therefore I can’t promise not to
+attack you again.”
+\
+
+FC 2 2 17
+FS 2 1
+WS 2 1
+MD 2
+“Eh? ...... You can’t... then you mean... um...”
+ \
+
+FC 1 0 3
+FS 1 1
+WS 1 1
+MD 1
+“That’s right. Once my wounds heal, I will bind
+you.”\
+
+FC 2 2 1
+FS 2 1
+WS 2 1
+MD 2
+“────”\
+
+FS 1 1
+WS 1 1
+MD 1
+“If you don’t like it, then you just have to kill
+me. For someone like you it would be very easy.”
+ \
+
+FC 2 2 7
+FS 2 1
+WS 2 1
+MD 2
+“......... Idiot, what do you mean, easy?”\
+
+FS 1 1
+WS 1 1
+MD 1
+“Eh? Did you say something, Tohno Shiki?”\
+
+FC 2 2 9
+FS 2 1
+WS 2 1
+MD 2
+“Yeah, I said something. I was complaining about
+being involved in something weird again!
+...... For crying out loud, if it’s not one thing
+it’s another────”\
+
+FC 1 0 10
+FS 1 1
+WS 1 1
+MD 1
+“────I cannot understand.
+ This seems to be causing you pain.”\
+
+FC 2 2 15
+FS 2 1
+WS 2 1
+MD 2
+“You’re the one who isn’t understandable.
+ But you don’t look like you’ll go back on your
+word.”
+\
+
+FC 1 0 3
+FS 1 1
+WS 1 1
+MD 1
+“Yes. As long as I am not mistaken, I will not
+change.”
+\
+
+FC 2 2 1
+FS 2 1
+WS 2 1
+MD 2
+“I see. Your expression speaks for you.
+(Why do I only meet these kinds of people?)”
+\
+
+FC 2 2 19
+FS 2 1
+WS 2 1
+MD 2
+“Well, anyway...... Um, can you tell me about your
+situation? You’ve been telling me what to do, so
+maybe you can at least tell me why?”
+\
+
+FC 1 0 3
+FS 1 1
+WS 1 1
+MD 1
+“...... My situation... You mean my purpose here?”
+ \
+
+FS 2 1
+WS 2 1
+MD 2 1
+“Yeah. For some reason, you don’t seem like a bad
+person.
+ If you could tell me about your situation, I’ll
+listen...\
+
+MD 2
+ Um, I’m also kind of curious why you attacked
+me.”\
+
+FC 1 0 0
+FS 1 1
+WS 1 1
+MD 1
+“...... I understand. I was told you were not a
+bad person, and this confirms it.
+ I should have explained the circumstances from
+the very start, Tohno Shiki.”\
+
+FC 2 2 1
+FS 2 1
+WS 2 1
+MD 2
+“?”\
+
+FS 1 1
+WS 1 1
+MD 1
+“My goal is to find a cure for vampirism.
+ I have been researching a way to return humans
+bitten by a vampire back to normal.”\
+
+FS 2 1
+WS 2 1
+MD 2
+“A cure for vampirism......?”\
+
+FC 1 0 7
+FS 1 1
+WS 1 1
+MD 1
+“Yes. As you know someone who became no longer
+human after being bitten by a vampire, you can
+understand, right?\
+
+MD 1 1
+ The result of someone being desecrated by a
+vampire is death.\
+
+MD 1
+ Of course, we know how a human could become a
+vampire, but we don’t know if a vampire could
+return to being a human.\
+
+MD 1
+ Many magi have attempted to research this problem
+and failed, but I do not intend to.
+ I will make the impossible possible. That is what
+Atlasia means.”\
+
+FS 2 1
+WS 2 1
+MD 2
+“...............”\
+
+FC 1 0 3
+FS 1 1
+WS 1 1
+MD 1
+“Tohno Shiki, I believe you can understand how I
+feel. Like me, you have seen a friend become a
+vampire before your eyes.”
+\
+
+FC 2 2 25
+FS 2 1
+WS 2 1
+MD 2
+“───────
+ You seem to know a lot about that.”\
+
+FC 1 0 15
+FS 1 1
+WS 1 1
+MD 1
+“Ah...... That was inconsiderate of me. This is
+upsetting you.”\
+
+FC 2 2 1
+FS 2 1
+WS 2 1
+MD 2
+“...... No, it’s okay. I’m just being childish.”
+ \
+
+FC 2 2 19
+FS 2 1
+WS 2 1
+MD 2
+“I understand what you’re saying. You want to find
+a cure for vampirism──I can’t hate you for
+something like that.”
+\
+
+FC 2 2 1
+FS 2 1
+WS 2 1
+MD 2
+“But why did you attack me?
+ I’m not turning into a vampire, and I don’t know
+a lot about them, either.”\
+
+FC 1 0 3
+FS 1 1
+WS 1 1
+MD 1
+“Of course. I did not come here to make you a
+research specimen. I came to this country to ask
+the cooperation of the True Ancestor.”\
+
+FC 2 2 17
+FS 2 1
+WS 2 1
+MD 2
+“Eh───True Ancestor, as in Arcueid?”\
+
+FS 1 1
+WS 1 1
+MD 1
+“Yes. If I want to find a cure for vampirism I
+have to study the source of Dead Apostles, a True
+Ancestor.\
+
+MD 1
+ If I merely needed data on the Dead Apostles, The
+Church has compiled much of that.
+ However, that is insufficient. I need to
+investigate an unaltered True Ancestor.”\
+
+
+FC 2 2 19
+FS 2 1
+WS 2 1
+MD 2
+“...... I see. But I’m not sure Arcueid would go
+for that. She’s kind of fickle that way.”
+\
+
+FS 1 1
+WS 1 1
+MD 1
+“I know that. A noble True Ancestor would not
+grant the request of a mere mortal. I need you to
+negotiate for me.”
+\
+
+FC 2 2 17
+FS 2 1
+WS 2 1
+MD 2
+“Me? Negotiate?”\
+
+FS 1 1
+WS 1 1
+MD 1
+“(Nod)”\
+
+FC 2 2 11
+FS 2 1
+WS 2 1
+MD 2
+“Idio-That’s not going to work! You think she’d
+listen to me? Where’d you get an idea like that!?”
+ \
+
+FC 1 0 9
+FS 1 1
+WS 1 1
+MD 1
+“W-well, you... the True Ancestor... aren’t the
+two of you... l-l-lovers?”\
+
+FC 2 2 23
+FS 2 1
+WS 2 1
+MD 2
+“────”\
+
+FS 1 1
+WS 1 1
+MD 1
+“With you as a mediator, perhaps I could speak
+with her a little. That is why I wanted to secure
+you first...... This is all the result of my
+carelessness.”
+\
+
+FC 2 2 15
+FS 2 1
+WS 2 1
+MD 2
+“Wha...... carelessness? You mean before?”\
+
+FC 1 0 3
+FS 1 1
+WS 1 1
+MD 1 1
+“Yes. I drew in all your data. The numbers
+indicated we were evenly matched, but my thorough
+knowledge meant my chances of winning were high.
+ \
+
+MD 1
+ However, my loss means my abilities were the
+slightest fraction lower.”\
+
+FC 2 2 21
+FS 2 1
+WS 2 1
+MD 2
+“......? Um, then that isn’t being careless......
+doesn’t that just mean your fighting ability
+is───”\
+
+FC 1 0 8
+FS 1 1
+WS 1 1
+MD 1 1
+“Wha, what are you sayinggg! I only lost because
+of carelessness! Excessive carelessness! My
+performance was far below my standard!\
+
+MD 1
+ I admit I miscalculated your power, but under
+normal circumstances, I would be the victor!\
+
+FS 1 1
+WS 1 1
+MD 1
+ You see, an hour ago, I calculated every single
+one of your maneuvers. Doesn’t this just mean my
+evasion rate data was off by less than 0.5%!?
+\
+
+FS 1 1
+WS 1 1
+MD 1
+ If not for that one small mistake, our positions
+would have been completely reversed! Can you not
+understand such a simple thing!?”\
+
+FC 2 2 11
+FS 2 1
+WS 2 1
+MD 2
+“Eh───right. Sorry I doubted you.”\
+
+FC 1 0 9
+FS 1 1
+WS 1 1
+MD 1
+“Ah...... no, I was being a little rude. I would
+appreciate it if we just changed the subject.”\
+
+FC 2 2 15
+FS 2 1
+WS 2 1
+MD 2
+“(......Hmm. She seems totally different from
+before.)”
+\
+
+FC 2 2 1
+FS 2 1
+WS 2 1
+MD 2
+“To get back to your problem, you really just want
+me to bring Arcueid to you?”\
+
+FC 1 0 3
+FS 1 1
+WS 1 1
+MD 1
+“Yes. My intent was to formally request the True
+Ancestor’s cooperation.”\
+
+FS 2 1
+WS 2 1
+MD 2
+“I see. So you won’t give up even now?
+ ...... Okay...... if that’s the case, oh well.”
+ \
+
+FS 1 1
+WS 1 1
+MD 1
+“? Oh well? What do you mean?”\
+
+FC 2 2 3
+FS 2 1
+WS 2 1
+MD 2
+“I mean, I can act as a middle man between you and
+Arcueid. ...... In all likelihood she’s going to
+say no, but you wouldn’t give up unless we tried,
+right?”
+\
+
+FS 1 1
+WS 1 1
+MD 1
+“(Nod)”\
+
+FS 2 1
+WS 2 1
+MD 2
+“C’mon, it’s just asking for cooperation, right?
+ So, I’ll lend you a hand.
+ To be honest, I’d like to cheer on someone doing
+your kind of research.”\
+
+FC 1 0 10
+FS 1 1
+WS 1 1
+MD 1
+“Eh......... cheer... on......?”\
+
+FC 2 2 1
+FS 2 1
+WS 2 1
+MD 2
+“Yeah. Suddenly attacking me out of nowhere was
+surprising, but we can call it even.
+ ...... If your research is successful, I feel
+like───I could finally help her.”\
+
+FC 1 0 0
+FS 1 1
+WS 1 1
+MD 1
+“..................”\
+
+FC 2 2 3
+FS 2 1
+WS 2 1
+MD 2 1
+“I’ll do something about Arcueid. Actually, I’m
+looking for her right now. I figured she would
+know something about these disturbances
+happening.\
+
+MD 2
+ I went to her place,
+ but───”\
+
+FC 1 0 3
+FS 1 1
+WS 1 1
+MD 1
+“So she has concealed her location.”\
+
+FS 2 1
+WS 2 1
+MD 2
+“Yeah. And by patrolling the town, I thought I’d
+find the rumored vampire, or at least Her Highness
+the fickle princess.”\
+
+FS 1 1
+WS 1 1
+MD 1
+“...... I understand. Then I can lend you a hand
+in your purpose. If you’re tracking down the
+rumors, I can find the vampire more quickly than
+you can.”\
+
+FS 2 1
+WS 2 1
+MD 2
+“Eh? Really?”\
+
+FC 1 0 5
+FS 1 1
+WS 1 1
+MD 1
+“Yes, if the rumored vampire does exist.
+ Data gathering is my specialty. If I have at
+least a backup, I can scan the minds of everyone
+in this town in one day.”
+\
+
+FC 2 2 15
+FS 2 1
+WS 2 1
+MD 2
+“───Hmm, I don’t really quite understand, but you
+don’t have to go that far, do you?”
+(...... She has a scary look in her eyes.)\
+
+FC 2 2 1
+FS 2 1
+WS 2 1
+MD 2
+“But, yeah. I’d appreciate any help. I was feeling
+kind of hopeless by myself.”\
+
+FC 1 0 3
+FS 1 1
+WS 1 1
+MD 1
+“Then I will chase down these rumors. And you?”\
+
+FS 2 1
+WS 2 1
+MD 2
+“It’s alright if I look for Arcueid and bring her
+to you isn’t it? But, there’s one other thing
+before that.”
+\
+
+FS 1 1
+WS 1 1
+MD 1
+“Before that?”\
+
+FC 2 2 0
+FS 2 1
+WS 2 1
+MD 2
+“It’s Sion, right? If we’re going to be partners,
+we should call each other by our first names,
+shouldn’t we?”\
+
+
+FC 1 0 10
+FS 1 1
+WS 1 1
+MD 1
+“─────────────────────”\
+
+FC 1 0 3
+FS 1 1
+WS 1 1
+MD 1
+“You have a point. Very well. You may call me
+Sion.
+ And you───”\
+
+FC 2 2 3
+FS 2 1
+WS 2 1
+MD 2
+“Ah, Shiki’s fine.”\
+
+FS 1 1
+WS 1 1
+MD 1
+“────────”\
+
+FC 1 0 9
+FS 1 1
+WS 1 1
+MD 1
+“...... Shi-Shiki.”\
+
+FS 2 1
+WS 2 1
+MD 2
+“Yeah. That’s much better, isn’t it?”\
+
+FC 1 0 9
+FS 1 1
+WS 1 1
+MD 1
+“...... Shiki...”\
+
+FS 2 1
+WS 2 1
+MD 2
+“Yeah.”\
+
+FS 1 1
+WS 1 1
+MD 1
+“Shiki.”\
+
+FC 2 2 21
+FS 2 1
+WS 2 1
+MD 2
+“Yeah, I said that’s fine.”\
+
+FC 1 0 15
+FS 1 1
+WS 1 1
+MD 1
+“.....................
+ .....................”\
+
+FC 1 0 0
+FS 1 1
+WS 1 1
+MD 1 1
+“...............
+ Then I will go start gathering information on the
+vampire.\
+
+MD 1
+ Please prepare for the negotiations with the True
+Ancestor, Shiki.”\
+
+FC 2 2 1
+FS 2 1
+WS 2 1
+MD 2
+“Yeah. But we don’t have to go right away, you
+know.”\
+
+FC 1 0 3
+FS 1 1
+WS 1 1
+MD 1
+“That would be the best, I think. We’ll both need
+some time. Let’s meet again tomorrow night right
+here, in front of this building.”\
+
+FC 2 2 0
+FS 2 1
+WS 2 1
+MD 2
+“Okay. I think I can manage something by then.”\
+
+FS 1 1
+WS 1 1
+MD 1
+“Shiki. Can you... hold on for a minute?”\
+
+EF 0 1 1
+EF 0 0 1
+
+FC 2 2 11
+FS 2 1
+WS 2 1
+MD 2
+“Eh......? Did I have something on my head?”\
+
+FC 1 0 3
+FS 1 1
+WS 1 1
+MD 1
+“...... Something like that. Well then, see you
+tomorrow night.”
+\
+
+FC 2 2 0
+FS 2 1
+WS 2 1
+MD 2
+“Yeah, see you tomorrow───Hm. This seems a little
+familiar. It reminds me of a year ago.\
+
+FS 1 1
+WS 1 1
+MD 1
+“?”\
+
+FS 2 1
+WS 2 1
+MD 2
+“It’s nothing. See you tomorrow night, Sion!”
+\
+FS 2 0 4
+WS 2 0
+
+FC 1 0 0
+FS 1 1
+WS 1 1
+MD 1
+“...... Yes. See you tomorrow night, Shiki.”\
+
+FS 1 0
+WS 1 0
+
+
+GB 42 90 2
+BS 1
+
+
+GB 42
+
+FS 0 0
+WS 0 0
+
+GB 99
+GB 101
+GB 99
+GB 42 20
+GB 78 90 1
+GB 78
+GB 78 20
+GB 42 60 1
+GB 42
+
+
+FS 1 0
+WS 1 0
+FS 2 0
+WS 2 0
+GB 42
+BP 82
+
+
+WS 0 1
+FS 2 0
+WS 2 0
+MD 0
+
+
+
+
+
+
+
+
+          ───That night, the air was maddeningly hot.\
+
+WS 0 0
+EF 0 3 0
+GB 15
+EF 0 2 60
+WS 0 1
+
+MD 0 1
+
+“Water......”
+\
+MP 0 1
+ I run, seeking any moisture I could find.
+\
+MP 0 1
+ I run through the dark forest.
+\
+MP 0 1
+ I run through the hell of the steep mountain pass.
+\
+MP 0 1
+ Compared to walking through the familiar deserts of my youth,
+the mountain path flooded with trees is like walking on
+needles.
+\
+MP 0 1
+ All the knights who had accompanied me are dead.
+\
+MP 0 1
+ No one is left alive.
+\
+MP 0 1
+ I go back to the village.
+\
+MP 0 1
+ All the villagers are dead.
+\
+MP 0 1
+ The well is dried up.
+\
+MP 0 1
+ The river is filled with corpses.
+\
+MP 0
+
+ Still, I crawl my way to it, hoping to find water.\
+
+MD 0 1
+
+“Ah... hah... ah!”
+\
+MP 0 1
+
+ Choking, I drink and drink.
+\
+MP 0 1
+ As if I’m brought back to life.
+\
+MP 0 1
+ Something feels intertwined.
+\
+MP 0 1
+ Like a large cloth, endlessly intertwined.
+\
+MP 0 1
+ It’s in my way, so I pull at it over and over.
+\
+MP 0
+ I tear and pull but the cloth still gets in the way.\
+
+MD 0 1
+
+
+ Each time I bend to drink, I get wrapped further inside.
+\
+MP 0 1
+ I pull again and the rustling cloth entangles in my fingers.
+\
+MP 0 1
+ Again and again.
+\
+MP 0 1
+ Rustle.
+\
+MP 0 1
+ Rustle. Rustle.
+\
+MP 0 1
+ Rustle. Rustle. Rustle.
+\
+MP 0 1
+ Rustle. Rustle. Rustle. Rustle.
+\
+MP 0
+ Rustle. Rustle. Rustle. Rustle. Rustle. Rustle. Rustle.
+ Rustle............!
+ Skin. The human corpses shaped into a large sheet. Dead
+ bodies. Empty shells drained of everything inside. The skin of
+ all the hundreds of people pushed in and piled up until the
+ dark and the damp rotted away their skin and it all oozed
+ together into one hideous sheet sheet sheet sheet sheet sheet
+ sheet............!!!!\
+
+WS 0 0
+GB 41
+WS 0 1
+
+
+MD 0 1
+
+
+“Ha... ah!”
+\
+MP 0 1
+
+ ────Even seeing that, I need water, so I continue to drink.
+\
+MP 0 1
+
+ They get in my way, but I drink anyway.
+\
+MP 0 1
+ The cartoon-like faces are actually comical.
+\
+MP 0 1
+ Yes, mutilated, fleshless, organ-less.
+\
+MP 0 1
+ The seemingly clothed corpses were piled up here.
+\
+MP 0 1
+ Everyone was drained.
+\
+MP 0
+ That vampire drank every last drop of their blood.
+
+ ───What a nightmare. As if it was a curse.\
+
+MD 0 1
+
+
+“Atlasia. Even if you’re the only one, you have to survive.”
+\
+MP 0 1
+
+ The speaker was one of the Knights, the only one I knew.
+\
+MP 0 1
+ A Knight of the Shield. A woman.
+\
+MP 0 1
+ Just like me. That is why I survived.
+\
+MP 0 1
+
+ Allowed to escape.
+\
+MP 0
+ She is... definitely────\
+
+WS 0 0
+GB 9
+WS 0 1
+
+MD 0 1
+
+             I run along the mountain path.
+\
+MP 0 1
+
+                        I run until dawn.
+\
+MP 0 1
+
+                   But there is no way out.
+\
+MP 0 1
+
+                      The curse rebounded on itself.
+\
+MP 0 1
+
+         Cursing myself, I cannot escape from myself.
+\
+MP 0 1
+
+                            And before my eyes
+\
+MP 0
+
+
+             ───Something appears, black as night.\
+
+
+MD 0 1
+
+
+ It drinks and drinks.
+\
+MP 0 1
+ Filled to the brim, the blood leaks from its eyes.
+\
+MP 0 1
+ It is not enough.
+\
+MP 0 1
+ However much it drinks, it cannot be sated.
+\
+MP 0 1
+
+“H... ha... hahahahaha!”
+\
+MP 0 1
+
+ Crying tears of blood, it begins to laugh.
+\
+MP 0 1
+ The fluttering of black wings.
+\
+MP 0 1
+ The black eyes draw near.
+\
+MP 0
+ Drip, drip. The rich red blood continues to flow.\
+
+MD 0 1
+
+
+
+
+     ────Dawn approaches.
+\
+MP 0 1
+         At my crawling ankles trying to escape,
+
+             Something wet and slippery.
+\
+MP 0
+
+          The crying, laughing, blood drinking monster────\
+
+WS 0 0
+FS 0 0
+BS
+GB 41 20
+GB 42 30
+GB 21 45
+
+GB 42 45
+GB 42
+GB 42
+
+GB 28
+
+WS 2 1
+FS 2 0
+BP 89
+
+MD 2
+ And then I wake up.
+ ...... It is still daytime.
+ Like in my dream, today is stiflingly hot.\
+
+MD 2 1
+ I think I am not suited for walking around during
+the day.
+ In the first place, I spend most of my time
+indoors as an alchemist.\
+
+MD 2
+ My skin isn’t used to being in the burning sun.
+ \
+
+MD 2
+ All the same, I made a promise.
+ To him──to Shiki. A promise to gather information
+on the vampire in his place.\
+
+
+WS 2 0
+GB 42 60 1
+GB 60 60 1
+GB 61
+GB 61 720
+GB 60
+GB 126
+GB 126
+WS 2 1
+
+MD 2
+ The appearance of the town has not changed.
+ The streets are still empty.
+ The heat radiates off them like smoke.\
+GB 62 10
+GB 63 60
+GB 63 540
+GB 130
+GB 128
+GB 128
+
+MD 2
+ Even though people pass me by, if I look behind
+me, no one is there... only a strange emptiness.
+ \
+GB 64 60
+GB 64 720
+GB 130
+GB 129
+GB 129
+
+MD 2
+“────────”\
+GB 65 60
+GB 65 480
+GB 130
+GB 131
+GB 131
+
+MD 2
+ It’s just so hot.
+ Too hot for even a desert dweller.\
+GB 66 60
+GB 66 600
+GB 130
+GB 132
+GB 132
+
+MD 2
+ I hurriedly enter a large building in order to
+download data simultaneously from the gathered
+minds there.\
+GB 67 60
+GB 67 600
+GB 130
+GB 133
+GB 133
+
+FS 1 0
+MD 2
+ This is why they call me the Spirit Hacker Sion
+Eltnam.
+ This filament, Etherlite, is able to compel and
+coerce the human nervous system.\
+GB 68 60
+GB 68 900
+GB 130
+GB 134
+GB 134
+
+MD 2
+ Because the intent is not to destroy the mind,
+you cannot call it cracking.\
+GB 69 60
+GB 69 540
+GB 130
+GB 135
+GB 135
+
+MD 2
+ ...... I really don’t need to do that.
+ In the first place, I...\
+GB 70
+GB 70
+GB 60
+GB 71 40
+GB 72 20
+GB 72
+MD 2 1
+ ────Utter chaos. I want silence. Cut.
+No I have to tell myself not to cut! I’m still
+being influenced from that nightmare. Calmly.
+Calmly. Cut. Cut.\
+
+MD 2
+ I have to block these thoughts from my mind.\
+WS 2 0
+GB 43 30
+GB 0 30
+BS
+GB 0 5
+EF 0 1 1
+EF 0 0 1
+GB 73 20 1
+EF 0 1 1
+EF 0 0 1
+
+GB 74 15 2
+EF 0 1 1
+EF 0 0 1
+GB 75 10 1
+EF 0 1 1
+EF 0 0 1
+GB 76 5 2
+EF 0 1 1
+EF 0 0 1
+GB 43 10
+GB 0
+BP 89
+
+
+
+WS 2 1
+MD 2
+“............ Ah...”\
+
+
+MD 2
+ Suddenly, I’m very tired.
+ My throat is parched and sore, and my tired body
+collapses in on itself.\
+
+
+MD 2
+“Ha──ah.”\
+
+MD 2
+ I expel the air from my lungs.
+ It’s like breathing fire.\
+
+MD 2
+“Can’t...... breathe...”\
+
+MD 2
+ My vision blurs.
+ If I don’t rest... if I don’t sleep properly, I
+won’t be able to keep going.
+ I may only have two or three days left.\
+
+MD 2
+“But, I can still move.”\
+
+MD 2
+ If I can move, I’m still alive.
+ I’m still injured from last night’s battle, but
+it won’t slow me down.\
+
+
+FC 2 0 13
+FS 2 1
+MD 2
+“Ah... I really was careless yesterday, wasn’t I?”
+ \
+
+FS 2 0
+MD 2
+ I knew about Shiki’s abilities.
+ But I was never clear on his fighting experience.
+ \
+
+MD 2
+ Maybe he only fought on a few occasions, but
+those were against members of the 27 Ancestors and
+an agent of The Church.\
+
+MD 2
+ If he was strong enough to stand against
+creatures like them, he could hardly consider me
+to be a real enemy.\
+
+FC 2 0 0
+FS 2 1
+WS 2 1
+MD 2
+“It is a little... regrettable.”\
+
+FS 2 0
+MD 2
+ ......? What was that outburst?
+ Shiki has already agreed to help me.
+ There can’t be any problem, so what is
+regrettable?\
+
+FC 2 0 0
+FS 2 1
+MD 2
+“My Etherlite is connected to him. If he tries to
+back out of our agreement, I can calculate his
+location easily enough.”\
+
+FS 2 0
+MD 2
+ After we agreed to cooperate, I touched his head
+and attached my Etherlite.
+\
+
+MD 2
+ Not remote control, but direct contact with my
+Etherlite burrowing into his nervous system.
+ Therefore────\
+
+FC 2 0 18
+FS 2 1
+MD 2
+“But, that’s just in case.”\
+
+FS 2 0
+MD 2 1
+ ...... I start to feel less and less well.
+ ...... I should stop thinking these extra
+thoughts.\
+
+MD 2
+ Anyway, I have to fulfill the promise I made with
+him.\
+
+
+FS 2 0
+WS 2 0
+
+GB 42 60 2
+BS 1
+
+GB 0 60 1
+WS 2 1
+BP 83
+MD 2
+ Information collection ended easily enough.
+ It does seem that most of the citizens have heard
+of the second coming of the “vampire”.\
+
+MD 2
+ But it is only thin rumor, not too different from
+the information that Shiki knows.\
+
+FC 2 0 5
+FS 2 1
+MD 2
+“All the same, no one denies the rumor. Even if
+the credibility is nonexistent, it is a rumor
+accepted naturally.”\
+
+FS 2 0
+MD 2 1
+ Everyone seems to feel something bad is going to
+happen.
+ The emptiness of the town has crept into their
+hearts.\
+
+MD 2
+ The town will bake in the heat today, and
+probably tomorrow as well.\
+
+MD 2 1
+ The stage is set, a town under attack by fierce
+heat of record high temperatures.
+ The spawning of strange paradoxes of unknown
+origin.\
+
+MD 2
+ Terrible ideas, ill omens, visits to the temple
+portending bad luck.\
+
+MD 2 1
+ Coincidence? The dark night where “uneasiness”
+fed by anxiety becomes reality.\
+
+MD 2
+ Even though not one murder has occurred, everyone
+says it “happened”, and the vampire has returned.
+ \
+
+MD 2
+ And.
+ During the deep night in the empty town, a
+lurking shadow which wanders the streets.\
+
+FC 2 0 18
+FS 2 1
+MD 2
+“...... Soon the moon will form a perfect circle
+in the sweltering night, which seems itself to be
+in agony. Until then, I...”\
+
+FS 2 0
+MD 2
+I must guide this loose “rumor” into a definite
+shape.
+\
+
+WS 2 0
+
+GB 42
+BS 1
+GB 42
+
+
+WS 2 0
+
+GB 14 60 1
+
+BP 83
+
+FS 2 0
+WS 2 1
+MD 2
+ Sion arrives according to schedule.\
+
+
+FC 1 0 0
+FS 1 1
+WS 1 1
+MD 1
+“Good evening. You are right on time, Shiki.”\
+
+
+FC 2 2 3
+FS 2 1
+MD 2
+“Same for you. A big difference from someone I
+know.”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ ...... Actually, she would come extremely early
+and then go hide.
+\
+
+FS 1 1
+WS 1 1
+MD 1
+“Shiki. How did things turn out with the True
+Ancestor?”\
+
+FC 2 2 1
+FS 2 1
+MD 2
+“Well, it can be pretty hard to get hold of her
+sometimes. But I left a note in her room. Maybe
+tomorrow will be different...”
+\
+
+FC 1 0 5
+FS 1 1
+WS 1 1
+MD 1
+“Is that so? So she covers her tracks well. This
+won’t be easy.”\
+
+
+FC 2 2 1
+FS 2 1
+MD 2
+“Right, right. As fickle as she is, she might just
+have decided to go off and play around for a while
+without even knowing what’s going on.”\
+
+
+FC 1 0 3
+FS 1 1
+WS 1 1
+MD 1
+“Perhaps. Do you not think she left you
+intentionally, Shiki?”
+\
+
+FC 2 2 15
+FS 2 1
+WS 2 1
+MD 2
+“───Intentionally? What do you mean, Sion?”\
+
+FS 1 1
+WS 1 1
+MD 1
+“I mean that the returned vampire could possibly
+be the True Ancestor.”\
+
+FS 2 1
+WS 2 1
+MD 2
+“That’s impossible. Arcueid would never do the
+kinds of things they’re talking about.”\
+
+FC 1 0 15
+FS 1 1
+WS 1 1
+MD 1
+“...... Never? You really are a wonderful person,
+denying it so completely like that, Shiki.”\
+
+
+FC 2 2 23
+FS 2 1
+WS 2 1
+MD 2
+“Er, well, thanks...”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ I stammer a reply.
+ For some reason, her words don’t seem sarcastic,
+and almost have a ring of admiration to them.\
+
+FC 2 2 15
+WS 2 1
+FS 2 1
+MD 2
+“A-anyway, Arcueid doesn’t drink human blood. You
+might not know that, Sion, but she───”
+\
+
+FC 1 0 3
+FS 1 1
+WS 1 1
+MD 1
+“She isn’t the vampire in the rumors, right? If
+you say so.”
+\
+
+FC 1 0 5
+FS 1 1
+WS 1 1
+MD 1 1
+“However, if the vampire has returned to this
+town, then isn’t it strange that there is no other
+vampire around besides the True Ancestor?\
+
+MD 1
+ There has to be something which was a model for
+all these rumors.”\
+
+FC 2 2 15
+FS 2 1
+WS 2 1
+MD 2
+“A model for the rumors......? Wouldn’t that be
+the incident from a year ago?”\
+
+FS 1 1
+WS 1 1
+MD 1
+“That isn’t the model, but the source. The rumors
+have been very clear about that. No one has
+actually seen or heard anything themselves.\
+
+MD 1
+ Putting aside what is true or false, does there
+not have to be some ‘shadowy figure wandering the
+night’ on which to base these rumors?”\
+
+FS 2 1
+WS 2 1
+MD 2
+“......?”\
+
+FS 2 1
+WS 2 1
+MD 2
+ Sion is a little hard to follow.
+ No, in the first place───\
+
+FC 2 2 1
+FS 2 1
+WS 2 1
+MD 2
+“Sion, I’ve been wondering. You talk about
+research and studying vampires... who exactly are
+you?”
+\
+
+FC 1 0 3
+FS 1 1
+WS 1 1
+MD 1
+“I am an alchemist. You know about magi, do you
+not? The one named Ciel belongs to The Church, but
+there is another organization called the Magi
+Association.”
+\
+
+MD 1
+“I am a member of the Magi Association. There are
+three separate branches. I belong to Atlas.”
+\
+
+MD 1
+“The Church views vampires as their enemy, but
+they have an agreement with us, the Magi
+Association.
+\
+
+MD 1
+ ...... You could say we’re a military force that
+isn’t black, but not white either.”\
+
+FS 2 1
+WS 2 1
+MD 2
+“...... Magi Association......”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ ...... Hmm. If that’s the case then maybe Sensei
+is also in this Association. Maybe Sion even knows
+her.
+\
+
+FC 1 0 6
+FS 1 1
+WS 1 1
+MD 1
+“I do not. Your Sensei is London’s problem child,
+so it is natural for a member of Atlas like me to
+not have met her.”
+\
+
+FC 2 2 17
+FS 2 1
+WS 2 1
+MD 2
+“W-what did you say, Sion? How did you...”\
+
+FC 1 0 5
+FS 1 1
+WS 1 1
+MD 1
+“I can tell what you’re thinking. You’re someone
+whose face is easily read.”\
+
+FS 1 0
+WS 1 0
+MD 2
+ ...... Hmph. I’m used to Akiha and the others
+saying that, but it is a bit of a shock to hear it
+from Sion, whom I’ve just met.\
+
+FC 2 2 19
+FS 2 1
+WS 2 1
+MD 2
+“...... Whatever. Then what do we do from here? It
+isn’t fair if you don’t tell me the results on all
+the information you gathered before.”\
+
+
+FC 1 0 3
+FS 1 1
+WS 1 1
+MD 1
+“I don’t mind. But what I gathered was not really
+any different than the rumors you heard. So I have
+nothing to tell you.”
+\
+
+FC 2 2 15
+FS 2 1
+WS 2 1
+MD 2
+“My. That’s a little troubling.”\
+
+FS 1 1
+WS 1 1
+MD 1
+“Isn’t it? So now we will just have to confirm it
+with our own eyes after all. If we’re going to
+find the rumored vampire and the source behind it,
+we have to search the city at night.”\
+
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ ...... So we’re back to that. I didn’t expect
+anything better.
+ This reminds me more and more of what happened
+last year.\
+
+FS 1 1
+WS 1 1
+MD 1
+“So...... This is my plan, Shiki. Why don’t we
+look together? I don’t know this town very well. I
+would be wasting my time without a guide.\
+
+
+FC 2 2 1
+FS 2 1
+WS 2 1
+MD 2
+“Eh? ...... Well, they say two heads are better
+than one but is it alright? Your purpose is to
+research vampires, so......”
+\
+
+FC 1 0 6
+FS 1 1
+WS 1 1
+MD 1
+“We cannot declare for certain the source of these
+rumors isn’t the True Ancestor, correct? Reason
+stands that if we fulfill your goal, it would be
+easier to find the True Ancestor.”\
+
+MD 1
+ “It would be meaningless if only I found the True
+Ancestor, and you would become free much quicker.
+ I think that goes without saying.”\
+
+FC 2 2 15
+FS 2 1
+WS 2 1
+MD 2
+“────”\
+
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ I see, that’s what she’s thinking.
+ Well, we’ll see, I guess.\
+
+FC 2 2 3
+FS 2 1
+WS 2 1
+MD 2
+“Alright. Give-and-take, then.”\
+
+FC 1 0 0
+FS 1 1
+WS 1 1
+MD 1
+“Yes. As much as I can, I will help you with your
+agenda.”\
+
+BS 1
+
+FS 1 0
+WS 1 0
+FS 2 0
+WS 2 0
+
+GB 42 90 1
+
+GB 33
+GB 13
+
+BP 81
+
+FC 2 2 1
+FS 2 1
+WS 2 1
+MD 2
+“We’ve walked so far and still we haven’t found
+anything. The town is strangely quiet, but there’s
+no odd feeling to the air.”\
+
+FC 1 0 0
+FS 1 1
+WS 1 1
+MD 1
+“We haven’t gone into the areas mentioned in the
+rumors. I hate to say this, but more victims will
+appear as time passes.”\
+
+FS 2 1
+WS 2 1
+MD 2
+“Huh? Sion, what do────”\
+
+FS 1 0
+FC 2 2 09
+FS 2 1
+WS 2 1
+MD 2
+“Whoa!”\
+
+SE 15
+EF 0 1 1
+EF 0 0 1
+EF 0 1 1
+EF 0 0 1
+
+WS 1 1
+MD 1
+“Halt!”\
+
+FC 2 2 9
+FS 2 1
+WS 2 1
+MD 2
+“Who────!?”\
+
+FC 2 2 17
+FS 2 1
+WS 2 1
+FC 1 3 1
+FS 1 1
+MD 2
+“Se...... Sen, pai......?”\
+
+FC 1 3 1
+FS 1 1
+WS 1 1
+MD 1
+“Tohno-kun......!?
+ Wh-why are you with her──”\
+
+FC 1 3 3
+FS 1 1
+WS 1 1
+MD 1
+“──Sion Eltnam. Don’t tell me, you...”\
+
+FC 2 0 3
+FS 2 1
+WS 2 1
+MD 2
+“I think you misunderstand, agent.
+ I asked for Shiki’s help, so he accompanied me.”
+ \
+
+FS 2 1
+WS 2 1
+MD 2
+ “No one forced him. As for what you’re thinking
+about, no.”
+\
+
+FS 1 1
+WS 1 1
+MD 1
+“...... Is that so? So he has nothing to do with
+you, then. So you won’t ask for his help when we
+fight.”
+\
+
+FC 2 0 7
+FS 2 1
+WS 2 1
+MD 2
+“────”\
+
+FC 2 2 11
+FS 2 1
+WS 2 1
+MD 2
+“Se, Senpai, hold on!
+ This may look like something is going on, but you
+don’t have to bring out your Black Keys like that
+all of a sudden.”\
+
+FC 1 3 1
+FS 1 1
+WS 1 1
+MD 1
+“Tohno-kun please be quiet!
+ ...... Goodness, why do you always show up in
+these bothersome situations?\
+
+MD 1
+ Or is it that you can’t resist the request of a
+cute girl?”
+\
+
+FC 2 2 17
+FS 2 1
+WS 2 1
+MD 2
+“T-that’s definitely not it!”\
+
+MD 1
+“At any rate, stand aside, Tohno-kun. I will not
+listen any longer. If you get in my way, prepare
+to be punished.”
+\
+
+FC 1 3 3
+FS 1 1
+WS 1 1
+MD 1
+“Sion Eltnam Atlasia.
+ An order has been issued by The Church to take
+you into protective custody, or failing that, to
+capture you by any means necessary.”\
+
+MD 1
+ “A similar request has been issued by the Altas
+Association. Do you have anything to say in your
+defense?”\
+
+
+FC 2 0 7
+FS 2 1
+WS 2 1
+MD 2
+“──I have nothing to say. But I will not let you
+capture me. If you try, you will be destroyed.”
+\
+
+FC 2 2 17
+FS 2 1
+WS 2 1
+MD 2
+“Yeah, saying that all of a sudden is a little──
+ \
+
+FC 2 2 11
+FS 2 1
+WS 2 1
+MD 2
+ W-wait, Sion... What did you just say!?”
+\
+
+MD 1
+“You will not comply with The Church’s orders?
+ Very well, then. As an agent of The Church, I am
+placing you under arrest.”\
+
+MD 1
+“I will make you reflect on your actions. Your
+partner will also have quite the painful
+experience.”\
+
+FC 2 2 15
+FS 2 1
+WS 2 1
+MD 2
+“Uwaaa! Senpai, why are you getting so serious!?”
+ \
+
+
+FS 1 0
+WS 1 0
+FS 2 0
+
+MS 2 2 7 0
+ Who should fight?
+    Shiki
+    Sion\
+
+WS 2 0
+
+GB 42
+
+BT 255 2 8 10
+
+ED
+
