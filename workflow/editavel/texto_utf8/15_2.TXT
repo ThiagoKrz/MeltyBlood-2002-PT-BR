@@ -56,45 +56,46 @@ FC 1 1 8
 FS 1 1
 WS 1 1
 MD 1
-“...... I bore so much shame and fought, yet to be
-defeated by Nii-san when he is so small────”\
+"...... Suportei tanta vergonha para lutar e,
+ainda assim, fui derrotada pelo Nii-san sendo ele
+tão pequeno────"\
 
 
 FC 2 2 1
 FS 2 1
 WS 2 1
 MD 2
-“That’s not it, sister.
- You were simply in a bad position to begin with.
- Well, I think you’re probably strongest when
-you’re normal.”\
+"Não é isso, irmãzinha.
+ Você só começou numa posição ruim, pra início de
+conversa. Bom, acho que você provavelmente é mais
+forte quando tá normal."\
 
 WS 2 0
 
 MD 1
-“Hmph───What kind of power up is this, stupid
-Kohaku...... you will, regret this────”\
+"Hunf─── Que tipo de fortalecimento é este,
+Kohaku idiota...... Você vai, se arrepender────"\
 
 
 FC 1 4 1
 MD 1
-“Eh? Huh? H-hey Akiha-sama, if you are going to
-collapse, do it forward, forward! Please collapse
-on Shiki-san......!”\
+"Hã? Quê? E-ei, Akiha-sama, se vai desabar, caia
+para a frente, para a frente! Por favor, caia em
+cima do Shiki-san......!"\
 
 
 FC 1 1 10
 MD 1
-“Quiet...... You are coming with me,
-Kohaku......!”\
+"Silêncio...... Você vem comigo,
+Kohaku......!"\
 
 
 FC 1 4 3
 MD 1
-“Kyaーーーー!
- Stーーーーーーーーーーーーーーーーーーー
- Oーーーーーーーーーーーーーーーーーーーー
- Pーーーーーーーーーーーーーーーー!!!!”\
+"Aah────!
+ P─────────────────────────────────────────
+ A─────────────────────────────────────────
+ R───A────────────────────────────────!!!!"\
 
 FS 1 0
 WS 1 0
@@ -108,126 +109,128 @@ GB 125
 
 WS 2 1
 MD 2
- With a large crash, G-Akiha comes tumbling down.
- The fleeing Kohaku-san gets pinned underneath.\
+ Com um grande estrondo, G-Akiha desaba no chão.
+ Kohaku-san, que tentava fugir, acaba esmagada
+embaixo dela.\
 
 FC 2 2 1
 FS 2 1
 MD 2
-“...... It’s over. It’s all over.”\
+"...... Acabou. Finalmente acabou tudo."\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- It may be over, but how does one cope with this?
+ Pode até ter acabado, mas como alguém lida com
+uma coisa dessas?
  \
 
 FC 1 0 24
 FS 1 1
 WS 1 1
 MD 1
-“...... Shiki. What is this rumbling......?”\
+"...... Shiki. Que estrondo foi este......?"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- She must have woke from Akiha collapsing.
- If she shamelessly awoke from that, then she
-probably never lost consciousness in the first
-place.\
+ Ela deve ter acordado com o tombo da Akiha.
+ Se acordou na maior cara de pau com isso, então
+provavelmente nem chegou a desmaiar de verdade.\
 
 FC 2 2 19
 FS 2 1
 WS 2 1
 MD 2
-“That was the end of the person pulling the
-strings.”\
+"Foi o fim de quem estava puxando os fios."\
 
 
 FC 1 0 20
 FS 1 1
 WS 1 1
 MD 1
-“...... I see. Then it was not a dream after
-all...... Yes, it is said the Night of Tatari is a
-nightmare, but it was quite the extraordinary
-nightmare.”\
+"...... Entendo. Então não era um sonho, afinal
+...... Sim, dizem que a Noite do TATARI é um
+pesadelo, mas este foi um pesadelo realmente
+extraordinário."\
 
 FC 2 2 17
 MD 2
-“I agree, but what do we do? Can it be fixed?”\
+"Concordo, mas o que a gente faz? Tem conserto?"\
 
 
 FC 1 0 5
 MD 1
-“It is not possible. I deal with the unknown, and
-I am unsure I wish to know.”\
+"Não é possível. Eu lido com o desconhecido, mas
+não tenho certeza se desejo conhecer isto."\
 
 FC 2 2 21
 FS 2 1
 WS 2 1
 MD 2
-“Oh man. Then we have to help Kohaku-san,
-then...... hm?”\
+"Puxa vida. Então precisamos ajudar a
+Kohaku-san...... hã?"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- With the sound of something like air escaping
-from a balloon, G-Akiha returns to just Akiha.\
+ Com um som parecido com o de ar escapando de um
+balão, G-Akiha volta a ser apenas a Akiha.\
 
 
 FC 1 0 3
 FS 1 1
 WS 1 1
 MD 1
-“.....................”\
+"....................."\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- Sion seems to be having a massive headache.
- ...... I understand how she feels, but this is
-all for the best.\
+ Sion parece estar com uma dor de cabeça
+terrível.
+ ...... Entendo o que ela sente, mas assim é
+melhor.\
 
 MD 2
- It wouldn’t be good to leave something that big
-just sleeping in the lobby, and having Akiha
-return to normal size does help out Kohaku-san who
-was trapped underneath.\
+ Não seria nada bom deixar algo daquele tamanho
+dormindo no saguão, e a Akiha voltar ao tamanho
+normal acaba ajudando a Kohaku-san que estava
+presa embaixo.\
 
 
 FS 2 0
 MD 2
-“Ah, Ahhhh...... I can’t breathe...... Akiha-sama,
-please forgive meeeeee......”\
+"Ah, aaah...... Não consigo respirar......
+Akiha-sama, por favor, me perdoeeeee......"\
 
 
 WS 1 1
 MD 1
-“...... Kohaku, I hope you are prepared......
-first, I will begin by throwing away all those
-suspicious things in your room......”\
+"...... Kohaku, espero que esteja preparada......
+Primeiro, começarei jogando fora todas aquelas
+coisas suspeitas do seu quarto......"\
 
 
 MD 2
-“Ah, anything but that...... next time, I will
-learn from this failure and perfect a breast
-enhancement drug...”\
+"Ah, tudo menos isso...... Da próxima vez, vou
+aprender com este fracasso e aperfeiçoar um
+remédio para aumentar os seios..."\
 
 
 MD 1
-“How many times must I tell you, I do not need
-that...... well, I will not be fooled again......”
+"Quantas vezes preciso repetir que não preciso
+disso...... Bem, não serei enganada novamente
+......"
  \
 
 
 MD 2
-“Oogh, next time it’ll be perfect~~~......”\
+"Ugh, da próxima vez vai ficar perfeito~~~......"\
 
 WS 1 0
 WS 2 0
@@ -236,78 +239,80 @@ FC 2 2 13
 FS 2 1
 WS 2 1
 MD 2
-“.....................”\
+"....................."\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- It seems the fight between Kohaku-san and Akiha
-is still going on.\
+ Parece que a briga entre a Kohaku-san e a Akiha
+ainda continua.\
 
 
 FC 2 2 15
 WS 2 1
 FS 2 1
 MD 2
-“...... Sion. Kohaku-san is okay now, right?”\
+"...... Sion. A Kohaku-san já está bem agora, certo?"\
 
 
 FC 1 0 6
 FS 1 1
 WS 1 1
 MD 1
-“Yes, she is no longer acting as Tatari’s antenna.
-In the first place, she was only a receiver, as a
-third party believing she was a witch was
-necessary.\
+"Sim, ela não está mais agindo como antena do
+TATARI. Em primeiro lugar, ela era apenas uma
+receptora, pois era necessário que um terceiro
+acreditasse que ela era uma bruxa.\
 
 MD 1
- ...... And with her defeat, that also fades away.
- Unfortunately, Tatari will no longer occur in
-this town.”\
+ ...... E, com a derrota dela, isso também se
+dissipa.
+ Infelizmente, o TATARI não ocorrerá mais nesta
+cidade."\
 
 
 FC 2 2 17
 FS 2 1
 WS 2 1
 MD 2
-“??? Unfortunately? What do you mean,
-unfortunately?”\
+"??? Infelizmente? Como assim, infelizmente?"\
 
 FC 1 0 5
 FS 1 1
 WS 1 1
 MD 1
-“I meant for me.
- ...... With Tatari gone, I cannot gain any
-results. I have no more reason to stay in town.”
+"Para mim, quero dizer.
+ ...... Com o desaparecimento do TATARI, não
+posso obter resultado algum. Não tenho mais
+motivo para permanecer nesta cidade."
  \
 
 
 FC 1 0 3
 MD 1
-“Shiki, I have removed the Etherlite from you.
- With this, we are no longer connected. Let us say
-goodbye.”\
+"Shiki, eu removi o Etherlite de você.
+ Com isto, não estamos mais conectados. Vamos nos
+despedir."\
 
 
 FC 2 2 1
 MD 2
-“Eh───but Sion, you still have to fulfill your
-goals, right?”\
+"Hã─── Mas, Sion, você ainda precisa cumprir o
+seu objetivo, não precisa?"\
 
 
 FC 1 0 6
 MD 1
-“It is not a matter of fulfilling, as I am now no
-longer able to fulfill them.\
+"Não é uma questão de cumprir, pois agora não
+tenho mais meios de cumpri-lo.\
 
 MD 1
- ...... It is meaningless to say I am unsatisfied.
- Time is precious, so I must be going.
- Even if it was only for a short time, I thank you
-for your help.”\
+ ...... Não há sentido em dizer que estou
+insatisfeita.
+ O tempo é precioso, portanto preciso ir.
+ Mesmo que tenha sido por pouco tempo, agradeço
+por sua ajuda."\
 
 FS 1 0 4
 WS 1 0
@@ -316,73 +321,72 @@ FC 2 2 17
 FS 2 1
 WS 2 1
 MD 2
-“Eh────wait, Sion!”\
+"Hã──── Espera, Sion!"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- Sion does not stop.
- Along with the enigmas of this summer, she
-disappears without anything being brought to
-light.\
+ Sion não para.
+ Junto com os enigmas deste verão, ela desaparece
+sem que nada tenha vindo à tona.\
 
 FC 2 2 17
 FS 2 1
 MD 2
-“...... It’s a shame, but if she says she has no
-business here...”\
+"...... É uma pena, mas se ela diz que não tem
+mais nada pra fazer aqui..."\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- I see the girl off that I spent only a short time
-with. And, behind me,\
+ Observo partir a garota com quem passei tão
+pouco tempo. E, atrás de mim,\
 
 FS 2 0
 WS 2 1
 MD 2
-“*mumble* *mumble* ...... how is this, Akiha-sama?
-With this, you can defeat that insensitive
-blockhead Shiki-san......”\
+"Mmm... mmm...... Que tal isto, Akiha-sama?
+Com isto, a senhorita pode derrotar aquele
+cabeça-dura insensível do Shiki-san......"\
 
 FS 1 0
 WS 1 1
 MD 1
-“ZZzz...... I said, I will not be taken in by your
-words, Kohaku......”\
+"Zzzz...... Eu já disse que não cairei na sua
+conversa, Kohaku......"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- The two of them hold a conversation as they talk
-in their sleep in the ruins of the lobby.\
+ As duas mantêm uma conversa falando dormindo em
+meio às ruínas do saguão.\
 
 
 FC 2 2 15
 FS 2 1
 MD 2
-“...... What a nightmare.”\
+"...... Que pesadelo."\
 
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- I make a wish.
- When they wake up, I hope they try and forget
-everything that happened.\
+ Faço um pedido.
+ Quando elas acordarem, espero que tentem
+esquecer tudo o que aconteceu.\
 WS 2 0
 
 GB 42
 
 WS 2 1
 MD 2
- Well, in the end,
- this too is
- a midsummer night’s dream─────\
+ Bom, no fim das contas,
+ isso também é
+ um sonho de uma noite de verão─────\
 
 FS 1 0
 WS 1 0

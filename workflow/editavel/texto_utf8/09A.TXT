@@ -71,7 +71,7 @@ EF 1 1 15
 
 FC 2 2 10
 MD 2
-“Gah......!”\
+"Argh......!"\
 FS 2 0
 WS 2 0
 
@@ -80,70 +80,73 @@ FC 1 3 3
 FS 1 1
 WS 1 1
 MD 1
-“Not bad. You managed to hang in there, Shiki. You
-helped me to relieve some boredom.”\
+"Nada mal. Você conseguiu aguentar firme, Shiki.
+Ajudou a aliviar um pouco do meu tédio."\
 
 MD 1
-“But, it’s time to stop playing around. I’m out of
-time, so I’ll end it here.”\
+"Mas é hora de parar de brincar. Estou sem
+tempo, então vou acabar com isso aqui."\
 
 
 FC 2 2 10
 FS 2 1
 WS 2 1
 MD 2
-“......! Run away, Sion......!”\
+"......! Fuja, Sion......!"\
 
 
 FC 2 0 24
 MD 2
-“I───I cannot, Shik...... my body, it still───”\
+"Eu───não consigo, Shik...... meu corpo,
+ainda───"\
 
 
 FC 2 2 10
 MD 2
-“Damn...... then I’ll attack again......!”\
+"Droga...... então eu ataco de novo......!"\
 
 
 FC 2 0 18
 MD 2
-“Don’t be... stupid───if you fight again, Shiki,
-your body won’t last───”\
+"Não seja... tolo───se você lutar de novo,
+Shiki, seu corpo não vai aguentar───"\
 
 
 FC 2 2 10
 MD 2
-“Idiot, it’s not time to worry about that......!
- You’re in more danger right now, Sion......!”\
+"Idiota, não é hora de se preocupar com
+isso......!
+ Você corre muito mais perigo agora, Sion......!"\
 
 
 FC 1 3 3
 MD 1
-“Oh, you don’t have to worry about that. I won’t
-kill this girl, not yet. This time will be
-special, so we will need another alchemist for the
-final decision.\
+"Ah, não precisa se preocupar com isso. Não vou
+matar esta garota, ainda não. Desta vez será
+especial, então precisaremos de outra alquimista
+para a decisão final.\
 
 MD 1
- The daughter of Eltnam will come in handy then.”
+ A filha dos Eltnam será muito útil então."
  \
 
 FC 1 3 7
 MD 1
-“So don’t worry, Shiki. I’ll only kill you.”\
+"Então não se preocupe, Shiki. Eu só vou matar
+você."\
 
 FC 2 2 10
 MD 2
-“......!”\
+"......!"\
 
 
 FC 2 0 20
 MD 2
-“Shiki......!”\
+"Shiki......!"\
 
 
 MD 1
-“Bye-bye now, Shiki.”\
+"Tchauzinho, Shiki."\
 
 FS 1 0
 WS 1 0
@@ -159,45 +162,46 @@ FC 1 3 6
 FS 1 1
 WS 1 1
 MD 1
-“Wha, what is this!?”\
+"O-o que é isso?!"\
 
 SE 2
 FC 1 4 5
 MD 1
-“────────”\
+"────────"\
 
 SE 2
 FC 1 4 7
 MD 1
-“────────”\
+"────────"\
 
 SE 1
 FC 1 4 3
 MD 1
-“Ggg───the information, has not settled.”\
+"Ggg───a informação ainda não se assentou."\
 
 MD 1
-“───I cannot believe it. In this town, there’s a
-killer more suited to Tatari than the True
-Ancestor?”\
+"───Não posso acreditar. Nesta cidade, existe um
+assassino mais adequado ao TATARI do que a
+Ancestral Original?"\
 
 MD 1
-“...... That’s rough. I thought this me would be
-the best, but it’s hard to pass up your power.
-Hmmm, which one should I choose? Which one, which
-one......”\
+"...... Que dilema. Pensei que este eu seria o
+melhor, mas é difícil recusar o seu poder.
+Hum, qual deles devo escolher? Qual deles, qual
+deles......"\
 
 
 FC 2 2 10
 FS 2 1
 WS 2 1
 MD 2
-“─────”\
+"─────"\
 
 MD 1
-“Oh, you don’t have to worry you know. Whichever
-one I choose, you’ll die here, Shiki. Yeah, I’m
-really ticked right now so I’ll kill you soon────”
+"Ah, não precisa se preocupar, sabia? Qualquer
+um que eu escolha, você morrerá aqui, Shiki.
+Sim, estou bem irritado agora, então vou
+matá-lo logo────"
  \
 
 SE 12
@@ -206,32 +210,32 @@ EF 1 0 15
 
 FC 1 3 6
 MD 1
-“Eh────?”\
+"Hã────?"\
 
 
 FC 2 0 22
 MD 2
-“Disappear, vampire......!”\
+"Desapareça, vampiro......!"\
 
 
 FC 1 4 3
 MD 1
-“Oh, a sneak attack. I meant to cut off your
-nerves, but you reconnected them? You really know
-how to use that Etherlite, don’t you?”\
+"Ora, um ataque furtivo. Eu pretendia cortar
+seus nervos, mas você os reconectou? Você sabe
+mesmo usar esse Etherlite, não é?"\
 
 MD 1
-“And, you pierced my heart from behind? I was
-really careless, wasn’t I? It’ll be hard to keep
-this body like this.”\
+"E ainda perfurou meu coração pelas costas? Fui
+mesmo descuidado, não fui? Vai ser difícil
+manter este corpo assim."\
 
 
 FC 1 4 7
 MD 1
-“────Very well.
- The True Ancestor’s capacities are superior, but
-not impossible to reach. In that case, I’ll choose
-your power.”\
+"────Muito bem.
+ As capacidades da Ancestral Original são
+superiores, mas não inalcançáveis. Nesse caso,
+escolherei o seu poder."\
 
 FS 1 0 1
 WS 1 0
@@ -262,266 +266,271 @@ WS 1 0
 FS 2 0
 WS 2 1
 MD 2
- After the vampire assuming Arcueid’s form
-disappears,
- I start to be able to move around again and an
-hour later, Sion fully recovers.\
+ Depois que o vampiro que assumiu a forma de
+Arcueid desaparece,
+ consigo voltar a me mover e, uma hora depois,
+Sion se recupera por completo.\
 
 
 FC 2 2 1
 MD 2
-“Are you okay physically, Sion?”\
+"Você está bem fisicamente, Sion?"\
 
 
 FC 1 0 0
 FS 1 1
 WS 1 1
 MD 1
-“Yes. I cannot be defeated by wounds, so you
-probably have more damage than I. I only have a
-little dizziness, so there is no need to worry.”
+"Sim. Não posso ser derrotada por ferimentos,
+então você provavelmente sofreu mais danos do
+que eu. Sinto apenas uma leve tontura, portanto
+não há motivo para preocupação."
  \
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- ...... The problem is dizziness.
- It isn’t enough to prevent body movement,
- but the problem has to do with───\
+ ...... O problema é a tontura.
+ Não chega a impedir os movimentos do corpo,
+ mas o problema tem a ver com───\
 
 
 FC 1 0 0
 FS 1 1
 WS 1 1
 MD 1
-“Shiki? Do you have any problems?
- You may have avoided any fatal wounds, but how
-are the ones you have?”\
+"Shiki? Há algum problema?
+ Você pode ter evitado ferimentos fatais, mas
+como estão os que sofreu?"\
 
 
 FC 2 2 1
 FS 2 1
 MD 2
-“Yeah, I’ll manage somehow. Most of them are just
-flesh wounds, nothing serious.”\
+"Sim, vou dar um jeito. A maioria são só
+arranhões superficiais, nada grave."\
 
 
 MD 1
-“...... I understand. For you, you would die
-quickly if you received any blows head on. That
-means you were able to redirect all those
-attacks.”\
+"...... Entendo. No seu caso, você morreria
+rapidamente se recebesse qualquer golpe em
+cheio. Isso significa que conseguiu desviar
+todos aqueles ataques."\
 
 
 MD 2
-“...... Well, something like that. I wasn’t able
-to do it that well every time───but that doesn’t
-really matter. There’s some things we do have to
-talk about.”\
+"...... Bem, algo assim. Não consegui fazer isso
+tão bem todas as vezes───mas não importa.
+Tem algumas coisas que precisamos conversar."\
 
 
 MD 1
-“Things, such as what?”\
+"Coisas como o quê?"\
 
 
 MD 2
-“That vampire from before. Do you two know each
-other? You called it Tatari.”\
+"Aquele vampiro de antes. Vocês dois se
+conhecem? Você o chamou de TATARI."\
 
 FC 1 0 3
 MD 1
-“It is not a matter of knowing each other. I only
-encountered Tatari once before.”\
+"Não se trata de nos conhecermos. Eu só
+encontrei o TATARI uma única vez antes."\
 
 
 MD 2
-“So you know what the heck that is?”\
+"Então você sabe que diabos é aquilo?"\
 
 
 MD 1
-“Yes. That is the Dead Apostle named Tatari and
-the rumored vampire you are looking for.”\
+"Sim. Aquele é o Apóstolo Morto chamado TATARI
+e o vampiro dos boatos que você está
+procurando."\
 
 
 FC 2 2 17
 MD 2
-“That was!? ...... you mean, Arcueid is the one
-that rumors are being made about!?\
+"Aquilo era?! ...... Quer dizer que é sobre a
+Arcueid que os boatos estão circulando?!\
 
 MD 2
- Well, of course it’s not the real Arcueid, but
-that fake Arcueid. It really was just like Arcueid
-though.”\
+ Bem, claro que não é a Arcueid de verdade, e
+sim aquela Arcueid falsa. Mesmo assim, era
+realmente idêntica à Arcueid."\
 
 
 MD 1
-“No, you have it backwards. The rumored vampire is
-Arcueid, so Tatari became Arcueid Brunestud.”\
+"Não, você entendeu ao contrário. O vampiro dos
+boatos é Arcueid, por isso o TATARI se tornou
+Arcueid Brunestud."\
 
 
 FC 2 2 21
 MD 2
-“Eh? (Sorry Sion, I’m totally confused.)”\
+"Hã? (Desculpe, Sion, estou totalmente confuso.)"\
 
 FC 1 0 6
 MD 1
-“In other words, Tatari is a Dead Apostle that
-dons the largest curse within a closed area. In
-simpler terms, one who makes rumors into reality.
+"Em outras palavras, o TATARI é um Apóstolo
+Morto que veste a maior maldição de uma área
+fechada. Em termos mais simples, alguém que
+transforma boatos em realidade.
  \
 
 MD 1
- Widespread rumors gradually start to feel real.
- Such as when you believed in the rumor that there
-is a killer in the park, you mistook these things
-for bodies.”\
+ Boatos disseminados gradualmente começam a
+parecer reais.
+ Assim como, quando você acreditou no boato de
+que havia um assassino no parque, confundiu
+essas coisas com cadáveres."\
 
 
 FC 2 2 11
 MD 2
-“Eh...... Whaaaat!? What is this, just scattered
-trash bags!?
- The dead bodies and blood was nothing more than
-trash───!?”\
+"Hã...... O quêêê?! O que é isso, são só sacos
+de lixo espalhados?!
+ Os cadáveres e o sangue não passavam de
+lixo───?!"\
 
 FC 1 0 3
 MD 1
-“Yes. When a rumor collects enough momentum, the
-probability of it becoming real increases until it
-reaches a certain point and it becomes Tatari.\
+"Sim. Quando um boato ganha força suficiente, a
+probabilidade de ele se tornar real aumenta até
+atingir certo ponto e se tornar o TATARI.\
 
 MD 1
- Tatari probably became the True Ancestor because
-many people believed the rumor about the killer
-being a blonde vampire.\
+ O TATARI provavelmente se tornou a Ancestral
+Original porque muitas pessoas acreditaram no
+boato de que o assassino era uma vampira loira.\
 
 MD 1 1
- Of course, the True Ancestor really did not kill
-anyone.
- Consequently, Tatari has yet to kill anyone.\
+ É claro que a Ancestral Original não matou
+ninguém de verdade.
+ Consequentemente, o TATARI ainda não matou
+ninguém.\
 
 MD 1
- Until the complete realization of a rumor, Tatari
-cannot truly resemble the rumor.”\
+ Até a concretização completa de um boato, o
+TATARI não pode realmente se assemelhar a ele."\
 
 FC 2 2 15
 MD 2
-“...... So it just makes copies of others? It’s a
-pretty troublesome guy. You seem to know a lot,
-Sion.”\
+"...... Então ele só faz cópias dos outros? É um
+cara bem problemático. Você parece saber muita
+coisa, Sion."\
 
 MD 1
-“────I have done a lot of research on vampires, so
-I at least know about the Dead Apostles.”\
+"────Realizei muitas pesquisas sobre vampiros,
+então ao menos conheço os Apóstolos Mortos."\
 
 FC 2 2 1
 MD 2
-“.....................”\
+"....................."\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- Perhaps.
- It seems like there may be another reason why
-Sion knows about Tatari...... I have to figure it
-out.\
+ Talvez.
+ Parece haver outro motivo para Sion saber tanto
+sobre o TATARI...... Preciso descobrir qual é.\
 
 
 FC 2 2 1
 FS 2 1
 WS 2 1
 MD 2
-“Sion. You and that vampire...”\
+"Sion. Você e aquele vampiro..."\
 
 
 FC 1 0 7
 FS 1 1
 WS 1 1
 MD 1
-“──More importantly, I have to warn you, Shiki.
-Unfortunately, Tatari did not choose the True
-Ancestor, but an irregular like you.\
+"──Mais importante, preciso alertá-lo, Shiki.
+Infelizmente, o TATARI não escolheu a Ancestral
+Original, mas um elemento irregular como você.\
 
 MD 1
- ...... No, ‘choose’ is not the correct word. Tatari
-does not have the power to do that.”\
+ ...... Não, 'escolher' não é a palavra correta.
+O TATARI não possui poder para fazer isso."\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- Sion exhales in utter exhaustion.\
+ Sion solta um suspiro de completa exaustão.\
 
 
 FC 2 2 11
 FS 2 1
 WS 2 1
 MD 2
-“Eh? Choose me? For what?”\
+"Hã? Me escolher? Para quê?"\
 
 FC 1 0 5
 FS 1 1
 WS 1 1
 MD 1
-“The vampire chose you. It wanted not a True
-Ancestor who does not drink blood, but a true
-killer.\
+"O vampiro escolheu você. Ele não queria uma
+Ancestral Original que não bebe sangue, mas um
+verdadeiro assassino.\
 
 MD 1
- Tatari is a Dead Apostle that emerges from rumor
-and information.
- If Tatari copies the killer named Shiki, many
-people will die.”\
+ O TATARI é um Apóstolo Morto que emerge de
+boatos e informações.
+ Se o TATARI copiar o assassino chamado Shiki,
+muitas pessoas morrerão."\
 
 
 FC 2 2 17
 MD 2
-“Copies Shiki───you mean, Roa SHIKI!?”\
+"Copiar Shiki───você quer dizer o SHIKI, o
+Roa?!"\
 
 FC 1 0 3
 MD 1
-“Not Roa. Maybe the rumors are based on the
-vampire Roa, but the one believed to be the killer
-is you. Even you fear the possibility of you
-becoming a killer.\
+"Não Roa. Talvez os boatos tenham origem no
+vampiro Roa, mas quem acreditam ser o assassino
+é você. Até você mesmo teme a possibilidade de
+se tornar um assassino.\
 
 MD 1
- The more a rumor spreads, the more people will
-fear.
- Tatari uses that pattern to find an easy form to
-assume.\
+ Quanto mais um boato se espalha, maior é o medo
+das pessoas.
+ O TATARI usa esse padrão para encontrar uma
+forma fácil de assumir.\
 
 MD 1
- Once someone is killed, those rumors will become
-completely true.”\
+ Assim que alguém for morto, esses boatos se
+tornarão completamente reais."\
 
 
 FC 2 2 15
 MD 2
-“Li-like I would let that happen! Sion, you really
-know a lot about him, so you know where he went,
-right!?”\
+"C-como se eu fosse deixar isso acontecer! Sion,
+você sabe mesmo muita coisa sobre ele, então
+sabe para onde ele foi, não sabe?!"\
 
 
 FC 1 0 0
 MD 1
-“I cannot say it will for sure happen, but if
-Tatari wishes to become ‘Shikiller’, it will have
-to go where he is recorded the most vividly.”\
+"Não posso afirmar com certeza, mas, se o TATARI
+deseja se tornar 'o assassino Shiki', terá que
+ir aonde ele está registrado com mais nitidez."\
 
 
 FC 2 2 1
 MD 2
-“Where he is recorded most vividly───”\
+"Onde ele está registrado com mais nitidez───"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- In other words, where he appeared the most.
- That means───\
+ Em outras palavras, onde ele mais apareceu.
+ Isso significa───\
 
 WS 2 0
 GB 42 60 1
@@ -536,126 +545,130 @@ WS 1 0
 FS 2 0
 WS 2 1
 MD 2
- We run to the back alley.\
+ Corremos até o beco.\
 
 MD 2
- No one is around.
- As usual, it is totally quiet.
- The hot summer night air flows through this
-place.\
+ Não há ninguém por perto.
+ Como sempre, o silêncio é absoluto.
+ O ar quente da noite de verão sopra por este
+lugar.\
 
 MD 2
- Right there, in the middle of it all,
- like a chick emerging from an egg, it stands
-there covered in viscous night.\
+ Bem ali, no meio de tudo,
+ como um filhote rompendo a casca do ovo, ele se
+ergue coberto pela noite viscosa.\
 
 
 FC 2 2 6
 FS 2 1
 WS 2 1
 MD 2
-“────”\
+"────"\
 
 
 FC 2 0 22
 MD 2
-“───I knew it. You chose that instead of the True
-Ancestor, Tatari.”\
+"───Eu sabia. Você escolheu isso em vez da
+Ancestral Original, TATARI."\
 
 
 FC 1 5 29
 FS 1 1
 WS 1 1
 MD 1 1
-“Yeah. I don’t know what you think of this
-nonsense, but soon these eyes will be god-like.\
+"Sim. Não sei o que você pensa deste disparate,
+mas em breve estes olhos serão divinos.\
 
 MD 1
- It’s too much for the vampire Tatari that prefers
-blood, but isn’t it human to want to try things at
-least once?”\
+ É demais para o vampiro TATARI, que prefere
+sangue, mas não é humano querer experimentar
+algo ao menos uma vez?"\
 
 
 FC 2 0 3
 MD 2
-“Foolish. Like that, you cannot reach your goal.
-You will run away from your ultimate goal for just
-momentary pleasure?”\
+"Tolo. Desse modo, você não poderá alcançar seu
+objetivo. Vai fugir da sua meta suprema apenas
+por um prazer momentâneo?"\
 
 
 MD 1
-“Hmph. Easy for you to say. Certainly this time is
-the best yet. I will not have this opportunity
-again. But, that is not to say never.”\
+"Hunf. Fácil para você falar. Certamente esta é
+a melhor oportunidade até agora. Não terei outra
+igual. Contudo, isso não significa nunca."\
 
 MD 1 1
-“This time I will enjoy the Mystic Eyes of Death
-Perception, and next time I will pursue my goal as
-Tatari. I am beyond a life span.\
+"Desta vez desfrutarei dos Olhos Místicos de
+Percepção da Morte, e na próxima buscarei meu
+objetivo como TATARI. Estou além do tempo de
+vida mortal.\
 
 MD 1
- With an endless future ahead of me, I can have an
-even better chance later on.”\
+ Com um futuro infindável à minha frente, posso
+ter uma chance ainda melhor mais adiante."\
 
 
 MD 2
-“So, you are just wasting this chance?”\
+"Então você vai simplesmente desperdiçar esta
+oportunidade?"\
 
 
 MD 1
-“No. For me, everything is sacrificial.  
- That is why I will still enjoy this stage.\
+"Não. Para mim, tudo é sacrifício.
+ É por isso que ainda vou saborear este palco.\
 
 MD 1 1
- Above all else, this lead role is quite rare.
-While not a famous star, it is one no one else can
-play.\
+ Acima de tudo, este papel principal é bastante
+raro. Embora não seja uma estrela famosa, é um
+papel que ninguém mais pode interpretar.\
 
 MD 1
- ...... No, no. There will never again be someone
-so specialized in ‘killing’!”\
+ ...... Não, não. Jamais existirá outra vez
+alguém tão especializado em 'matar'!"\
 
 
 FC 2 2 6
 MD 2
-“────────”\
+"────────"\
 
 
 MD 1
-“I have decided. This is unfortunate Sion, but I
-have to dismantle you here.
- I’m a vampire, so I have to kill everyone I come
-across.”\
+"Está decidido. É uma pena, Sion, mas terei que
+desmembrar você aqui.
+ Sou um vampiro, então preciso matar todos que
+cruzarem o meu caminho."\
 
 
 FC 2 2 26
 MD 2
-“...... Hmph. Not only my appearance, but my voice
-too? But inside, you’re the worst. I guess this is
-what they mean by a poor copying job.”\
+"...... Hunf. Não só a minha aparência, mas a
+minha voz também? Só que por dentro você é o
+pior tipo. Acho que é isso que chamam de cópia
+malfeita."\
 
 
 MD 1
-“Hey, that’s no way to talk, Tohno Shiki.
- I feel some danger now. Are you thinking of
-something not too good?”\
+"Ora, que modos são esses, Tohno Shiki?
+ Sinto certo perigo agora. Está pensando em algo
+nada agradável?"\
 
 
 MD 2
-“............. If you’re my copy, then you should
-know what I’m thinking.”\
+"............. Se você é a minha cópia, então
+deve saber o que estou pensando."\
 
 MD 1
-“Hahahahahahaha! I see, the real Shiki is great!
- Let’s do it then.
- We have to clash.
- The end will be swift, won’t it!?”\
+"Hahahahahahaha! Entendo, o verdadeiro Shiki é
+magnífico!
+ Vamos lá, então.
+ Precisamos nos enfrentar.
+ O fim será rápido, não será?!"\
 
 
 FC 2 2 6
 MD 2
-“Sion, don’t interfere.
- I’ll───sing his requiem right here!”\
+"Sion, não interfira.
+ Eu───vou entoar o réquiem dele bem aqui!"\
 
 FS 1 0
 WS 1 0

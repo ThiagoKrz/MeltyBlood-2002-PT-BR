@@ -47,7 +47,7 @@ FC 1 1 2
 FS 1 1
 WS 1 1
 MD 1
-“If I hit you, you might die!”\
+"Se eu te acertar, você pode morrer!"\
 
 SE 17
 EF 0 1 1
@@ -61,43 +61,45 @@ WS 1 0
 
 WS 2 1
 MD 2
-“Gahh!\
+"Gah!"\
 WS 2 0
 
 GB 42 30 2
 
 WS 2 1
 MD 2
- I fly through the air.
- I slam into the wall and accompany Kohaku-san as
-a wall decoration.\
+ Sou arremessado pelo ar.
+ Bato com tudo na parede e faço companhia à
+Kohaku-san como decoração.\
 
 MD 2
- ...... But, Miyako-chan......
- You shouldn’t ever have to warn your brother that
-he might die if you hit him.\
+ ...... Poxa, Miyako-chan......
+ Você nunca deveria ter que avisar seu irmão de
+que ele pode morrer se você acertar.\
 
 
 FC 1 1 1
 FS 1 1
 WS 1 1
 MD 1
-“I did it! So, let’s go back, Onii-chan. Since I
-won, you have to spend all summer break with me!”
+"Consegui! Então vamos voltar, Onii-chan. Como eu
+venci, você tem que passar as férias de verão
+inteiras comigo!"
  \
 WS 1 0
 FS 1 0
 
 MD 2
- I’m forcefully dragged off.\
+ Sou arrastado à força.\
 WS 2 0
 GB 43 60 1
 
 WS 2 1
 MD 2
- ...... But, sorry Miyako-chan.
- With these wounds, I think all I can do is spend
-my summer break peacefully in bed......\
+ ...... Mas desculpa, Miyako-chan.
+ Com esses ferimentos, acho que tudo o que vou
+conseguir fazer é passar as férias de verão
+sossegado na cama......\
 
 
 WS 2 0

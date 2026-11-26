@@ -74,17 +74,17 @@ FC 2 0 20
 FS 2 1
 WS 2 1
 MD 2
-“Tchh......!”\
+"Tsc......!"\
 
 
 FC 1 4 0
 FS 1 1
 WS 1 1
 MD 1
-“You fought well, Sion Eltnam.
- But, that is as far as you go.
- No matter how hard you work your mind, your body
-is at its limit, is it not?”\
+"Você lutou bem, Sion Eltnam.
+ Mas é até aqui que você chega.
+ Por mais que force a sua mente, o seu corpo
+chegou ao limite, não é mesmo?"\
 
 
 
@@ -92,11 +92,11 @@ FC 2 0 24
 FS 2 1
 WS 2 1
 MD 2
-“────Aah, Hahh────”\
+"────Aah, haah────"\
 
 MD 1
-“Farewell. Your fruitless effort was much
-appreciated.”\
+"Adeus. Seu esforço infrutífero foi muito
+apreciado."\
 
 FS 1 0
 WS 1 0
@@ -107,7 +107,7 @@ GB 42
 
 WS 2 1
 MD 2
- ...... I’m, losing consciousness.\
+ ...... Estou perdendo a consciência.\
 
 FS 1 0
 WS 1 0
@@ -117,13 +117,13 @@ GB 43 30
 
 WS 2 1
 MD 2
- This is the end.
- This is where I end.\
+ Este é o fim.
+ É aqui que eu termino.\
 
 MD 2
- ...... I should have no regrets.
- Because, I finally found the answer I was looking
-for after all my calculations────\
+ ...... Eu não deveria ter arrependimentos.
+ Pois finalmente encontrei a resposta que
+procurava depois de todos os meus cálculos────\
 
 WS 2 0
 
@@ -140,17 +140,17 @@ WS 1 1
 FS 2 0
 WS 2 0
 MD 1
-“───You.
- Not once, but twice you dare to face me?”\
+"───Você.
+ Não uma, mas duas vezes você ousa me enfrentar?"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 WS 2 1
 MD 2
-“That’s my line.
- Not appearing just once, but twice?
- There’s no place for you here.”\
+"Essa fala é minha.
+ Aparecer não só uma, mas duas vezes?
+ Não há lugar para você aqui."\
 
 WS 2 0
 
@@ -163,13 +163,13 @@ FS 2 0
 WS 2 1
 
 MD 2
- Ah, I’m watching another dream.
- This has to be a waking dream.\
+ Ah, estou vendo mais um sonho.
+ Isto só pode ser um sonho acordado.\
 
 MD 2
- ...... I think, I think I am a little lucky.
- Because at the very end, I get to see the dream I
-longed for the most───\
+ ...... Acho... acho que tenho um pouco de sorte.
+ Porque, bem no final, consigo ver o sonho que eu
+mais desejava───\
 FS 1 0
 WS 1 0
 FS 2 0

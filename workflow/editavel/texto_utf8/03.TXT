@@ -66,45 +66,44 @@ FS 2 1
 WS 2 1
 
 MD 2
-“sstt......!”\
+"Tsc......!"\
 
 FC 1 0 3
 FS 1 1
 WS 1 1
 MD 1
-“Battle finished. Fourth, sixth thought processes
-halted.”\
+"Batalha encerrada. Quarto e sexto processos de
+pensamento interrompidos."\
 
 
 FC 1 0 5
 MD 1
-“Results compiled. Your choices in combat are
-rated at merely 70. Even if you possess the
-ability to inflict instant death, your tactics are
-still easily predicted.”\
+"Resultados compilados. Suas escolhas em combate
+recebem nota de apenas 70. Mesmo possuindo a
+habilidade de infligir morte instantânea, suas
+táticas ainda são facilmente previsíveis."\
 
 MD 2
-“Damn...... What do you want!?”\
+"Droga...... O que você quer!?"\
 
 FC 1 0 3
 MD 1
-“I do not intend to harm you any further. Did you
-not notice something different? ...... Your
-intuition was correct.\
+"Não pretendo feri-lo ainda mais. Não notou algo
+diferente? ...... Sua intuição estava correta.\
 
 MD 1
- Just as you felt, my method of fighting is
-entirely different from those you have faced
-before.”\
+ Assim como sentiu, meu método de luta é
+completamente diferente daqueles que você
+enfrentou antes."\
 
 MD 2
-“────”\
+"────"\
 
 MD 1
-“You must stop resisting. I have no interest in
-taking your life. I require you in my
-calculations, so if you do not resist, you will
-not be hurt.”\
+"Deve parar de resistir. Não tenho interesse em
+tirar sua vida. Preciso de você nos meus
+cálculos, portanto, se não resistir, não será
+ferido."\
 
 
 FS 1 0
@@ -115,538 +114,547 @@ EF 0 0 1
 
 FC 2 2 16
 MD 2
-“Eh───Hey, don’t touch people’s heads like that!”
- \
+"Hã───Ei, não saia tocando na cabeça dos outros
+assim!"\
 
 FS 1 1
 WS 1 1
 
 MD 1
-“Please calm down. Did I not say I would not harm
-you? All I did was connect my Etherlite to your
-brain.”\
+"Por favor, acalme-se. Não disse que não o
+machucaria? Tudo o que fiz foi conectar minha
+Etherlite ao seu cérebro."\
 
 
 FC 2 2 18
 MD 2
-“Huh......? Co-connect to my brain? What the
-heck......?”\
+"Hã......? Co-conectar ao meu cérebro? Que
+diabos......?"\
 
 MD 1
-“The artificial nervous system called Etherlite.
- In terms you can understand, a filament only one
-micron thick.\
+"O sistema nervoso artificial chamado Etherlite.
+Em termos que possa compreender, é um filamento
+de apenas um mícron de espessura.\
 
 MD 1
- Think of it as a thread you cannot see using the
-naked eye.”\
+ Pense nisso como um fio que não se pode
+enxergar a olho nu."\
 
 FC 2 2 12
 MD 2
-“......!”\
+"......!"\
 
 FC 2 2 16
 MD 2
-“...... No way. I do feel something strange on my
-temple, but that───”\
+"...... Não pode ser. Eu sinto mesmo algo
+estranho na têmpora, mas isso───"\
 
 MD 1
-“Yes. Upon contact with your skin, it seeks out
-your nerves and fuses with them.\
+"Sim. Ao entrar em contato com sua pele, ela
+busca seus nervos e se funde a eles.\
 
 MD 1
- The maximum range is 5,000 meters, so it is a
-simple matter for it to fill your entire body.”\
+ O alcance máximo é de 5.000 metros, portanto é
+uma tarefa simples para ela percorrer todo o
+seu corpo."\
 
 FC 1 0 5
 MD 1 1
-“No further explanation is needed to understand,
-correct? I have hacked your mind and body.
- From now on, I will control your actions.\
+"Nenhuma explicação adicional é necessária para
+compreender, correto? Hackeei sua mente e seu
+corpo. A partir de agora, controlarei suas
+ações.\
 
 MD 1
- I assume there are no objections, Tohno Shiki?”
- \
+ Presumo que não haja objeções, Tohno Shiki?"\
 
 FC 2 2 16
 MD 2
-“...... No objections!? Like hell there aren’t,
-you idiot! I don’t know who you are, but are you
-crazy!?”\
+"...... Sem objeções!? É claro que há objeções,
+sua idiota! Não sei quem você é, mas ficou
+maluca!?"\
 
 FC 1 0 3
 MD 1
-“How rude. I am trying to hold a civilized
-conversation.
- Tohno Shiki, please correct yourself.”\
+"Que grosseria. Estou tentando manter uma
+conversa civilizada. Tohno Shiki, por favor,
+corrija-se."\
 
 FC 2 2 8
 MD 2
-“Correct myself? Are you stupid!? First you attack
-me and now you want to control me!? If you’re
-sane, then that makes me the crazy one.\
+"Me corrigir? Você é idiota!? Primeiro me ataca
+e agora quer me controlar!? Se você está sã,
+então quem enlouqueceu fui eu.\
 
 MD 2
- Seriously, you’re as ridiculously random as
-Arcueid. No, you’re even worse of a random
-bastard!”\
+ Sério, você é tão absurdamente sem noção quanto
+a Arcueid. Não, você é um desgraçado sem noção
+ainda pior!"\
 
 FC 1 0 7
 MD 1
-“Ra-random────!?”\
+"Se-sem noção────!?"\
 
 FC 1 0 8
 MD 1
-“You are calling me random!? How superficial your
-knowledge must be for you to proclaim the actions
-of an alchemist like myself as random!\
+"Está me chamando de sem noção!? Quão
+superficial deve ser seu conhecimento para
+classificar as ações de uma alquimista como eu
+de sem noção!\
 
 MD 1
-No, to use the term random so senselessly is
-evidence of that probability! Yes, as you say, I
-cannot but think that you are the one who has gone
-crazy!”\
+Não, empregar tal termo de maneira tão leviana é
+prova dessa probabilidade! Sim, como você mesmo
+disse, não posso deixar de concluir que foi você
+quem enlouqueceu!"\
 
 FC 2 2 24
 MD 2
-“Eh────huh?”\
+"Hã────quê?"\
 
 MD 1 1
-“Correct yourself! I am Sion Eltnam Atlasia, an
-alchemist of the Atlas Academy where all knowledge
-is accumulated and stored! What an insult.\
+"Corrija-se! Eu sou Sion Eltnam Atlasia, uma
+alquimista do Instituto Atlas, onde todo o
+conhecimento é acumulado e preservado! Que
+insulto.\
 
 MD 1
- There is no one who can match my speed of thought
-and rational knowledge acquisition!\
+ Não existe ninguém capaz de igualar minha
+velocidade de pensamento e aquisição racional
+de conhecimento!\
 
 MD 1
-Do you understand, Tohno Shiki? I am not a man,
-but a woman! In your rough terms, you should not
-call me a random bastard, but a whore!”\
+Compreende, Tohno Shiki? Não sou um homem, mas
+uma mulher! Nos seus termos grosseiros, não
+deveria me chamar de desgraçado sem noção, mas
+de vagabunda!"\
 
 
 FC 2 2 13
 MD 2
-“────────”\
+"────────"\
 
 FC 1 0 7
 MD 1 1
-“Let me warn you, is your behavior not unnatural?
- \
+"Deixe-me adverti-lo: seu comportamento não é
+antinatural?\
 
 MD 1
- I have gathered information from the past year
-from you and all you have done is proceed from one
-engagement of low victory probability to another!
- \
+ Reuni informações suas do último ano e tudo o
+que fez foi passar de um combate de baixa
+probabilidade de vitória para outro!\
 
 MD 1
-It is so amazing, it is enough to almost make one
-cry! How Tohno Shiki has been able to survive this
-long... it can only be a miracle────”\
+É tão espantoso que quase faz chorar! Como Tohno
+Shiki conseguiu sobreviver até agora... só pode
+ser um milagre────"\
 
 MD 2
-“────────(Whoa)”\
+"────────(Nossa)"\
 
 FC 1 0 9
 MD 1
-“Ah────────”\
+"Ah────────"\
 
 FC 1 0 7
 MD 1
-“───Back to the main topic.
- Tohno Shiki, I will have your cooperation with my
-research. I respect your right to choose, but
-please do not consider refusing.\
+"───Voltando ao assunto principal. Tohno Shiki,
+contarei com sua cooperação em minha pesquisa.
+Respeito seu direito de escolha, mas, por favor,
+não cogite recusar.\
 
 MD 1
- I now have control of most of your nerves, so if
-you disobey, I may be forced to hurt you.”\
+ Agora detenho o controle da maioria dos seus
+nervos; portanto, se desobedecer, posso ser
+forçada a machucá-lo."\
 
 FC 2 2 15
 MD 2
-“Eh, well────(WHOA) uh, what do you mean?”\
+"Hã, bem────(NOSSA) ér, como assim?"\
 
 
 MD 1
-“Do you not understand? I am saying I will fry
-your nerves if you do not listen. I have no qualms
-about sending electricity along this Etherlite to
-fry your brain.”\
+"Não compreende? Estou dizendo que fritarei seus
+nervos caso não me escute. Não tenho escrúpulos
+em enviar eletricidade por esta Etherlite para
+fritar seu cérebro."\
 
 MD 2
-“...... (Stupid. In that case, all I have to do is
-cut it. I may not be able to see it with the naked
-eye, but if I take off my glasses......) ......”
- \
+"...... (Idiota. Nesse caso, é só eu cortar.
+Posso não enxergar a olho nu, mas se eu tirar os
+óculos......) ......"\
 
 FC 1 0 6
 MD 1
-“I advise against it. If you cut the Etherlite,
-your entire body will burn. The Etherlite is now a
-part of your nervous system.\
+"Desaconselho tal ato. Se cortar a Etherlite,
+seu corpo inteiro queimará. A Etherlite agora
+faz parte do seu sistema nervoso.\
 
 FC 1 0 5
 MD 1 1
- ...... Yes, while this may not be effective
-against the True Ancestor, it is quite effective
-against humans.\
+ ...... Sim, embora isso possa não surtir efeito
+contra a Ancestral Original, é bastante eficaz
+contra humanos.\
 
 MD 1
- Before nerve damage ensues, you would probably
-die from the pain.”\
+ Antes mesmo que o dano neural se instale, você
+provavelmente morreria de dor."\
 
 FC 2 2 23
 MD 2
-“What────just now, what did you──”\
+"O quê────agora mesmo, o que você──"\
 
 FC 1 0 0
 MD 1 1
-“I read your thoughts.
- The Etherlite is connected to your brain, so no
-matter what you think, I can read it.\
+"Li seus pensamentos. A Etherlite está conectada
+ao seu cérebro; logo, não importa o que pense,
+eu consigo ler.\
 
 MD 1
- Well, I am able to read subjects and verbs minus
-the conjunctions, at least.”\
+ Bem, consigo ler sujeitos e verbos sem as
+conjunções, ao menos."\
 
 FC 2 2 17
 MD 2
-“...... Uwaa, that’s amazing. Then, this──”
-(Um, why do I always get involved in things like
-this?)\
+"...... Uau, isso é incrível. Então, isso──"
+(Ér, por que eu sempre me meto em coisas assim?)\
 
 FC 1 0 6
 MD 1
-“Do not misunderstand me. I do not intend to force
-you. Our goals are the same, so I propose a mutual
-relationship to achieve our objectives.”\
+"Não me entenda mal. Não pretendo forçá-lo.
+Nossos objetivos são os mesmos, portanto
+proponho uma relação mútua para alcançá-los."\
 
 FC 2 2 15
 MD 2
-“......? Work together to achieve our
-objectives......?”\
+"......? Trabalhar juntos para alcançar nossos
+objetivos......?"\
 
 FC 1 0 3
 MD 1
-“Yes. Our goals overlap somewhat. Otherwise, we
-would not be negotiating like this.”\
+"Sim. Nossos objetivos coincidem em parte. Do
+contrário, não estaríamos negociando desta
+maneira."\
 
 
 MD 2
-“...... Speak for yourself. You can’t call this
-negotiation.”\
+"...... Fale por si mesma. Não dá para chamar
+isso de negociação."\
 
 
 MD 1
-“I only chose the method with the best chance of
-success. This was the most suitable method to
-achieve your cooperation.”\
+"Apenas escolhi o método com a maior
+probabilidade de sucesso. Este era o meio mais
+adequado para obter sua cooperação."\
 
 MD 1 1
-“Well, you must be well-rested by now.\
+"Pois bem, já deve ter descansado o suficiente.\
 
 MD 1
- My method of fighting is to chip away the
-opponent’s fighting strength, not like the method
-of chipping away the opponent’s body that you all
-employ.”\
+ Meu método de combate consiste em minar a
+capacidade de luta do oponente, ao contrário do
+método de retalhar o corpo do adversário que
+vocês empregam."\
 
 
 FC 2 2 1
 MD 2
-“...... You got a point. If it wasn’t for that
-strange string, I would have run away by now.”\
+"...... Você tem razão. Se não fosse por esse
+fio estranho, eu já teria fugido."\
 
 MD 1
-“I do not mind. Once connected, it cannot be
-removed except by me. Wherever you go, it will
-follow.”\
+"Não me importo. Uma vez conectada, não pode ser
+removida por ninguém além de mim. Para onde quer
+que vá, ela o seguirá."\
 
 FC 2 2 19
 MD 2
-“Yeah, yeah. That’s what I thought.”\
+"É, é. Imaginei mesmo."\
 
 FC 2 2 1
 FS 2 1
 MD 2
-“Well? What’s this about us cooperating?”\
+"E então? Que história é essa de cooperarmos?"\
 
 
 MD 1
-“It is as it sounds──have you changed your mind?
-You were disparaging me earlier, so for you to
-listen to me attentively now......”\
+"Exatamente como parece──mudou de ideia? Estava
+me depreciando há pouco, e agora me escuta com
+atenção......"\
 
 MD 2
-“All I can do is listen, right?
- And, well, your methods are a little rough, but
-you have been polite. I guess I can hear you out.
- \
+"Só me resta ouvir, não é? E, bem, seus métodos
+são meio bruscos, mas você tem sido educada.
+Acho que posso escutar o que tem a dizer.\
 
 MD 2
- You didn’t finish me off, and you do seem
-sincerely interested in talking it over.
- ...... And, well, you don’t seem like a bad
-person.”\
+ Você não acabou comigo e parece sinceramente
+interessada em conversar. ...... E, bem, não
+parece ser uma má pessoa."\
 
 
 FC 1 0 0
 MD 1 1
-“I did not attack you while you were down because
-you might have used a very strong
-counterattack...... But if you wish to view it
-that way, it is just as well.\
+"Não o ataquei enquanto estava caído porque você
+poderia desferir um contra-ataque muito
+forte...... Mas, se deseja enxergar dessa forma,
+tanto melhor.\
 
 MD 1
- It is meaningless for me to offer another point
-of view.”\
+ Não há sentido em oferecer outro ponto de
+vista."\
 
 MD 1
-“Then, I will be concise.
- My goal is to discover a cure for vampirism.\
+"Então, serei concisa. Meu objetivo é descobrir
+uma cura para o vampirismo.\
 
 MD 1
- I wish to obtain data from the vampires in this
-area. Such as a member of the True Ancestors, the
-origin of the Dead Apostles.”\
+ Desejo obter dados dos vampiros desta região.
+Como um membro dos Ancestrais Originais, a
+origem dos Apóstolos Mortos."\
 
 
 FC 2 2 17
 MD 2
-“Eh...... True Ancestor... you mean Arcueid?”\
+"Hã...... Ancestral Original... você quer dizer
+a Arcueid?"\
 
 MD 1
-“Yes. She is the last of the True Ancestors.\
+"Sim. Ela é a última dos Ancestrais Originais.\
 
 MD 1
- ...... Correction, there may still exist some
-lower members of the True Ancestors, but what I
-need is the data of True Ancestor royalty from
-Arcueid Brunestud.”\
+ ...... Correção: ainda podem existir alguns
+membros inferiores dos Ancestrais Originais,
+mas o que necessito são os dados da realeza
+Ancestral Original de Arcueid Brunestud."\
 
 FC 2 2 7
 MD 2
-“Data from Arcueid...... you want to make her into
-a guinea pig or something?”\
+"Dados da Arcueid...... você quer transformá-la
+em cobaia ou algo assim?"\
 
 FC 1 0 7
 MD 1
-“Of course not. You of all people know full well
-that is not possible.\
+"Evidentemente que não. Você, mais do que
+ninguém, sabe perfeitamente que isso não é
+possível.\
 
 MD 1
- I seek only the aid of the True Ancestor. I wish
-to examine her blood, body and fluids to
-understand more about the vampiric impulse.\
+ Busco apenas o auxílio da Ancestral Original.
+Desejo examinar seu sangue, corpo e fluidos
+para compreender melhor o impulso vampírico.\
 
 MD 1
- If possible, I would like a full week, but that
-may be more difficult than finding a cure. If she
-does help me, it would only be because you are
-cooperating with me.”\
+ Se possível, gostaria de uma semana inteira,
+mas isso pode ser mais difícil do que encontrar
+uma cura. Se ela vier a me ajudar, será
+unicamente porque você está cooperando comigo."\
 
 FC 2 2 17
 MD 2
-“? Why do you think she would help me if I’m with
-you?”\
+"? Por que acha que ela me ajudaria se eu
+estiver com você?"\
 
 
 FC 1 0 9
 MD 1
-“That, that is───because you are the one the True
-Ancestor is the most...... interested in.”\
+"Isso, isso é───porque você é a pessoa em quem a
+Ancestral Original está mais...... interessada."\
 
 FC 1 0 7
 MD 1
-“At any rate, I wish to approach vampirism from a
-medical standpoint. Consequently, I need data from
-many vampires.\
+"De qualquer forma, desejo abordar o vampirismo
+sob um ponto de vista médico. Consequentemente,
+preciso de dados de muitos vampiros.\
 
 MD 1
- Once bitten by vampires, people become no longer
-human. Until now, it has been impossible to save
-them.
- I challenge that impossibility.\
+ Uma vez mordidas por vampiros, as pessoas
+deixam de ser humanas. Até hoje, tem sido
+impossível salvá-las. Eu desafio essa
+impossibilidade.\
 
 MD 1
- It has to be in line with your goals.
- Because, you know someone who became a vampire.”
- \
+ Isso há de estar alinhado aos seus objetivos.
+Afinal, você conhece alguém que se tornou
+vampiro."\
 
 FC 2 2 25
 MD 2
-“────”\
+"────"\
 
 FC 1 0 10
 MD 1
-“────What is it?”\
+"────O que foi?"\
 
 MD 2
-“Nothing, really. You just have a way with words.”
- \
+"Nada, de verdade. Você só tem jeito com as
+palavras."\
 
 MD 1
-“I am pleased at your correct evaluation, but what
-makes you say that?”\
+"Fico satisfeita com sua avaliação correta, mas
+o que o leva a dizer isso?"\
 
 MD 2
-“Oh, nothing. But the next time you speak so
-lightly of her, I’ll have no choice but to fight
-you.”\
+"Ah, nada. Mas, da próxima vez que falar dela de
+forma tão leviana, não vou ter escolha senão
+lutar contra você."\
 
 
 FC 1 0 15
 MD 1
-“────”\
+"────"\
 
 FC 1 0 13
 MD 1
-“...... Certainly I was not considerate enough.
-What I said was not good.”\
+"...... Certamente não fui atenciosa o
+suficiente. O que eu disse não foi adequado."\
 
 
 FC 2 2 7
 MD 2
-“...... It’s fine. If you say your goal is to cure
-vampirism, then it’s alright.
- It definitely is something I see as very
-important.”\
+"...... Tudo bem. Se o seu objetivo é curar o
+vampirismo, então está ótimo. Isso
+definitivamente é algo que eu considero muito
+importante."\
 
 FC 1 0 7
 MD 1
-“Then, you will help me, Tohno Shiki?”\
+"Então, você vai me ajudar, Tohno Shiki?"\
 
 FC 2 2 1
 MD 2 1
-“Yeah, but I really don’t get you. If you knew so
-much about me, you should’ve known talking it over
-from the beginning would’ve been fine.\
+"Sim, mas eu realmente não te entendo. Se sabia
+tanto sobre mim, devia saber que bastava ter
+conversado desde o começo.\
 
 MD 2
- If you said that was your goal, I wouldn’t have
-refused.”\
+ Se tivesse dito que esse era o seu objetivo, eu
+não teria recusado."\
 
 
 FC 1 0 0
 MD 1
-“...... So it seems. I was mistaken. I did not
-have a complete understanding of you.”\
+"...... Ao que parece, sim. Cometi um equívoco.
+Eu não tinha uma compreensão completa sobre
+você."\
 
 FC 1 0 3
 MD 1
-“However, this may be for the best. Verbal
-promises are one thing, but if you do not put a
-high priority on our cooperation, I have means of
-ensuring you listen to me.”\
+"Contudo, talvez assim seja melhor. Promessas
+verbais são uma coisa, mas, caso não dê alta
+prioridade à nossa cooperação, disponho de meios
+para garantir que me escute."\
 
 MD 2
-“Yeah yeah. The loser must obey the winner, right?
-That’s fine, but I’m not exactly swimming in free
-time. I have my own reasons for walking around
-late at night.”\
+"É, é. O perdedor tem que obedecer ao vencedor,
+certo? Tudo bem, mas eu não estou exatamente
+nadando em tempo livre. Tenho meus próprios
+motivos para andar por aí tarde da noite."\
 
 MD 1
-“Searching for the rumored vampire? I have not
-said anything about that, but I also have an
-interest in finding it.”\
+"Procurando o vampiro dos rumores? Ainda não
+mencionei nada sobre isso, mas também tenho
+interesse em encontrá-lo."\
 
 MD 2
-“? You, you know about that vampire?”\
+"? Você... você sabe desse vampiro?"\
 
 MD 1
-“Yes. Upon arriving here, I heard the rumors. The
-atmosphere in this town is strange and I knew
-something unusual was going on.”\
+"Sim. Ao chegar aqui, ouvi os rumores. A
+atmosfera desta cidade está estranha e logo
+percebi que algo incomum estava acontecendo."\
 
 MD 2
-“...... I see. If an outsider like you thinks that
-way, then that rumored vampire probably does
-exist.”\
+"...... Entendo. Se uma forasteira como você
+pensa assim, então esse vampiro dos rumores
+provavelmente existe mesmo."\
 
 MD 1 1
-“I cannot say that is absolutely true, but the
-True Ancestor seems to be pursuing it. It is her
-responsibility to dispose of Dead Apostles.\
+"Não posso afirmar que seja absolutamente
+verdade, mas a Ancestral Original parece estar
+no encalço dele. É responsabilidade dela
+eliminar Apóstolos Mortos.\
 
 MD 1
- She could not turn a blind eye towards any in the
-town she lives in.”\
+ Ela não poderia fechar os olhos para nenhum
+deles na cidade onde vive."\
 
 MD 2
-“────! You even know about Arcueid hiding her
-whereabouts!?”\
+"────! Você sabe até que a Arcueid está
+escondendo o paradeiro dela!?"\
 
 MD 1
-“You are thinking it now. About how she is evading
-you because she is worried over you and wants to
-settle it herself.\
+"Você está pensando nisso agora mesmo. Em como
+ela o evita porque se preocupa com você e quer
+resolver tudo sozinha.\
 
 MD 1
- So if we find the rumored vampire, we should find
-the True Ancestor. At that time, she may listen to
-me if you ask her to.”\
+ Portanto, se encontrarmos o vampiro dos
+rumores, deveremos encontrar a Ancestral
+Original. Nesse momento, ela poderá me ouvir se
+você pedir."\
 
 FC 2 2 15
 MD 2
-“...... I see. That’s why you want my help.”\
+"...... Entendo. É por isso que quer a minha
+ajuda."\
 
 FC 1 0 7
 MD 1
-“Yes. I wish for you to mediate our negotiations.
-For the time being, that is your first priority.”
- \
+"Sim. Desejo que intermedie nossas negociações.
+Por enquanto, essa é a sua prioridade máxima."\
 
 FC 2 2 19
 MD 2
-“...... I see. That’s pretty simple, but saying
-‘for the time being’ makes me a little uneasy.”\
+"...... Entendo. É bem simples, mas ouvir esse
+'por enquanto' me deixa um pouco inquieto."\
 
 FC 1 0 5
 MD 1
-“But of course. You even said before that the
-loser has to obey the winner. Because I defeated
-you, I have the right to use you. Is that
-unsatisfactory?”\
+"Mas é claro. Você mesmo disse há pouco que o
+perdedor deve obedecer ao vencedor. Como o
+derrotei, tenho o direito de utilizá-lo. Isso
+lhe desagrada?"\
 
 FC 2 2 1
 MD 2
-“Yes, but I’ll keep quiet. Since you’re looking
-for the rumored vampire, I won’t be doing anything
-different. I’ll help you out until we find
-Arcueid.”\
+"Sim, mas vou ficar quieto. Já que você está
+procurando o vampiro dos rumores, não vou fazer
+nada diferente do que já faria. Vou te ajudar
+até encontrarmos a Arcueid."\
 
 FC 1 0 3
 MD 1 1
-“Very prudent. After concluding negotiations and
-business with the True Ancestor, I will leave this
-country. Staying in one place too long is
-dangerous.\
+"Muito prudente. Após concluir as negociações e
+os assuntos com a Ancestral Original, deixarei
+este país. Permanecer num mesmo lugar por tempo
+demais é perigoso.\
 
 MD 1
- As for negotiation, that will be my problem.\
+ Quanto à negociação em si, isso será problema
+meu.\
 
 MD 1
- If negotiations break down, I will remove the
-Etherlite.
- Is that acceptable, Tohno Shiki?”\
+ Caso as negociações fracassem, removerei a
+Etherlite. Isso é aceitável, Tohno Shiki?"\
 
 MD 2
-“Yeah, no complaints. But what do you want me to
-do? Help her to see things your way?”\
+"Sim, sem reclamações. Mas o que você quer que
+eu faça? Ajudar a convencê-la do seu ponto de
+vista?"\
 
 MD 1
-“No. If I need you to, I will let you know. All
-you have to do is ask her to listen to me.”\
+"Não. Se eu precisar disso, avisarei. Tudo o que
+precisa fazer é pedir que ela me escute."\
 
 FC 2 2 19
 MD 2
-“I see. Then, lead on, My Lady.”\
+"Entendi. Então, mostre o caminho, milady."\
 
 MD 1
-“First is investigating in town. I am unfamiliar
-with the area, so I ask you to direct us.”\
+"Primeiro, investigaremos a cidade. Não sou
+familiarizada com a região, portanto peço que
+nos guie."\
 
 BS
 FS 1 0
@@ -672,537 +680,550 @@ BP 83
 WS 2 1
 
 MD 2
- That is how our patrol began.\
+ Foi assim que nossa patrulha começou.\
 
 
 FC 2 2 1
 FS 2 1
 MD 2
-“So, you are different from the magi Senpai was
-talking about?”\
+"Então, você é diferente dos magos de quem a
+Senpai falava?"\
 
 FC 1 0 3
 FS 1 1
 WS 1 1
 MD 1
-“I am different from the majority of magi.
- There are factions of Magi Associations that
-guide the practice of rituals and the revelation
-of knowledge.\
+"Sou diferente da maioria dos magos. Existem
+facções na Associação dos Magos que orientam a
+prática de rituais e a revelação do
+conhecimento.\
 
 MD 1
- Please think of alchemists as not practicing
-rituals, but discovering them.”\
+ Por favor, pense nos alquimistas não como
+praticantes de rituais, mas como descobridores
+deles."\
 
 FC 2 2 17
 MD 2
-“Discover? You mean, like making new magic?”\
+"Descobridores? Quer dizer, tipo criar uma magia
+nova?"\
 
 MD 1
-“Most types of magic are already identified, but
-we discover new methods. As the name alchemist
-implies, we try to create precious metals from
-base metals, for example.”\
+"A maioria dos tipos de magia já foi
+identificada, mas nós descobrimos novos métodos.
+Como o nome alquimista sugere, tentamos criar
+metais preciosos a partir de metais comuns, por
+exemplo."\
 
 
 FC 2 2 3
 MD 2
-“Ah, that makes sense now. Like... making gold out
-of lead?”\
+"Ah, agora faz sentido. Tipo... transformar
+chumbo em ouro?"\
 
 MD 1 1
-“...... Yes, but that refers to the Central
-Association of Alchemists. I am part of a
-different organization of alchemists, the Atlas
-Academy.\
+"...... Sim, mas isso se refere à Associação
+Central de Alquimistas. Eu pertenço a uma
+organização diferente de alquimistas, o
+Instituto Atlas.\
 
 MD 1
- We have no interest in the transmutation of
-elements.”\
+ Não temos interesse na transmutação de
+elementos."\
 
 FC 2 2 1
 MD 2
-“I see. So there’s even different kinds of
-alchemists.”\
+"Entendo. Então existem até tipos diferentes de
+alquimistas."\
 
 MD 1
-“Not kinds, but factions. We are considered
-somewhat heretics. Among the three main branches
-of the Magi Associations, Atlas is considered
-somewhat of a tumor.”\
+"Não tipos, mas facções. Somos considerados uma
+espécie de hereges. Entre os três ramos
+principais da Associação dos Magos, Atlas é
+visto como uma espécie de tumor."\
 
 MD 2
-“Ah, that word again. Is Atlas a place?”\
+"Ah, essa palavra de novo. Atlas é um lugar?"\
 
 MD 1 1
-“A place? Yes. There is an association based on an
-academy located in the Atlas mountains...... The
-magi of London call it The Pit.\
+"Um lugar? Sim. Existe uma associação sediada
+num instituto localizado nas montanhas
+Atlas...... Os magos de Londres o chamam de O
+Poço.\
 
 MD 1
- Well, it is surrounded only by desert, so it may
-not be too inaccurate.”\
+ Bem, é cercado apenas por deserto, portanto
+talvez não seja tão impreciso."\
 
 MD 2
-“Desert......? Then, where are you from?”\
+"Deserto......? Então, de onde você veio?"\
 
 MD 1
-“It is said to be a land where much magic
-originates. But simply, it is a place with a lot
-of history.”\
+"Diz-se ser uma terra onde muita magia se
+originou. Em termos simples, é um lugar com
+muita história."\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- We speak of these mysterious and complicated
-things as we patrol.\
+ Conversamos sobre esses assuntos misteriosos e
+complicados enquanto patrulhamos.\
 
 MD 2
- She isn’t wordy, but she isn’t close-mouthed,
-either. In fact, she answers most of my questions
-and asks me some in turn.\
+ Ela não é faladeira, mas também não é fechada.
+Na verdade, responde à maioria das minhas
+perguntas e me faz algumas em troca.\
 
 MD 2
- She doesn’t start any unnecessary conversation,
-but if it is necessary, she goes really deep in
-detail.\
+ Não puxa assunto desnecessário, mas, quando é
+preciso, entra fundo nos detalhes.\
 
 FC 2 2 21
 FS 2 1
 WS 2 1
 MD 2
-“...... (I think this girl just loves to
-talk)......”\
+"...... (Acho que essa garota só gosta mesmo de
+conversar)......"\
 
 FC 2 2 3
 FS 1 1
 WS 1 1
 MD 1
-“Do you have any other questions?”\
+"Tem mais alguma pergunta?"\
 
 FC 2 2 17
 MD 2
-“Oh, uh...... I was just wondering what kind of
-studying your alchemy involves.”\
+"Ah, ér...... eu só estava pensando em que tipo
+de estudo a sua alquimia envolve."\
 
 MD 1
-“Human research. You could say it is more science
-than alchemy.”\
+"Pesquisa humana. Pode-se dizer que é mais
+ciência do que alquimia."\
 
 MD 2
-“Human research? You mean, not magic or sorcery?”
- \
+"Pesquisa humana? Quer dizer, não é magia nem
+feitiçaria?"\
 
 MD 1 1
-“Yes. The alchemists of Atlas were originally a
-gathering of those with little magical ability due
-to having a small number of Magic Circuits.\
+"Sim. Os alquimistas de Atlas eram originalmente
+um grupo de pessoas com pouca aptidão mágica,
+por possuírem um número reduzido de Circuitos
+Mágicos.\
 
 MD 1
- They decided for themselves to take a completely
-natural approach and proceed forward as humans to
-achieve their goals.\
+ Eles decidiram por conta própria adotar uma
+abordagem completamente natural e avançar como
+humanos para alcançar seus objetivos.\
 
 MD 1
- The result of that is the present Atlas Academy.
- We use above all else our own intellect to make a
-blueprint for the future.”\
+ O resultado disso é o atual Instituto Atlas.
+Acima de tudo, usamos nosso próprio intelecto
+para traçar um projeto do futuro."\
 
 FC 2 2 1
 MD 2
-“Make───the future?”\
+"Traçar───o futuro?"\
 
 MD 1
-“It goes without saying that the future is not
-something that occurs, but is something that is
-made.\
+"É evidente que o futuro não é algo que
+simplesmente acontece, mas algo que é
+construído.\
 
 MD 1
- With the ingredients of the present day, we make
-the future for better or worse. We analyze these
-ingredients to measure the future.\
+ Com os ingredientes do presente, construímos o
+futuro, para o bem ou para o mal. Analisamos
+esses ingredientes para mensurar o futuro.\
 
 MD 1
- We dramatically shift probability to make a
-perfect model from the ingredients.\
+ Alteramos drasticamente a probabilidade para
+criar um modelo perfeito a partir desses
+ingredientes.\
 
 MD 1
- Magic Circuits are paths connecting to the ‘root’
-called ‘The One’. Magi use these to bring their
-ideal future closer.\
+ Circuitos Mágicos são caminhos que se conectam
+à 'Raiz' chamada 'O Uno'. Os magos os utilizam
+para aproximar seu futuro ideal.\
 
 MD 1
- However, those of us with meager Magic Circuits
-must rely only upon our own intellect to make that
-ideal future.”\
+ Contudo, nós, que possuímos Circuitos Mágicos
+escassos, precisamos confiar exclusivamente no
+nosso intelecto para construir esse futuro
+ideal."\
 
 MD 2
-“To make an ideal future......? That means those
-of the past, they......”\
+"Construir um futuro ideal......? Isso quer
+dizer que os do passado, eles......"\
 
 MD 1
-“They failed.
+"Eles falharam.
 \
 MP 1
- At some point, the alchemists of Atlas stopped
-predicting the future and devoted themselves to
-excel at making various things.\
+ Em certo momento, os alquimistas de Atlas
+deixaram de prever o futuro e se dedicaram a
+alcançar a excelência na criação de diversas
+coisas.\
 
 MD 1 1
- Another view has it that at some point, an
-Academy Director constructed a weapon to deny and
-resist the ‘answer’ that was discovered.\
+ Outra versão sustenta que, em dada época, um
+Diretor do Instituto construiu uma arma para
+negar e resistir à 'resposta' que fora
+descoberta.\
 
 MD 1
- But as a student, it is not something that I know
-of.”\
+ Mas, como estudante, não é algo sobre o qual eu
+tenha conhecimento."\
 
 
 FC 2 2 19
 MD 2
-“Wh-what......? You mean, you all...”\
+"O-o quê......? Quer dizer que vocês..."\
 
 MD 1
-“Now we craft weapons. But our foundation is a
-fusion of rituals and science. You could say the
-alchemists of Atlas specialize in those
-techniques.”\
+"Hoje fabricamos armas. Porém, nossa base é uma
+fusão de rituais e ciência. Pode-se dizer que os
+alquimistas de Atlas são especialistas nessas
+técnicas."\
 
 
 FC 2 2 1
 MD 2
-“Oh... like that Etherlite you have?”\
+"Ah... tipo essa Etherlite que você tem?"\
 
 MD 1 1
-“The Etherlite is a technique handed down in the
-Eltnam family. The foundation techniques of Atlas
-are Thought Acceleration and Thought Partition.\
+"A Etherlite é uma técnica transmitida na Casa
+Eltnam. As técnicas fundamentais de Atlas são a
+Aceleração de Pensamento e a Partição de
+Pensamento.\
 
 MD 1
- After that, acceleration and conversion alchemy
-is acquired.”\
+ Depois disso, adquire-se a alquimia de
+aceleração e conversão."\
 
 MD 2
-“??? Thought Acceleration just means thinking
-really fast... but Thought Partition is......”\
+"??? Aceleração de Pensamento significa pensar
+muito rápido... mas Partição de Pensamento
+é......"\
 
 MD 1
-“As the name implies. The alchemists of Atlas are
-able to partition their thoughts to form multiple
-thought processes.\
+"Como o próprio nome indica. Os alquimistas de
+Atlas são capazes de particionar seus
+pensamentos para formar múltiplos processos
+mentais.\
 
 MD 1 1
- Think of it this way. Normal people have only one
-‘room’ in their brain, so they can focus on only
-one thought.\
+ Pense da seguinte forma: pessoas comuns possuem
+apenas uma 'sala' no cérebro, podendo
+concentrar-se em um único pensamento.\
 
 MD 1
- Thought Partitioning adds partitions inside the
-one room to create multiple rooms.\
+ A Partição de Pensamento ergue divisórias
+dentro dessa única sala, criando múltiplas
+salas.\
 
 MD 1 1
- Alchemists of Atlas must be able to partition
-their thoughts into three rooms, and five is on
-the level of genius.\
+ Os alquimistas de Atlas precisam ser capazes de
+dividir o pensamento em três salas, e cinco já
+é o nível de um gênio.\
 
 MD 1
- It is said there was an Academy Director in the
-past who was able to achieve eight.”\
+ Diz-se que houve um Diretor do Instituto no
+passado capaz de alcançar oito."\
 
 MD 2
-“...... Hmmm? So, it’s like having two or three
-calculators in your head?”\
+"...... Hum? Então é como ter duas ou três
+calculadoras dentro da cabeça?"\
 
 MD 1
-“That is meaningless.
- There may be multiple thought processes, but only
-one goal.\
+"Isso não teria sentido. Pode haver múltiplos
+processos de pensamento, mas o objetivo é um só.\
 
 MD 1
- While the multiple thought processes work on
-differing problem sets, they work together to
-generate one overall solution.\
+ Enquanto os diversos processos lidam com
+conjuntos distintos de problemas, eles operam
+em conjunto para gerar uma única solução
+global.\
 
 MD 1
- If it was simply calculation, would not current
-machines be on the same level? Rather, it is for
-problem solving, so nothing else even compares.”
- \
+ Se fosse apenas cálculo, as máquinas atuais não
+estariam no mesmo patamar? Trata-se, antes, de
+resolução de problemas, de modo que nada mais
+sequer se compara."\
 
 MD 2
-“Wow, then you’re incredibly smart.
- ...... That’s right, I remember thinking no
-matter what I did, you were reading my moves───”
- \
+"Nossa, então você é incrivelmente inteligente.
+...... É verdade, lembro de ter sentido que, não
+importava o que eu fizesse, você lia os meus
+movimentos───"\
 
 MD 1
-“I already simulated all of your patterns, so it
-was only logical that you were defeated.\
+"Eu já havia simulado todos os seus padrões,
+portanto era meramente lógico que fosse
+derrotado.\
 
 MD 1 1
- Any situation can change within a second. It is
-like a wire diagram showing all possibilities.\
+ Qualquer situação pode mudar em um segundo. É
+como um diagrama de fios exibindo todas as
+possibilidades.\
 
 MD 1
- From this sea of possibilities, we calculate
-the most likely outcome of events and act
-according to that outcome.\
+ Desse mar de possibilidades, calculamos o
+desfecho mais provável dos eventos e agimos de
+acordo com ele.\
 
 MD 1
- Consequently, events occur in that same manner.
- \
+ Por consequência, os eventos transcorrem
+exatamente dessa maneira.\
 
 MD 1
- ...... We do not see the future in combat, but
-are simply one-step ahead.\
+ ...... Não enxergamos o futuro em combate;
+apenas estamos um passo à frente.\
 
 MD 1
- The possibility for defeat still lay everywhere
-in our previous fight.\
+ A possibilidade de derrota ainda espreitava por
+toda parte em nossa luta anterior.\
 
 MD 1 1
- Incorrectly choosing a branch of possibility
-would render everything useless.\
+ Escolher incorretamente uma ramificação de
+possibilidade tornaria tudo inútil.\
 
 MD 1
- If you acted completely outside of predictive
-behavior, out of whim like you normally do, it
-would not have been surprising if I lost.\
+ Se você tivesse agido completamente fora do
+comportamento previsível, por puro impulso como
+costuma fazer, não seria surpreendente que eu
+perdesse.\
 
 MD 1
- But, that is the nature of using Thought
-Acceleration and Thought Partitioning.”\
+ Contudo, essa é a natureza do uso da Aceleração
+de Pensamento e da Partição de Pensamento."\
 
 FC 2 2 14
 MD 2
-“Wow, that’s pretty amazing. It did feel that
-way.”\
+"Nossa, isso é impressionante mesmo. Deu bem
+essa sensação."\
 
 FC 1 0 7
 MD 1
-“If there is no predicted ‘future with victory’,
-the alchemists of Atlas will not fight.
- ...... Between you and I, you are undoubtedly
-superior at fighting.\
+"Se não houver um 'futuro com vitória' previsto,
+os alquimistas de Atlas não lutam. ...... Entre
+nós dois, você é indiscutivelmente superior em
+combate.\
 
 MD 1
- Therefore, I have to use alternative methods to
-obtain victory.
- For us, fighting is assembling the proper
-ingredients ahead of time.\
+ Por isso, preciso recorrer a métodos
+alternativos para obter a vitória. Para nós,
+lutar é reunir os ingredientes adequados com
+antecedência.\
 
 FC 1 0 3
 MD 1
- However, that only makes us equal.\
+ Ainda assim, isso apenas nos coloca em pé de
+igualdade.\
 
 MD 1 1
- Neither strong physically nor in magic, we
-predict the future to steer it away from the worst
-outcome.\
+ Sem força física nem poder mágico notável,
+prevemos o futuro para desviá-lo do pior
+desfecho.\
 
 MD 1
- We invest everything in guiding events towards
-the single opportunity where the future can be
-reversed.\
+ Investimos tudo em conduzir os acontecimentos
+rumo à única brecha em que o futuro pode ser
+revertido.\
 
 FC 1 0 5
 MD 1
- We fight not the enemy, but our own minds. We can
-trust only ourselves and wager our lives on a
-moment of thought───that is the way of the
-alchemists of Atlas.”\
+ Não lutamos contra o inimigo, mas contra nossas
+próprias mentes. Só podemos confiar em nós
+mesmos e apostar a vida em um instante de
+pensamento───esse é o caminho dos alquimistas
+de Atlas."\
 
 
 FC 2 2 3
 MD 2
-“Wow. All this talk of calculation and prediction
-makes it almost sound like gambling.”\
+"Nossa. Toda essa conversa de cálculo e previsão
+faz parecer quase um jogo de azar."\
 
 FC 1 0 3
 MD 1
-“That is not mistaken. That is very close to what
-we do. Those who gamble must wager calmly while
-still being very passionate.”\
+"Não está errado. É muito próximo do que
+fazemos. Quem aposta precisa jogar com calma,
+mas sem perder a paixão."\
 
 FC 2 2 21
 MD 2
-“(I see. That’s how it is.)”\
+"(Entendi. Então é assim.)"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- While we talk, we pass by the most prominent part
-of town.\
+ Enquanto conversamos, passamos pela região mais
+movimentada da cidade.\
 
 MD 2
- It’s been two hours since we started walking.
- The whole time, the town was very quiet and we
-passed by no one.\
+ Já se passaram duas horas desde que começamos a
+andar. Durante todo esse tempo, a cidade esteve
+silenciosa e não cruzamos com ninguém.\
 
 MD 2
- There is none of the frying heat from during the
-day.
- The night town is quite cool and suitable for
-walking.\
+ Não há vestígio do calor escaldante do dia. A
+cidade à noite é bem fresca e agradável para
+caminhar.\
 
 FC 1 0 3
 FS 1 1
 WS 1 1
 MD 1
-“There is no one in the police box. They may be on
-patrol, but we have not come across them.”\
+"Não há ninguém na cabine policial. Talvez
+estejam em patrulha, mas ainda não cruzamos com
+eles."\
 
 FC 2 2 1
 FS 2 1
 MD 2
-“Eh───Ah, that’s right, now that you mention it.
-Patrols are meaningless if you do not meet
-anyone.... Well, maybe that is a good thing.”\
+"Hã───Ah, é verdade, agora que você mencionou.
+Patrulhar não serve de nada se você não encontra
+ninguém... Bem, talvez isso seja bom."\
 
 FC 2 2 0
 MD 1
-“? A good thing? What do you mean?”\
+"? Bom? O que quer dizer?"\
 
 MD 2
-“Well, if someone saw us, we’d make a strange
-pair. Don’t we stand out a lot?”\
+"Bem, se alguém nos visse, formaríamos uma dupla
+bem estranha. Não chamamos atenção demais?"\
 
 MD 1
-“...... Stand out......? We do?”\
+"...... Chamar atenção......? Nós?"\
 
 MD 2
-“We? Dressed strangely like that, if some
-policeman saw you, he would start to ask
-questions.”\
+"Nós? Vestida de um jeito tão chamativo assim,
+se algum policial te visse, começaria a fazer
+perguntas."\
 
 FC 1 0 10
 MD 1
-“...... Ask questions......?”\
+"...... Fazer perguntas......?"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- She starts to look at her clothes strangely with
-her head tilted to the side.\
+ Ela começa a olhar para as próprias roupas com
+estranheza, inclinando a cabeça de lado.\
 
 MD 2
- ...... I knew it.
- She really does think that her appearance is
-normal.\
+ ...... Eu sabia. Ela acha mesmo que a aparência
+dela é normal.\
 
 FC 1 0 0
 FS 1 1
 WS 1 1
 MD 1
-“Perhaps I look strange?”\
+"Por acaso pareço estranha?"\
 
 FC 2 2 7
 FS 2 1
 MD 2
-“Yeah, you really stand out.”\
+"É, você chama bastante atenção."\
 
 FC 1 0 3
 MD 1
-“..................”\
+".................."\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- Ah, she seems a little dissatisfied.\
+ Ah, ela parece meio insatisfeita.\
 
 FC 1 0 5
 FS 1 1
 WS 1 1
 MD 1
-“We will deal with that when the time comes. If I
-am asked questions, I will just have to lie.”\
+"Lidaremos com isso quando a hora chegar. Se me
+fizerem perguntas, bastará mentir."\
 
 
 FC 2 2 3
 FS 2 1
 MD 2
-“Okay. So, if asked, I’ll say you are my friend,
-so make sure you match that story.”\
+"Certo. Então, se perguntarem, vou dizer que
+você é minha amiga; trate de combinar a
+história."\
 
 FC 1 0 10
 MD 1
-“─────────────────────
-──────────────────────
-──────────────────────
-──────────────────────”\
+"───────────────────── ──────────────────────
+────────────────────── ──────────────────────"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- We seem to have made our way back.
- Our feet have returned us to the tall skyscraper.
- \
+ Parece que fizemos a volta completa. Nossos
+passos nos trouxeram de volta ao arranha-céu.\
 
 MD 2
- And,\
+ E,\
 
 
 WS 1 1
 MD 1
-“Shiki.”\
+"Shiki."\
 
 FS 2 0
 MD 2
- Behind me, she suddenly calls my name.\
+ Atrás de mim, ela de repente chama meu nome.\
 
 FC 2 2 17
 FS 2 1
 MD 2
-“Eh────”\
+"Hã────"\
 
 FC 1 0 9
 WS 1 1
 FS 1 1
 MD 1
-“Um, please call me Sion.
- If-if we are friends, we must match the way we
-call each other.”\
+"Ér, por favor, chame-me de Sion. Se-se somos
+amigos, precisamos alinhar a forma como nos
+chamamos."\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- She───Sion says that and just stands in the road.
- \
+ Ela───Sion diz isso e fica parada no meio da
+rua.\
 
 MD 2
-“────────”\
+"────────"\
 
 FS 1 1
 WS 1 1
 MD 1
-“────────”\
+"────────"\
 
 MD 2
-“────────”\
+"────────"\
 
 MD 1
-“────────”\
+"────────"\
 
 
 FC 2 2 3
 WS 2 1
 FS 2 1
 MD 2
-“...... Alright. Well then, Sion, shall we head
-back?”\
+"...... Certo. Pois bem, Sion, vamos voltar?"\
 
 
 FC 1 0 0
 WS 1 1
 FS 1 1
 MD 1
-“Yes, I was thinking the same thing.”\
+"Sim, eu estava pensando o mesmo."\
 
 FS 1 0
 WS 1 0
@@ -1218,27 +1239,28 @@ GB 12 90 1
 WS 2 1
 
 MD 2
- ───My patrol with Sion ends uneventfully.\
+ ───Minha patrulha com Sion termina sem
+incidentes.\
 
 MD 2
- Without saying why, Sion says we will patrol once
-more tomorrow.\
+ Sem explicar o motivo, Sion diz que
+patrulharemos mais uma vez amanhã.\
 
 MD 2
-“Tomorrow at the same time, here.”\
+"Amanhã, no mesmo horário, aqui."\
 
 MD 2
- Saying just that, Sion left.
+ Dizendo apenas isso, Sion partiu.
 \
 MP 2
- Until she removes this weird Etherlite, I have no
-choice but to stay with her.\
+ Até que ela remova essa Etherlite estranha, não
+tenho escolha senão acompanhá-la.\
 
 MD 2
- ...... Well, in the first place, even if she
-didn’t coerce me I’d probably go patrolling with
-her, so it isn’t like I’m doing anything
-different.\
+ ...... Bem, para começo de conversa, mesmo que
+ela não me coagisse eu provavelmente sairia em
+patrulha com ela, então não é como se eu
+estivesse fazendo algo diferente.\
 
 FS 1 0
 WS 1 0
@@ -1261,50 +1283,53 @@ MD 0
 
 
 
-            That night, the air was maddeningly hot.\
+            Naquela noite, o ar estava enlouquecedoramente
+            quente.\
 WS 0 0
 GB 15
 WS 0 1
 
 MD 0 1
 
- It happened in a mountain village.
+ Aconteceu em um vilarejo nas montanhas.
 \
 MP 0 1
- In that small village that seemed frozen in time, it happened.
+ Naquele pequeno vilarejo que parecia congelado no tempo,
+aconteceu.
 \
 MP 0 1
- It started with a legend.
+ Começou com uma lenda.
 \
 MP 0 1
- There was an old story about a woman from another town who had
-triplets. It was an unfortunate story, as there were two
-stillbirths.
+ Havia uma velha história sobre uma mulher de outra cidade
+que deu à luz trigêmeos. Foi uma história trágica, pois
+dois nasceram mortos.
 \
 MP 0 1
- Certainly, the baby drank the blood of its brothers, became a
-vampire, and brought evil to the town.
+ Certamente, o bebê bebeu o sangue de seus irmãos, tornou-se
+um vampiro e trouxe o mal à cidade.
 \
 MP 0 1
- An eternal curse.
+ Uma maldição eterna.
 \
 MP 0 1
- The unwritten law permeated the village without notice.
+ A lei não escrita infiltrou-se no vilarejo sem que ninguém
+percebesse.
 \
 MP 0
- In the words of this country, tatari.\
+ Nas palavras deste país, TATARI.\
 
 MD 0 1
 
- In any case, the legend became real.
+ De todo modo, a lenda tornou-se realidade.
 \
 MP 0 1
- The child grew up and became a vampire.
+ A criança cresceu e tornou-se um vampiro.
 \
 MP 0
 
- Of course, fearing the curse, the villagers executed the child
-before that could happen.\
+ Naturalmente, temendo a maldição, os aldeões executaram a
+criança antes que isso pudesse acontecer.\
 
 
 WS 0 0
@@ -1318,44 +1343,45 @@ MD 0 1
 
 
 
- Three days later.
+ Três dias depois.
 \
 MP 0 1
- The town was annihilated by the vampire.
+ O vilarejo foi aniquilado pelo vampiro.
 \
 MP 0 1
- The dispatched Knights of The Church were also annihilated.
+ Os Cavaleiros da Igreja enviados para lá também foram
+aniquilados.
 \
 MP 0
 
- I run, and run, and run.\
+ Eu corro, e corro, e corro.\
 
 MD 0 1
 
 
 
-         I run out along the mountain path.
+         Corro pela trilha da montanha.
 \
 MP 0 1
-         I run until dawn.
+         Corro até o amanhecer.
 \
 MP 0 1
-         But there is no way out.
-\
-MP 0 1
-
-         The curse rebounded on itself.
-\
-MP 0 1
-         I curse myself, I cannot escape from myself.
+         Mas não há saída.
 \
 MP 0 1
 
-         And, before my eyes,
+         A maldição voltou-se contra si mesma.
+\
+MP 0 1
+         Eu me amaldiçoo, não consigo escapar de mim mesma.
+\
+MP 0 1
+
+         E, diante dos meus olhos,
 \
 MP 0
 
-         “Something” appears, black as night.\
+         "Algo" aparece, negro como a noite.\
 
 WS 0 0
 GB 21 30
@@ -1366,19 +1392,19 @@ MD 0 1
 
 
 
- Dawn is too far away.
+ O amanhecer está distante demais.
 \
 MP 0 1
- The vampire who could exist for only one night drank the town
-dry.
+ O vampiro que só podia existir por uma única noite sugou o
+vilarejo até a última gota.
 \
 MP 0 1
 
- The legend became real.
+ A lenda tornou-se realidade.
 \
 MP 0
- The curse proved itself real by bringing complete destruction
-to those who brought it into being───\
+ A maldição provou sua existência ao trazer destruição
+absoluta àqueles que lhe deram origem───\
 FS 0 0
 WS 0 0
 BS 1
@@ -1397,226 +1423,227 @@ WS 2 1
 FS 1 0
 FS 2 0
 MD 2
- ...... Hot.
- It is unnaturally hot and there is no wind.
- Even though I am used to the desert, I cannot
-bear the heat of this country.\
+ ...... Calor. Está antinaturalmente quente e
+não há vento. Mesmo acostumada ao deserto, não
+consigo suportar o calor deste país.\
 
 MD 2
- My throat is incredibly dry.
- Is it because I slept outside? My skin has become
-very dry, almost like a shell.\
+ Minha garganta está incrivelmente seca. Será
+por ter dormido ao relento? Minha pele ficou
+ressecada, quase como uma casca.\
 
 MD 2
-“Water───I want, water.”\
+"Água───quero água."\
 
 MD 2
- My mouth runs without thought as my mind starts
-to awaken.\
+ As palavras escapam sem pensar enquanto minha
+mente começa a despertar.\
 
 FC 2 0 18
 FS 2 1
 WS 2 1
 MD 2
-“...... Right. At this time, of course it would be
-at its worst.”\
+"...... Certo. Neste horário, é natural que
+esteja no auge."\
 
 FS 2 0
 MD 2
- It is noon.
- Last night, I parted with Shiki and slept here.
- I have been asleep for around eight hours.\
+ É meio-dia. Ontem à noite, separei-me de Shiki
+e dormi aqui. Dormi por cerca de oito horas.\
 
 FS 2 1
 MD 2
-“I overslept. It is dulling my mind.”\
+"Dormi demais. Isso entorpece minha mente."\
 
 FS 2 0
 MD 2
- Rubbing my pained temples, I take a deep breath.
- \
+ Massageando as têmporas doloridas, respiro
+fundo.\
 
 FS 2 1
 MD 2
-“...... Amazing. Even though I said intellect is
-our only weapon, Shiki still does not understand.”
- \
+"...... Espantoso. Mesmo eu tendo dito que o
+intelecto é nossa única arma, Shiki ainda não
+compreende."\
 
 FS 2 0
 MD 2
- In the first place, I doubt how much he listened
-to our conversation last night.\
+ Para começar, duvido do quanto ele prestou
+atenção à nossa conversa da noite passada.\
 
 
 FC 2 0 13
 FS 2 1
 MD 2
-“...... Well, there certainly is no need for him
-to understand, but......”\
+"...... Bem, certamente não há necessidade de
+que ele compreenda, mas......"\
 
 FS 2 0
 MD 2
- To explain it, first explain it to yourself.
- Even if I have no more ties to Atlas, I will
-still be an alchemist my entire life.\
+ Para explicar algo, primeiro explique a si
+mesma. Mesmo que eu não tenha mais vínculos com
+Atlas, continuarei sendo uma alquimista por
+toda a minha vida.\
 
 MD 2
- ───Thought Acceleration is our magic.
- Fast thinking is only a prerequisite. Thought
-Acceleration itself is applying that ability to
-multi-expansion diagrams.\
+ ───A Aceleração de Pensamento é a nossa magia.
+Pensar rápido é apenas um pré-requisito. A
+Aceleração de Pensamento em si consiste em
+aplicar essa capacidade a diagramas de múltipla
+expansão.\
 
 MD 2 1
- And furthermore, superior alchemists must have
-multiple sectors in their brains.\
+ E, além disso, alquimistas superiores precisam
+possuir múltiplos setores em seus cérebros.\
 
 MD 2
- If Thought Acceleration is proof of an alchemist,
-then the number of sectors is proof of their
-facilities.\
+ Se a Aceleração de Pensamento é a prova de um
+alquimista, o número de setores é a prova de
+sua capacidade.\
 
 MD 2
- Through Thought Partition, a superior alchemist
-can create between three and five rooms.\
+ Por meio da Partição de Pensamento, um
+alquimista superior pode criar entre três e
+cinco salas.\
 
 MD 2
- I gave the example of dividing one ‘thought’ into
-rooms to Shiki, but that would be the limit of a
-strictly average alchemist.\
+ Dei a Shiki o exemplo de dividir um
+'pensamento' em salas, mas esse seria o limite
+de um alquimista estritamente mediano.\
 
 MD 2
- Superior alchemists may perform first-order
-tetrations of their ‘thought’ into rooms.\
+ Alquimistas superiores conseguem realizar
+tetrações de primeira ordem de seu 'pensamento'
+em salas.\
 
 MD 2
- These ‘rooms’ are synergistic.
- Four Thought Partitions allow 256 thought
-processes. But, that does not simply mean 256
-alchemist calculations can be achieved.\
+ Essas 'salas' são sinérgicas. Quatro Partições
+de Pensamento permitem 256 processos mentais.
+Contudo, isso não significa apenas alcançar 256
+cálculos de alquimista.\
 
 MD 2
- The 256 accelerated intelligences do not work
-independently, but constantly cycle towards the
-same goal.\
+ As 256 inteligências aceleradas não trabalham
+de forma independente, mas ciclam
+constantemente em direção ao mesmo objetivo.\
 
 MD 2
- The pinnacle of alchemy is creating a miracle.
- That is the magic of alchemy.\
+ O ápice da alquimia é criar um milagre. Essa é
+a magia da alquimia.\
 
 MD 2 1
- We are weak.
- Our bodies are hereditarily frail and our Magic
-Circuits are below average.\
+ Nós somos fracos. Nossos corpos são
+hereditariamente frágeis e nossos Circuitos
+Mágicos estão abaixo da média.\
 
 MD 2
- The source of alchemy as derived by our ancestors
-is different from what we practice.\
+ A origem da alquimia legada por nossos
+ancestrais difere daquilo que praticamos.\
 
 MD 2
- Seeking to avoid the final end, we created
-various weapons. However, the truth is, all we do
-now is make weapons to protect ourselves.\
+ Buscando evitar o fim derradeiro, criamos
+diversas armas. Contudo, a verdade é que hoje
+tudo o que fazemos é fabricar armas para nos
+proteger.\
 
 MD 2
- Not for results; just to make weapons.\
+ Não pelos resultados; apenas para fabricar
+armas.\
 
 MD 2
- Consequently, our Academy has only one rule.
-“Nothing is forbidden except the release of
-creation secrets.”\
+ Por consequência, nosso Instituto possui apenas
+uma regra. "Nada é proibido, exceto a
+divulgação dos segredos de criação."\
 
 MD 2
- Do not associate with Atlas.
- That was the line from the Central Association.
- Before we knew it, we were treated as a tolerated
-cancer.\
+ Não se associe a Atlas. Essa era a diretriz da
+Associação Central. Antes que percebêssemos,
+passamos a ser tratados como um câncer
+tolerado.\
 
 MD 2
- We do nothing.
- We are the magi who descend into the pit solely
-to create phenomenal weapons.\
+ Não fazemos nada. Somos os magos que descem ao
+poço unicamente para forjar armas fenomenais.\
 
 MD 2
- Our exposure would be nothing less than tearing
-open the seal on every weapon we created and
-unleashing their destructive force on an
-unsuspecting world.\
+ Nossa exposição equivaleria a romper o selo de
+cada arma que criamos e liberar sua força
+destrutiva sobre um mundo desavisado.\
 
 MD 2
- That is why we were given our name.
- ───The alchemists of Atlas.
- The name of the giant who silently supported the
-heavens.\
+ É por isso que recebemos nosso nome. ───Os
+alquimistas de Atlas. O nome do gigante que
+sustentava silenciosamente os céus.\
 
 FC 2 0 5
 FS 2 1
 MD 2
-“...... A fitting name for the clueless, secluded
-alchemists at the Atlas Academy.”\
+"...... Um nome adequado para os alquimistas
+reclusos e alheios do Instituto Atlas."\
 
 FS 2 0
 MD 2
- ───It is not very surprising to feel this way.
- I am still young, so I still have dreams.
- As years pass, I will no longer be able to see
-them.\
+ ───Não é surpreendente sentir-me assim. Ainda
+sou jovem, portanto ainda tenho sonhos. Com o
+passar dos anos, deixarei de conseguir vê-los.\
 
 FS 2 1
 MD 2
-“...... There is still time before nightfall.
-Perhaps I should gather some information.”\
+"...... Ainda há tempo antes do anoitecer.
+Talvez eu devesse coletar algumas informações."\
 
 FS 2 0
 MD 2
- Shiki is helping me reach my goal, so I should
-also help him find the vampires.
- After all, he is───\
+ Shiki está me ajudando a alcançar meu objetivo,
+logo também devo ajudá-lo a encontrar os
+vampiros. Afinal, ele é───\
 
 FC 2 0 9
 FS 2 1
 MD 2
-“My partner.”\
+"Meu parceiro."\
 
 FS 2 0
 MD 2
- Furthermore, he is the same age as I.
- It is strange, but I was never able to envision
-those of the same age as I until I left.\
+ Além disso, ele tem a mesma idade que eu. É
+estranho, mas eu nunca havia conseguido
+imaginar pessoas da minha idade até partir de
+lá.\
 
 MD 2
- In other words, I never knew what it was to be
-with someone my own age.
- With him being the opposite gender, it makes it
-even farther beyond my understanding.\
+ Em outras palavras, eu jamais soubera o que era
+estar com alguém da minha idade. Sendo ele do
+sexo oposto, isso escapa ainda mais à minha
+compreensão.\
 
 FS 2 3
 MD 2
-“...... Hm. I have gathered enough data on Shiki.
-There is nothing I do not understand.”\
+"...... Hum. Já reuni dados suficientes sobre
+Shiki. Não há nada que eu não compreenda."\
 
 FS 2 0
 MD 2
- Therefore I can trust that he is helping me.\
+ Portanto, posso confiar que ele está me
+ajudando.\
 
 MD 2
- The command to ‘betray’ is not even present in
-his operating logic, so even without a contract,
-he could not betray me.\
+ O comando para 'trair' sequer existe na lógica
+operacional dele; assim, mesmo sem um contrato,
+ele não conseguiria me trair.\
 
 FC 2 0 18
 FS 2 1
 MD 2
-“───That is why I have to match his efforts, at
-least just a little bit.”\
+"───É por isso que preciso corresponder ao
+esforço dele, ao menos um pouco."\
 
 FS 2 0
 MD 2
- I stand up as I speak this excuse.\
+ Levanto-me enquanto pronuncio essa desculpa.\
 
 MD 2
- ...... And then it occurs to me.
- Is this not the first time I ever had to give an
-excuse?────\
+ ...... E então me ocorre. Não seria esta a
+primeira vez que preciso dar uma desculpa?────\
 
 WS 2 0
 BS 1
@@ -1629,86 +1656,83 @@ BP 89
 WS 2 1
 
 MD 2 1
- The appearance of the town has not changed.
- The streets are still empty. The heat radiates
-off them like smoke.\
+ A aparência da cidade não mudou. As ruas
+continuam vazias. O calor irradia delas como
+fumaça.\
 
 MD 2
- Even though people pass me by, if I look behind
-me, no one is there... only a strange emptiness.
- \
+ Mesmo quando pessoas passam por mim, se olho
+para trás, não há ninguém... apenas um vazio
+estranho.\
 
 MD 2
-“────────”\
+"────────"\
 
 MD 2
- Hot. The clear sunlight melting everything white.
- I quickly enter a large building to draw
-information from the minds gathered there.\
+ Calor. A luz límpida do Sol derretendo tudo em
+branco. Entro depressa em um grande edifício
+para extrair informações das mentes reunidas
+ali.\
 
 MD 2
- My two names are Spirit Hacker and Sion Eltnam.
-That is why I have this monofilament, Etherlite,
-to allow forceful intervention in the nervous
-system.\
+ Meus dois nomes são Spirit Hacker e Sion
+Eltnam. É por isso que possuo este
+monofilamento, a Etherlite, para permitir
+intervenção forçada no sistema nervoso.\
 
 MD 2
- Because the intent is not to destroy the mind,
-you cannot call it cracking.\
+ Como a intenção não é destruir a mente, não se
+pode chamar isso de cracking.\
 
 MD 2
- ...... No, that is not right.
- That is not even necessary.
- I am only gathering information about the vampire
-which has returned.\
+ ...... Não, isso não está certo. Isso sequer é
+necessário. Estou apenas reunindo informações
+sobre o vampiro que retornou.\
 
 MD 2
- That is something I can find quickly.\
+ Isso é algo que posso descobrir rapidamente.\
 
 FC 2 0 18
 FS 2 1
 MD 2
-“............ Ah.”\
+"............ Ah."\
 
 FS 2 0
 MD 2
- This tiredness will not go away.
- My throat is painfully dry, and my tired body
-creaks and groans in protest.\
+ Este cansaço não vai embora. Minha garganta dói
+de tão seca, e meu corpo exausto range e geme
+em protesto.\
 
 FS 2 1
 MD 2
-“Ah────ahhh”\
+"Ah────aaah"\
 
 FS 2 0
 MD 2
- I expel the air from my lungs.
- It is like breathing fire.\
+ Expulso o ar dos pulmões. É como respirar fogo.\
 
 FS 2 1
 MD 2
-“Can’t...... breathe.”\
+"Não consigo...... respirar."\
 
 FS 2 0
 MD 2
- I feel slightly dizzy.
- If I do not rest, if I do not sleep properly, I
-will be defeated.
- I have two or three days left.\
+ Sinto uma leve tontura. Se eu não descansar, se
+não dormir adequadamente, serei derrotada.
+Restam-me dois ou três dias.\
 
 FS 2 1
 MD 2
-“But, I can still take action.”\
+"Mas ainda posso agir."\
 
 FS 2 0
 MD 2
- If I can move, I’m still alive.\
+ Se posso me mover, ainda estou viva.\
 
 MD 2
- I’m still injured from last night’s battle, but
-it won’t slow me down.
- If I return to my hastily prepared bed, it will
-soon be night.\
+ Ainda estou ferida da batalha de ontem à noite,
+mas isso não me atrasará. Se eu retornar ao meu
+leito improvisado, logo cairá a noite.\
 
 WS 2 0
 
@@ -1720,70 +1744,67 @@ GB 0 90 2
 WS 2 1
 
 MD 2
- Information collection ended easily enough.
- It does seem that most of the citizens have heard
-of the second coming of the “vampire.”\
+ A coleta de informações terminou com
+facilidade. De fato, a maioria dos cidadãos
+ouviu falar do retorno do "vampiro".\
 
 MD 2
- But it is only thin rumor, not too different from
-the information that Shiki knows.\
+ Mas trata-se apenas de um rumor raso, não muito
+diferente das informações que Shiki já conhece.\
 
 
 FC 2 0 5
 FS 2 1
 MD 2
-“...... All the same, no one denies the rumor.
-Even if the credibility is nonexistent, it is a
-rumor accepted naturally.”\
+"...... Ainda assim, ninguém nega o rumor. Mesmo
+que a credibilidade seja inexistente, é um boato
+aceito com naturalidade."\
 
 FS 2 0
 MD 2 1
- Everyone seems to feel something bad is going to
-happen.
- The emptiness of the town has crept into their
-hearts.\
+ Todos parecem pressentir que algo ruim vai
+acontecer. O vazio da cidade infiltrou-se em
+seus corações.\
 
 MD 2
- The town will bake in the heat today, and
-probably tomorrow as well.\
+ A cidade assará no calor hoje, e provavelmente
+amanhã também.\
 
 MD 2 1
- The stage is set, a town under attack by fierce
-heat of record high temperatures.
- The spawning of strange paradoxes of unknown
-origin.\
+ O palco está montado: uma cidade assolada por
+um calor feroz de temperaturas recordes. O
+surgimento de paradoxos estranhos de origem
+desconhecida.\
 
 MD 2
- Terrible ideas, ill omens, visits to the temple
-portend bad luck.\
+ Ideias terríveis, maus presságios; visitas ao
+templo anunciam má sorte.\
 
 MD 2
- Dreadful thoughts, feelings of misfortune, ill
-omens.
- Coincidence? The dark night where “uneasiness”
-fed by anxiety becomes reality.\
+ Pensamentos sombrios, pressentimentos de
+desgraça, maus presságios. Coincidência? A
+noite escura em que a "inquietação" alimentada
+pela ansiedade se torna realidade.\
 
 MD 2
- Even though not one murder has occurred, everyone
-says it “happened”, and the vampire has returned.
- \
+ Embora nenhum assassinato tenha ocorrido, todos
+dizem que "aconteceu" e que o vampiro retornou.\
 
 MD 2
- And.
- During the deep night in the empty town, a
-lurking shadow which wanders the streets.\
+ E, nas profundezas da noite pela cidade vazia,
+uma sombra à espreita vaga pelas ruas.\
 
 FC 2 0 18
 FS 2 1
 MD 2
-“...... Soon the moon will form a perfect circle
-in the sweltering night, which seems itself to be
-in agony. Until then, I...”\
+"...... Em breve, a Lua formará um círculo
+perfeito na noite abafada, que parece ela
+própria em agonia. Até lá, eu..."\
 
 FS 2 0
 MD 2
- I must guide this loose ‘rumor’ into a definite
-shape.\
+ Preciso conduzir este 'rumor' disperso até uma
+forma definida.\
 
 WS 2 0
 
@@ -1801,143 +1822,145 @@ BP 83
 WS 2 1
 
 MD 2
- Sion arrives according to schedule.\
+ Sion chega conforme o combinado.\
 
 
 FC 1 0 3
 FS 1 1
 WS 1 1
 MD 1
-“You are right on time, Shiki.”\
+"Você chegou na hora exata, Shiki."\
 
 
 FC 2 2 1
 FS 2 1
 WS 2 1
 MD 2
-“Yeah, I managed to sneak out of the mansion.
-Akiha was acting strange and pacing back and forth
-in the lobby...... Maybe she found out about me
-leaving at night.”\
+"É, consegui sair escondido da mansão. A Akiha
+estava agindo de um jeito estranho, andando de
+um lado para o outro no saguão...... Talvez ela
+tenha descoberto que eu saio à noite."\
 
 MD 1
-“I do not think so. According to the data I took
-from you, Tohno Akiha does not seem to be one to
-have such devious surveillance.”\
+"Creio que não. De acordo com os dados que
+obtive de você, Tohno Akiha não parece ser
+alguém que recorra a uma vigilância tão
+dissimulada."\
 
 
 FC 2 2 15
 MD 2
-“...... Hey. That’s exactly how it is.”\
+"...... Ei. É exatamente assim que ela é."\
 
 MD 1
-“That is entirely your affair, it does not relate
-to me. More importantly, how are matters with the
-True Ancestor?”\
+"Isso diz respeito unicamente a você, não tem
+relação comigo. Mais importante: como estão as
+coisas com a Ancestral Original?"\
 
 
 FC 2 2 1
 MD 2
-“Ah, about that, I couldn’t catch her. I left her
-a note in her room, so something may happen
-tomorrow.”\
+"Ah, sobre isso, não consegui encontrá-la.
+Deixei um bilhete no quarto dela, então talvez
+aconteça alguma coisa amanhã."\
 
 
 FC 1 0 5
 MD 1
-“Because she is chasing the vampire out of worry
-for you, she may not come near you until
-everything is settled.”\
+"Como ela está caçando o vampiro por preocupação
+com você, pode ser que não se aproxime até que
+tudo esteja resolvido."\
 
 MD 1
-“There is a possibility we should consider. What
-if the rumored vampire is not the one from last
-year, but is one who has been in this town since
-then?”\
+"Há uma possibilidade que devemos considerar. E
+se o vampiro dos rumores não for o do ano
+passado, mas alguém que permanece nesta cidade
+desde então?"\
 
 
 FC 2 2 15
 MD 2
-“───Sion, you...”\
+"───Sion, você..."\
 
 MD 1
-“In the first place, the True Ancestor is the
-strongest of the vampire race. It is stranger for
-her to live in a human town for a year without
-anything happening.”\
+"Em primeiro lugar, a Ancestral Original é a
+mais forte da raça vampírica. É mais estranho
+que ela viva numa cidade humana por um ano
+inteiro sem que nada aconteça."\
 
 
 FC 2 2 7
 MD 2
-“That’s wrong. Arcueid doesn’t drink human blood,
-you just don’t know that.
- Arcueid───”\
+"Isso está errado. A Arcueid não bebe sangue
+humano, você só não sabe disso. A Arcueid───"\
 
 
 FC 1 0 3
 MD 1
-“Is not a vampire? You may say that, but that is
-what a True Ancestor is.”\
+"Não é uma vampira? Você pode dizer isso, mas é
+exatamente isso que uma Ancestral Original é."\
 
 FC 1 0 5
 MD 1
-“Would it not be strange for a vampire to return
-to this town while the True Ancestor lived here?
-There must be a model for all these rumors.”\
+"Não seria estranho um vampiro retornar a esta
+cidade enquanto a Ancestral Original vive aqui?
+Deve haver um modelo para todos esses rumores."\
 
 
 FC 2 2 15
 MD 2
-“A model......? Isn’t that the incident from last
-year?”\
+"Um modelo......? Não seria o incidente do ano
+passado?"\
 
 FC 1 0 5
 MD 1
-“That is not the model, but the origin. For this
-rumor to emerge, there had to have been an eye
-witness.\
+"Aquilo não é o modelo, mas a origem. Para que
+este rumor surgisse, precisou haver uma
+testemunha ocular.\
 
 MD 1
- Putting aside what is true or false, does there
-not have to be some ‘shadowy figure wandering the
-night’ on which to base these rumors?”\
+ Deixando de lado o que é verdadeiro ou falso,
+não precisa existir alguma 'figura sombria
+vagando pela noite' na qual esses boatos se
+baseiam?"\
 
 MD 2
-“......?”\
+"......?"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- Sion is a little hard to understand.\
+ A Sion é meio difícil de entender.\
 
 FC 1 0 7
 FS 1 1
 WS 1 1
 MD 1
-“Whether a rumor is true or not, the model for it
-has to have existed. The True Ancestor is probably
-searching for that model now.\
+"Quer um rumor seja verdadeiro ou não, o modelo
+para ele precisou existir. A Ancestral Original
+provavelmente está procurando esse modelo agora.\
 
 FC 1 0 3
 MD 1
- It is good even if we just find the model. I can
-meet Arcueid, and you can meet the rumored
-vampire. I think it is very simple.”\
+ Basta encontrarmos o modelo. Eu poderei
+encontrar Arcueid, e você poderá encontrar o
+vampiro dos rumores. Creio que seja bem
+simples."\
 
 
 FC 2 2 1
 FS 2 1
 WS 2 1
 MD 2
-“...... I see. Now that you say it, it does make
-sense.”\
+"...... Entendi. Agora que você explicou assim,
+faz sentido."\
 
 MD 1
-“Doesn’t it? Then let us begin patrolling. I
-collected information earlier today, so we can
-search the areas where the origin of the rumors is
-most likely to be.”\
+"Não faz? Então, iniciemos a patrulha. Coletei
+informações mais cedo hoje, portanto podemos
+vasculhar as áreas onde a origem dos rumores tem
+maior probabilidade de estar."\
 
 
 BS BGMStop
@@ -1954,50 +1977,50 @@ FC 2 2 1
 FS 2 1
 WS 2 1
 MD 2
-“Next is the alley? That’s a pretty bad place to
-be.”\
+"O próximo lugar é o beco? Aquele lugar não traz
+boas lembranças."\
 
 FC 1 0 7
 FS 1 1
 WS 1 1
 MD 1
-“It is better to say that the conditions are ripe
-for it to be the place. It is a dead space in
-town, so it is ideal for────”\
+"É mais preciso dizer que as condições são
+propícias para que seja lá. É um espaço morto da
+cidade, logo é ideal para────"\
 
 FC 1 0 22
 FC 2 2 17
 MD 2
-“Sion? What’s wrong, did something happen?”\
+"Sion? O que houve, aconteceu alguma coisa?"\
 
 
 MD 1
-“The smell of blood.”\
+"Cheiro de sangue."\
 
 FC 2 2 15
 MD 2
-“Eh......?”\
+"Hã......?"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- ...... Sion brings a hand to her face which is
-clearly resisting nausea. She may think it smells
-very thick, but I don’t feel it at all.\
+ ...... Sion leva a mão ao rosto, claramente
+contendo a náusea. Para ela o cheiro pode
+parecer fortíssimo, mas eu não sinto nada.\
 
 MD 2
- It may be because I am somewhat desensitized to
-the smell......\
+ Talvez eu esteja um pouco dessensibilizado a
+esse cheiro......\
 
 FC 1 0 22
 FS 1 1
 WS 1 1
 MD 1
-“You are simply able to distinguish between what
-is fake and what is real. This is the scent of
-artificial blood, somewhat fitting for this
-town────”\
+"Você simplesmente consegue distinguir o que é
+falso do que é real. Este é o odor de sangue
+artificial, algo apropriado para esta
+cidade────"\
 
 FS 1 0
 
@@ -2005,14 +2028,13 @@ FS 1 0
 FS 2 1
 WS 2 1
 MD 2
-“Where are you going, Sion!?”\
+"Aonde você vai, Sion!?"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- I chase after Sion.
- She enters the alley.\
+ Corro atrás de Sion. Ela entra no beco.\
 
 WS 2 0
 GB 42 30 1
@@ -2022,19 +2044,18 @@ FC 2 2 1
 WS 2 1
 FS 2 1
 MD 2
-“It really does smell like blood───”\
+"Realmente tem cheiro de sangue───"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2 1
- There is nothing different in the alley.
- Maybe it’s because of the rumors about this
-place.\
+ Não há nada de diferente no beco. Talvez seja
+por causa dos rumores sobre este lugar.\
 
 MD 2
- But the image of the blood-stained alley floats
-in my────\
+ Mas a imagem do beco manchado de sangue flutua
+na minha────\
 
 GB 17
 
@@ -2043,42 +2064,40 @@ BP 85
 FC 2 2 15
 FS 2 1
 MD 2
-“────!?”\
+"────!?"\
 
 FC 1 0 22
 FS 1 1
 WS 1 1
 MD 1
-“Who is there!?”\
+"Quem está aí!?"\
 
 MD 2
-“!?”\
+"!?"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2 1
- Something quick.
- Whatever was hiding in the shadows runs from the
-alley without a sound.\
+ Algo rápido. O que quer que estivesse escondido
+nas sombras foge do beco sem fazer som algum.\
 
 MD 2 1
- In that instant,
- I see long hair fluttering in the air.
- It reaches far down to the back. Long, long red
-hair.\
+ Naquele instante, vejo longos cabelos
+esvoaçando no ar. Chegam até a altura das
+costas. Longos, longos cabelos vermelhos.\
 
 MD 2
- Without a doubt, that is───\
+ Sem dúvida alguma, aquela é───\
 
 FC 1 0 7
 FS 1 1
 WS 1 1
 MD 1
-“Shiki, follow!”\
+"Shiki, siga-a!"\
 
 MD 2
-“Y────yeah, got it!”\
+"C────certo, entendido!"\
 
 FS 1 0
 WS 1 0
@@ -2095,344 +2114,344 @@ FS 2 0
 WS 2 1
 
 MD 2
- The town is silent.
- Only our footsteps echo in the air as we chase
-it.\
+ A cidade está em silêncio. Apenas nossos passos
+ecoam no ar enquanto a perseguimos.\
 
 
 FC 1 1 11
 FS 1 1
 WS 1 1
 MD 1
-“Ni, Nii-san......!?”\
+"Ni-Nii-san......!?"\
 
 FC 2 2 15
 FS 2 1
 MD 2
-“Akiha──what are you doing here?”\
+"Akiha──o que você está fazendo aqui?"\
 
 FC 1 1 5
 MD 1
-“That, that is my line! Lights out has long since
-passed, so what are you doing outside of the
-mansion!?”\
+"Es-essa fala é minha! O horário de recolher já
+passou há muito tempo; o que faz fora da
+mansão!?"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- ...... Akiha shakes visibly.
- Does she have something to hide? Her normal calm
-and cool manner is nowhere to be seen.\
+ ...... Akiha treme visivelmente. Será que está
+escondendo algo? Sua postura fria e serena de
+sempre desapareceu por completo.\
 
 FC 2 2 1
 FS 2 1
 MD 2
-“...... What am I doing? I’m searching for the
-rumored vampire. I’m not doing anything bad, so
-that should suffice for explanation.”\
+"...... O que estou fazendo? Estou procurando o
+vampiro dos rumores. Não estou fazendo nada de
+errado, então isso deve bastar como explicação."\
 
 
 FC 1 1 4
 WS 1 1
 FS 1 1
 MD 1
-“Eh...... yes, that is...... certainly an easily
-understood explanation.”\
+"Hã...... sim, essa é...... certamente uma
+explicação fácil de compreender."\
 
 
 MD 2
-“Alright, your turn...... What are you doing out
-this late? I know it was a misunderstanding
-earlier, but what was that all about?”\
+"Certo, agora é a sua vez...... O que você está
+fazendo fora de casa tão tarde? Sei que foi um
+mal-entendido agora há pouco, mas o que era
+aquilo?"\
 
 MD 1
-“Ah───no, I have...... have nothing to hide, so,
-nothing, um......”\
+"Ah───não, eu...... não tenho nada a esconder,
+portanto, nada, ér......"\
 
 MD 2
-“Um?”\
+"Ér?"\
 
 MD 1
-“It is hard to explain, so I do not wish to......”
- \
+"É difícil de explicar, portanto prefiro não
+fazê-lo......"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- Akiha fidgets with her fingers.
- ...... I don’t know if that really was her in the
-alley, but it is clear she is hiding something.\
+ Akiha mexe nos dedos, inquieta. ...... Não sei
+se era mesmo ela no beco, mas é evidente que
+está escondendo alguma coisa.\
 
 
 FC 2 2 19
 FS 2 1
 MD 2
-“Hey. If you’re that suspicious, then I know
-something’s going on. It’s okay, so just say it.”
- \
+"Ei. Se ficar tão suspeita assim, é óbvio que
+tem alguma coisa acontecendo. Tudo bem, pode
+falar."\
 
 
 FC 1 1 4
 FS 1 1
 WS 1 1
 MD 1
-“────”\
+"────"\
 
 
 FC 1 0 3
 MD 1
-“Shiki, we are wasting time. She does not seem
-inclined to tell us. And if she is possessed, she
-may not have any memory of it, so she may not be
-able to answer.”\
+"Shiki, estamos perdendo tempo. Ela não parece
+inclinada a nos contar. E, se estiver possuída,
+talvez não tenha memória disso e não consiga
+responder."\
 
 FC 2 2 15
 MD 2
-“Sion......? What do you mean by possessed?”\
+"Sion......? O que quer dizer com possuída?"\
 
 BS BGMStop
 
 FS 1 0
 MD 1
-“...... Wait. Who is that woman, Nii-san?”\
+"...... Espere. Quem é essa mulher, Nii-san?"\
 
 BP 81
 
 FC 2 2 17
 MD 2
-“Who? Well────”\
+"Quem? Bem────"\
 
 WS 1 0
 FS 2 0
 MD 2
- As I answer, a chill runs through me.\
+ Enquanto tento responder, um calafrio me
+percorre a espinha.\
 
 FC 1 1 4
 FS 1 1
 WS 1 1
 MD 1
-“────────”\
+"────────"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- I don’t know what happened to her disarray from
-earlier, but Akiha stares at me harder than usual.
- \
+ Não sei o que aconteceu com o nervosismo de
+instantes atrás, mas Akiha me encara com mais
+intensidade do que o normal.\
 
 
 FC 2 2 17
 WS 2 1
 MD 2
-“A-Akiha, she’s────”\
+"A-Akiha, ela é────"\
 
 
 FC 1 1 9
 WS 1 1
 FS 1 1
 MD 1
-“Yes, I understand, Nii-san.”\
+"Sim, eu compreendo, Nii-san."\
 
 MD 2
- Liar! You don’t understand at all!\
+ Mentirosa! Você não entendeu nada!\
 
 MD 1
-“Of course I trust you, Nii-san. But what to do
-now? Walking around late at night with a girl, you
-can’t complain even if you are misunderstood, can
-you!?”\
+"É claro que confio no senhor, Nii-san. Mas o
+que fazer agora? Caminhando tarde da noite na
+companhia de uma garota, não poderá reclamar
+mesmo que seja mal interpretado, não é
+verdade!?"\
 
 MD 2
-“...............”\
+"..............."\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- The Lady Akiha chooses a rather roundabout way of
-saying, “I will not hear any excuses.”
- This is pure intimidation.\
+ A senhorita Akiha escolhe uma maneira bem
+indireta de dizer "não quero ouvir desculpas".
+Isso é pura intimidação.\
 
 FC 2 2 17
 FS 2 1
 MD 2
-“No, you have it wrong!
- There’s a reason for this────”\
+"Não, você entendeu errado! Existe um motivo
+para isso────"\
 
 
 FC 1 0 3
 FS 1 1
 WS 1 1
 MD 1
-“Shiki, that is your sister, right?”\
+"Shiki, essa é sua irmã, correto?"\
 
 MD 2
-“Yes, but please be quiet for a bit. I’m a little
-busy.”\
+"Sim, mas fique quieta um instante, por favor.
+Estou meio ocupado."\
 
 MD 1
-“That can wait until later. I wish to examine her,
-so please catch her. If she resists, you can use
-force.”\
+"Isso pode esperar. Desejo examiná-la, portanto,
+por favor, capture-a. Se ela resistir, pode usar
+a força."\
 
 MD 2
-“Whaaa────!”\
+"Quêêê────!"\
 
 
 FC 1 1 4
 FS 1 1
 WS 1 1
 MD 1
-“────”\
+"────"\
 
 FC 2 2 11
 FS 2 1
 MD 2
-“Wha, what are you saying, Sion! Akiha isn’t
-joking around, so please don’t say such ridiculous
-things!”\
+"O-o que você está dizendo, Sion! A Akiha não
+está brincando, então, por favor, não diga
+absurdos desses!"\
 
 
 FC 1 0 6
 FS 1 1
 MD 1
-“Shiki. You know you have no right to refuse me.”
- \
+"Shiki. Você sabe que não tem o direito de me
+recusar."\
 
 MD 2
-“Yeah, I know, but I can’t! Even if you fry my
-brain, I can’t do that to her!”\
+"Sim, eu sei, mas não posso! Mesmo que você
+frite o meu cérebro, eu não posso fazer isso com
+ela!"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- And what Akiha will do to me will be far, far
-worse......!\
+ E o que a Akiha vai fazer comigo será muito,
+muito pior......!\
 
 FC 1 0 6
 FS 1 1
 WS 1 1
 MD 1
-“...... It cannot be helped. Well, certainly I
-must show you how things stand at least once.”\
+"...... Não há remédio. Bem, certamente preciso
+demonstrar-lhe como as coisas funcionam ao menos
+uma vez."\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- Sion twitches her finger.
- And then,
- my body starts to move on its own......?\
+ Sion move levemente o dedo. E então, meu corpo
+começa a se mexer sozinho......?\
 
 
 FC 2 2 11
 FS 2 1
 WS 2 1
 MD 2
-“Eh────Ehhh!?”\
+"Hã────Hããã!?"\
 
 FS 1 1
 WS 1 1
 MD 1
-“Did I not say the Etherlite is connected to your
-nerves? This is its original purpose.”\
+"Não disse que a Etherlite está conectada aos
+seus nervos? Este é o propósito original dela."\
 
 
 FC 2 2 13
 MD 2
-“Uwaaa, stupid, stoooooopppp! This, this is a
-breach of human rights, this is heartless, do you
-enjoy doing this to others? Don’t think this is
-over you idiiiiooooot!!!!!”\
+"Aaaah, sua idiota, paaaaraaa! Isso, isso é
+violação dos direitos humanos, é crueldade, você
+gosta de fazer isso com os outros? Não pense que
+isso vai ficar assim, sua idioooootaaaaa!!!!!"\
 
 
 FC 1 0 5
 MD 1
-“...... Wonderful. Thanks to your insults, I do
-not feel guilty. Thank you for your help, Shiki.”
- \
+"...... Maravilha. Graças aos seus insultos, não
+sinto culpa alguma. Obrigada pela ajuda, Shiki."\
 
 
 FC 2 2 11
 MD 2
-“Waaahh────! No way, no way! Give me another
-chance!”\
+"Aaaah────! De jeito nenhum, de jeito nenhum! Me
+dá outra chance!"\
 
 MD 1
-“I decline. If you insult me like this again, I do
-not think I could be calm enough to continue.”\
+"Recuso. Se tornar a me insultar dessa maneira,
+não creio que conseguiria manter a calma para
+continuar."\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- Sion’s fingers move again.
- Totally controlled, Tohno Shiki grabs his knife.
- \
+ Os dedos de Sion se movem outra vez.
+Completamente controlado, Tohno Shiki empunha
+sua faca.\
 
 
 FC 2 2 13
 FS 2 1
 WS 2 1
 MD 2
-“Gyaaaa────! Don’t make me do this!”\
+"Aaaah────! Não me faça fazer isso!"\
 
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- I scream.
- Akiha───\
+ Eu grito. Akiha───\
 
 
 FC 1 1 12
 FS 1 1
 WS 1 1
 MD 1
-“────”\
+"────"\
 
 MD 2
- ...... With her red hair swirling, she smiles
-fearlessly.\
+ ...... Com os cabelos vermelhos esvoaçando, ela
+sorri destemidamente.\
 
 MD 2
- ...... That is anger.
- Unbelievable anger.\
+ ...... Isso é fúria. Uma fúria inacreditável.\
 
 MD 2
- It is a great offense to the Lady Akiha for me to
-not refuse Sion’s order to capture her.\
+ É uma ofensa grave à senhorita Akiha eu não
+recusar a ordem de Sion para capturá-la.\
 
 FC 1 1 12
 FS 1 1
 WS 1 1
 MD 1
-“...... Oh? I do not quite know all the details,
-but...”\
+"...... Ora? Não conheço todos os detalhes,
+mas..."\
 
 MD 2
- ...... Oh, please just let me explain everything.
- \
+ ...... Ah, por favor, só me deixe explicar
+tudo.\
 
 FC 1 1 12
 FS 1 1
 WS 1 1
 MD 1
-“It seems you are in dire need of a rough
-awakening, Nii-san.”\
+"Parece que precisa urgentemente de um choque de
+realidade, Nii-san."\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- Akiha cracks her knuckles.
- This, this isn’t an awakening, it’s a
-punishment~~~!\
+ Akiha estala os dedos. Isso, isso não é um
+choque de realidade, é um castigo~~~!\
 
 FS 1 0
 WS 1 0

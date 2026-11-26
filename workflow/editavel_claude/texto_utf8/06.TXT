@@ -65,13 +65,13 @@ FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- With a crash, I knock Akiha down.\
+ Com um estrondo, derrubo Akiha no chão.\
 
 FC 1 1 6
 FS 1 1
 WS 1 1
 MD 1
-“Ahh......!”\
+"Aah......!"\
 FS 1 0
 WS 1 0
 
@@ -79,119 +79,120 @@ FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- I────I did itーーーーーー!\
+ Eu────eu conseguiiiiii!\
 
 MD 2
- Foolishly caught up in the moment, I begin to
-wonder if I might be able to repay her endless
-bullying like this!\
+ Levado pela empolgação do momento, começo a
+pensar se não daria para dar o troco em toda a
+implicância sem fim dela assim!\
 
 FS 1 1
 WS 1 1
 MD 1
-“Kuh... so, it seems you really intend to dispose
-of me, Nii-san!”\
+"Ugh... então parece que pretende mesmo se livrar
+de mim, Nii-san!"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- My high spirits fade away; Akiha still seems to
-completely misunderstand the situation.\
+ Meu entusiasmo desaparece na hora; Akiha ainda
+parece estar entendendo tudo completamente errado.\
 
 
 FC 2 2 11
 FS 2 1
 WS 2 1
 MD 2
-“No! You, you don’t understand, Akiha!
- I didn’t want to fight you, but Sion just────”\
+"Não! Você entendeu tudo errado, Akiha!
+ Eu não queria lutar com você, foi a Sion que────"\
 
 FC 1 1 3
 FS 1 1
 WS 1 1
 MD 1
-“I understand; I’m just a nuisance to you. If I
-were not in the way, the Tohno family would pass
-to you as the eldest son; I had hoped Kohaku’s
-fears were unjustified.”\
+"Eu entendo; não passo de um estorvo para você.
+Sem mim no caminho, a Família Tohno passaria para
+você como filho mais velho; eu esperava que os
+receios de Kohaku fossem infundados."\
 
 
 FC 2 2 13
 MD 2
-“Wow, that Kohaku-san... still messing around and
-spreading rumors for fun...?”\
+"Nossa, essa Kohaku-san... ainda aprontando e
+espalhando boatos só para se divertir...?"\
 
 FC 1 1 2
 MD 1
-“But it won’t be that easy, Nii-san!
- If you want the Tohno family, you will have to
-get through me first!”\
+"Mas não será tão fácil assim, Nii-san!
+ Se deseja a Família Tohno, terá de passar por
+cima de mim primeiro!"\
 
 FS 1 0 4
 WS 1 0
 FS 2 0
 MD 2
- “Huhuhuhuhu!” With a chuckle like a battle cry,
-Akiha turns and flees.
- Her destination is of course the Tohno mansion.
+ "Fufufufu!" Com uma risada que mais parece um
+grito de guerra, Akiha se vira e foge.
+ O destino dela, claro, é a Mansão Tohno.
  \
 
 
 FS 2 1
 MD 2
-“────────”\
+"────────"\
 
 
 FC 1 0 3
 FS 1 1
 WS 1 1
 MD 1
-“What are you waiting for, Shiki?
- Follow her!”\
+"O que está esperando, Shiki?
+ Siga-a!"\
 
 
 FC 2 2 15
 MD 2
-“Eh? Sion, are you serious?”\
+"Hã? Sion, você está falando sério?"\
 
 
 MD 1
-“I am serious. I do not know why, but I strongly
-feel we should follow that girl right now.”\
+"Estou falando sério. Não sei o motivo, mas tenho
+um forte pressentimento de que devemos seguir
+aquela garota agora mesmo."\
 
 MD 2
-“A feeling, huh....... that doesn’t seem like you.
-Don’t you usually base your actions on more
-precise information?”\
+"Um pressentimento, é......? Isso não parece com
+você. Não costuma basear suas ações em informações
+mais precisas?"\
 
 
 FC 1 0 8
 MD 1
-“You don’t have to tell me that!
- That feeling was just a feeling! Now, let’s hurry
-up and chase her!”\
+"Não precisa me dizer isso!
+ Esse pressentimento foi apenas um pressentimento!
+Agora, vamos nos apressar e persegui-la!"\
 
 
 FS 1 0 4
 WS 1 0
 FS 2 0
 MD 2
- With dashing footsteps, Sion runs off.\
+ Com passos apressados, Sion sai correndo.\
 
 
 FC 2 2 17
 MD 2
-“You know, I’m beginning to get a bad feeling
-about this......”\
+"Olha, estou começando a ter um mau pressentimento
+sobre isso......"\
 
 FS 1 0 4
 WS 1 0
 FS 2 0
 MD 2
- Complaining won’t do any good.
- As long as I’m connected to Sion’s thread, I’ve
-no choice but to go along with her.\
+ Reclamar não vai adiantar nada.
+ Enquanto eu estiver preso ao fio de Sion, não
+tenho escolha a não ser acompanhá-la.\
 
 
 FS 1 0
@@ -216,63 +217,64 @@ BP 86
 
 WS 2 1
 MD 2
- The Tohno mansion is always so biiig.
- I think my house is big, but compared to here I
-think it’s just teeny.\
+ A Mansão Tohno é sempre tão grandona.
+ Eu até acho a minha casa grande, mas perto daqui
+ela parece pequenininha.\
 
 FC 2 3 0
 FS 2 1
 MD 2
-“────────”\
+"────────"\
 
 FS 2 0
 MD 2
- I go up on tiptoes to press the doorbell.
- But, after thinking a little bit, walking
-straight in is a bad idea.\
+ Fico na ponta dos pés pra apertar a campainha.
+ Mas, pensando bem, entrar assim pela porta da
+frente não é uma boa ideia.\
 
 FS 2 1
 MD 2
-“...... This is the enemy camp. If I’m not
-careful, I’ll definitely get hurt.”\
+"...... Aqui é território inimigo. Se eu não tomar
+cuidado, vou acabar me machucando com certeza."\
 
 FS 2 0
 MD 2
- Whatever the School might think, today isn’t a
-duel, so I’m not being cowardly.\
+ O que quer que a Escola pense, hoje não é um
+duelo, então eu não tô sendo covarde.\
 
 MD 2
- Anyway, if we’re talking about cowardice, the
-people who’ve imprisoned Onii-chan here for so
-long are much worse!\
+ Aliás, se for pra falar de covardia, o pessoal
+que manteve o Onii-chan preso aqui esse tempo todo
+é muito pior!\
 
 
 FS 2 1
 MD 2
-“Ah, I can get in here.”\
+"Ah, dá pra entrar por aqui."\
 
 FS 2 0
 MD 2
- I squeeze between the railings.
- Although my hand goes through easily, my cheek
-gets stuck. “Mugyuu...”\
+ Tento me espremer entre as grades do portão.
+ A minha mão passa fácil, mas a minha bochecha
+fica presa. "Mugyuu..."\
 
 
 FC 2 3 1
 FS 2 1
 MD 2
-“Ehehe, I messed up.”\
+"Ehehe, fiz besteira."\
 
 FS 2 0
 MD 2
- Yeah, the School is right after all;
-straightforward use of force is best.\
+ É, a Escola tem razão mesmo; usar a força
+direto ao ponto é o melhor jeito.\
 
 
 FC 2 3 0
 FS 2 1
 MD 2
-“Should I bend the railings or jump over them...?”
+"Será que eu entorto as grades ou pulo por
+cima...?"
  \
 
 FS 2 0
@@ -281,28 +283,28 @@ EF 1 2 15
 WS 2 1
 
 MD 2
- “Teya!” I punch the railings.
- ...... Disappointing. The next round will
-certainly be jumping, as soon as my fingers stop
-hurting.\
+ "Teyá!" Dou um soco nas grades.
+ ...... Que decepção. O próximo round com certeza
+vai ser pulando, assim que meus dedos pararem de
+doer.\
 
 FC 2 3 0
 FS 2 1
 MD 2
-“...... Hmph. The enemy’s strength is three times
-greater than mine.”\
+"...... Hunf. A força do inimigo é três vezes
+maior que a minha."\
 
 FS 2 0
 MD 2
- I look up at the tall railings.
- A master would just be able to leap over these no
-sweat.\
+ Olho para o alto das grades enormes.
+ Um mestre conseguiria pular por cima disso sem
+nem suar.\
 
 
 FC 2 3 2
 FS 2 1
 MD 2
-“Eyaaahーーーー!!”\
+"Iááááá────!!"\
 
 FS 2 0
 WS 2 0
@@ -310,8 +312,8 @@ GB 42 50 2
 
 WS 2 1
 MD 2
- Yes.
- Thinking is a weakness, so just act.\
+ Isso aí.
+ Pensar demais é fraqueza, o negócio é agir.\
 
 WS 2 0
 SE 9
@@ -321,62 +323,63 @@ EF 1 0 15
 WS 2 1
 
 MD 2
- I fall to the ground with a crash.\
+ Caio no chão com um baita estrondo.\
 
 MD 2
-“Owwww.....”\
+"Aiiiii......"\
 
 FS 2 0
 MD 2
- I stand up, rubbing my butt.
- To my amazement, I see the wonderful mansion
-before me.\
+ Me levanto esfregando o bumbum.
+ Para minha surpresa, a mansão incrível está bem
+na minha frente.\
 
 
 FC 2 3 0
 FS 2 1
 MD 2
-“...... Hey, that wasn’t so hard.”\
+"...... Ei, até que não foi tão difícil."\
 
 FS 2 0
 MD 2
- My eternal confusion helped out here, too.\
+ A minha confusão de sempre ajudou aqui também.\
 
 FC 2 3 0
 FS 2 1
 MD 2
-“Uhm... the entrance has to be over there, right?”
+"Ér... a entrada tem que ser por ali, né?"
  \
 
 FS 2 0
 MD 2
- I gradually edge over.
- ...... Even though going in uninvited is wrong, I
-don’t feel bad about it at all.\
+ Vou me aproximando aos poucos.
+ ...... Mesmo sabendo que entrar sem convite é
+errado, não sinto nem um pouquinho de culpa.\
 
 MD 2
- After all, the people here are the bad ones!
- Onii-chan is my onii-chan; I think it’s weird for
-him to go off with a strange woman.\
+ Afinal, as pessoas daqui é que são as vilãs!
+ O Onii-chan é o meu Onii-chan; eu acho estranho
+ele ir embora com uma mulher desconhecida.\
 
 MD 2 1
- After that, Onii-chan didn’t come to eat
-watermelon in summer any more.\
+ Depois disso, o Onii-chan não veio mais comer
+melancia no verão.\
 
 MD 2
- I spent so long taking out all the seeds so it
-would be perfect to eat, but this year he didn’t
-eat at the dojo with us.\
+ Eu levei um tempão tirando todas as sementes pra
+ficar perfeitinho de comer, mas neste ano ele não
+comeu lá no dojo com a gente.\
 
 FS 2 1
 MD 2
-“Onii-chan, I’m sure you’ve been locked up.
- Mother says this house is full of scary people.”
+"Onii-chan, tenho certeza de que prenderam você.
+ A mamãe disse que esta casa é cheia de gente
+assustadora."
  \
 
 FS 2 0
 MD 2
- Huh? Wasn’t it Onii-chan that said that?\
+ Hã? Ou foi o Onii-chan quem disse isso?\
 
 WS 2 0
 
@@ -385,100 +388,103 @@ GB 4 60 1
 
 WS 2 1
 MD 2
- Cautiously, I peek in through the window.
- ..... In the castle-like entrance, there are
-three women.\
+ Com todo cuidado, dou uma espiada pela janela.
+ ...... No saguão que mais parece um castelo, tem
+três mulheres.\
 
 MD 2
- The first one’s Akiha. Onii-chan says she’s the
-strongest person in the household.\
+ A primeira é a Akiha. O Onii-chan disse que ela
+é a pessoa mais forte da casa.\
 
 MD 2
- I’ve met her loads of times. She’s
-person-I-have-to-beat number one.\
+ Já encontrei com ela um montão de vezes. Ela é a
+pessoa-que-eu-tenho-que-derrotar número um.\
 
 MD 2
- The second one’s Kohaku. Onii-chan says she’s the
-craftiest person in the household.\
+ A segunda é a Kohaku. O Onii-chan disse que ela
+é a pessoa mais astuta da casa.\
 
 MD 2
- She seems to always be wearing a kimono.
- She has all sorts of medicine, and it seems like
-she always manages to take the spoils for herself
-at the very end.\
+ Ela parece estar sempre usando quimono.
+ Tem todo tipo de remédio e, pelo jeito, sempre
+dá um jeito de ficar com todos os lucros no final
+das contas.\
 
 MD 2
- When I got Grandpa Sougen to talk about it, he
-said something about her being a step away from
-human experimentation.\
+ Quando fiz o Vovô Sougen falar sobre ela, ele
+disse alguma coisa sobre ela estar a um passo de
+fazer experimentos humanos.\
 
 MD 2 1
- When I asked what “human experimentation” was,
-Grandpa told me it’s like what nurses do.
-...... I’m not sure why, but I feel she will be
-the most formidable enemy.\
+ Quando perguntei o que eram "experimentos
+humanos", o vovô disse que é tipo o que as
+enfermeiras fazem. ...... Não sei bem por quê, mas
+sinto que ela vai ser a inimiga mais temível.\
 
 MD 2
- A master can sense another master.\
+ Um mestre reconhece outro mestre.\
 
 MD 2
- Anyway, she’s person-I-have-to-beat number two.
+ Enfim, ela é a pessoa-que-eu-tenho-que-derrotar
+número dois.
  \
 
 MD 2
- The third one’s Hisui. Onii-chan says she’s the
-most determined person in the household.\
+ A terceira é a Hisui. O Onii-chan disse que ela
+é a pessoa mais determinada da casa.\
 
 MD 2
- ...... She doesn’t look very strong, but I’m sure
-she’s built like iron. I’m not sure how my usual
-punch will do against her...\
+ ...... Ela não parece muito forte, mas tenho
+certeza de que é dura feito ferro. Não sei se o
+meu soco de sempre vai fazer efeito nela...\
 
 MD 2
- Anyway, she’s person-I-have-to-beat number three.
+ Enfim, ela é a pessoa-que-eu-tenho-que-derrotar
+número três.
  \
 
 FS 2 1
 MD 2
-“What are they talking about...”\
+"Sobre o que será que elas tão conversando..."\
 
 FS 2 0
 MD 2
- The three of them seem to be arguing about
-something.\
+ As três parecem estar discutindo sobre alguma
+coisa.\
 
 MD 2
- Akiha’s shouting at Kohaku and Hisui,
- Hisui’s shocked,
- and Kohaku’s smiling.\
+ A Akiha tá gritando com a Kohaku e a Hisui,
+ a Hisui tá chocada,
+ e a Kohaku tá sorrindo.\
 
 MD 2
- Now that she’s angry at them, the usually-scary
-Akiha is even more scary.\
+ Agora que tá brava com elas, a Akiha, que já dá
+medo normalmente, tá ainda mais assustadora.\
 
 MD 2
- ............ Huh?
- With a thump, the floor opens and Akiha falls
-through.\
+ ............ Hã?
+ Com um baque, o chão se abre e a Akiha cai lá
+dentro.\
 
 
 FC 1 1 11
 FS 1 1
 WS 1 1
 MD 1
-“You planned this, didn’t you, Kohakuーーーー!”\
+"Você planejou isso, não foi, Kohaku────!"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- Thump.
- The floor is back to normal. Kohaku giggles.\
+ Tum.
+ O chão volta ao normal. A Kohaku dá uma
+risadinha.\
 
 MD 2
- ...... Yes.
- I was right. Kohaku will be the most formidable
-enemy.\
+ ...... É.
+ Eu tinha razão. A Kohaku vai ser a inimiga mais
+temível.\
 
 WS 2 0
 GB 42 90 2
@@ -495,29 +501,29 @@ WS 1 0
 FS 2 0
 WS 2 1
 MD 2
- We returned to the mansion.\
+ Voltamos para a mansão.\
 
 
 FC 2 2 17
 MD 2
-“Ahh... Why did things turn out like this?”\
+"Ah... Por que as coisas acabaram assim?"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- I don’t understand very well, this seems to be a
-natural turn of events rather than because of
-Sion.\
+ Não entendo muito bem, mas isso parece ter sido
+um rumo natural dos acontecimentos, e não apenas
+por causa de Sion.\
 
 MD 2
- ...... But, it’s a big problem that I beat Akiha
-earlier, and I have to be crazy to pick a fight by
-coming back.\
+ ...... Mas ter derrotado a Akiha agora há pouco
+já é um problemão, e eu só posso estar maluco de
+voltar aqui procurando briga.\
 
 MD 2
- Despite knowing that much, I had to come back to
-this place that drips with a certain atmosphere.
+ Mesmo sabendo disso, acabei voltando para este
+lugar carregado de uma certa atmosfera.
  \
 
 
@@ -525,14 +531,14 @@ FC 1 0 3
 FS 1 1
 WS 1 1
 MD 1
-“Tohno Akiha must be inside. Come on, Shiki.”\
+"Tohno Akiha deve estar lá dentro. Venha, Shiki."\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- ...... And Sion’s personality has changed
-completely.......\
+ ...... E a personalidade de Sion mudou
+completamente......\
 
 WS 2 0
 
@@ -558,98 +564,101 @@ FC 1 3 0
 FS 1 1
 WS 1 1
 MD 1
-“Welcome back, Shiki-san. Oh, we have a guest?”\
+"Bem-vindo de volta, Shiki-san. Ora, uma visita?"\
 
 
 FC 1 1 6
 MD 1
-“........................”\
+"........................"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 WS 2 1
 MD 2
- Kohaku and Hisui are in the lobby.
- ...... There’s no sign of Akiha.
- Also, for some reason Hisui is glaring at me.\
+ Kohaku e Hisui estão no saguão.
+ ...... Nenhum sinal de Akiha.
+ Além disso, por algum motivo, Hisui está me
+encarando feio.\
 
 
 FC 2 2 1
 FS 2 1
 MD 2
-“I’m home───sorry, but where’s Akiha?”\
+"Cheguei───desculpa, mas cadê a Akiha?"\
 
 
 FC 1 1 7
 FS 1 1
 WS 1 1
 MD 1
-“Akiha-sama is not here. She was feeling tired,
-and so she went to bed.”\
+"Akiha-sama não está aqui. Ela se sentiu cansada
+e recolheu-se para repousar."\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- ...... Wow, Hisui really is angry.\
+ ...... Nossa, a Hisui está mesmo furiosa.\
 
 
 FC 1 3 0
 FS 1 1
 WS 1 1
 MD 1
-“Yes, Akiha-sama was unusually agitated... so, I
-had to use just a little force to put her to sleep
-in a secret location”\
+"Sim, Akiha-sama estava agitada além da conta...
+então tive de usar só um pouquinho de força para
+colocá-la para dormir num lugar secreto."\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- And, that’s a strangely uncouth Kohaku-san.\
+ E essa Kohaku-san está estranhamente sem
+cerimônia.\
 
 
 FC 2 2 17
 FS 2 1
 WS 2 1
 MD 2
-“Uh, I hate to ask, but, did something happen?”\
+"Ér, odeio perguntar, mas... aconteceu alguma
+coisa?"\
 
 FC 1 1 2
 FS 1 1
 WS 1 1
 MD 1 1
-“...... We have heard that you raised a hand
-against Akiha-sama. Furthermore, you have a
-questionable plot to take the position of Tohno
-family head.\
+"...... Ouvimos dizer que levantou a mão contra
+Akiha-sama. Além disso, estaria tramando um plano
+questionável para tomar o posto de chefe da
+Família Tohno.\
 
 MD 1
- ...... Shiki-sama, this madness has gone too
-far.”\
+ ...... Shiki-sama, essa loucura já foi longe
+demais."\
 
 FC 1 3 1
 MD 1
-“That’s right, Shiki-san! I understand how you
-feel, but you mustn’t have such an obvious plan!
+"Isso mesmo, Shiki-san! Eu entendo como se sente,
+mas não pode bolar um plano tão óbvio assim!
  \
 
 MD 1
- Taking over the position of Tohno family head
-would be a lot of trouble, right? So, isn’t it
-much better to let Akiha-sama be the head, and
-manipulate her from behind the scenes?\
+ Assumir o posto de chefe da Família Tohno daria
+muito trabalho, não acha? Então, não é muito
+melhor deixar Akiha-sama como chefe e manipulá-la
+por trás dos panos?\
 
 MD 1
- Yes, that’s my project, the Perfect Tohno House
-Takeover Plan!”\
+ Sim, esse é o meu projeto: o Plano Perfeito de
+Tomada da Casa Tohno!"\
 
 
 FC 2 2 17
 MD 2
-“No, that was just a misunderstanding, but......
-Kohaku-san, didn’t you just say something crazy?”
+"Não, aquilo foi só um mal-entendido, mas......
+Kohaku-san, você não acabou de dizer uma loucura?"
  \
 
 
@@ -657,13 +666,13 @@ FC 1 1 7
 FS 1 1
 WS 1 1
 MD 1
-“Shiki-sama, please do not be taken in by what
-Nee-san is saying.”\
+"Shiki-sama, por favor, não se deixe levar pelo
+que Nee-san está dizendo."\
 
 
 FC 2 2 21
 MD 2
-“Ah, of course not.”\
+"Ah, claro que não."\
 
 FS 1 0
 WS 1 0
@@ -674,233 +683,235 @@ FC 2 0 3
 FS 2 1
 WS 2 1
 MD 2
-“............ Shiki, these two are of no interest.
-Tohno Akiha is our priority right now.”\
+"............ Shiki, essas duas não interessam.
+Tohno Akiha é nossa prioridade no momento."\
 
 
 FC 2 2 17
 MD 2
-“But even if you say that, they say Akiha isn’t
-here, so isn’t it alright?”\
+"Mas mesmo que você diga isso, elas falaram que a
+Akiha não está aqui, então não está tudo bem?"\
 
 
 FC 2 0 7
 MD 2
-“No. Tohno Akiha is in this mansion. Are those two
-not just sheltering her?”\
+"Não. Tohno Akiha está nesta mansão. Essas duas
+não estão apenas acobertando-a?"\
 
 
 FC 2 2 19
 MD 2
-“Well, yeah. They are servants of the Tohno family
-after all.”\
+"Bem, sim. Elas são empregadas da Família Tohno,
+afinal."\
 
 
 FC 1 3 4
 FS 1 1
 WS 1 1
 MD 1
-“Huhuhu... that’s just like what was said five
-minutes ago, you know―”\
+"Fufu... isso é igualzinho ao que disseram cinco
+minutos atrás, sabia─"\
 
 FS 1 0
 WS 1 0
 
 FC 2 2 10
 MD 2
-“Wha, what was that...!?”\
+"O-O que foi isso...!?"\
 
 
 FC 1 3 0
 FS 1 1
 WS 1 1
 MD 1
-“Yes? What is it, Shiki-san?”\
+"Sim? O que houve, Shiki-san?"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- ...... Just my imagination?
- For a moment, it seemed like Kohaku became some
-sort of magical girl... something that definitely
-shouldn’t happen in the real world.\
+ ...... Impressão minha?
+ Por um instante, pareceu que a Kohaku virou algum
+tipo de garota mágica... algo que definitivamente
+não deveria acontecer no mundo real.\
 
 
 FC 2 2 1
 FS 2 1
 WS 2 1
 MD 2
-“......? Shouldn’t happen? Where’s all this
-anxiety coming from?”\
+"......? Não deveria acontecer? De onde está vindo
+toda essa ansiedade?"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- Huh? Speaking of which, haven’t a lot of
-incredible things been happening?
- No, there’s no basis for that... but...\
+ Hã? Falando nisso, não têm acontecido muitas
+coisas inacreditáveis?
+ Não, não há base para isso... mas...\
 
 
 FC 2 0 7
 MD 2
-“───Anyway, I have no use for either of you.
- Shiki, let’s find Tohno Akiha.”\
+"───De qualquer forma, nenhuma de vocês me serve.
+ Shiki, vamos encontrar Tohno Akiha."\
 
 
 FC 1 1 7
 FS 1 1
 WS 1 1
 MD 1
-“...... Please stop. If you are going to look for
-Akiha-sama, it would be rude to bring a guest.”\
+"...... Por favor, detenha-se. Caso pretenda
+procurar por Akiha-sama, seria indelicado trazer
+uma visita."\
 
 
 FC 1 3 1
 MD 1
-“That’s right! Even if you are planning a Tohno
-House Takeover, you have a rival.
- As Akiha-sama commands, we shall punish you
-here!”\
+"Isso mesmo! Mesmo que esteja planejando a Tomada
+da Casa Tohno, você tem uma rival.
+ Conforme as ordens de Akiha-sama, iremos puni-lo
+aqui mesmo!"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- Saying thus, the two strike a pose.\
+ Dizendo isso, as duas fazem uma pose.\
 
 
 FC 2 2 15
 MD 2
-“Stupid, what are you saying! I get it, but Sion
-doesn’t understand jokes, if you keep on like this
-she might really kill...!”\
+"Idiotas, o que vocês estão dizendo?! Eu entendo,
+mas a Sion não entende piadas; se continuarem
+assim, ela pode matar de verdade...!"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- But then again...
- Somehow, their posture has no openings... and why
-do I get the feeling that they’re stronger than
-me...?\
+ Mas, pensando bem...
+ De algum modo, a postura delas não tem nenhuma
+brecha... e por que tenho a impressão de que elas
+são mais fortes do que eu...?\
 
 FC 2 2 21
 FS 2 1
 WS 2 1
 MD 2
-“Uh... do you two... know martial arts?”\
+"Ér... vocês duas... sabem artes marciais?"\
 
 
 FC 1 1 2
 FS 1 1
 WS 1 1
 MD 1
-“If I may be so bold, I achieved enlightenment
-quite some time ago.”\
+"Se me permite a ousadia, alcancei a iluminação
+há algum tempo."\
 
 
 FC 1 3 3
 MD 1 1
-“Yes, some time ago I too became a shining-backed
-master with a ‘kaching!’.\
+"Sim, há algum tempo eu também me tornei uma
+mestra de costas reluzentes, com um 'plim!'.\
 
 MD 1
- As Akiha-sama isn’t without her limits, shouldn’t
-we at least be able to help with fights on the
-level of driving away burglars?”\
+ Como Akiha-sama também tem seus limites, não
+deveríamos ao menos ser capazes de ajudar em
+brigas do nível de expulsar invasores?"\
 
 FC 2 2 1
 FS 2 1
 WS 2 1
 MD 2
-“────────”\
+"────────"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- That can’t be true.
- But then again, maybe it is.\
+ Isso não pode ser verdade.
+ Mas, pensando bem, talvez seja.\
 
 MD 2
- Life has its perfect days, times when everything
-you do goes well.
- Maybe today is that “somehow everything happens
-according to plan” day for Kohaku-san.\
+ A vida tem seus dias perfeitos, momentos em que
+tudo o que você faz dá certo.
+ Talvez hoje seja aquele dia de "por algum motivo,
+tudo sai conforme o planejado" para a Kohaku-san.\
 
 
 FC 2 2 9
 WS 2 1
 FS 2 1
 MD 2
-“That’s a load of nonsense!
- They’re just being weird, Sion, saying stupid
-things for no reason!”\
+"Isso é um monte de bobagem!
+ Elas só estão agindo estranho, Sion, falando
+besteira sem motivo!"\
 
 
 FC 2 0 7
 MD 2
-“────I see. It seems that somehow, Tatari has
-replaced these girls.”\
+"────Entendo. Parece que, de algum modo, o TATARI
+substituiu essas garotas."\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- Sion immediately pulls out her gun.\
+ Sion saca sua pistola imediatamente.\
 
 
 FC 1 1 6
 FS 1 1
 WS 1 1
 MD 1
-“...... Nee-san, this person is a bad influence on
-Shiki-sama. Shall we give her a proper welcome?”
+"...... Nee-san, esta pessoa é uma má influência
+para Shiki-sama. Devemos oferecer-lhe uma recepção
+adequada?"
  \
 
 
 FC 1 3 3
 MD 1
-“Yeah! Why is Shiki-san with a woman who carries a
-gun? Let’s punish this playboy Shiki-san together
-right here!”\
+"Com certeza! Por que o Shiki-san anda com uma
+mulher que carrega uma arma? Vamos punir esse
+Shiki-san mulherengo juntas aqui mesmo!"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 WS 2 1
 MD 2
- Saying this, the two strike a pose.\
+ Dizendo isso, as duas fazem uma pose.\
 
 WS 2 0 5
 WS 2 1
 FS 2 1
 MD 2
-“...... Hmph. You think there exists the slightest
-possibility you could approach my level? It seems
-that I must adjust my calculations.”\
+"...... Hunf. Acreditam que exista a menor
+possibilidade de se aproximarem do meu nível?
+Parece que terei de ajustar meus cálculos."\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- With a click, Sion releases the Etherlite from
-her bracelet.\
+ Com um estalo, Sion libera o Etherlite de seu
+bracelete.\
 
 FC 2 2 11
 FS 2 1
 WS 2 1
 MD 2
-“Ahh! Why did it end up like thisーーーー!”\
+"Aah! Por que foi acabar desse jeito────!"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 
 MS 2 2 7 0
- Who will fight────
+ Quem vai lutar────
     Shiki
     Sion\
 

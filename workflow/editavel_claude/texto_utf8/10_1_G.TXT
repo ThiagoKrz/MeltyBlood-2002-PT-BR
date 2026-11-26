@@ -51,60 +51,62 @@ FC 1 3 2
 FS 1 1
 WS 1 1
 MD 1
-“Stop your futile resistance. Stop your futile
-resistance. Stop your futile resistance. Do not
-use a bat while cleaning, Nee-san. Stop your
-futile resistance.”\
+"Cessem sua resistência fútil. Cessem sua
+resistência fútil. Cessem sua resistência
+fútil. Não use um taco de beisebol durante a
+limpeza, Nee-san. Cessem sua resistência fútil."\
 
 
 FC 2 0 24
 FS 2 1
 WS 2 1
 MD 2
-“────As expected, a diamond in a dunghill is still
-a diamond.
- The brainwashing seems to have refined her
-endurance────”\
+"────Como esperado, um diamante no meio do lixo
+ainda é um diamante.
+ A lavagem cerebral parece ter refinado a
+resistência dela────"\
 
 FC 2 1 6
 MD 2
-“Hmph...... It isn’t anything like that. ......
-Normally, she is overweight, but to be this
-flabby────”\
+"Hunf...... Não é nada disso. ......
+Normalmente, ela já está acima do peso, mas
+ficar tão flácida assim────"\
 
 MD 1
-“Stop your futile resistance. Stop your futile
-resistance. Stop your futile resistance. Akiha-san
-is unparalleled in scrawniness. Stop your futile
-resistance.”\
+"Cessem sua resistência fútil. Cessem sua
+resistência fútil. Cessem sua resistência
+fútil. A Akiha-san é inigualável em sua
+magreza. Cessem sua resistência fútil."\
 
 FC 2 1 11
 MD 2
-“! Y-you really aren’t brainwashed, are you,
-Senpai!?”\
+"! V-você não sofreu lavagem cerebral nenhuma,
+não é, Senpai?!"\
 
 FC 1 3 0
 MD 1
-“Heh...... There are times when I am given a break
-from my official duties as a reward, Akiha-san.”
+"He...... Há momentos em que recebo uma folga
+dos meus deveres oficiais como recompensa,
+Akiha-san."
  \
 FS 1 0
 WS 1 0
 
 FC 2 1 6
 MD 2
-“I knew it...... Ah, run away, Nii-san (dies).”\
+"Eu sabia...... Ah, fuja, Nii-san (morre)."\
 
 FC 2 0 6
 MD 2
-“...... Hm. In any case, this is as far as it will
-go. It seems Tatari will not do anything major
-this time. Well, Shiki may experience quite the
-calamity though.”\
+"...... Hum. De qualquer forma, isto não
+passará daqui. Parece que o TATARI não fará
+nada grave desta vez. Bem, o Shiki pode acabar
+passando por uma bela calamidade, no entanto."\
 
 FC 2 0 5
 MD 2
-“I suppose this is one midsummer night’s dream.”
+"Suponho que isto seja um sonho de uma noite de
+verão."
  \
 
 FS 2 0

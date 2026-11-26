@@ -59,19 +59,20 @@ FC 2 2 15
 FS 2 1
 WS 2 1
 MD 2
-“Gwaa....”\
+"Gwaah......"\
 
 FS 2 0
 MD 2
- I go flying. Sion is close behind.
- Kohaku-san and Hisui... their combined skills
-completely destroyed us.\
+ Saio voando. Sion vem logo atrás.
+ Kohaku-san e Hisui... as habilidades combinadas
+delas acabaram completamente conosco.\
 
 FC 1 1 3
 FS 1 1
 WS 1 1
 MD 1
-“Ah, victory~♪ And so, bye-bye, strange person.”
+"Ah, vitória~♪ E então, tchauzinho, pessoa
+estranha."
  \
 
 
@@ -79,33 +80,33 @@ FC 2 0 20
 FS 2 1
 WS 2 1
 MD 2
-“!? Wha, what is this, ‘Dogmark Express Home
-Delivery’!?
- Hey, let me go, where do you think you’re taking
-me!?”\
+"!? O-O que é isso, 'Entregas Expressas Marca do
+Cão'!?
+ Ei, soltem-me, para onde pensam que estão me
+levando!?"\
 FS 2 0 4
 WS 2 0
 
 FC 1 1 0
 MD 1
-“Well, that just leaves Shiki-san...... I know! He
-can put on a show with Akiha-sama!”\
+"Bem, agora só resta o Shiki-san...... Já sei!
+Ele pode fazer um show junto com Akiha-sama!"\
 
 FC 1 3 4
 MD 1
-“Nee-san. Shiki-sama, well, I was going to...”\
+"Nee-san. Para Shiki-sama, bem, eu pretendia..."\
 
 FC 1 1 3
 MD 1
-“Ah, that’s right! Shiki-san, tonight there’ll be
-a complete full course Chinese meal courtesy of
-Hisui-chan. Look forward to it!”\
+"Ah, é verdade! Shiki-san, hoje à noite teremos
+um banquete chinês completo cortesia da
+Hisui-chan. Aguarde ansioso!"\
 
 FC 2 2 13
 FS 2 1
 WS 2 1
 MD 2
-“Uwaa... Please, ask me first...!”\
+"Uwaah... Por favor, me perguntem antes...!"\
 
 FS 1 0
 FS 2 0

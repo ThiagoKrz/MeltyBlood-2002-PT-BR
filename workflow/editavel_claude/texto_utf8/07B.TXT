@@ -70,98 +70,98 @@ FC 1 3 2
 FS 1 1
 WS 1 1
 MD 1
-“───Heh.
- You two may have teamed up or something, but that
-doesn’t mean you can beat me.”\
+"───Heh. Vocês dois podem até ter se juntado ou
+coisa do tipo, mas isso não quer dizer que
+consigam me vencer."\
 
 
 FC 2 0 24
 FS 2 1
 WS 2 1
 MD 2
-“Agh......”\
+"Argh......"\
 
 FC 1 3 4
 MD 1
-“Goodness. The fact that you take her side really
-ticks me off. Right when I shouldn’t be wasting
-even a little of my strength.”\
+"Puxa vida. O fato de você ficar do lado dela
+realmente me irrita. Logo agora que eu não devia
+desperdiçar nem um pouco da minha força."\
 
 
 FC 2 0 20
 MD 2
-“Wha...... waste... your strength?”\
+"O quê...... desperdiçar... a sua força?"\
 
 FC 1 3 3
 MD 1
-“Yes. If that thing keeps running around loose
-it’ll be quite an eyesore, won’t it? Even if it is
-just like a mere insect buzzing around, it’s still
-a bother.”\
+"Sim. Se aquela coisa continuar correndo solta por
+aí, vai ser bem desagradável, não acha? Mesmo que
+seja só como um inseto zumbindo por perto,
+continua sendo um incômodo."\
 
 
 MD 2
-“...... Unbelievable. You know what it’s true form
-is?”\
+"...... Inacreditável. Você sabe qual é a
+verdadeira forma dele?"\
 
 FC 1 3 1
 MD 1
-“Of course. I was going to clean up the mess by
-myself. Shiki is too easily deceived, so I
-couldn’t just let him fight that pathological
-liar.”\
+"Claro que sei. Eu ia limpar essa bagunça sozinha.
+O Shiki se deixa enganar fácil demais, então eu
+não podia simplesmente deixá-lo enfrentar aquele
+mentiroso patológico."\
 
 FC 2 2 15
 MD 2
-“......?”\
+"......?"\
 
 FC 1 3 4
 MD 1
-“So, Shiki. Why the heck did you call me and then
-show up with that woman? ...... Don’t tell me
-you’re actually the fake?”\
+"E então, Shiki. Por que diabos você me chamou pra
+depois aparecer com essa mulher? ...... Não me
+diga que você é que é o falso?"\
 
 
 FC 2 2 15
 MD 2
-“Fake... Isn’t that my line? What’s that mountain
-of dead bodies then? What about you, are you
-really Arcueid?”\
+"Falso... Essa não é a minha fala? O que é aquela
+montanha de cadáveres, então? E quanto a você, é
+mesmo a Arcueid?"\
 
 
 FC 1 3 1
 MD 1
-“That wasn’t me. You did it before you came here.”
- \
+"Aquilo não fui eu. Foi você quem fez antes de
+chegar aqui."\
 
 
 FC 2 2 17
 MD 2
-“Eh......? I, I did it......?”\
+"Hã......? E-eu fiz aquilo......?"\
 
 MD 1
-“Yeah. Although when I watched it, you looked a
-little fake.\
+"É. Embora, quando eu vi, você parecesse meio
+falso.\
 
 MD 1
- ...... In any case, it seems like we all have
-been influenced by that thing. If you don’t watch
-out, you just might turn into a true killer.”\
+ ...... De qualquer forma, parece que todos nós
+fomos influenciados por aquela coisa. Se não
+tomar cuidado, você pode acabar virando um
+assassino de verdade."\
 
 FC 2 2 1
 MD 2
-“Turn into a true killer? ...... You mean,
-um...... what do you mean?”\
+"Virar um assassino de verdade? ...... Quer dizer,
+ér...... o que você quer dizer com isso?"\
 
 MD 1
-“The realization of anxiety.
-You were the one who stacked this pile of dead
-bodies.\
+"A materialização da ansiedade. Foi você quem
+empilhou aquele monte de cadáveres.\
 
 MD 1
- Isn’t Ciel looking for you right now?
-...... Although in the first place, you can’t
-really call this murder.”\
+ A Ciel não tá te procurando agora? ...... Embora,
+pra começo de conversa, nem dê pra chamar isso de
+assassinato."\
 
 SE 9
 EF 0 1 1
@@ -169,116 +169,112 @@ EF 0 0 1
 
 FC 2 2 9
 MD 2
-“Stup──what are you doing, Arcueid! It’s already
-too late, stop kicking those bodies around like
-that!”\
+"Idio──o que você está fazendo, Arcueid! Já é
+tarde demais, pare de chutar esses corpos desse
+jeito!"\
 
 
 FC 1 3 0
 MD 1
-“Oh Shiki, you’re still tricked.
- Just take a closer look at all this, won’t you?”
- \
+"Ah, Shiki, você ainda tá sendo enganado. Dá uma
+olhada mais de perto nisso tudo, vai?"\
 
 
 FC 2 2 15
 MD 2
-“A closer look, you...... huh?
- What is this?  ...... Just some scraps of food
-and trash?”\
+"Uma olhada mais de perto, você...... hã? O que é
+isso? ...... Só restos de comida e lixo?"\
 
 FC 2 2 17
 MD 2
-“Huh? Huhhhhh!? What is this!?
- I swear there were bloody corpses right
-here...... !?”\
+"Hã? Hãããã?! O que é isso?! Eu juro que tinha
+corpos ensanguentados bem aqui......?!"\
 
 
 FC 1 3 5
 MD 1
-“See? You were deceived.
- Shiki, you’ve had some very bad experiences so
-you are more likely to make this stuff real.”\
+"Viu só? Você foi enganado. Shiki, você passou por
+experiências muito ruins, então tem mais
+facilidade pra tornar esse tipo de coisa real."\
 
 
 FC 2 2 15
 MD 2
-“......... Is it okay if I ask a question,
-Arcueid?”\
+"......... Posso fazer uma pergunta, Arcueid?"\
 
 FC 1 3 0
 MD 1
-“Yeah, sure.”\
+"Sim, manda."\
 
 MD 2
-“...... Um, what’s going on?”\
+"...... Ér, o que está acontecendo?"\
 
 
 FC 1 3 1
 MD 1
-“Isn’t it obvious? A pile of trash you mistook for
-a mountain of bodies.
- The work of a killer───no, a vampire.”\
+"Não é óbvio? Uma pilha de lixo que você confundiu
+com uma montanha de corpos. Obra de um
+assassino───não, de um vampiro."\
 
 MD 2
-“A vampire? The model for all of these rumors
-around town?
- Ciel-Senpai was looking, but I should’ve known
-you would be too.”\
+"Um vampiro? O modelo para todos esses rumores
+pela cidade? A Ciel-senpai estava procurando, mas
+eu devia ter imaginado que você também estaria."\
 
 FC 1 3 5
 MD 1
-“What’s this? You already spoke with Ciel?
- ...... That’s strange, then even if it does
-appear it may not be a bad time......”\
+"Ora, ora? Você já falou com a Ciel? ...... Que
+estranho, então mesmo que ele apareça, talvez não
+seja um momento ruim......"\
 
 FC 1 3 2
 MD 1
-“Oh, I see. Because I’m here it hasn’t decided on
-a form yet.
- ...... That idiot. So greedy, yet it can only end
-in self-destruction.”\
+"Ah, entendi. Como eu tô aqui, ele ainda não
+decidiu qual forma assumir. ...... Aquele idiota.
+Tão ganancioso, mas isso só pode acabar em
+autodestruição."\
 
 
 FC 2 2 1
 MD 2
-“...... Arcueid. You’re the only one understanding
-everything... can’t you just help me out a
-little?”\
+"...... Arcueid. Você é a única que está
+entendendo tudo... não pode me dar uma ajudinha?"\
 
 
 FC 1 3 1
 MD 1
-“That girl over there has all the details. I can’t
-really explain about the Dead Apostle this time,
-and isn’t better to hear from somebody involved in
-all this?”\
+"Aquela garota ali tem todos os detalhes. Eu não
+sei explicar direito sobre o Apóstolo Morto desta
+vez, e não é melhor ouvir de alguém envolvido
+nisso tudo?"\
 
 
 FC 2 2 17
 MD 2
-“Involved... you mean Sion?”\
+"Envolvido... você quer dizer a Sion?"\
 
 
 FC 2 0 3
 MD 2
-“..................”\
+".................."\
 
 MD 1
-“Exactly. You know, I really want to kill her, but
-you would probably get in the way, right?”\
+"Exatamente. Sabe, eu tô morrendo de vontade de
+matar ela, mas você provavelmente ia se meter no
+caminho, né?"\
 
 
 FC 2 2 15
 MD 2
-“Are you stupid? Of course I would. What’s with
-this crazy merciless attitude all of a sudden?”\
+"Você é idiota? É claro que eu ia. O que deu em
+você pra ficar com essa atitude impiedosa do
+nada?"\
 
 FC 1 3 5
 MD 1
-“Hey. I said I’m letting you go, Alchemist. Until
-I’ve confirmed the strength of this vampire, I
-won’t be wasting any of my power.”\
+"Ei. Eu disse que vou deixar você ir, alquimista.
+Até eu confirmar a força desse vampiro, não vou
+desperdiçar nada do meu poder."\
 
 FS 1 0 4
 WS 1 0
@@ -287,40 +283,40 @@ FC 2 2 17
 FS 2 1
 WS 2 1
 MD 2
-“Ah───”\
+"Ah───"\
 
 
 FC 1 0 3
 FS 1 1
 WS 1 1
 MD 1
-“She left before we could stop her. Since we
-cannot keep up, pursuing her would be useless.”\
+"Ela partiu antes que pudéssemos detê-la. Como não
+conseguimos acompanhá-la, persegui-la seria
+inútil."\
 
 MD 1 1
-“Furthermore, it is dangerous to stay here.\
+"Além disso, é perigoso permanecer aqui.\
 
 MD 1
- I don’t think there will be anyone else around on
-a sweltering night like this, but even if there
-was just one, you might be branded as a criminal.”
- \
+ Não acredito que haja mais alguém por perto em
+uma noite abafada como esta, mas mesmo que
+houvesse apenas uma pessoa, você poderia ser
+tachado de criminoso."\
 
 
 FC 2 2 15
 MD 2
-“...... Criminal? I didn’t kill anyone or
-anything.”\
+"...... Criminoso? Eu não matei ninguém nem nada."\
 
 MD 1
-“Perception is reality.
- Anyway, it is a good idea to move somewhere else.
-More trivial matters are likely to occur if we
-stay here.”\
+"A percepção é a realidade. De todo modo, é
+aconselhável irmos para outro lugar. Mais
+incidentes triviais podem ocorrer se permanecermos
+aqui."\
 
 MD 2
-“...... Got it. Well, I really don’t get what
-you’re saying, but let’s just leave here.”\
+"...... Entendi. Bem, eu realmente não entendi o
+que você disse, mas vamos sair logo daqui."\
 
 FS 1 0
 WS 1 0
@@ -349,336 +345,339 @@ FC 2 2 1
 FS 2 1
 WS 2 1
 MD 2
-“About what Arcueid said earlier...”\
+"Sobre o que a Arcueid disse agora há pouco..."\
 
 
 FC 1 0 3
 FS 1 1
 WS 1 1
 MD 1
-“............”\
+"............"\
 
 MD 2
-“When Arcueid said you were involved, what was she
-talking about?”\
+"Quando a Arcueid disse que você estava envolvida,
+do que ela estava falando?"\
 
 MD 1
-“..................”\
+".................."\
 
 MD 2
-“Sion, you said you didn’t know much about what
-was happening, but you really do, don’t you? I
-don’t know why you were hiding it, but......”\
+"Sion, você disse que não sabia muito sobre o que
+estava acontecendo, mas na verdade sabe, não é?
+Não sei por que estava escondendo, mas......"\
 
 MD 1
-“I was not hiding it.
- It was the truth that I only knew as much as you
-did about the rumors.”\
+"Eu não estava escondendo. Era verdade que eu só
+sabia tanto quanto você sobre os rumores."\
 
 MD 1
-“...... But, yes.
- I do know more than you do about the Dead Apostle
-hiding in this town.”\
+"...... Mas, sim. Eu sei mais do que você sobre o
+Apóstolo Morto que se esconde nesta cidade."\
 
 
 FC 2 2 19
 MD 2
-“I knew you’d be difficult. If you knew about it
-how come you kept quiet?”\
+"Sabia que você ia dificultar. Se sabia disso, por
+que ficou calada?"\
 
 MD 1
-“Because you were just looking for the rumored
-vampire.\
+"Porque você estava apenas procurando o vampiro
+dos rumores.\
 
 MD 1 1
- For example, it would be like just buying
-medicine whenever you were sick. You didn’t buy
-the medicine because you wanted to find out what
-was in it, right?\
+ Por exemplo, seria como apenas comprar um remédio
+sempre que ficasse doente. Você não comprou o
+remédio porque queria descobrir do que ele é
+feito, correto?\
 
 MD 1
- So it was meaningless to explain everything about
-that Dead Apostle.”\
+ Portanto, era sem sentido explicar tudo sobre
+aquele Apóstolo Morto."\
 
 
 FC 2 2 15
 MD 2
-“...... Hey, there IS a meaning to it. If you
-don’t know your opponent, you won’t know how to
-counter him.\
+"...... Ei, TEM sentido, sim. Se você não conhece
+o seu oponente, não vai saber como lidar com ele.\
 
 MD 2
- He’s just a rumor after all, so we don’t know if
-he’s really that bad. And if we can resolve this
-by talking it’ll be much better.”\
+ Afinal, ele é só um rumor, então nem sabemos se é
+tão perigoso assim. E se pudermos resolver isso
+na conversa, vai ser muito melhor."\
 
 
 FC 1 0 5
 MD 1
-“How laid back. If you think you can talk with it
-then you are so wrong it gives me the chills.”\
+"Que ingenuidade. Se acha que pode conversar com
+ele, está tão enganado que chega a me dar
+calafrios."\
 
 
 FC 1 0 3
 MD 1 1
-“...... This is against my better judgment, but
-consider it a reward for agreeing to help me.
-Right now you seem to simply want peace with that
-vampire.\
+"...... Isso vai contra o meu melhor julgamento,
+mas considere uma recompensa por ter concordado em
+me ajudar. Agora mesmo, você parece apenas desejar
+paz com aquele vampiro.\
 
 MD 1
- But if you die on me because of it, my ability to
-finish this may be in question.”\
+ Contudo, se você morrer por causa disso, minha
+capacidade de encerrar este assunto pode ficar
+comprometida."\
 
 MD 1
-“Shiki. The source of the rumors in town, the Dead
-Apostle that the True Ancestor and the agent of
-The Church are searching for is the one called
-‘Tatari’.”\
+"Shiki. A origem dos rumores na cidade, o Apóstolo
+Morto que a Ancestral Original e a agente da
+Igreja estão procurando, é aquele chamado
+‘TATARI’."\
 
 
 FC 2 2 1
 MD 2
-“Tatari......? You mean, like a curse?”\
+"TATARI......? Quer dizer, tipo uma maldição?"\
 
 MD 1 1
-“Yes, the etymology derives from this country’s
-word for ‘curse’.
- The Dead Apostle Tatari is a vampire lacking
-independent individuality.\
+"Sim, a etimologia deriva da palavra deste país
+para ‘maldição’. O Apóstolo Morto TATARI é um
+vampiro desprovido de individualidade própria.\
 
 MD 1
- It pieces together anxiety from the bits of
-rumors to appear real and feeds in cycles.”\
+ Ele reúne a ansiedade a partir de fragmentos de
+rumores para assumir forma real e se alimenta em
+ciclos."\
 
 MD 2
-“A rumor that appears real and feeds in cycles?”
- \
+"Um rumor que assume forma real e se alimenta em
+ciclos?"\
 
 MD 1
-“Yes. A criminal that revels in the reactions of
-others to its deeds.\
+"Sim. Um criminoso que se deleita com as reações
+dos outros aos seus atos.\
 
 MD 1 1
- Dead Apostles are normally not content with
-simply drinking blood as the years pass.\
+ Apóstolos Mortos normalmente não se contentam em
+apenas beber sangue com o passar dos anos.\
 
 MD 1
- They make their own rules and take pleasure not
-only in drinking blood, but in protecting those
-rules.”\
+ Eles criam suas próprias regras e sentem prazer
+não apenas em beber sangue, mas em preservar
+essas regras."\
 
 MD 1
-“To make matters worse, Tatari has the ability to
-gather up rumors.\
+"Para piorar a situação, o TATARI possui a
+habilidade de reunir rumores.\
 
 MD 1 1
- Similar to the True Ancestor’s Marble Phantasm,
-Tatari is able to materialize the imagination of
-humans.\
+ De forma semelhante à Projeção de Fantasia dos
+Ancestrais Originais, o TATARI é capaz de
+materializar a imaginação dos humanos.\
 
 MD 1
- So the more uneasy humans are and the more bad
-rumors spread, the more its power grows.”\
+ Assim, quanto mais inquietos os humanos ficam e
+mais rumores ruins se espalham, maior se torna o
+seu poder."\
 
 
 FC 2 2 15
 MD 2
-“...... Hey. Then... you mean in the absence of
-bad rumors he can’t exist?”\
+"...... Ei. Então... quer dizer que, se não houver
+rumores ruins, ele não consegue existir?"\
 
 MD 1 1
-“Yes, a curse’s strength is extreme anxiety, and
-operating on this principle, it can transform
-general rumors into reality.\
+"Sim, a força de uma maldição é a ansiedade
+extrema e, operando sob esse princípio, ele pode
+transformar rumores comuns em realidade.\
 
 MD 1
- That which is called Tatari truly does have the
-ability to materialize rumors.\
+ Aquilo que é chamado de TATARI verdadeiramente
+possui a capacidade de materializar rumores.\
 
 MD 1
- It is one kind of what we call a Reality Marble.
- Strong Dead Apostles are able to create within
-themselves a differing reality from the outside
-world.\
+ Trata-se de um tipo daquilo que chamamos de
+Projeção de Realidade. Apóstolos Mortos poderosos
+são capazes de criar dentro de si uma realidade
+distinta do mundo exterior.\
 
 MD 1 1
- This Reality Marble is a separate world created
-from one’s imagination.\
+ Essa Projeção de Realidade é um mundo separado,
+criado a partir da imaginação de alguém.\
 
 MD 1
- Usually its form is constantly fixed, but
-Tatari’s Reality Marble is something which ‘takes
-form from nearby humans’.\
+ Normalmente, sua forma permanece sempre fixa, mas
+a Projeção de Realidade do TATARI é algo que
+‘toma forma a partir dos humanos próximos’.\
 
 MD 1
- Because of that, the contents of the Reality
-Marble are separate from that of the world around
-it.”\
+ Por causa disso, o conteúdo da Projeção de
+Realidade é separado daquele do mundo ao seu
+redor."\
 
 MD 1
-“Reality Marbles are also very short-lived. No
-matter how strong a Dead Apostle is, he can not
-maintain one for more than a single night.”\
+"Projeções de Realidade também têm duração muito
+curta. Por mais poderoso que seja um Apóstolo
+Morto, ele não consegue manter uma por mais de uma
+única noite."\
 
 
 FC 2 2 1
 MD 2
-“...... A single night is the limit...... Is that
-why the rumors of the killer are only at night?”
- \
+"...... Uma única noite é o limite...... É por
+isso que os rumores sobre o assassino só acontecem
+à noite?"\
 
 MD 1
-“No, Tatari has not yet occurred.
- In order to take form, the rumors must spread
-through town in order to increase their
-probability.\
+"Não, o TATARI ainda não ocorreu. Para que tome
+forma, os rumores precisam se espalhar pela cidade
+a fim de aumentar sua probabilidade.\
 
 MD 1
- Right now, Tatari is only a rumor. But just
-rumors cannot kill anyone in reality, right?”\
+ Neste momento, o TATARI é apenas um rumor. Mas
+meros rumores não podem matar ninguém na
+realidade, correto?"\
 
 MD 1
-“Tatari is spreading roots through this town,
-permeating it with unpleasant rumors. As time
-passes, the rumors start to turn to reality and it
-can occur due to the bizarre circumstances.\
+"O TATARI está espalhando raízes por esta cidade,
+impregnando-a com rumores desagradáveis. Com o
+passar do tempo, os rumores começam a se tornar
+realidade e ele pode ocorrer devido às
+circunstâncias bizarras.\
 
 MD 1 1
- ...... That means the likelihood of a true killer
-or vampire serving as a model is high.\
+ ...... Isso significa que a probabilidade de um
+assassino ou vampiro verdadeiro servir de modelo
+é alta.\
 
 MD 1
- In any case, thanks to all of those incidents
-which occurred before, I think it is only natural
-for the people of this town to feel uneasy about
-it.”\
+ De qualquer modo, graças a todos aqueles
+incidentes que ocorreram antes, acredito ser
+perfeitamente natural que as pessoas desta cidade
+se sintam inquietas com isso."\
 
 MD 2
-“──Oh? In other words, this Dead Apostle named
-Tatari hasn’t drunk blood in this town yet and he
-has to wait until the rumors become closer to
-reality before he can?”\
+"──Oh? Em outras palavras, esse Apóstolo Morto
+chamado TATARI ainda não bebeu sangue nesta cidade
+e precisa esperar os rumores chegarem mais perto
+da realidade antes de conseguir?"\
 
 MD 1
-“To put it succinctly, yes.\
+"Para resumir de forma sucinta, sim.\
 
 MD 1
- For Tatari, the town in which he appears is only
-one stage and the audience has just arrived. Their
-imaginations fuel the play, and when the seats are
-filled──”\
+ Para o TATARI, a cidade onde ele surge é apenas
+um palco, e a plateia acabou de chegar. A
+imaginação deles alimenta a peça e, quando os
+assentos estiverem preenchidos──"\
 
 
 FC 2 2 15
 MD 2
-“Tatari appears.
- ────The curtain rises?”\
+"O TATARI aparece. ────As cortinas se abrem?"\
 
 MD 1 1
-“Yes, for one night.
- In the past, Tatari would claim victim after
-victim in the town in which he occurred until it
-was morning.\
+"Sim, por uma única noite. No passado, o TATARI
+fazia vítima após vítima na cidade onde ocorria
+até o raiar da manhã.\
 
 MD 1
- At times, it would be given to preying on
-everyone in the whole town.\
+ Às vezes, chegava a devorar todos os habitantes
+de uma cidade inteira.\
 
 MD 1 1
- At any rate, he was the “unpleasant rumor”
-everyone in town believed in. Humans cannot fight
-back against their own nightmares, their worst
-fears given shape.\
+ De todo modo, ele era o ‘rumor desagradável’ no
+qual todos na cidade acreditavam. Humanos não
+conseguem lutar contra seus próprios pesadelos,
+seus piores medos ganhando forma.\
 
 MD 1
- Because they cannot fight back, it truly is a
-nightmare. And────”\
+ Por não conseguirem revidar, é verdadeiramente um
+pesadelo. E────"\
 
 MD 2
-“...... Once the curse begins, there’s no stopping
-it?”\
+"...... Uma vez que a maldição começa, não tem
+como pará-la?"\
 
 MD 1 1
-“Correct. And you are also part of the audience.
-No, you might just be the guest of honor.\
+"Correto. E você também faz parte da plateia. Não,
+você talvez seja o convidado de honra.\
 
 MD 1
- There is a high possibility whatever
-unpleasantness you think of will become Tatari.”\
+ Há uma grande possibilidade de que qualquer coisa
+desagradável em que você pense acabe se tornando
+o TATARI."\
 
 
 FC 2 2 17
 MD 2
-“Eh? Wh-why me?”\
+"Hã? P-por que eu?"\
 
 
 FC 1 0 9
 MD 1
-“You are the human most tied to the True Ancestor.
-You are the one receiving the True
-Ancestor’s...... favor, so this town is considered
-quite desirable for an appearance.”\
+"Você é o humano mais ligado à Ancestral Original.
+Você é aquele que recebe o...... favor da
+Ancestral Original, portanto esta cidade é
+considerada bastante desejável para uma aparição."\
 
 
 FC 2 2 23
 MD 2
-“The True Ancestor’s favor......? If, if that’s
-what you think, you’re a little mistaken... but
-why would that make me such a desirable target?”
- \
+"O favor da Ancestral Original......? Se, se é
+isso que você pensa, está um pouco enganada... mas
+por que isso faria de mim um alvo tão desejável?"\
 
 
 FC 1 0 5
 MD 1
-“You know the True Ancestor very well, right?
- If you think about it, it is very obvious.
- The absolute worst ‘nightmare’ in this town would
-be a True Ancestor gone mad.”\
+"Você conhece a Ancestral Original muito bem, não
+é? Se pensar bem, é bastante óbvio. O pior
+‘pesadelo’ absoluto nesta cidade seria uma
+Ancestral Original enlouquecida."\
 
 
 FC 2 2 15
 MD 2
-“Eh──Then, um...... if I get worried about Arcueid
-indiscriminately drinking blood, or think that
-Ciel-senpai and Akiha getting in a fight would be
-bad, then......”\
+"Hã──Então, ér...... se eu ficar preocupado com a
+Arcueid bebendo sangue indiscriminadamente, ou
+achar que seria ruim a Ciel-senpai e a Akiha
+brigarem, então......"\
 
 FC 1 0 3
 MD 1 1
-“Then the chances of that becoming reality is high.
-Curses work more on the principle of changing
-things which exist rather than creating something
-out of nothing.\
+"Então as chances de isso se tornar realidade são
+altas. Maldições operam mais sob o princípio de
+alterar coisas que já existem do que criar algo do
+nada.\
 
 MD 1
- Please think of Tatari as a sort of Dead Apostle
-who uses ‘curses’ as familiars.\
+ Por favor, pense no TATARI como uma espécie de
+Apóstolo Morto que utiliza ‘maldições’ como
+familiares.\
 
 MD 1
- In this case, wouldn’t it simply be easier for
-Tatari to take possession of the True Ancestor and
-start rampaging rather than truly becoming a
-rampaging True Ancestor?\
+ Nesse caso, não seria simplesmente mais fácil
+para o TATARI possuir a Ancestral Original e
+iniciar uma carnificina do que realmente se
+tornar uma Ancestral Original descontrolada?\
 
 MD 1 1
- Consequently, your image of unpleasantness is
-much more clearly defined than anyone else’s.\
+ Consequentemente, a sua imagem do que é
+desagradável é muito mais nítida do que a de
+qualquer outra pessoa.\
 
 MD 1
- Having seen so many real vampires, you provide a
-far more vivid image from which to construct a
-false one.”\
+ Por ter visto tantos vampiros reais, você fornece
+uma imagem muito mais vívida a partir da qual
+construir um falso."\
 
 
 FC 2 2 7
 MD 2
-“─────────────────────
-──────────────────────
-───Hey, wait a minute.”\
+"─────────────────────────────────────────────────
+Ei, espere um minuto."\
 
 MD 2
-“Then, if I imagine that guy, for instance...”\
+"Então, se eu imaginar aquele cara, por
+exemplo..."\
 FS 1 0
 WS 1 0
 FS 2 0
@@ -691,7 +690,7 @@ FS 2 1
 WS 2 1
 
 MD 2
-“If I get troubled thinking about that...”\
+"Se eu ficar perturbado pensando naquilo..."\
 FS 2 0
 WS 2 0
 GB 41 20
@@ -703,7 +702,7 @@ FC 1 0 24
 FS 1 1
 WS 1 1
 MD 1
-“────!”\
+"────!"\
 
 SE 9
 FS 1 0
@@ -713,97 +712,96 @@ FC 2 2 15
 WS 2 1
 FS 2 1
 MD 2
-“Sion......?”\
+"Sion......?"\
 
 WS 1 1
 MD 1
-“Ah...... oh, ghh────!”\
+"Ah...... oh, ghh────!"\
 
 MD 2
-“Sion, what’s wrong!? Are you hurt from your fight
-with Arcueid......!?”\
+"Sion, o que houve?! Você se machucou na luta
+contra a Arcueid......?!"\
 
 
 FC 1 0 18
 FS 1 1
 MD 1
-“No────that is not, it.”\
+"Não────não é, isso."\
 
 
 FC 1 0 3
 MD 1
-“I just suddenly became nauseous, no need for
-concern.
- More importantly, Shiki, what are you going to do
-now?”\
+"Apenas senti uma náusea súbita, não há motivo
+para preocupação. Mais importante, Shiki, o que
+você pretende fazer agora?"\
 
 
 FC 2 2 15
 MD 2
-“......? Why do you ask that?”\
+"......? Por que está perguntando isso?"\
 
 MD 1 1
-“Our efforts to negotiate with the True Ancestor
-failed. But there still remains the possibility.
- \
+"Nossos esforços para negociar com a Ancestral
+Original falharam. Ainda assim, resta uma
+possibilidade.\
 
 MD 1
- Her top priority is dealing with Tatari, so we
-may still use it as a bargaining chip.”\
+ A prioridade máxima dela é lidar com o TATARI,
+portanto ainda podemos usar isso como moeda de
+troca."\
 
 MD 1
-“In other words, there is no need for you to act
-as a mediator. You can just go back to──”\
+"Em outras palavras, não há necessidade de você
+atuar como mediador. Você pode simplesmente voltar
+para──"\
 
 
 FC 2 2 1
 MD 2
-“Hm? Ah, in that case, then let’s do it together.
- \
+"Hm? Ah, nesse caso, vamos fazer isso juntos.\
 
 MD 2
- I’m looking for the vampire anyway,
- and you have to do something about Tatari before
-you can talk with Arcueid.”\
+ De qualquer forma eu estou procurando o vampiro,
+e você precisa dar um jeito no TATARI antes de
+poder conversar com a Arcueid."\
 
 MD 2
-“And we are partners after all.
- You’re a help to me too.”\
+"E somos parceiros, afinal. Você também me ajuda."\
 
 
 FC 1 0 10
 MD 1
-“───I am surprised. Shiki, you still intend to
-help me?”\
+"───Estou surpresa. Shiki, você ainda pretende me
+ajudar?"\
 
 MD 2
-“?”\
+"?"\
 
 
 FC 1 0 13
 MD 1
-“Well, I...... I do not have any more information
-for you.
- And───I’m still hiding so much.”\
+"Bem, eu...... não tenho mais nenhuma informação
+para lhe oferecer. E───eu ainda estou escondendo
+tanta coisa."\
 
 
 FC 2 2 3
 MD 2
-“Haven’t you answered whatever I asked? If I don’t
-understand anything, all I have to do is ask,
-right?”\
+"Você não respondeu tudo o que eu perguntei? Se eu
+não entender alguma coisa, é só eu perguntar, não
+é?"\
 
 
 FC 1 0 15
 MD 1
-“────────”\
+"────────"\
 
 
 FC 2 2 1
 MD 2
-“Anyway, let’s just roam around for a while. We
-still need to do something about this Tatari Dead
-Apostle before his curse becomes real.”\
+"Enfim, vamos andar por aí um pouco. Ainda
+precisamos fazer algo sobre esse Apóstolo Morto
+TATARI antes que a maldição dele se torne real."\
 
 FS 1 0
 WS 1 0
@@ -834,90 +832,92 @@ MD 0
 
 
 
-      ───With that, Shiki and I began to search together.\
+      ───E assim, Shiki e eu começamos a procurar juntos.\
 
 MD 0 1
 
 
 
- ...... I wonder why.
+ ...... Pergunto-me o porquê.
 \
 MP 0 1
- There is no need since the True Ancestor has refused to
-cooperate.
+ Não há necessidade, já que a Ancestral Original se recusou a
+cooperar.
 \
 MP 0 1
- And he still doesn’t understand what Tatari is if he thinks he
-can just run into it while we walk around like this.
+ E ele ainda não compreende o que é o TATARI se pensa que pode
+simplesmente esbarrar nele enquanto caminhamos por aí deste
+modo.
 \
 MP 0 1
- ────It is meaningless.
+ ────É sem sentido.
 \
 MP 0 1
- If it was so easy to run across Tatari like that, it would
-have already been sealed by The Church long ago.
+ Se fosse tão simples encontrar o TATARI assim, ele já teria
+sido selado pela Igreja há muito tempo.
 \
 MP 0
 
- Understanding the futility, I still continue to search with
-Shiki.\
+ Mesmo compreendendo a futilidade disso, continuo procurando
+com Shiki.\
 
 MD 0 1
 
 
 
- In other words, the reason is unknown.
+ Em outras palavras, o motivo é desconhecido.
 \
 MP 0 1
- ...... I can’t believe it.
+ ...... Não posso acreditar.
 \
 MP 0 1
- Things I do not understand discomfort me.
+ Coisas que não compreendo me causam desconforto.
 \
 MP 0 1
- So why am I...?
+ Então por que estou...?
 \
 MP 0
- This lack of understanding is probably getting on my nerves.\
+ Essa falta de compreensão provavelmente está me irritando.\
 
 MD 0 1
 
 
 
-“Sion, maybe this direction is better?”
+"Sion, será que esta direção é melhor?"
 \
 MP 0 1
-“There is nothing in that direction. Traces would be found not
-in the center of town but at its edges.”
+"Não há nada nessa direção. Os vestígios não seriam
+encontrados no centro da cidade, mas em suas bordas."
 \
 MP 0 1
-“...... Its edges... let’s see, the park, my family’s mansion,
-the industrial sector, the brand new construction site......
-oh, the school? That’s where the vampire’s lair was before.”
+"...... Nas bordas... vamos ver: o parque, a mansão da minha
+família, o setor industrial, o terreno da construção
+nova...... ah, a escola? Era lá que ficava o covil do vampiro
+antes."
 \
 MP 0 1
-“It is of no importance if you exclude the school. During this
-holiday there will be no one there, correct? Tatari will not
-appear where no rumors will start, in other words, a place
-where no people gather.”
+"Não tem importância se excluirmos a escola. Durante este
+feriado não haverá ninguém lá, correto? O TATARI não aparecerá
+onde nenhum rumor possa surgir; em outras palavras, um lugar
+onde pessoas não se reúnem."
 \
 MP 0
-“Oh. Then let’s head off to the construction site.”\
+"Ah. Então vamos para o terreno da construção."\
 
 MD 0 1
 
 
 
 
- ...... My choice of words was not correct.
+ ...... Minha escolha de palavras não foi precisa.
 \
 MP 0 1
- Tatari does not like crowded places. Instead, places where one
-can view signs of life are desired.
+ O TATARI não aprecia lugares lotados. Em vez disso, locais de
+onde se possam observar sinais de vida são preferíveis.
 \
 MP 0
- Then, elevated places such as the school or the Tohno Mansion
-are desired.\
+ Logo, pontos elevados como a escola ou a Mansão Tohno seriam
+os mais propícios.\
 
 WS 0 0
 GB 42 60 1
@@ -928,172 +928,178 @@ MD 0 1
 
 
 
- ...... We hurry to the construction site.
+ ...... Seguimos apressadamente para o terreno da construção.
 \
 MP 0 1
- The place where Shiki had to experience a parting.
+ O lugar onde Shiki precisou passar por uma despedida.
 \
 MP 0 1
- His thoughts flow into me through the Etherlite.
+ Seus pensamentos fluem até mim através da Etherlite.
 \
 MP 0
- Despite appearing calm, his thoughts are full of his classmate
-that became a vampire.\
+ Apesar de aparentar calma, sua mente está tomada por sua
+colega de classe que se tornou uma vampira.\
 
 MD 0 1
 
 
-“..................”
+".................."
 \
 MP 0 1
- Those thoughts become painful.
+ Esses pensamentos se tornam dolorosos.
 \
 MP 0 1
- A deeper look at Shiki’s true state shows him to be an austere
-monk treading across a mountain of needles.
+ Um olhar mais profundo sobre o verdadeiro estado de Shiki
+revela um monge austero caminhando sobre uma montanha de
+agulhas.
 \
 MP 0 1
- But unconsciously,
+ Mas, inconscientemente,
 \
 MP 0 1
- He repeatedly tells himself to ignore the path so he can
-continue walking forward.
+ Ele repete a si mesmo que deve ignorar o caminho para
+conseguir seguir adiante.
 \
 MP 0 1
-“............ sst.”
+"............ Tsc."
 \
 MP 0 1
- Should I just cut the connection with the Etherlite?
+ Eu deveria simplesmente cortar a conexão com a Etherlite?
 \
 MP 0 1
- If I do that, his thoughts will no longer flow towards me.
+ Se eu fizer isso, os pensamentos dele deixarão de fluir em
+minha direção.
 \
 MP 0 1
- That is where the nausea came from earlier.
+ Foi daí que veio a náusea de antes.
 \
 MP 0
- Shiki was imaging the thought of “blood” so freshly I
-practically became drunk on it.\
-
-MD 0 1
-
-
-
-“Sion, be careful. The steps are crumbling and it isn’t very
-bright, so watch your step.”
-\
-MP 0 1
-“I know. I can see that much by the moonlight.”
-\
-MP 0
-“Yeah, it’s almost a full moon. I guess it is bright tonight.”\
+ Shiki imaginava a ideia de ‘sangue’ de maneira tão vívida que
+eu praticamente me embriaguei com ela.\
 
 MD 0 1
 
 
 
- After he says that I look up to the sky.
+"Sion, cuidado. Os degraus estão esfarelando e não está muito
+claro, então olhe bem onde pisa."
 \
 MP 0 1
- The golden moon hangs overhead.
-\
-MP 0 1
-
- ...... The dark, chaotic ruins remind me of that night.
-\
-MP 0 1
-
- The night three years ago.
-\
-MP 0 1
- That one night in the mountain village.
-\
-MP 0 1
- The village destroyed by Tatari.
-\
-MP 0 1
- I was the only one who survived.
-\
-MP 0 1
- ...... No, I was allowed to escape.
+"Eu sei. Consigo enxergar o suficiente sob o luar."
 \
 MP 0
- I shamefully escaped from that thing, from which it is
-impossible to live after having your blood drank by it────\
+"É, está quase Lua cheia. Acho que a noite está bem clara
+mesmo."\
 
 MD 0 1
 
 
 
-“...... Shiki. Can I ask you a question? Do you hate vampires?”
+ Depois que ele diz isso, ergo os olhos para o céu.
 \
 MP 0 1
-“That’s a pretty tough question, Sion.”
-\
-MP 0 1
- In the darkness, Shiki takes a step forward.
-\
-MP 0 1
- Right behind him.
+ A Lua dourada paira no alto.
 \
 MP 0 1
 
-“───I hate them. There’s no doubt about it.”
+ ...... As ruínas escuras e caóticas me fazem lembrar daquela
+noite.
+\
+MP 0 1
+
+ A noite de três anos atrás.
+\
+MP 0 1
+ Aquela única noite no vilarejo nas montanhas.
+\
+MP 0 1
+ O vilarejo destruído pelo TATARI.
+\
+MP 0 1
+ Eu fui a única que sobreviveu.
+\
+MP 0 1
+ ...... Não, permitiram que eu escapasse.
 \
 MP 0
-
- For a brief second, I sense an icy intent to kill.\
+ Eu fugi vergonhosamente daquela coisa, da qual é impossível
+sair viva após ter o sangue sugado────\
 
 MD 0 1
 
 
 
-“But my hatred isn’t directed towards them. Only humans have a
-conception of good and evil.”
+"...... Shiki. Posso lhe fazer uma pergunta? Você odeia
+vampiros?"
 \
 MP 0 1
-“I see. I...”
+"Essa é uma pergunta bem difícil, Sion."
 \
 MP 0 1
- There is no good or evil when it comes to vampires.
+ Na escuridão, Shiki dá um passo à frente.
+\
+MP 0 1
+ Logo atrás dele.
+\
+MP 0 1
+
+"───Eu os odeio. Não há dúvida quanto a isso."
 \
 MP 0
- Just displeasure at drinking blood.\
+
+ Por um breve segundo, sinto uma intenção assassina gélida.\
 
 MD 0 1
 
 
- A monster that drinks human blood.
-\
-MP 0 1
- A usurper who steals human blood.
-\
-MP 0 1
- That monster let me alone escape.
-\
-MP 0 1
- I asked it why it let me go.
-\
-MP 0 1
 
-“What do you mean? I feel sorry for my own kind.”
+"Mas o meu ódio não é direcionado a eles. Só os humanos têm
+uma noção de bem e mal."
 \
 MP 0 1
-
- Saying that as it smiled, it disappeared.
+"Entendo. Eu..."
 \
 MP 0 1
- To think that is one of my relatives makes me so angry I could
-go crazy.
-\
-MP 0 1
- One in whom the blood of Eltnam flows.
-\
-MP 0 1
- The same blood of Eltnam within me.
+ Não existe bem ou mal quando se trata de vampiros.
 \
 MP 0
- This body which can no longer turn back.\
+ Apenas repulsa ao ato de beber sangue.\
+
+MD 0 1
+
+
+ Um monstro que bebe sangue humano.
+\
+MP 0 1
+ Um usurpador que rouba sangue humano.
+\
+MP 0 1
+ Aquele monstro deixou apenas a mim escapar.
+\
+MP 0 1
+ Eu lhe perguntei por que me deixou ir.
+\
+MP 0 1
+
+"O que quer dizer? Apenas sinto pena da minha própria
+espécie."
+\
+MP 0 1
+
+ Dizendo isso com um sorriso, ele desapareceu.
+\
+MP 0 1
+ Pensar que aquilo é um de meus parentes me deixa com tanta
+raiva que sinto que vou enlouquecer.
+\
+MP 0 1
+ Aquele em quem corre o sangue de Eltnam.
+\
+MP 0 1
+ O mesmo sangue de Eltnam dentro de mim.
+\
+MP 0
+ Este corpo que já não pode voltar atrás.\
 WS 0 0
 GB 41 20
 GB 42 20
@@ -1102,32 +1108,32 @@ WS 0 1
 MD 0 1
 
 
-“It looks like this way is a bust. I was thinking maybe the
-center of town seemed suspicious...”
+"Parece que por aqui não deu em nada. Eu estava pensando que
+talvez o centro da cidade parecesse suspeito..."
 \
 MP 0 1
 
- ...... Red. I don’t like the color red.
+ ...... Vermelho. Não gosto da cor vermelha.
 \
 MP 0 1
 
-“Shall we go back for now? Next time we’ll try that.”
+"Vamos voltar por enquanto? Da próxima vez tentamos por lá."
 \
 MP 0 1
 
- ...... Blood. I don’t like to remember blood.
+ ...... Sangue. Não gosto de me lembrar de sangue.
 \
 MP 0 1
 
-“...... Sion.”
+"...... Sion."
 \
 MP 0 1
 
- ...... To need something like that, who────
+ ...... Precisar de algo assim, quem────
 \
 MP 0
 
-“Sion, hey. Are you okay? Sion......!”\
+"Sion, ei. Você está bem? Sion......!"\
 SE 4
 WS 0 0
 GB 41
@@ -1141,16 +1147,16 @@ MD 0 1
 
 
 
-                ...... So, I won’t allow it.
+                ...... Por isso, eu não vou permitir.
 \
 MP 0 1
-                The one who let only me escape,
+                Aquele que deixou apenas a mim escapar,
 \
 MP 0 1
-                Myself, who escaped,
+                Eu mesma, que escapei,
 \
 MP 0
-                And this weak flesh of mine.\
+                E esta minha carne fraca.\
 
 MD 0
 
@@ -1160,9 +1166,8 @@ MD 0
 
 
 
- ...... Yes.
- This time, in order to lower the curtain on the midsummer
-night’s dream────\
+ ...... Sim. Desta vez, para baixar as cortinas do sonho de
+uma noite de verão────\
 
 FS 0 0
 WS 0 0
@@ -1179,60 +1184,56 @@ WS 2 1
 
 FC 2 2 1
 MD 2
-“...... Oof. I’ve managed to carry her this far.”
- \
+"...... Ufa. Consegui carregá-la até aqui."\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- I place Sion gently down on the bench.
- Unconscious, she lies there breathing painfully.
- \
+ Deito Sion com cuidado sobre o banco.
+Inconsciente, ela permanece ali com a respiração
+penosa.\
 
 MD 2
- ...... Sion may have some sort of chronic
-disease.
- She looks worse than when I met her and she did
-just collapse after all.\
+ ...... Talvez Sion tenha algum tipo de doença
+crônica. Ela parece pior do que quando a conheci
+e, afinal, acabou de desmaiar.\
 
 FS 2 1
 WS 2 1
 MD 2
-“...... Well then, what do I do now? I don’t know
-where she sleeps, and it would be a problem if I
-just left her here......”\
+"...... E agora, o que eu faço? Não sei onde ela
+dorme, e seria um problema simplesmente deixá-la
+aqui......"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- Of course, I’ll stay with her until she wakes up,
-but I want to take her somewhere else.
- Why────\
+ É claro que ficarei com ela até acordar, mas
+queria levá-la para outro lugar. Por quê────\
 
 FS 2 1
 WS 2 1
 MD 2
-“...... Taking her here in the dead of night
-wasn’t a good idea.
- There was even that trouble with Arcueid just a
-little earlier......”\
+"...... Trazê-la para cá na calada da noite não
+foi uma boa ideia. Até teve aquela confusão com a
+Arcueid agora há pouco......"\
 
 FS 2 0
 MD 2
- But there really is no other place I can take
-her.\
+ Mas não há mesmo nenhum outro lugar para onde eu
+possa levá-la.\
 
 MD 2
- My place is of course out of the question.
- Just what would Akiha, Hisui and Kohaku-san think
-about me then?\
+ Minha casa está fora de cogitação, obviamente. O
+que Akiha, Hisui e Kohaku-san pensariam de mim
+nesse caso?\
 
 MD 2
- Senpai’s room and Arcueid’s place are the same.
- In that case, I just have to tend to her until
-morning......\
+ O quarto da Senpai e o lugar da Arcueid dão na
+mesma. Sendo assim, só me resta cuidar dela até o
+amanhecer......\
 FS 2 0
 WS 2 0
 
@@ -1240,9 +1241,9 @@ GB 42
 
 WS 1 1
 MD 1
-“I understand your fear, human.
- Staying in a place like that, you must fear the
-memory of that night you spent here.”\
+"Compreendo o seu temor, humano. Ao permanecer em
+um lugar como este, certamente teme a memória
+daquela noite que aqui passou."\
 FS 1 0
 WS 1 0
 
@@ -1253,12 +1254,12 @@ FC 2 2 10
 FS 2 1
 WS 2 1
 MD 2
-“────!?”\
+"────?!"\
 
 FS 2 0
 MD 2
- I whirl around to face that voice.
- I see────\
+ Giro bruscamente em direção àquela voz. Eu
+vejo────\
 
 BP 81
 
@@ -1266,66 +1267,65 @@ FC 1 4 0
 FS 1 1
 WS 1 1
 MD 1
-“The fear saturating you is impossible to erase.
- It is difficult to banish it into oblivion when
-it spawns from the darkness within you.”\
+"O temor que o impregna é impossível de apagar. É
+árduo bani-lo ao esquecimento quando brota das
+trevas em seu interior."\
 
 
 FC 2 2 10
 FS 2 1
 WS 2 1
 MD 2
-“You────why are you here?”\
+"Você────por que está aqui?"\
 
 MD 1 1
-“There is no why; no right or wrong. I simply
-exist here as myself. I must be a fake, not
-reality.\
+"Não há porquê; nem certo ou errado. Simplesmente
+existo aqui como eu mesmo. Devo ser uma farsa, e
+não a realidade.\
 
 MD 1
- I may be an impossible existence... a decaying
-corpse, but if allowed to exist, I will turn
-myself into reality.”\
+ Posso ser uma existência impossível... um cadáver
+em decomposição, mas, se me for permitido
+existir, tornarei a mim mesmo realidade."\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- The vampire in the black overcoat.
- Chaos. The enemy I once defeated, the one who
-clothed himself with 666 familiars draws closer to
-me.\
+ O vampiro de sobretudo negro. Chaos. O inimigo
+que um dia derrotei, aquele que se revestia de
+666 familiares, aproxima-se de mim.\
 
 MD 2
-“────You wish, to fight?”\
+"────Você quer... lutar?"\
 
 FS 1 1
 WS 1 1
 MD 1 1
-“Naturally. You were the one yearning for
-annihilation. A curse is no more than one’s sin
-returning to them.\
+"Naturalmente. Foi você quem ansiava pela
+aniquilação. Uma maldição não passa do próprio
+pecado retornando àquele que o cometeu.\
 
 MD 1
- Therefore───this curse is the fruit of your own
-wandering thoughts of your self-destruction.”\
+ Portanto───esta maldição é o fruto dos seus
+próprios pensamentos errantes de autodestruição."\
 
 FS 2 1
 WS 2 1
 MD 2
-“kk────!”\
+"Ghh────!"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- His black coat flutters.
- From that darkness flows countless beasts.\
+ Seu sobretudo negro tremula. Daquela escuridão
+jorram bestas incontáveis.\
 
 
 FC 2 0 22
 MD 2
-“Run away, Shiki......!”\
+"Fuja, Shiki......!"\
 
 WS 2 0
 
@@ -1338,88 +1338,85 @@ EF 0 0 1
 FC 2 0 24
 WS 2 1
 MD 2
-“Ergh......!”\
+"Argh......!"\
 
 
 FS 1 1
 WS 1 1
 MD 1
-“Oh? Another one? But a magus. Not many circuits,
-but of fine quality.”\
+"Oh? Mais uma? Uma maga, porém. Não possui muitos
+Circuitos, mas são de excelente qualidade."\
 
 MD 1
-“It has been a long time since I last fed on a
-magus.
- But be assured. I will inherit your intellect; it
-will not be wasted.”\
+"Há muito tempo não me alimento de um mago. Mas
+fique tranquila. Herdarei o seu intelecto; ele não
+será desperdiçado."\
 
 
 FC 2 0 20
 MD 2
-“Shiki, you───of all things, you had to think of
-THAT here......!?”\
+"Shiki, você───de todas as coisas, tinha que
+pensar logo NAQUILO aqui......?!"\
 
 
 FC 2 2 12
 MD 2
-“Uwaa! Then it’s my fault he came after all!?”\
+"Aah! Então no fim das contas foi culpa minha ele
+aparecer?!"\
 
 
 FC 2 0 20
 MD 2 1
-“Did I not say Tatari was something which could
-not exist unless it received the influence of
-others?\
+"Eu não disse que o TATARI é algo que não consegue
+existir sem receber a influência de outros?\
 
 MD 2
- A monster which could not normally exist, one
-which gives rise from the fears of others.\
+ Um monstro que normalmente não poderia existir,
+nascido a partir dos medos alheios.\
 
 MD 2
- To you, Nrvnqsr Chaos is a curse which embodies
-both of those things. It is exactly the kind of
-form that Tatari impatiently waits for during the
-full moon!”\
+ Para você, Nrvnqsr Chaos é uma maldição que
+encarna ambas as coisas. É exatamente o tipo de
+forma que o TATARI aguarda impacientemente
+durante a Lua cheia!"\
 
 
 FC 2 2 10
 MD 2
-“Wha───you mean, he......?”\
+"O quê───quer dizer que ele......?"\
 
 
 FC 2 0 22
 MD 2
-“Yes, that is the Dead Apostle called Tatari.
-...... Things are moving faster than planned, but
-it can not be helped.”\
+"Sim, esse é o Apóstolo Morto chamado TATARI.
+...... As coisas estão avançando mais rápido do
+que o planejado, mas não há o que fazer."\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- Sion gets in a fighting stance.
- ...... The vampire which made his appearance
-raises his hand towards us in perfect composure,
-just like that time before.\
+ Sion entra em posição de combate. ...... O
+vampiro que se manifestou ergue a mão em nossa
+direção com perfeita compostura, exatamente como
+daquela outra vez.\
 
 
 FC 2 2 10
 MD 2
-“───Excellent. I defeated you once before, and if
-you insist, I will defeat you as many times as it
-takes......!”\
+"───Ótimo. Eu já derrotei você uma vez e, se
+insistir, vou derrotá-lo quantas vezes forem
+necessárias......!"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- I ready my knife and advance toward the vampire.
- \
+ Preparo minha faca e avanço contra o vampiro.\
 
 MD 2
- My knife, and Sion’s thread.
- They mingle with his roar underneath the full
-moon────\
+ Minha faca e os fios de Sion. Eles se entrelaçam
+ao rugido dele sob a Lua cheia────\
 
 FS 1 0
 WS 1 0

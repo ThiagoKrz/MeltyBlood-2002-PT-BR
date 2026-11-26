@@ -63,70 +63,70 @@ FC 2 2 1
 FS 2 1
 WS 2 1
 MD 2
-“Got you.
- Kohaku-san, I know you’re desperate, but I don’t
-think you can win against me all by yourself.”\
+"Peguei você.
+ Kohaku-san, eu sei que você está desesperada,
+mas não acho que consiga vencer de mim
+sozinha."\
 
 
 FC 1 4 2
 FS 1 1
 WS 1 1
 MD 1
-“Oh...... Shiki-san, it is not like you to not
-hold back......”\
+"Ah...... Shiki-san, não faz o seu estilo não
+se conter......"\
 
 
 FC 2 2 1
 MD 2
-“It all depends on the circumstances. You might
-not realize it, but you’ve been possessed by
-something dangerous.\
+"Tudo depende das circunstâncias. Você pode não
+perceber, mas foi possuída por algo perigoso.\
 
 MD 2
- So even if it takes getting rough, you have to be
-calm tonight.\
+ Então, mesmo que eu precise ser duro, você vai
+ter que ficar quieta esta noite."\
 
 
 MD 1
-“...... That is too bad...... If you joined with
-me we could have destroyed this world that
-Akiha-sama controls together...... boo hoo.”\
+"...... Que pena...... Se você se juntasse a
+mim, poderíamos ter destruído juntos este mundo
+controlado pela Akiha-sama...... buáá."\
 
 
 FC 2 2 21
 MD 2
-“Uh───that certainly is a fascinating offer,
-but......” (It’s best to avoid fights you have no
-chance of winning, you know......)\
+"Ér───essa certamente é uma oferta fascinante,
+mas......" (É melhor evitar lutas que você não
+tem chance de vencer, sabe......)\
 
 
 FC 2 5 0
 FS 2 1
 WS 2 1
 MD 2
-“The fight is over, Kohaku.
- It is not like you to directly try and dispose of
-us, but this is fate. Give up.”\
+"A luta acabou, Kohaku.
+ Não faz o seu estilo tentar se livrar de nós
+diretamente, mas este é o destino. Desista."\
 
 
 FC 2 5 9
 MD 2
-“Well? Since you are so smart,
- you have to know what punishment awaits for
-traitors.”\
+"Bem? Sendo tão esperta quanto você é,
+ deve saber qual punição aguarda os
+traidores."\
 
 
 FC 2 2 21
 MD 2
-“(That Akiha, she’s serious...... I even feel
-sorry for Kohaku-san......)”\
+"(A Akiha está falando sério...... Estou até
+com pena da Kohaku-san......)"\
 
 
 FC 1 4 0
 FS 1 1
 WS 1 1
 MD 1
-“(Here’s my chance!)”\
+"(Esta é a minha chance!)"\
 
 FS 1 0
 WS 1 0
@@ -144,31 +144,31 @@ FC 2 2 11
 FS 2 1
 WS 2 1
 MD 2
-“Ow......!”\
+"Ai......!"\
 
 
 FC 1 4 1
 FS 1 1
 WS 1 1
 MD 1
-“Huhu, inattention is your enemy, Shiki-san!
- And Akiha-sama, the fight has not yet begun!”\
+"Fufu, a distração é sua inimiga, Shiki-san!
+ E Akiha-sama, a luta ainda nem começou!"\
 
 
 FC 2 5 7
 MD 2
-“You still insist on resisting? I understand that
-Nii-san did not hold back since you were possessed
-by a vampire. You must understand that I will be
-even harder on you.\
+"Ainda insiste em resistir? Entendo que o
+Nii-san não tenha se contido já que você estava
+possuída por um vampiro. Saiba que eu serei
+ainda mais severa com você.\
 
 MD 2
- You and Hisui cannot win against us.”\
+ Você e a Hisui não podem vencer contra nós."\
 
 FC 1 4 0
 MD 1
-“Mayyybe~. But I completed the ultimate weapon
-just in case this happened~!”\
+"Talveezz~. Mas eu concluí a arma definitiva só
+para o caso de isso acontecer~!"\
 
 FS 1 0 4
 WS 1 0
@@ -177,14 +177,14 @@ FC 2 2 13
 FS 2 1
 WS 2 1
 MD 2
-“Hey, she escaped.”\
+"Ei, ela fugiu."\
 
 
 FC 2 5 5
 MD 2
-“Go after her, Nii-san!
- This is our chance to thoroughly beat it into her
-just who is the master around here!”\
+"Vá atrás dela, Nii-san!
+ Esta é a nossa chance de deixar bem claro de
+uma vez por todas quem manda por aqui!"\
 
 FS 2 0 4
 WS 2 0
@@ -193,8 +193,8 @@ FC 2 2 21
 FS 2 1
 WS 2 1
 MD 2
-“...... Akiha, you should hold back at least a
-little......”\
+"...... Akiha, você deveria se conter pelo
+menos um pouco......"\
 
 FS 2 0 4
 WS 2 0
@@ -203,8 +203,8 @@ FC 2 0 0
 FS 2 1
 WS 2 1
 MD 2
-“...... Strange...... when did things become like
-this......?”\
+"...... Estranho...... quando foi que as coisas
+ficaram assim......?"\
 
 FS 2 0 4
 WS 2 0
@@ -220,49 +220,50 @@ FC 1 4 4
 FS 1 1
 WS 1 1
 MD 1
-“Huhuhu, you have come far,
- Shiki-san, Akiha-sama and somebody I do not
-know!”\
+"Fufu, vocês chegaram longe,
+ Shiki-san, Akiha-sama e alguém que eu não
+conheço!"\
 
 
 FC 2 2 13
 FS 2 1
 WS 2 1
 MD 2
-“────Who, huh?”\
+"────Quem, hein?"\
 
 MD 1
-“But, you are a little too late.
- While you were walking around clueless, I
-completed the ultimate weapon for the Tohno House
-Subjugation Plan!!”\
+"Mas chegaram um pouco tarde demais.
+ Enquanto vocês andavam por aí sem fazer ideia
+de nada, eu concluí a arma definitiva para o
+Plano de Subjugação da Família Tohno!!"\
 
 
 FC 2 2 17
 MD 2
-“Wha──? ‘Ultimate weapon’......!? Kohaku, don’t
-tell me you have biochem weapons......!?”\
+"O quê──? 'Arma definitiva'......?! Kohaku, não
+me diga que você tem armas bioquímicas......?!"\
 
 MD 1
-“Huhuhu, I will not use those kinds of methods.
-‘Medicine is for helping people.’ Please remember
-that unwritten law of mine~”\
+"Fufu, eu não usaria esse tipo de método.
+'Remédios existem para ajudar as pessoas.' Por
+favor, lembre-se dessa minha lei não escrita~"\
 
 
 FC 2 5 7
 MD 2
-“Heh. Enough, hurry up and use your ultimate
-weapon or whatever. It’s probably some muscle
-enhancer, so even if you become slightly stronger,
-you cannot────”\
+"Heh. Chega, apresse-se e use logo essa sua
+arma definitiva ou o que quer que seja.
+Provavelmente é algum estimulante muscular,
+então mesmo que fique um pouco mais forte, você
+não poderá────"\
 
 SE 18
 FS 1 0
 MD 1
-“─────────────────────
+"─────────────────────
 ──────────────────────
 ──────────────────────
-─────────Firing Laser.”\
+─────────Disparando Laser."\
 
 SE 19
 EF 0 1 1
@@ -273,78 +274,79 @@ EF 0 0 1
 
 FC 2 2 23
 MD 2
-“Uwaaa, look out!
- That was a laser, a laser!”\
+"Uaaah, cuidado!
+ Aquilo foi um laser, um laser!"\
 
 
 FC 2 0 6
 MD 2
-“You look like you are having fun, Shiki.”\
+"Você parece estar se divertindo, Shiki."\
 
 
 FC 2 2 11
 MD 2
-“But it’s a laser! There’s no guy out there not
-excited by cameras or fighters or optical
-weapons!”\
+"Mas é um laser! Não existe nenhum cara por aí
+que não fique empolgado com câmeras, caças ou
+armas ópticas!"\
 
 
 FC 2 0 6
 MD 2
-“Enjoy it all you want, but you should take a look
-at that.”\
+"Divirta-se o quanto quiser, mas deveria dar
+uma olhada naquilo."\
 
 
 FC 2 2 17
 MD 2
-“That? ────────Tha────whaaaaaaaaaaaat!?”\
+"Aquilo? ────────Aqui────o queeeeeeeeee?!"\
 
 BP 86
 
 SE 18
 FC 1 3 1
 MD 1
-“Three targets, confirmed.
- Initiating attack program.”\
+"Três alvos confirmados.
+ Iniciando programa de ataque."\
 
 
 FC 2 2 11
 MD 2
-“Hi, Hihihi, Hisuiiiiiiii!?”\
+"Hi, Hihihi, Hisuiiiiiiii?!"\
 
 
 FC 1 4 5
 MD 1 1
-“Wrong!
- This is the Latent City Subjugation Weapon,
-Pleasant Type, developed in secret from Akiha-sama
-by the Tohno Group Weapons Division.\
+"Errado!
+ Esta é a Arma Latente de Subjugação Urbana,
+Tipo Agradável, desenvolvida em segredo da
+Akiha-sama pela Divisão de Armas do Grupo
+Tohno.\
 
 MD 1
- It is also known as Mech-HISUI-chan!\
+ Também conhecida como Mech-Hisui-chan!\
 
 MD 1
- Hey, Mech-HISUI-chan.”\
+ Ei, Mech-Hisui-chan."\
 
 
 SE 18
 FC 1 3 1
 MD 1
-“Discard your weapons.”\
+"Descartem suas armas."\
 
 
 FC 1 4 5
 MD 1
-“Kyaaaa, lovelyーーーーー!!!!!
- Okay, okay. All systems go!
- Please inflict an amount of pain that will not be
-fatal!”\
+"Aaaah, adoráveeeel!!!!!
+ Certo, certo. Todos os sistemas prontos!
+ Por favor, inflija uma quantidade de dor que
+não seja fatal!"\
 
 
 SE 18
 FC 1 3 3
 MD 1
-“Executing.”\
+"Executando."\
 SE 19
 EF 0 1 1
 EF 0 0 1
@@ -358,9 +360,9 @@ WS 1 0
 FS 2 0
 
 MS 2 3 7 13 0
- Who will fight────
+ Quem vai lutar────
     Shiki
-    Akiha (serious)
+    Akiha (séria)
     Sion\
 
 WS 2 0

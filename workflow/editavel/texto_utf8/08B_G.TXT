@@ -60,15 +60,16 @@ FC 1 4 0
 FS 1 1
 WS 1 1
 MD 1
-“────Feed. And leave not a single bone behind.”\
+"────Alimentem-se. E não deixem um único osso
+para trás."\
 FS 1 0
 WS 1 0
 
 WS 2 1
 MD 2
- ...... The black swarm approaches.
- Countless, opening jaws.
- At some point, they bring everything to a close.
+ ...... O enxame negro se aproxima.
+ Incontáveis mandíbulas se escancaram.
+ Em algum momento, elas põem fim a tudo.
  \
 
 WS 2 0

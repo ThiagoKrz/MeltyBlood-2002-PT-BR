@@ -55,15 +55,15 @@ FC 2 2 15
 FS 2 1
 WS 2 1
 MD 2
-“Uwaaa, crap......! Ko, Kohaku-san, please tell me
-this isn’t muscle relaxant!”\
+"Uaaah, droga......! Ko, Kohaku-san, por favor
+me diga que isso não é relaxante muscular!"\
 
 FC 1 4 0
 FS 1 1
 WS 1 1
 MD 1
-“Huhuhu, this should be enough to calm you down.
- Now then, please go to sleep.”\
+"Fufu, isso deve bastar para acalmá-lo.
+ Agora, por favor, vá dormir."\
 FS 1 0
 WS 1 0
 FS 2 0
@@ -74,27 +74,27 @@ FC 1 4 0
 FS 1 1
 WS 1 1
 MD 1
-“C’mon ****HISUI-chan. Please carry Shiki-san to a
-safe place.”\
+"Venha, ****-Hisui-chan. Por favor, leve o
+Shiki-san para um lugar seguro."\
 
 FS 1 0
 MD 1
-“Private conversation during transportation will
-be punished by death.”\
+"Conversas paralelas durante o transporte serão
+punidas com a morte."\
 
 
 WS 2 1
 MD 2
- ...... And then, mysterious steel wings appear
-from the darkness.\
+ ...... E então, misteriosas asas de aço surgem
+da escuridão.\
 
 FC 2 2 11
 FS 2 1
 MD 2
-“Wha────eh, ehhh, eehーーーーー!?”\
+"O quê────hã, hããã, hããããã?!"\
 
 MD 1
-“Private conversation. Executing.”\
+"Conversa paralela. Executando."\
 WS 1 0
 FS 2 0
 WS 2 0
@@ -110,13 +110,13 @@ GB 43
 
 WS 2 1
 MD 2
- A flash of light.
- Then everything goes dark,
- I see a vision of Misaki Town being subjugated by
-a mysterious magical girl.\
+ Um clarão de luz.
+ Então tudo escurece,
+ e tenho uma visão da Cidade de Misaki sendo
+subjugada por uma misteriosa garota mágica.\
 
 MD 2
- ...... Please, let that not become real.\
+ ...... Por favor, que isso não se torne realidade.\
 
 BS
 WS 2 0

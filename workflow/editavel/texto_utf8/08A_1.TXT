@@ -69,46 +69,46 @@ FC 2 2 10
 FS 2 1
 WS 2 1
 MD 2
-“Did we do it────!?”\
+"Conseguimos────!?"\
 
 SE 1
 FC 1 5 3
 FS 1 1
 WS 1 1
 MD 1
-“─────────────────────
+"─────────────────────
 ──────────────────────
 ──────────────────────
-──────────────────────”\
+──────────────────────"\
 
 
 FC 1 3 5
 MD 1
-“Oh man. For you to beat me, not fully formed as I
-am... what a false start. Shiki, you really are
-unbelievable.”\
+"Ah, fala sério. Você conseguir me vencer mesmo
+eu ainda estando incompleta... que começo mais
+desastroso. Shiki, você realmente é
+inacreditável."\
 
 MD 1
-“But, it’s all pointless, Shiki. Killing me is
-meaningless.\
+"Mas é tudo inútil, Shiki. Me matar não tem
+sentido algum.\
 
 FC 1 3 7
 MD 1
- And you know, you shouldn’t really show off your
-toy like that so early. I can kill a nobody like
-you in a flash if you let me in on your secret.”
- \
+ E sabe, você não devia sair exibindo o seu
+brinquedinho tão cedo assim. Eu consigo matar um
+zé-ninguém como você num piscar de olhos se você
+me revelar o seu segredo."\
 
 
 FC 2 2 6
 MD 2
-“You don’t have to say it. I’m well aware of that
-already.”\
+"Não precisa dizer. Eu já sei muito bem disso."\
 
 
 MD 1
-“Oh really? That’s good. I’ll see you two later.
-I’ll kill you right away next time.”\
+"Ah, é? Ótimo. Até mais ver, vocês dois. Da
+próxima vez, eu mato vocês na hora."\
 
 SE 2
 FS 1 0 5
@@ -117,7 +117,7 @@ WS 1 0
 
 FC 2 2 16
 MD 2
-“Gone...... no, more importantly, Sion......!”\
+"Sumiu...... não, mais importante, Sion......!"\
 
 FS 1 0
 WS 1 0
@@ -132,708 +132,733 @@ FC 2 2 15
 FS 2 1
 WS 2 1
 MD 2
-“Sion, are you okay!?”\
+"Sion, você está bem!?"\
 
 
 FC 1 0 24
 FS 1 1
 WS 1 1
 MD 1
-“Don’t touch me......!”\
+"Não me toque......!"\
 
 
 FC 2 2 17
 MD 2
-“Um, but......”\
+"Ér, mas......"\
 
 
 FC 1 0 18
 MD 1
-“I said, don’t touch me.”\
+"Eu disse, não me toque."\
 
 FC 2 2 15
 MD 2
-“........................”\
+"........................"\
 
 
 FC 1 0 18
 MD 1
-“There is no need to worry, as that thing is gone
-now.”\
+"Não há motivo para preocupação, pois aquela
+coisa já se foi."\
 
 
 FC 2 2 1
 MD 2
-“...... If you say so. Aren’t you hurt?”\
+"...... Se você diz. Você não se machucou?"\
 
 FC 1 0 7
 MD 1
-“That is nothing you need to think about. You
-should put your priority on the vampire, correct?”
- \
+"Isso não é algo com que você precise se
+preocupar. Sua prioridade deveria ser a vampira,
+correto?"\
 
 
 MD 2
-“...... Maybe you’re right. Then I have a
-question. Who was that Arcueid just now? You both
-used the term ‘fake’, but it really was Arcueid.
- \
+"...... Talvez você tenha razão. Então tenho uma
+pergunta. Quem era aquela Arcueid agora há pouco?
+Vocês duas usaram a palavra 'falsa', mas aquela
+era mesmo a Arcueid.\
 
 MD 2
- It used Arcueid’s face and killed five
-people...... Huh? Huh!?”\
+ Ela usou o rosto da Arcueid e matou cinco
+pessoas...... Hã? Hã!?"\
 
 
 FC 1 0 3
 MD 1
-“No bodies, right? It really was nothing more than
-scattered trash.
- ...... But from far away, it could look like dead
-bodies.”\
+"Sem cadáveres, certo? Na verdade, não passava de
+lixo espalhado.
+ ...... Mas, de longe, podia parecer cadáveres."\
 
 FC 2 2 11
 MD 2
-“Wh-why!? I know there were dead bodies, and there
-was even the smell of blood......!?”\
+"C-como assim!? Eu tenho certeza de que havia
+cadáveres, e até cheiro de sangue......!?"\
 
 MD 1
-“A hallucination. Were you not influenced by the
-rumor that a killer is in the park?
- That was the True Ancestor from before──no, the
-Dead Apostle Tatari, to be more precise.”\
+"Uma alucinação. Você não foi influenciado pelo
+boato de que há um assassino no parque?
+ Aquela era a Ancestral Original de antes──não, o
+Apóstolo Morto TATARI, para ser mais precisa."\
 
 
 FC 2 2 17
 MD 2
-“Eh? That Arcueid was Tatari?”\
+"Hã? Aquela Arcueid era o TATARI?"\
 
 MD 1
-“...... Yes. The Dead Apostle who can make rumors
-into reality. The vampire clad in the shape of
-rumors.\
+"...... Sim. O Apóstolo Morto capaz de
+transformar boatos em realidade. O vampiro
+revestido pela forma dos boatos.\
 
 MD 1 1
- There are strange rumors spreading through this
-town. False information that feels real is passed
-between people. The moment a rumor becomes
-widespread, Tatari appears.\
+ Há boatos estranhos se espalhando por esta
+cidade. Informações falsas que parecem reais
+passam de pessoa para pessoa. No instante em que
+um boato se alastra, o TATARI aparece.\
 
 MD 1
- No, you can say it occurs.\
+ Não, pode-se dizer que ele ocorre.\
 
 MD 1
- Tatari cannot exist independently. It is like a
-mirage rising from people’s fermented uneasiness.”
- \
+ O TATARI não consegue existir de forma
+independente. É como uma miragem que se ergue da
+inquietação fermentada das pessoas."\
 
 FC 2 2 21
 MD 2
-“......? Sorry, but I’m a bit at sea right now.”\
+"......? Desculpa, mas eu tô meio boiando agora."\
 
 
 FC 1 0 6
 MD 1
-“A little... in the ocean?
- I do not know what you mean, but let’s disregard
-that.”\
+"Meio... flutuando na água?
+ Não sei o que você quer dizer, mas vamos ignorar
+isso."\
 
 
 FC 1 0 3
 MD 1
-“Simply put, the Dead Apostle Tatari does not have
-a form of its own, only taking form when rumors
-‘become so real that no one doubts them’.\
+"Em termos simples, o Apóstolo Morto TATARI não
+possui forma própria, assumindo forma apenas
+quando boatos 'se tornam tão reais que ninguém
+duvida deles'.\
 
 MD 1
- People of this town began to believe that the
-killer is a woman with blonde hair.\
+ Os moradores desta cidade começaram a acreditar
+que a assassina é uma mulher de cabelos loiros.\
 
 MD 1
- And since you knew Arcueid Brunestud, you denied
-the rumor, yet feared it was true.\
+ E, como você conhece Arcueid Brunestud, negou o
+boato, mas ainda assim temeu que fosse verdade.\
 
 MD 1
- The convergence of rumors and what you knew. As
-they mixed, Tatari became Arcueid Brunestud.\
+ A convergência entre os boatos e aquilo que você
+sabia. Ao se misturarem, o TATARI se tornou
+Arcueid Brunestud.\
 
 MD 1
- ...... The Tatari before was a fake True
-Ancestor, yet was the True Ancestor at the same
-time. At least for you, it was reality.\
+ ...... O TATARI de agora há pouco era uma
+Ancestral Original falsa, e ainda assim era a
+Ancestral Original ao mesmo tempo. Ao menos para
+você, era realidade.\
 
 MD 1
- Were you not thinking how bad it would be if the
-True Ancestor drank blood like a vampire? You were
-not thinking that the vampire in this town was a
-fake True Ancestor.\
+ Você não estava pensando no quão terrível seria
+se a Ancestral Original bebesse sangue como um
+vampiro? Você não estava pensando que o vampiro
+nesta cidade era uma Ancestral Original falsa.\
 
 MD 1
- Tatari thus became what you feared, ‘The True
-Ancestor who became just like a vampire’.”\
+ O TATARI, portanto, tornou-se aquilo que você
+temia: 'A Ancestral Original que se tornou
+exatamente como um vampiro'."\
 
 
 FC 2 2 15
 MD 2
-“...... What do you mean? That just because I was
-anxious, that appeared?”\
+"...... Como assim? Só porque eu fiquei ansioso,
+aquilo apareceu?"\
 
 MD 1
-“The meaning of Tatari is a curse.
- People destroy themselves with a blind belief of
-the curse they themselves created.\
+"O significado de TATARI é maldição.
+ As pessoas se autodestroem com a crença cega na
+maldição que elas mesmas criaram.\
 
 MD 1
- Tatari is a Dead Apostle who continues existing
-by becoming the uneasiness of others.\
+ O TATARI é um Apóstolo Morto que continua
+existindo ao se tornar a inquietação dos outros.\
 
 MD 1
- As Tatari is the embodiment of their
-‘uneasiness’, they cannot resist and can only have
-their blood sucked.\
+ Como o TATARI é a personificação de sua
+'inquietação', elas não conseguem resistir e só
+podem ter o sangue sugado.\
 
 MD 1
- ...... It appears Tatari is not yet fully formed.
-Your anxiety was not sufficient enough for it to
-be a widespread rumor.”\
+ ...... Ao que parece, o TATARI ainda não está
+totalmente formado. A sua ansiedade não foi
+suficiente para constituir um boato amplamente
+disseminado."\
 
 MD 2
-“...... I kind of understand now. So you mean
-Tatari has the same powers as whatever people
-imagine it to have?\
+"...... Acho que entendi mais ou menos. Então
+você quer dizer que o TATARI tem os mesmos
+poderes de tudo o que as pessoas imaginarem que
+ele tenha?\
 
 MD 2
- Then what happens if people think about something
-other than Arcueid?”\
+ E o que acontece se as pessoas pensarem em outra
+coisa além da Arcueid?"\
 
 MD 1
-“He would of course become that instead.
- ...... Tatari does not have a true form of its
-own, so it will take that form before it appears.
- \
+"Ele certamente se tornaria essa outra coisa.
+ ...... O TATARI não possui uma forma verdadeira
+própria, então assumirá aquela forma antes de
+surgir.\
 
 MD 1
- In the past, Tatari once became a divine beast as
-large as a mountain.\
+ No passado, o TATARI já se tornou uma besta
+divina do tamanho de uma montanha.\
 
 MD 1
- But, that is only because many more people feared
-the darkness back then. In the current age, Tatari
-will not become anything that strong.\
+ Contudo, isso ocorreu apenas porque muito mais
+pessoas temiam a escuridão naquela época. Na era
+atual, o TATARI não se tornará algo tão poderoso
+assim.\
 
 MD 1
- However, if Tatari is able to become the True
-Ancestor, then it will certainly reach that
-level.”\
+ Entretanto, se o TATARI conseguir se tornar a
+Ancestral Original, então certamente alcançará
+esse nível."\
 
 
 FC 2 2 11
 MD 2
-“R-really!? Well, certainly an unrestrained
-Arcueid would be invincible...... Uwaa, what would
-happen then!?”\
+"S-sério!? Bem, com certeza uma Arcueid sem
+controle seria invencível...... Uaaah, o que
+aconteceria então!?"\
 
 MD 1
-“Simple. If Tatari occurs fully, it will destroy
-everything around it.\
+"Simples. Se o TATARI ocorrer por completo,
+destruirá tudo ao seu redor.\
 
 MD 1
- No matter what exact shape Tatari takes, it will
-be the realization of people’s fears. Those that
-fear something cannot resist it.”\
+ Não importa a forma exata que o TATARI assuma,
+ele será a materialização dos medos das pessoas.
+Aqueles que temem algo não conseguem resistir a
+isso."\
 
 
 FC 2 2 17
 MD 2
-“Man...... I understand that, but why was Tatari
-able to use just my uneasiness?\
+"Caramba...... eu entendo isso, mas por que o
+TATARI conseguiu usar só a minha inquietação?\
 
 MD 2
- If people simply do not have to be uneasy, then
-all I have to do is not think that Arcueid is the
-vampire, right?”\
+ Se basta as pessoas não ficarem inquietas, então
+tudo o que eu preciso fazer é não pensar que a
+Arcueid é a vampira, certo?"\
 
 MD 1
-“No, that would only affect you internally.
-Tatari’s goal is to become the worst possible
-thing to be imagined in the area. So it is very
-likely that it will use you.”\
+"Não, isso afetaria apenas você internamente. O
+objetivo do TATARI é se tornar a pior coisa
+possível que possa ser imaginada na região.
+Portanto, é muito provável que ele o utilize."\
 
 
 FC 2 2 15
 MD 2
-“That’s what I’m saying. Why me?”\
+"É isso que eu tô perguntando. Por que eu?"\
 
 
 FC 1 0 9
 MD 1
-“Y-you are the one most connected with the True
-Ancestor. Because you stand in the True Ancestor’s
-favor, this town is highly regarded.”\
+"V-você é a pessoa com maior ligação com a
+Ancestral Original. Por gozar do favor da
+Ancestral Original, esta cidade é altamente
+visada."\
 
 
 FC 2 2 23
 MD 2
-“The True Ancestor’s favor...... isn’t that a
-strange way of putting it?”\
+"Gozar do favor da Ancestral Original...... isso
+não é um jeito estranho de colocar as coisas?"\
 
 MD 1
-“Perhaps. I did try to choose the right words.”\
+"Talvez. Eu me esforcei para escolher as palavras
+certas."\
 
 
 FC 2 2 23
 MD 2
-“────”\
+"────"\
 
 MD 1
-“────”\
+"────"\
 
 MD 2
-“────────”\
+"────────"\
 
 MD 1
-“────────”\
+"────────"\
 
 MD 2
-“────────────”\
+"────────────"\
 
 MD 1
-“────────────”\
+"────────────"\
 
 
 
 FC 2 2 15
 MD 2
-“A-anyway! Think what you want, but why does that
-make me highly regarded by Tatari?”\
+"E-enfim! Pense o que quiser, mas por que isso me
+faz ser tão visado pelo TATARI?"\
 
 
 FC 1 0 5
 MD 1
-“Because you know the True Ancestor very well.
- What’s more, you really do know a lot about
-vampires.\
+"Porque você conhece a Ancestral Original muito
+bem.
+ Além disso, você realmente sabe muito sobre
+vampiros.\
 
 MD 1
- Even if it cannot take advantage of your
-uneasiness about the True Ancestor, you still have
-uneasiness about vampires.”\
+ Mesmo que ele não consiga tirar proveito da sua
+inquietação quanto à Ancestral Original, você
+ainda guarda inquietação quanto a vampiros."\
 
 MD 2
-“Uneasiness about vampires───like Nrvnqsr still
-being alive or maybe a fight between Ciel-senpai
-and Akiha, or......?”\
+"Inquietação quanto a vampiros───tipo o Nrvnqsr
+ainda estar vivo, ou talvez uma luta entre a
+Ciel-senpai e a Akiha, ou......?"\
 
 FC 1 0 3
 MD 1
-“Yes. Those possibilities are also high. Curses
-work more on the principle of changing things
-which exist rather than creating something out of
-nothing.\
+"Sim. Essas possibilidades também são altas.
+Maldições funcionam mais sob o princípio de
+alterar coisas que já existem do que criar algo
+do nada.\
 
 MD 1
- Please think of Tatari as a sort of Dead Apostle
-who uses ‘curses’ as familiars.\
+ Por favor, pense no TATARI como um tipo de
+Apóstolo Morto que utiliza 'maldições' como
+familiares.\
 
 MD 1
- In this situation, wouldn’t it simply be easier
-for Tatari to take possession of the True Ancestor
-and start rampaging rather than truly becoming a
-rampaging True Ancestor?\
+ Nessa situação, não seria simplesmente mais fácil
+para o TATARI se apossar da Ancestral Original e
+iniciar uma carnificina, em vez de realmente se
+tornar uma Ancestral Original descontrolada?\
 
 MD 1
- Furthermore, the strength of your uneasiness is
-much stronger than anyone else’s. As you have seen
-vampires many times before, a regular person’s
-imagination pales in comparison.”\
+ Além disso, a intensidade da sua inquietação é
+muito maior que a de qualquer outra pessoa. Como
+você já viu vampiros muitas vezes antes, a
+imaginação de uma pessoa comum empalidece em
+comparação."\
 
 MD 2
-“...... Then, even though we defeated Tatari, it
-could just reappear as Ciel-senpai or Akiha?”\
+"...... Então, mesmo depois de termos derrotado o
+TATARI, ele poderia simplesmente reaparecer como
+a Ciel-senpai ou a Akiha?"\
 
 MD 1
-“That possibility exists.
- ...... The worst case would be Tatari becoming
-the True Ancestor, but the rumors are still
-growing.\
+"Essa possibilidade existe.
+ ...... O pior cenário seria o TATARI se tornar a
+Ancestral Original, mas os boatos ainda estão
+crescendo.\
 
 MD 1
- There is still time for Tatari to appear as a
-Dead Apostle. The Tatari from before was simply an
-experiment using the rumors here.\
+ Ainda há tempo para que o TATARI surja como um
+Apóstolo Morto. O TATARI de antes foi apenas um
+experimento usando os boatos daqui.\
 
 MD 1
- So if you think not of the True Ancestor but of a
-vampire who was once human, Tatari might shift to
-that.”\
+ Portanto, se você não pensar na Ancestral
+Original, mas sim em um vampiro que já foi
+humano, o TATARI poderá mudar para isso."\
 
 
 FC 2 2 17
 MD 2
-“That’s pretty inconvenient...... In other words,
-it falls on me to decide...”\
+"Isso é bem inconveniente...... Em outras
+palavras, sobra para mim decidir..."\
 
 MD 1
-“Because Tatari uses your imagination. But what
-decides is really this town. There are many people
-afraid of what is happening.”\
+"Porque o TATARI usa a sua imaginação. Contudo,
+quem realmente decide é esta cidade. Há muitas
+pessoas com medo do que está acontecendo."\
 
 
 FC 2 2 1
 MD 2
-“...... I see. You really know a lot about this.
-It’s almost as if you specialized in this.”\
+"...... Entendi. Você realmente sabe muito sobre
+isso. Parece até que você se especializou no
+assunto."\
 
 MD 1
-“Yes, because this makes it the second time I have
-seen Tatari.”\
+"Sim, pois esta é a segunda vez que vejo o
+TATARI."\
 
 
 FC 2 2 21
 MD 2
-“Oh, I see. That’s why you know so...... wait.”\
+"Ah, entendi. É por isso que você sabe
+tanto...... espera."\
 
 FC 2 2 15
 MD 2
-“Second time!? Sion, you fought that!?”\
+"Segunda vez!? Sion, você lutou contra aquilo!?"\
 
 MD 1
-“Yes, three years ago.
- The time and place of Tatari’s occurrence was
-random, there was an attempt to conceal it.\
+"Sim, há três anos.
+ O momento e o local da ocorrência do TATARI eram
+aleatórios, e houve uma tentativa de encobrir o
+fato.\
 
 MD 1
- I answered The Church’s request to suppress
-Tatari and fought against it.”\
+ Eu atendi ao pedido da Igreja para suprimir o
+TATARI e lutei contra ele."\
 
 
 MD 2
-“The Church’s request...... but if Tatari is here,
-then that means it failed?”\
+"A pedido da Igreja...... mas se o TATARI está
+aqui, então significa que falhou?"\
 
 MD 1
-“Yes. Both the attempts to suppress it and even
-our attempts to defend against it...... The Church
-did not understand what Tatari was.\
+"Sim. Tanto as tentativas de suprimi-lo quanto as
+de nos defendermos dele...... A Igreja não
+compreendia o que o TATARI era.\
 
 MD 1
- Even though I warned them it was not something
-that could be destroyed, they only carried their
-normal Conceptual Weapons.\
+ Embora eu os tenha advertido de que não era algo
+que pudesse ser destruído, eles portavam apenas
+suas Armas Conceituais comuns.\
 
 MD 1 1
- Just like you did just now, they defeated Tatari
-many times. But it was meaningless. Tatari is like
-a natural phenomenon.\
+ Assim como você fez agora há pouco, eles
+derrotaram o TATARI muitas vezes. Mas foi inútil.
+O TATARI é como um fenômeno natural.\
 
 MD 1
- No matter how many times it is defeated, it can
-occur again once certain conditions are met.”\
+ Não importa quantas vezes seja derrotado, ele
+pode ocorrer novamente assim que certas condições
+forem cumpridas."\
 
 
 FC 2 2 1
 MD 2
-“A natural phenomenon occurring once certain
-conditions are met...... you mean like rain or
-snow?”\
+"Um fenômeno natural que ocorre assim que certas
+condições são cumpridas...... tipo chuva ou
+neve?"\
 
 MD 1
-“Yes. Even if storm clouds were dispersed to
-prevent a windstorm, they would no doubt occur
-again.\
+"Sim. Mesmo que nuvens de tempestade fossem
+dispersadas para evitar uma ventania, elas sem
+dúvida voltariam a se formar.\
 
 MD 1
- But this typhoon does not occur that often. The
-conditions are rather complicated.”\
+ Mas este tufão não ocorre com tanta frequência.
+As condições são bastante complexas."\
 
 MD 2
-“...... A Dead Apostle that will continue
-occurring as long as the world occurs?
-...... That’s just like...”\
+"...... Um Apóstolo Morto que continuará ocorrendo
+enquanto o mundo existir?
+...... Isso é igual..."\
 
 MD 2
-“(Just like Roa...... existing through others.)”\
+"(Igual ao Roa...... existindo através dos
+outros.)"\
 
 MD 1
-“Yes, what is it, Shiki?”\
+"Sim, o que houve, Shiki?"\
 
 MD 2
-“Ah, nothing. So what exactly are these
-conditions?”\
+"Ah, nada. Então quais são exatamente essas
+condições?"\
 
 MD 1
-“Generally speaking, there are four of them.\
+"Em linhas gerais, há quatro delas.\
 
 MD 1
- One, there needs to be a rumor about an
-individual, preferably an extension of something
-human.\
+ Primeira: é necessário haver um boato sobre um
+indivíduo, de preferência uma extensão de algo
+humano.\
 
 MD 1
- ...... This is not necessarily a minimum rule. It
-is what Tatari desires. Tatari was originally
-human, so it cannot move without human
-intelligence.”\
+ ...... Esta não é necessariamente uma regra
+mínima. É aquilo que o TATARI deseja. O TATARI
+era originalmente humano, portanto não consegue
+agir sem inteligência humana."\
 
 MD 1
-“Two, the extent of this legend must be somewhat
-socially isolated.\
+"Segunda: o alcance dessa lenda deve estar
+relativamente isolado socialmente.\
 
 MD 1 1
- It is hard to spread a rumor uniformly across a
-large area. That is why Tatari normally occurs in
-isolated villages.\
+ É difícil espalhar um boato uniformemente por uma
+área extensa. É por isso que o TATARI normalmente
+ocorre em vilarejos isolados.\
 
 MD 1
- ...... It helps to have something which occurred
-earlier to base it on, like in this town.”\
+ ...... Ajuda existir algo que ocorreu
+anteriormente para servir de base, como nesta
+cidade."\
 
 MD 1
-“Three, there must be one, or several, witnesses
-in the place where the rumor is spreading.\
+"Terceira: deve haver uma, ou várias, testemunhas
+no local onde o boato está se espalhando.\
 
 MD 1
- There are varied ways of being a witness, such as
-knowing the basis of the rumor like you or those
-people in town who spread it.\
+ Há várias maneiras de ser uma testemunha, como
+conhecer a base do boato, igual a você, ou as
+pessoas na cidade que o espalham.\
 
 MD 1 1
- The rumor must have a terminal point. Usually, it
-begins with one person and floods forth from
-there.\
+ O boato precisa de um ponto terminal.
+Normalmente, começa com uma pessoa e transborda a
+partir daí.\
 
 MD 1
- In some rare instances, there are those who guide
-the rumors intentionally to form Tatari according
-to their own thoughts.\
+ Em alguns casos raros, há aqueles que guiam os
+boatos intencionalmente para moldar o TATARI de
+acordo com seus próprios pensamentos.\
 
 MD 1
- Probably they are on the same wavelength as
-Tatari. Those people do not have any ill
-intentions, but wonder themselves why things turn
-out the way they thought.”\
+ Provavelmente estão na mesma sintonia que o
+TATARI. Essas pessoas não possuem más intenções,
+mas se perguntam por que as coisas acabam saindo
+exatamente como pensaram."\
 
 MD 1
-“Four, the place where the rumors begin must be
-determined beforehand by Tatari.\
+"Quarta: o local onde os boatos começam deve ser
+determinado previamente pelo TATARI.\
 
 MD 1 1
- And the realization of people’s anxiety can only
-be hatched for one evening. That is the limit of
-that conception.\
+ E a materialização da ansiedade das pessoas só
+pode eclodir durante uma única noite. Esse é o
+limite dessa concepção.\
 
 MD 1
- Tatari is a Reality Marble. It is impossible for
-it to occur for longer than one evening.”\
+ O TATARI é uma Projeção de Realidade. É
+impossível que ele ocorra por mais de uma noite."\
 
 MD 1
-“Everything was explained to the Knights of The
-Church three years ago, but they did not listen.
- \
+"Tudo foi explicado aos Cavaleiros da Igreja há
+três anos, mas eles não deram ouvidos.\
 
 MD 1
- ...... From the very beginning, they only
-believed one thing, and that was not to consider
-the explanation worth believing.”\
+ ...... Desde o princípio, eles só acreditavam em
+uma coisa, e era em não considerar a explicação
+digna de crédito."\
 
 MD 1
-“The result was the death of all the villagers and
-the annihilation of the Knights.\
+"O resultado foi a morte de todos os aldeões e a
+aniquilação dos Cavaleiros.\
 
 MD 1
- Reeze Baife...... the leader let me escape, but
-she did not survive herself.\
+ Riesbyfe...... a líder permitiu que eu escapasse,
+mas ela mesma não sobreviveu.\
 
 FC 1 0 18
 MD 1
- And I was not able to escape either.
- I was only able to survive because Tatari took
-pity on me.”\
+ E eu também não consegui escapar.
+ Só consegui sobreviver porque o TATARI teve
+piedade de mim."\
 
 
 FC 2 2 17
 MD 2
-“You survived because it took pity on you......?”
- \
+"Você sobreviveu porque ele teve piedade de
+você......?"\
 
 MD 2
-“(...... Then, you mean───you had your blood
-sucked, Sion?───)”\
+"(...... Então, você quer dizer───que teve o
+sangue sugado, Sion?───)"\
 
 
 FC 1 0 13
 FS 1 1
 WS 1 1
 MD 1
-“Ah......”\
+"Ah......"\
 
 FC 1 0 25
 MD 1
-“.....................”\
+"....................."\
 
 
 FC 2 2 1
 MD 2
-“...... I see. Then what happened earlier makes
-sense. The outer form may have been Arcueid, but
-inside it was truly the Dead Apostle named Tatari.
- That’s why you were unable to resist it.”\
+"...... Entendi. Então o que aconteceu antes faz
+sentido. A aparência externa podia ser da Arcueid,
+mas por dentro era mesmo o Apóstolo Morto chamado
+TATARI.
+ É por isso que você não conseguiu resistir a ele."\
 
 MD 1
-“...............”\
+"..............."\
 
 MD 2
-“And that is why you are researching a way to cure
-vampirism.\
+"E é por isso que você está pesquisando uma
+maneira de curar o vampirismo.\
 
 MD 2
- ...... Certainly, you have to continue your
-research at all costs. Even if you are treated
-like a traitor, you have to do it.”\
+ ...... Com certeza, você precisa continuar sua
+pesquisa a qualquer custo. Mesmo que seja tratada
+como traidora, você tem que fazer isso."\
 
 
 FC 1 0 3
 MD 1
-“───You are correct.
- I was... bitten by Tatari.”\
+"───Você está correto.
+ Eu fui... mordida pelo TATARI."\
 
 MD 1
-“Three years ago. In the forest, Tatari caught me.
-...... Tatari is a Dead Apostle limited to only
-one generation; an abnormality that won’t
-reproduce itself. Yet, it still let me live.\
+"Há três anos. Na floresta, o TATARI me alcançou.
+...... O TATARI é um Apóstolo Morto limitado a
+apenas uma geração; uma anomalia que não se
+reproduz. Ainda assim, ele me deixou viver.\
 
 MD 1
- Even though Tatari is completely a vampire, it is
-not a perfect Dead Apostle.\
+ Embora o TATARI seja completamente um vampiro,
+não é um Apóstolo Morto perfeito.\
 
 MD 1 1
- Tatari drinks the blood of others, but even if it
-gives blood to others, it is unable to make others
-its complete subordinates.\
+ O TATARI bebe o sangue de outros, mas, mesmo que
+conceda seu sangue a outros, é incapaz de
+torná-los seus subordinados completos.\
 
 MD 1
- The poison of its blood as a vampire is weak.
- That is why I am able to remain human.\
+ O veneno do seu sangue como vampiro é fraco.
+ É por isso que consigo permanecer humana.\
 
 MD 1
- But this time, if it completely takes form,
-Tatari’s influence will grow tremendously.
- Since Tatari never occurred in these past three
-years, I was able to remain as myself.\
+ Contudo, desta vez, se ele assumir forma
+completa, a influência do TATARI crescerá
+tremendamente.
+ Como o TATARI nunca ocorreu nestes últimos três
+anos, consegui permanecer sendo eu mesma.\
 
 MD 1
- But if Tatari occurs, I may become a full
-vampire.”\
+ Mas, se o TATARI ocorrer, posso me tornar uma
+vampira completa."\
 
 
 FC 2 2 07
 MD 2
-“────────”\
+"────────"\
 
 MD 1
-“The body of a vampire is superior to that of a
-human’s. The only saving grace is that as an
-alchemist, I will be able to fight better.\
+"O corpo de um vampiro é superior ao de um
+humano. O único consolo é que, como alquimista,
+poderei lutar melhor.\
 
 MD 1
- But a superior body requires more fuel......  But
-you can say this fuel is bad. Vampires are unable
-to use regular food.\
+ Mas um corpo superior exige mais
+combustível...... Contudo, pode-se dizer que esse
+combustível é ruim. Vampiros são incapazes de
+utilizar alimento comum.\
 
 MD 1 1
- For vampires, the highest concentration of energy
-is found in the blood of their own race. Desiring
-blood is no more than a life function for
-vampires......\
+ Para os vampiros, a maior concentração de energia
+encontra-se no sangue de sua própria espécie.
+Desejar sangue não passa de uma função vital para
+os vampiros......\
 
 MD 1
- No matter what, you cannot resist it just using
-reason alone.”\
+ Não importa o que se faça, não é possível
+resistir a isso usando apenas a razão."\
 
 MD 1
-“Tatari may be fully formed at any day now. Since
-it is this burdensome to fight Tatari before it
-even has occurred, I cannot say for sure how
-things will turn out when I face it again.”\
+"O TATARI pode se formar completamente a qualquer
+dia. Já que é tão custoso enfrentar o TATARI
+antes mesmo de ele ocorrer, não posso afirmar com
+certeza como as coisas terminarão quando eu o
+enfrentar novamente."\
 
 MD 1 1
-“If Tatari has limited intelligence, it will not
-be a problem. But if it has intelligence like
-before, it is very likely that I will become a
-vampire.\
+"Se o TATARI possuir inteligência limitada, não
+haverá problema. Mas, se possuir inteligência
+como antes, é muito provável que eu me torne uma
+vampira.\
 
 MD 1
- Tatari will not ignore me as my parent vampire.”
- \
+ O TATARI não me ignorará, sendo o meu vampiro
+progenitor."\
 
 
 FC 2 2 1
 MD 2
-“Humans who have had their blood sucked by a Dead
-Apostle cannot go against their parent...... That
-is why you are still alive?”\
+"Humanos que tiveram o sangue sugado por um
+Apóstolo Morto não conseguem ir contra o seu
+progenitor...... É por isso que você ainda está
+viva?"\
 
 MD 1
-“Tatari can only occur for one night.
- So, Shiki. Please consider what will happen when
-I face Tatari.”\
+"O TATARI só pode ocorrer durante uma noite.
+ Então, Shiki. Por favor, considere o que
+acontecerá quando eu enfrentar o TATARI."\
 
 MD 2
-“────You mean, kill you if you become a vampire?”
- \
+"────Você quer dizer, te matar caso você se torne
+uma vampira?"\
 
 MD 1
-“If you cannot do it, then it is best if we part
-here.”\
+"Se você não for capaz de fazê-lo, então é melhor
+que nos separemos aqui."\
 
 MD 2
-“...... And? No matter what, you’ll still pursue
-Tatari?”\
+"...... E aí? Não importa o que aconteça, você
+ainda vai perseguir o TATARI?"\
 
 MD 1
-“Of course. Tatari will occur before I can find a
-cure to vampirism. If I wish to avoid becoming a
-vampire, I have to dispel Tatari before I become
-its subordinate.”\
+"É claro. O TATARI ocorrerá antes que eu encontre
+uma cura para o vampirismo. Se desejo evitar me
+tornar uma vampira, preciso dissipar o TATARI
+antes de me tornar sua subordinada."\
 
 FC 2 2 7
 MD 2
-“Even though you can’t oppose Tatari?”\
+"Mesmo não podendo se opor ao TATARI?"\
 
 MD 1
-“It is not that I cannot oppose Tatari. I simply
-need strong willpower when I fight.\
+"Não é que eu não possa me opor ao TATARI. Eu
+apenas preciso de forte força de vontade quando
+lutar.\
 
 MD 1
- So, Shiki, what will you choose? I recommend that
-we part here.”\
+ Então, Shiki, o que você escolherá? Recomendo que
+nos separemos aqui."\
 
 MD 2
-“Why?”\
+"Por quê?"\
 
 MD 1
-“You cooperated with me to gain information, not
-to help me fight Tatari.\
+"Você cooperou comigo para obter informações, não
+para me ajudar a combater o TATARI.\
 
 MD 1
- And you do not even know when I will become your
-enemy.
- If you wish to fight Tatari, it is safer to do so
-on your own.”\
+ E você sequer sabe quando me tornarei sua
+inimiga.
+ Se deseja enfrentar o TATARI, é mais seguro
+fazê-lo por conta própria."\
 
 FC 2 2 1
 MD 2
-“That makes sense.
- But, you don’t have anything more to tell me,
-right?”\
+"Faz sentido.
+ Mas você não tem mais nada para me contar,
+certo?"\
 
 MD 1
-“...... Unfortunately, I have nothing more to tell
-you. So, it is best if we part here.”\
+"...... Infelizmente, não tenho mais nada para
+lhe contar. Portanto, é melhor que nos separemos
+aqui."\
 
 
 MD 2
-“............ I get it. Then we’ll do that.”\
+"............ Entendi. Então faremos assim."\
 
 FS 2 0 4
 WS 2 0
@@ -842,10 +867,10 @@ FC 1 0 25
 FS 1 1
 WS 1 1
 MD 1
-“─────────────────────
+"─────────────────────
 ──────────────────────
 ──────────────────────
-──────────────────────”\
+──────────────────────"\
 FS 1 0
 WS 1 0
 BS 1
@@ -868,75 +893,74 @@ BP 84
 
 WS 2 1
 MD 2
- ────And,
- When I came to, it was already evening.\
+ ────E,
+ Quando dei por mim, já era entardecer.\
 
 
 
 FC 2 0 13
 FS 2 1
 MD 2
-“...... I can’t believe it. I don’t even remember
-what I did all day.”\
+"...... Não posso acreditar. Eu sequer me lembro
+do que fiz o dia inteiro."\
 
 
 FS 2 0
 MD 2
- No, I remember.
- I parted with Shiki last night.
- Not to see each other again later, but a true
-cutting of our ties.\
+ Não, eu me lembro.
+ Separei-me de Shiki ontem à noite.
+ Não para nos vermos novamente depois, mas um
+verdadeiro rompimento dos nossos laços.\
 
 MD 2
- After that, my memories are vague.
- I pulled my exhausted body here, and
-then────slept until now.\
+ Depois disso, minhas memórias são vagas.
+ Arrastei meu corpo exausto até aqui e
+então────dormi até agora.\
 
 
 FC 2 0 18
 FS 2 1
 MD 2
-“............ It’s so...”\
+"............ Está tão..."\
 
 FS 2 0
 MD 2
- Heavy.
- I knew from the beginning it was just a dream.
- But I didn’t want to wake up to reality.\
+ Pesado.
+ Eu sabia desde o começo que era apenas um sonho.
+ Mas eu não queria despertar para a realidade.\
 
 FS 2 1
 MD 2
-“That is absurd. It is all within my
-calculations.”\
+"Isso é absurdo. Está tudo dentro dos meus
+cálculos."\
 
 FS 2 0
 MD 2
- Shiki discovered my connection to Tatari.
- This is the only natural result.
- Knowing all that, I still teamed up with him.\
+ Shiki descobriu a minha ligação com o TATARI.
+ Este é o único resultado natural.
+ Sabendo de tudo isso, eu ainda me aliei a ele.\
 
 
 MD 2
- ───Unfortunately, I have nothing more to tell
-you───\
+ ───Infelizmente, não tenho mais nada para lhe
+contar───\
 
 
 FC 2 0 18
 FS 2 1
 MD 2
-“What───was so unfortunate? Regretting something
-means the solution was incorrect.
- That is impossible. My predictions are not
-wrong.”\
+"O que───havia de tão infeliz? Lamentar algo
+significa que a solução estava incorreta.
+ Isso é impossível. Minhas previsões não falham."\
 
 
 
 FS 2 0
 MD 2
- ...... More importantly, I have to go.
- Tatari will definitely appear tomorrow.
- I have to negate the rumors and fix Tatari’s
-form───\
+ ...... Mais importante, preciso ir.
+ O TATARI definitivamente aparecerá amanhã.
+ Preciso negar os boatos e fixar a forma do
+TATARI───\
 
 WS 2 0
 
@@ -948,28 +972,28 @@ FC 2 0 13
 FS 2 1
 WS 2 1
 MD 2
-“Ah......”\
+"Ah......"\
 
 FS 2 0
 MD 2
- Why did I come here?
- I have no reason to anymore.\
+ Por que vim até aqui?
+ Eu já não tenho mais nenhum motivo.\
 
 FS 2 1
 MD 2
-“...... This isn’t good...... I wasn’t paying
-attention and I came here instinctually.”\
+"...... Isso não é bom...... Eu me distraí e vim
+para cá por instinto."\
 
 FS 2 0
 MD 2
- But why this instinct?
- What was I seeking?
- Who was I seeking?
- I stop that line of thought.\
+ Mas por que esse instinto?
+ O que eu estava buscando?
+ Quem eu estava buscando?
+ Interrompo essa linha de pensamento.\
 
 MD 2
- The plan is simple.
- I have to do this alone────\
+ O plano é simples.
+ Preciso fazer isso sozinha────\
 
 WS 2 0
 GB 42 60 1
@@ -978,10 +1002,10 @@ GB 10 60 1
 WS 2 1
 
 MD 2
- I walk alone through town.
- ...... Am I completely exhausted?
- I was always alone before, but I never felt
-lonely like this.\
+ Caminho sozinha pela cidade.
+ ...... Será que estou completamente exausta?
+ Eu sempre estive sozinha antes, mas nunca me
+senti solitária assim.\
 
 WS 2 0
 GB 42 60 1
@@ -990,10 +1014,11 @@ GB 16 60 1
 WS 2 1
 
 MD 2
- As usual, no one is in town.
- Just this sultry, oppressive night.
- It seems the only signs of life in this silent
-town are the lighted convenience stores.\
+ Como de costume, não há ninguém na cidade.
+ Apenas esta noite abafada e opressiva.
+ Parece que os únicos sinais de vida nesta cidade
+silenciosa são as lojas de conveniência
+iluminadas.\
 
 FS 2 0
 WS 2 0
@@ -1002,8 +1027,9 @@ FC 1 2 3
 FS 1 1
 WS 1 1
 MD 1
-“Down the hatch.
- It’s hot out, so juice is always good.”\
+"Manda ver.
+ Está calor lá fora, então um suco sempre cai
+bem."\
 FS 1 0
 WS 1 0
 
@@ -1012,17 +1038,16 @@ FC 2 0 18
 FS 2 1
 WS 2 1
 MD 2
-“────”\
+"────"\
 
 FS 2 0
 MD 2 1
- It is a little annoying.
- But, it really is delicious.\
+ É um pouco irritante.
+ Mas realmente está delicioso.\
 
 MD 2
- I may be hallucinating, but it feels like my
-thirst has been quenched for the first time in
-years.\
+ Talvez eu esteja alucinando, mas parece que minha
+sede foi saciada pela primeira vez em anos.\
 
 WS 2 0
 GB 42 60 1
@@ -1031,25 +1056,26 @@ GB 16 60 1
 WS 2 1
 
 MD 2
- The police box is empty.
- The policeman may be on patrol, but I have yet to
-pass one yet.
- So what is this police box for?\
+ A cabine policial está vazia.
+ O policial talvez esteja em patrulha, mas ainda
+não cruzei com nenhum.
+ Então para que serve esta cabine policial?\
 WS 2 0
 
 FC 1 2 1
 FS 1 1
 WS 1 1
 MD 1
-“A gun is going overboard. Well, Senpai is also a
-little overboard, but...... eh, me?\
+"Uma arma já é exagero. Bem, a Senpai também é
+meio exagerada, mas...... hã, eu?\
 
 FC 0 2 3
 MD 1
- I don’t think I’m a problem, but...... if a
-policeman sees us we might both get arrested. This
-person right here does stand out a bit, so if we
-are seen we should just run away.”\
+ Acho que eu não sou problema, mas...... se um
+policial vir a gente, nós dois podemos acabar
+presos. Essa pessoa bem aqui chama bastante
+atenção, então se formos vistos é melhor sairmos
+correndo."\
 FS 1 0
 WS 1 0
 
@@ -1057,21 +1083,21 @@ FC 2 0 13
 FS 2 1
 WS 2 1
 MD 2
-“────────”\
+"────────"\
 
 FS 2 0
 MD 2
- What, does he mean my clothes?
- ...... I start to get a little irritated.\
+ O quê, ele quer dizer as minhas roupas?
+ ...... Começo a ficar um pouco irritada.\
 
 MD 2
- These clothes are the only thing I allow myself
-to have a preference about.
- What is wrong with wearing these?\
+ Estas roupas são a única coisa sobre a qual me
+permito ter uma preferência.
+ O que há de errado em vesti-las?\
 
 MD 2
- He is rude.
- I should warn others about him, yes.\
+ Ele é grosseiro.
+ Eu deveria alertar os outros sobre ele, sim.\
 WS 2 0
 
 GB 42 60 1
@@ -1080,9 +1106,9 @@ GB 13 60 1
 
 WS 2 1
 MD 2
- There are no lights on in the hotel.
- There are probably no customers, and it is as
-quiet as an abandoned ruin.\
+ Não há luzes acesas no hotel.
+ Provavelmente não há hóspedes, e o lugar está tão
+silencioso quanto uma ruína abandonada.\
 
 WS 2 0
 FS 2 0
@@ -1091,18 +1117,17 @@ FC 1 2 19
 FS 1 1
 WS 1 1
 MD 1 1
-“I’m pretty tired, but if I went back, I wouldn’t
-be able to sleep.\
+"Tô bem cansado, mas se eu voltasse agora, não ia
+conseguir dormir.\
 
 MD 1
- ...... You know, it is normal to sleep in your
-room at night, and strange not to wake during the
-day.\
+ ...... Sabe, é normal dormir no seu quarto à
+noite, e estranho não acordar durante o dia.\
 
 MD 1
- I have a lot of people around who are strangely
-quite sharp.
- It is really hard to fool them.”\
+ Tem muita gente ao meu redor que é estranhamente
+perspicaz.
+ É bem difícil enganar todo mundo."\
 FS 1 0
 WS 1 0
 
@@ -1111,17 +1136,18 @@ FC 2 0 0
 FS 2 1
 WS 2 1
 MD 2
-“────────”\
+"────────"\
 
 FS 2 0
 MD 2
- That effort is useless.
- Even I can see through his strange behavior.
-There is no way his family cannot.\
+ Esse esforço é inútil.
+ Até eu consigo enxergar através do comportamento
+estranho dele. Não há como a família dele não
+perceber.\
 
 MD 2
- ...... But, playing dumb may be one of his
-virtues.\
+ ...... Mas fingir-se de desentendido talvez seja
+uma das virtudes dele.\
 WS 2 0
 
 GB 42 60 1
@@ -1130,32 +1156,33 @@ GB 16 60 1
 WS 2 1
 
 MD 2
- I draw away from the main street.
- This back alley may be ‘stagnant’ like the park.
- When I explained that, he────\
+ Afasto-me da avenida principal.
+ Este beco talvez esteja 'estagnado' como o
+parque.
+ Quando expliquei isso, ele────\
 
 FC 2 0 3
 FS 2 1
 MD 2
-“────This is pointless. What am I doing?”\
+"────Isso é inútil. O que estou fazendo?"\
 
 FS 2 0
 MD 2
- Enough already.
- Enough already.
- Enough already.
- Enough already.\
+ Já chega.
+ Já chega.
+ Já chega.
+ Já chega.\
 
 MD 2
- Admit it.
- Admit feeling disappointed.
- Admit that you wanted to be friends with him as
-long as possible.\
+ Admita.
+ Admita que está decepcionada.
+ Admita que queria ser amiga dele pelo maior tempo
+possível.\
 
 MD 2
 
- ───So,
- Just admit it and come out.\
+ ───Então,
+ Apenas admita e saia daí.\
 
 WS 2 0
 BS 1
@@ -1168,33 +1195,34 @@ FC 2 0 20
 FS 2 1
 WS 2 1
 MD 2
-“Ah────”\
+"Ah────"\
 
 SE 4
 FS 2 0
 MD 2
- I feel like I’m going to collapse.
- My throat is so parched.
- As soon as I admitted to ‘wanting’ the friend I
-parted with, I started to feel nauseous.\
+ Sinto que vou desabar.
+ Minha garganta está tão seca.
+ Assim que admiti 'desejar' o amigo de quem me
+separei, comecei a sentir náusea.\
 
 SE 4
 MD 2
- My neck hurts.
- My punctured nerves start to pulse, as if trying
-to burst forth from that wound that I know healed
-long ago.\
+ Meu pescoço dói.
+ Meus nervos perfurados começam a pulsar, como se
+tentassem irromper daquele ferimento que eu sei
+que cicatrizou há muito tempo.\
 
 SE 5
 MD 2
- My throat is so dry.
- As if my heart rose to my throat, it pounds
-faster, quicker, demandingly.\
+ Minha garganta está tão seca.
+ Como se meu coração tivesse subido até a
+garganta, ele bate mais depressa, mais rápido,
+exigente.\
 
 SE 5
 FS 2 1
 MD 2
-“Ha────aaahhh────!”\
+"Ha────aaahhh────!"\
 FS 2 0
 WS 2 0
 GB 41 20
@@ -1206,7 +1234,7 @@ FC 2 0 24
 FS 2 1
 WS 2 1
 MD 2
-“Haaa...... aaah... aaahh, AAAH────”\
+"Haaa...... aaah... aaahh, AAAH────"\
 
 
 SE 4
@@ -1215,9 +1243,10 @@ WS 1 0
 FS 2 0
 WS 2 1
 MD 2
- I came here guided by my nausea and pain.
- As I come here, they gradually lessen.
- And here,\
+ Vim até aqui guiada pela minha náusea e pela
+minha dor.
+ Conforme chego aqui, elas diminuem aos poucos.
+ E aqui,\
 
 FS 2 0
 WS 2 0
@@ -1229,7 +1258,7 @@ SE 4
 FS 2 1
 WS 2 1
 MD 2
-“────can’t, understand...”\
+"────não consigo, entender..."\
 
 FS 2 0
 WS 2 0
@@ -1238,34 +1267,34 @@ FC 1 4 0
 FS 1 1
 WS 1 1
 MD 1
-“No, everyone clings to what they desire. No one
-can abandon that.”\
+"Não, todos se apegam àquilo que desejam. Ninguém
+é capaz de abandonar isso."\
 
 FS 1 0
 WS 1 0
 FS 2 0
 WS 2 1
 MD 2
- Tatari was waiting for me.\
+ O TATARI estava esperando por mim.\
 
 
 FS 2 1
 MD 2
-“...... How foolish. Shiki just defeated you
-yesterday and you still appear? If you can’t wait
-until tomorrow, I will defeat you here.”\
+"...... Quanta tolice. Shiki acabou de derrotá-lo
+ontem e você ainda aparece? Se não consegue
+esperar até amanhã, eu o derrotarei aqui mesmo."\
 
 FS 1 1
 WS 1 1
 MD 1
-“That is a matter of if I lose. Right now, I could
-dispose of you with one bite. I will obtain your
-brain for my purposes.”\
+"Isso depende de eu perder. Agora mesmo, eu
+poderia dar cabo de você com uma única mordida.
+Obterei o seu cérebro para os meus propósitos."\
 
 FC 2 0 20
 MD 2
-“Don’t underestimate me. Don’t think you can beat
-me so easily────!”\
+"Não me subestime. Não pense que pode me derrotar
+tão facilmente────!"\
 BS
 
 FS 1 0

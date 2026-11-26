@@ -55,31 +55,31 @@ FS 2 0
 WS 2 1
 
 MD 2
- The fight is over.
- The Dead Apostle Tatari in the guise of Nrvnqsr
-from last year crumbles away.\
+ A luta acabou.
+ O Apóstolo Morto TATARI, sob a aparência do Nrvnqsr
+do ano passado, se desfaz.\
 
 
 FC 2 2 6
 MD 2
-“............”\
+"............"\
 
 FS 2 0
 MD 2
- It really was incomplete.
- If it was truly Nrvnqsr, it would not have been
-this easy.\
+ Realmente estava incompleto.
+ Se fosse o verdadeiro Nrvnqsr, não teria sido
+tão fácil assim.\
 
 
 FC 2 1 7
 MD 2
-“It is over and the battle is decided, vampire.”\
+"Acabou. A batalha está decidida, vampiro."\
 
 FS 2 0
 MD 2
- Akiha walks closer.
- Probably to finish it off.
- The black vampire...\
+ Akiha se aproxima.
+ Provavelmente para dar o golpe final.
+ O vampiro negro...\
 
 
 SE 1
@@ -87,33 +87,33 @@ FC 1 5 4
 FS 1 1
 WS 1 1
 MD 1
-“─────────────────────
+"─────────────────────
 ──────────────────────
-────────────────────KI”\
+────────────────────KI"\
 
 SE 2
 FC 1 5 2
 MD 1
-“KIKI, KIKIKI────”\
+"KIKI, KIKIKI────"\
 
 SE 2
 FC 1 5 4
 MD 1
-“KIKIKIKIkiKIKKIKIKIKIKIKIKIKIki
+"KIKIKIKIkiKIKKIKIKIKIKIKIKIKIki
 KIKIKIKIKIKIKIKIKIKIKIKIKIKIKIKI
-KIKIKIKIKIKIkiKIKIKIKIKIKIki!”\
+KIKIKIKIKIKIkiKIKIKIKIKIKIki!"\
 
 FC 1 5 7
 WS 1 0
 FS 2 0
 MD 2
- It starts to laugh as if broken.\
+ Ele começa a rir, como se tivesse quebrado.\
 
 
 FC 2 0 20
 FS 2 1
 MD 2
-“────Don’t tell me...”\
+"────Não me diga..."\
 
 
 SE 2
@@ -121,72 +121,72 @@ FC 1 5 4
 FS 1 1
 WS 1 1
 MD 1
-“Hah, what a farce. Even after these favorable
-conditions, for my body to be defeated...”\
+"Hah, que farsa. Mesmo sob condições tão
+favoráveis, ver meu corpo derrotado..."\
 
 MD 1 1
-“But, that is only temporary. Nothing can stop
-Tatari. Even if I am destroyed completely here,
-Tatari will recur.\
+"Porém, isso é apenas temporário. Nada pode deter
+o TATARI. Mesmo que eu seja completamente
+destruído aqui, o TATARI tornará a se manifestar.\
 
 MD 1
- Circumstantially reliant eternity. That is what I
-am.”\
+ Uma eternidade condicionada às circunstâncias.
+É isso o que eu sou."\
 
 
 MD 2
-“...... I knew it...... just destroying you would
-not end your phenomenon, Walachia.”\
+"...... Eu sabia...... apenas destruir você não
+encerraria o seu fenômeno, Wallachia."\
 
 SE 2
 MD 1
-“Indeed. Too bad, girl. You cannot heal yourself.
-You should just wait until my unpredictable return
-on the edge of night, dragging your dirty, filthy
-limbs behind you!”\
+"Exatamente. Que pena, garota. Você não pode se
+curar. Resta-lhe apenas aguardar meu imprevisível
+retorno à beira da noite, arrastando esses seus
+membros imundos e maculados!"\
 
 
 FC 2 0 18
 MD 2
-“............ Then, there is one thing left to
-do.”\
+"............ Então, só resta uma coisa a
+fazer."\
 
 
 SE 1
 MD 1
-“Most assuredly. But can you do it, Eltnam?”\
+"Sem a menor dúvida. Mas será você capaz de fazê-lo, Eltnam?"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- Sion approaches Nrvnqsr slowly.\
+ Sion se aproxima devagar de Nrvnqsr.\
 
 
 FC 2 2 8
 FS 2 1
 WS 2 1
 MD 2
-“Stop it, Sion. Let Akiha finish it. You won’t
-know what’ll happen if you get close......!”\
+"Pare com isso, Sion. Deixe a Akiha acabar com ele.
+Não dá para saber o que vai acontecer se você chegar perto......!"\
 
 
 FC 2 1 7
 MD 2
-“Nii-san is right. It is best to destroy something
-like this from afar.”\
+"Nii-san tem razão. É melhor destruir uma criatura
+como essa à distância."\
 
 
 FC 2 0 18
 MD 2
-“...... I appreciate your thoughts, but I──”\
+"...... Agradeço a preocupação, mas eu──"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- Sion speaks,
- but at the same time, that thing rises up.\
+ Sion fala,
+ mas, no mesmo instante, aquela coisa se ergue.\
 
 WS 2 0
 BS BGMStop
@@ -197,37 +197,37 @@ GB 43 1
 FS 2 0
 WS 2 1
 MD 2
-“!?”\
+"!?"\
 
 
 MD 2
-“Get down, Akiha!”\
+"Abaixe-se, Akiha!"\
 
 MD 2
- A sudden flash.
- It has to be the fading Nrvnqsr’s last
-resistance.\
+ Um clarão súbito.
+ Só pode ser a última resistência do Nrvnqsr em
+desintegração.\
 
 
 MD 2
-“Sion, you too────”\
+"Sion, você também────"\
 
 MD 2
- I look for Sion, but I can’t see her.\
+ Procuro por Sion, mas não consigo vê-la.\
 
 MD 2
- But still,
- in the sea of whiteness,
- Nrvnqsr’s body is breaking apart.\
+ Ainda assim,
+ em meio ao mar de brancura,
+ o corpo de Nrvnqsr se estilhaça.\
 
 MD 2
- And towards it, someone’s figure moving with a
-speed I’ve never seen before.\
+ E, avançando em direção a ele, uma silhueta que se
+move com uma velocidade que eu nunca havia visto.\
 
 MD 2
- It runs towards Nrvnqsr,
- and without any hesitation,
- bites the black vampire───\
+ Ela corre até Nrvnqsr
+ e, sem a menor hesitação,
+ morde o vampiro negro───\
 
 WS 2 0
 EF 0 3 60
@@ -242,255 +242,255 @@ FC 2 2 1
 FS 2 1
 WS 2 1
 MD 2
-“────”\
+"────"\
 
 MD 2 1
- The light fades.
- Eyes closed, Akiha is crouched in a ready
-posture.\
+ A luz se dissipa.
+ De olhos fechados, Akiha está agachada em posição
+de guarda.\
 
 MD 2
- Sion is──right where she was, as if
-shielding Akiha.\
+ E Sion está──bem onde estava, como se
+protegesse Akiha.\
 
 
 FC 1 1 4
 FS 1 1
 WS 1 1
 MD 1
-“It seems it is over. That was probably its death
-throes earlier.”\
+"Parece que acabou. Aquilo há pouco deve ter sido
+sua agonia final."\
 
 
 FC 2 0 0
 FS 2 1
 WS 2 1
 MD 2
-“Yes, it must have been the release of stored
-data. After the diffusion of data, Tatari no
-longer has a form, at least in this town.”\
+"Sim, deve ter sido a liberação dos dados
+armazenados. Após a difusão desses dados, o TATARI
+não possui mais forma, ao menos nesta cidade."\
 
 
 MD 1
-“This town? Then it hasn’t learned its lesson and
-will come back again?”\
+"Nesta cidade? Quer dizer que ele não aprendeu a
+lição e retornará novamente?"\
 
 
 MD 2
-“Because Tatari is a phenomenon, there is no way
-to completely vanquish it. It exists as long as
-there is human anxiety.\
+"Por ser um fenômeno, não há como erradicar o
+TATARI por completo. Ele existirá enquanto houver
+ansiedade humana.\
 
 MD 2
- That is the nature of Tatari’s system to take the
-form of human anxiety, so completely stopping
-Tatari requires the destruction of the human
-race.”\
+ Assumir a forma da ansiedade humana é a própria
+natureza do sistema do TATARI; logo, detê-lo por
+completo exigiria a destruição da raça
+humana."\
 
 FC 1 1 3
 MD 1
-“...... I see. But it will not appear in this town
-again? Then this incident is over. If it occurs in
-another town, it will have to be settled there.”
+"...... Entendo. Mas ele não aparecerá novamente
+nesta cidade? Então este incidente está encerrado.
+Se ocorrer em outra cidade, deverá ser resolvido lá."
  \
 
 
 MD 2
-“Yes. The vampire you and Shiki need to worry
-yourselves over is gone. The town will return to
-normal and the false summer is over.”\
+"Sim. O vampiro com o qual você e Shiki precisavam
+se preocupar desapareceu. A cidade voltará ao
+normal e o falso verão chegou ao fim."\
 
 FC 1 1 2
 MD 1
-“Hearing that is a relief. Then shall we return to
-the mansion? Both you and Nii-san must be tired,
-right?
- Let us rest for the rest of the night.”\
+"Ouvir isso é um alívio. Então, vamos retornar à
+mansão? Tanto você quanto Nii-san devem estar
+cansados, não?
+ Vamos descansar pelo restante da noite."\
 
 
 MD 2
-“No. After the destruction of Tatari, the agent
-will not leave me alone. So I must leave this
-country as soon as possible.”\
+"Não. Após a destruição do TATARI, a agente não me
+deixará em paz. Portanto, preciso deixar este país
+o mais rápido possível."\
 
 FC 1 1 0
 MD 1
-“Oh yes, that person is still around, now that you
-mention it. But do not worry. If you are a guest
-of the Tohno family, she cannot do anything.”\
+"É verdade, agora que mencionou, aquela pessoa
+ainda está por aqui. Mas não se preocupe. Enquanto
+for hóspede da Família Tohno, ela nada poderá fazer."\
 
 
 MD 2
-“I thank you for that. But I came here to pursue
-Tatari. Once gone, I must prepare for the next
-time.”\
+"Agradeço pela oferta. Contudo, vim até aqui para
+perseguir o TATARI. Agora que ele se foi, devo me
+preparar para a próxima vez."\
 
 FC 1 1 3
 MD 1
-“...... I see. If you say so, I will not stop
-you.”\
+"...... Entendo. Se é o que diz, não vou
+impedi-la."\
 
 
 MD 2
-“Yes. It was only for a little while, but you have
-done a lot for me.”\
+"Sim. Foi por pouco tempo, mas você fez muito por
+mim."\
 
 FC 1 1 2
 MD 1
-“That couldn’t be helped. If you need anything,
-please feel free to contact us. I... have no
-reason to dislike you.”\
+"Não há de quê. Se precisar de alguma coisa, por
+favor, não hesite em nos contatar. Eu... não tenho
+motivo algum para desgostar de você."\
 
 
 MD 2
-“I am grateful. It is also hard for me to part
-ways here.”\
+"Sou grata. Também é difícil para mim nos
+despedirmos aqui."\
 
 
 MD 1
-“I feel the same way. To be honest, I wanted you
-at least to stay until I became good at using
-that, but that is just my selfishness.”\
+"Sinto o mesmo. Para ser sincera, eu gostaria que
+você ficasse ao menos até eu dominar o uso daquilo,
+mas isso seria apenas egoísmo meu."\
 
 
 MD 2
-“There is no need to worry. I have shown you the
-basics, so all that is left is practice.”\
+"Não há motivo para preocupação. Já lhe ensinei o
+básico; agora, tudo o que resta é prática."\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- Sion hands Akiha something.
- ...... Uwaa, she is giving her the Etherlite.\
+ Sion entrega algo para Akiha.
+ ...... Nossa, ela está dando o Etherlite para ela.\
 
 
 FC 1 1 2
 FS 1 1
 WS 1 1
 MD 1
-“...... Well, take care, Sion.”\
+"...... Bem, cuide-se, Sion."\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- As if embracing the Etherlite given to her, Akiha
-shakes Sion’s hand.\
+ Como se abraçasse o Etherlite que recebeu, Akiha
+aperta a mão de Sion.\
 
 
 FC 1 0 15
 FS 1 1
 WS 1 1
 MD 1
-“.....................”\
+"....................."\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- Is she not good with shaking hands? Sion stiffens
-momentarily before returning the handshake with
-some difficulty.\
+ Será que ela não tem jeito com apertos de mão?
+Sion enrijece por um instante antes de retribuir o
+cumprimento com certa dificuldade.\
 
 
 FC 1 0 0
 FS 1 1
 WS 1 1
 MD 1
-“────”\
+"────"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- After the handshake, Sion looks over at me.\
+ Depois do aperto de mão, Sion olha para mim.\
 
 
 FC 2 2 1
 FS 2 1
 WS 2 1
 MD 2
-“...............”\
+"..............."\
 
 
 FC 1 0 13
 FS 1 1
 WS 1 1
 MD 1
-“...............”\
+"..............."\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- She looks away, and,\
+ Ela desvia o olhar e,\
 
 FC 1 0 3
 FS 1 1
 WS 1 1
 MD 1
-“Then, this is it. The two of you be nice to each
-other.”\
+"Então, é isso. Os dois se deem bem um com o
+outro."\
 
 FS 1 0 4
 WS 1 0
 FS 2 0
 MD 2
- With a quick bow, she disappears from the back
-alley.\
+ Com uma breve reverência, ela desaparece do
+beco.\
 
 
 FC 2 2 1
 FS 2 1
 MD 2
-“────────”\
+"────────"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- I watch her leave silently.\
+ Observo em silêncio enquanto ela parte.\
 
 
 FC 1 1 0
 FS 1 1
 WS 1 1
 MD 1
-“Quiet until the end, Nii-san?”\
+"Calado até o fim, Nii-san?"\
 
 
 FC 2 2 1
 FS 2 1
 MD 2
-“───Hm? Oh, I was just thinking.”\
+"───Hm? Ah, eu estava só pensando."\
 
 
 FC 1 1 1
 FS 1 1
 WS 1 1
 MD 1
-“But what was that about? She seemed to want to
-shake hands with you too. Nii-san, were you not a
-little cold?”\
+"Mas o que foi aquilo? Ela parecia querer apertar
+a sua mão também. Nii-san, não foi um pouco frio
+com ela?"\
 
 MD 2
-“────Hm? Oh, maybe I was a little cold.”\
+"────Hm? É, talvez eu tenha sido um pouco frio."\
 
 
 FC 1 1 4
 MD 1
-“I am surprised. It seems I have misjudged you.”
+"Estou surpresa. Parece que julguei você mal."
  \
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- Akiha protests my absent-minded response.
- But that’s not what it is, really.
- Actually, assailed by my thoughts, my body feels
-very numb right now.\
+ Akiha protesta contra a minha resposta distraída.
+ Mas não é bem isso, na verdade.
+ Assaltado pelos meus pensamentos, meu corpo
+inteiro está entorpecido agora.\
 
 FS 1 0
 WS 1 0
@@ -526,147 +526,147 @@ MD 0 1
 
 
 
- ...... Dark.
+ ...... Escuro.
 \
 MP 0
- Even though the sun has risen, it is dark.\
+ Mesmo com o Sol já alto, está escuro.\
 
 SE 4
 MD 0 1
 
 
- The darkness permeates.
+ A escuridão permeia tudo.
 \
 MP 0 1
- This hallucination that my skin is painted black.
+ Esta alucinação de que minha pele foi pintada de negro.
 \
 MP 0 1
- This sensation like my veins are sharp as thorns.
+ Esta sensação de que minhas veias são afiadas como espinhos.
 \
 MP 0 1
- The nausea fades.
+ A náusea se dissipa.
 \
 MP 0 1
- This painful heat...
+ Este calor doloroso...
 \
 MP 0 1
- This dry throat...
+ Esta garganta seca...
 \
 MP 0 1
- I have never felt it this bad before.
+ Nunca havia sentido algo tão intenso antes.
 \
 MP 0 1
 
- I have recovered.
+ Eu me recuperei.
 \
 MP 0 1
- This body will no longer degrade.
+ Este corpo não irá mais se degradar.
 \
 MP 0
- The body which until yesterday was on the brink of death has
- now become coveted and will receive long, long life.\
+ O corpo que até ontem estava à beira da morte agora se
+ tornou cobiçado e receberá uma longa, longuíssima vida.\
 
 SE 4
 MD 0 1
 
 
- Nothing can threaten me.
+ Nada pode me ameaçar.
 \
 MP 0 1
- My body has healed.
+ Meu corpo foi curado.
 \
 MP 0 1
- That which tried to control me is gone.
+ Aquilo que tentava me controlar desapareceu.
 \
 MP 0 1
- Things have resolved themselves according to my worst case
-predictions.
+ As coisas se resolveram conforme as minhas piores
+previsões.
 \
 MP 0 1
- So there is nothing more to be troubled about.
+ Portanto, não há mais nada com que se afligir.
 \
 MP 0 1
 
- ...... There is no need to be troubled.
+ ...... Não há razão para se afligir.
 \
 MP 0
 
- No, I have no right to be.\
+ Não, eu sequer tenho o direito de me afligir.\
 
 SE 4
 MD 0 1
 
- I have already taken into account being stained black and
-predicted a better future.
+ Já considerei a hipótese de ser manchada de negro e
+previ um futuro melhor.
 \
 MP 0 1
- ...... And.
+ ...... E.
 \
 MP 0 1
- Aimlessly, I think of wanting to go outside.
-\
-MP 0 1
-
-“...............”
+ Sem rumo, pego-me pensando em querer sair.
 \
 MP 0 1
 
- This is not a better future.
+"..............."
 \
 MP 0 1
- Black as I am, I cannot go outside.
+
+ Este não é um futuro melhor.
 \
 MP 0 1
- At the very least, I cannot bathe in sunlight.
+ Negra como estou, não posso sair.
+\
+MP 0 1
+ Ao menos, não posso me banhar na luz do Sol.
 \
 MP 0
- Before, it made me weak, but I at least could stand it.
-Now───sunlight is instant death.\
-
-SE 4
-MD 0 1
-
-
-“...... I have to wait until night.”
-\
-MP 0 1
- Wait until night and go into town.
-\
-MP 0 1
- Then it will be over.
-\
-MP 0 1
- What happened in this town, what I gained, everything.
-\
-MP 0 1
- I came here to deal with Tatari.
-\
-MP 0 1
- After becoming like this, there is no point in searching for a
-cure for vampirism.
-\
-MP 0 1
- So I have to get up and leave quickly.
-\
-MP 0
- After the sun sinks and night begins, I must immediately go to
-a place where nobody is.\
-
+ Antes, ela me enfraquecia, mas eu ainda conseguia suportá-la.
+Agora───a luz do Sol é morte instantânea.\
 
 SE 4
 MD 0 1
 
 
-
-
-
-
-
- ...... But, that is strange.
+"...... Tenho que esperar até a noite."
+\
+MP 0 1
+ Esperar até a noite e sair pela cidade.
+\
+MP 0 1
+ Então tudo terá acabado.
+\
+MP 0 1
+ O que aconteceu nesta cidade, o que conquistei, tudo.
+\
+MP 0 1
+ Eu vim até aqui para lidar com o TATARI.
+\
+MP 0 1
+ Depois de me tornar assim, não há mais sentido em buscar uma
+cura para o vampirismo.
+\
+MP 0 1
+ Portanto, preciso me levantar e partir depressa.
 \
 MP 0
- Leaving town like this, it makes me feel like I am running
-away from someone────\
+ Assim que o Sol se pôr e a noite começar, devo ir de imediato
+a um lugar onde não haja ninguém.\
+
+
+SE 4
+MD 0 1
+
+
+
+
+
+
+
+ ...... Mas isso é estranho.
+\
+MP 0
+ Deixar a cidade assim me faz sentir como se eu estivesse
+fugindo de alguém────\
 
 WS 0 0
 BS
@@ -681,30 +681,30 @@ BP 84
 
 WS 2 1
 MD 2
- And, she came here.\
+ E então, ela veio até aqui.\
 
 
 FC 2 2 1
 FS 2 1
 WS 2 1
 MD 2
-“Good evening. Before you left town, I thought you
-would come here.”\
+"Boa noite. Antes de deixar a cidade, achei que
+você passaria por aqui."\
 
 
 FC 1 0 4
 FS 1 1
 WS 1 1
 MD 1
-“───────”\
+"───────"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- She looks at me with red eyes.
- She seems to be something entirely different than
-before.\
+ Ela me encara com olhos vermelhos.
+ Parece ter se tornado algo completamente diferente
+de antes.\
 
 WS 2 0
 SE 4
@@ -715,251 +715,252 @@ FC 2 2 25
 FS 2 1
 WS 2 1
 MD 2
-“I see. I thought I was just imagining things.”\
+"Entendo. Achei que fosse só impressão minha."\
 
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- My headache acts up again.
- The feeling of something not quite right when I
-first met her is now magnified many times over.\
+ Minha dor de cabeça volta a latejar.
+ A sensação de estranhamento que senti quando a
+conheci está agora multiplicada muitas vezes.\
 
 MD 2
- Sion’s shadow seems like a curse that is haunting
-her.\
+ A sombra de Sion parece uma maldição que a
+assombra.\
 
 
 FC 2 2 25
 FS 2 1
 WS 2 1
 MD 2
-“So that was you right before Tatari disappeared.
- So, you...”\
+"Então era você, logo antes do TATARI desaparecer.
+ Então, você..."\
 
 FC 1 0 4
 FS 1 1
 WS 1 1
 MD 1
-“Yes. I bit Tatari.”\
+"Sim. Eu mordi o TATARI."\
 
 
 FC 2 2 1
 MD 2
-“───Why would you do that?”\
+"───Por que você faria uma coisa dessas?"\
 
 
 MD 1
-“That is a meaningless question.
- You know why. That is why you were waiting for me
-here.”\
+"Essa é uma pergunta sem sentido.
+ Você sabe o porquê. É por isso que estava à minha
+espera aqui."\
 
 
 FC 2 2 7
 MD 2
-“Sorry, I’m a little slow. If I did know, I
-would’ve stopped you then.”\
+"Desculpa, eu sou meio lerdo. Se eu soubesse,
+teria impedido você naquela hora."\
 
 
 MD 1
-“That is true. But, did you think I would really
-tell you?”\
+"Isso é verdade. Porém, você realmente achou que
+eu lhe contaria?"\
 
 
 MD 2
-“Yeah. You always tell me things whenever I ask
-about them.”\
+"Sim. Você sempre me conta as coisas quando eu
+pergunto."\
 
 
 MD 1
-“I see. Then it cannot be helped.”\
+"Entendo. Então não há o que fazer."\
 
 MD 1
-“To say it simply, I was bitten by Tatari three
-years ago. Since then, my body has been slowly
-turning vampiric and I arrived at this town.”\
+"Para resumir, fui mordida pelo TATARI há três
+anos. Desde então, meu corpo veio se tornando
+vampírico lentamente, até eu chegar a esta cidade."\
 
 MD 1
-“That is why I was researching a cure for
-vampirism. But, my research has reached its end.\
+"Foi por isso que eu pesquisava uma cura para o
+vampirismo. Contudo, minha pesquisa chegou ao fim.\
 
 MD 1 1
- Tatari is a vampire that can appear for only one
-night. After appearing once, it will be a number
-of years before it appears again, and just for one
-night.\
+ O TATARI é um vampiro que pode surgir por apenas
+uma noite. Após aparecer uma vez, passam-se vários
+anos até que retorne, novamente por apenas uma
+noite.\
 
 MD 1
- ...... Thanks to that, I remained human for that
-long.\
+ ...... Graças a isso, pude permanecer humana por
+tanto tempo.\
 
 MD 1
- But, the change was continual and constant.\
+ Todavia, a transformação era contínua e constante.\
 
 MD 1
- Nearly half a vampire already, I could not resist
-Tatari’s orders.
- The next time Tatari appeared, I would become a
-vampire completely.\
+ Já sendo quase metade vampira, eu não conseguia
+resistir às ordens do TATARI.
+ Na próxima vez que o TATARI surgisse, eu me
+tornaria uma vampira por completo.\
 
 MD 1
- Unable to research a cure any longer───unable to
-defeat Tatari, I had no choice but to take in
-Tatari and become Tatari myself.\
+ Sem poder mais pesquisar uma cura───incapaz de
+derrotar o TATARI, não me restou escolha senão
+absorver o TATARI e me tornar o próprio TATARI.\
 
 MD 1
- If I became Tatari, I would not be controlled by
-Tatari.”\
+ Se eu me tornasse o TATARI, não seria controlada
+pelo TATARI."\
 
 
 FC 2 2 1
 MD 2
-“So you became Tatari yourself?”\
+"Então você mesma se tornou o TATARI?"\
 
 
 MD 1
-“While this is the worst outcome possible, it
-falls within my calculations.
- I... have no regrets.”\
+"Embora seja o pior resultado possível, ele está
+dentro dos meus cálculos.
+ Eu... não tenho arrependimentos."\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- There is no emotion in her voice.
- As if to imitate her, I nod and respond with “I
-see” in an equally emotionless voice.\
+ Não há emoção em sua voz.
+ Como se a imitasse, assinto e respondo "Entendo"
+com uma voz igualmente sem emoção.\
 
 
 FC 2 2 7
 FS 2 1
 WS 2 1
 MD 2
-“But, it’s not too late, right? That black haze
-has not subsumed you. It is just around you.”\
+"Mas ainda não é tarde demais, não é? Essa névoa
+negra não tomou conta de você. Está só ao seu redor."\
 
 
 FC 1 0 4
 FS 1 1
 WS 1 1
 MD 1
-“Yes. Tatari’s night was not last night, but this
-one. When this night begins, I will become
-Tatari.”\
+"Sim. A noite do TATARI não foi a passada, mas
+esta. Quando esta noite começar, eu me tornarei o
+TATARI."\
 
 MD 2
-“Are you okay with that, Sion?”\
+"Você está bem com isso, Sion?"\
 
 MD 1
-“Yes. When the next Tatari occurs I will have my
-answer.\
+"Sim. Quando o próximo TATARI ocorrer, eu terei a
+minha resposta.\
 
 MD 1
- ...... Twenty years from now in Australia, or
-perhaps thirty years from now in Transylvania.\
+ ...... Daqui a vinte anos na Austrália, ou talvez
+daqui a trinta anos na Transilvânia.\
 
 MD 1
- In whichever case, I would not have been likely
-to survive.
- As an alchemist, it is natural to choose the
-certain solution.”\
+ Em qualquer um dos casos, seria improvável que eu
+sobrevivesse.
+ Como alquimista, é natural optar pela solução
+certa."\
 
 MD 2
-“............”\
+"............"\
 
 MD 1
-“Will you kill me, Shiki?”\
+"Você vai me matar, Shiki?"\
 
 MD 2
-“No. But I will kill that black thing.”\
+"Não. Mas vou matar essa coisa negra."\
 
 MD 1
-“That means you will kill me.
- The part of me that is not Tatari is afflicted
-and dying.”\
+"Isso significa que você vai me matar.
+ A parte de mim que não é o TATARI está contaminada
+e morrendo."\
 
 MD 2
-“I see. A hard choice either way.
- In that case────”\
+"Entendo. Uma escolha difícil de qualquer jeito.
+ Nesse caso────"\
 
 FC 1 0 14
 MD 1
-“Please do not say this is for my sake.
- You have no right to interfere.”\
+"Por favor, não diga que está fazendo isso por mim.
+ Você não tem o direito de interferir."\
 
 MD 2
-“I do. You are my friend, so I don’t want to see
-you mistaken like this.”\
+"Tenho sim. Você é minha amiga, então não quero ver
+você se enganar desse jeito."\
 
 FC 1 0 25
 MD 1
-“────────”\
+"────────"\
 
 FC 1 0 1
 MD 1
-“...... I was mistaken to leave town like this. If
-I am Tatari’s successor───then I must first prove
-it.”\
+"...... Cometi um erro ao tentar deixar a cidade
+assim. Se sou a sucessora do TATARI───então devo
+primeiro prová-lo."\
 
 FC 1 0 4
 MD 1
-“Tatari has no need for human emotion.
- I do not have any emotions.
- There can’t be any left.”\
+"O TATARI não tem necessidade de emoções humanas.
+ Eu não possuo emoção alguma.
+ Não pode haver restado nenhuma."\
 
 
 MD 2
-“────”\
+"────"\
 
 MD 1
-“I am still just a young girl.
- In just these past few days, I received something
-I never had before and that made me human.”\
+"Ainda sou apenas uma jovem garota.
+ Nestes últimos dias, recebi algo que nunca havia
+tido antes, e isso me tornou humana."\
 
 
 MD 2
-“...... I knew it. You don’t seem to realize it,
-so I’ll say it out loud.
- You might think you are ruthless and cruel, but
-you really are a good person.\
+"...... Eu sabia. Você não parece perceber, então
+vou dizer em voz alta.
+ Você pode achar que é impiedosa e cruel, mas no
+fundo é uma boa pessoa.\
 
 MD 2
- You can’t lie.
- You’re terrible at lying, Sion.
- You can’t even fool yourself.”\
+ Você não sabe mentir.
+ Você é péssima em mentir, Sion.
+ Não consegue enganar nem a si mesma."\
 
 FC 1 0 25
 MD 1
-“────Yes. You are definitely correct, Shiki.”\
+"────Sim. Você certamente tem razão, Shiki."\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- The black haze wavers.
- Power courses throughout her.\
+ A névoa negra ondula.
+ O poder percorre todo o seu corpo.\
 
 MD 2
- Quietly, I take out my knife.\
+ Em silêncio, saco minha faca.\
 
 
 FC 1 0 4
 FS 1 1
 WS 1 1
 MD 1
-“To make falsehood into reality, I will kill you.
- ────Farewell, Shiki.
- If I kill my first friend, I will certainly
-become more like a Dead Apostle.”\
+"Para transformar a mentira em realidade, eu vou
+matar você.
+ ────Adeus, Shiki.
+ Se eu matar meu primeiro amigo, certamente me
+tornarei mais próxima de um Apóstolo Morto."\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- Sion’s body disappears.
- With a calmness that surprises even me, I direct
-my gaze towards Sion as she approaches.\
+ O corpo de Sion desaparece.
+ Com uma calma que surpreende até a mim mesmo,
+direciono meu olhar para Sion enquanto ela avança.\
 
 FS 1 0
 WS 1 0

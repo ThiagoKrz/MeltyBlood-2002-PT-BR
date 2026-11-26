@@ -7,6 +7,7 @@ import tempfile
 from pathlib import Path
 
 from melty_archive import extract_archive, repack_archive
+from melty_font import patch_font_file
 from melty_text import BASIC_SAFE_PROFILE, compile_texts, export_texts
 
 
@@ -67,6 +68,9 @@ def build_data04(root: Path, unsafe: bool = False) -> tuple[Path, list[str]]:
     try:
         stage_root = temp_root / "data04"
         extract_archive(template_path, stage_root)
+        font_path = stage_root / "FONT.FNT"
+        if font_path.is_file():
+            patch_font_file(font_path)
         _, overflows = compile_texts(
             stage_root,
             text_root,

@@ -51,8 +51,8 @@ FC 1 5 1
 FS 1 1
 WS 1 1
 MD 1
-“───The Night of Walachia is indestructible.
- It is time for you to leave the stage.”\
+"───A Noite de Wallachia é indestrutível.
+ Chegou a hora de você sair de cena."\
 
 FS 1 0
 WS 1 0
@@ -62,9 +62,9 @@ GB 41
 
 WS 2 1
 MD 2
- My breathing stops.
- Not knowing the fate of the others, my mind sinks
-into darkness────\
+ Minha respiração cessa.
+ Sem saber o destino dos outros, minha mente
+afunda na escuridão────\
 
 WS 2 0
 

@@ -52,25 +52,25 @@ FS 0 0
 
 WS 2 1
 MD 2
-“Gah......!?”\
+"Argh......!?"\
 
 MD 2
- My guts spill open.
- That black arm mows down the lower half of my
-body.\
+ Minhas entranhas se rasgam.
+ Aquele braço negro ceifa a metade inferior do meu
+corpo.\
 
 FC 1 3 0
 FS 1 1
 WS 1 1
 MD 1
-“────Feed”\
+"────Devorem"\
 FS 1 0
 WS 1 0
 
 MD 2
- The black swarm of beasts charges.
- Unable to escape, my body is torn apart by
-countless teeth and guzzled down────\
+ A horda negra de bestas avança.
+ Sem conseguir escapar, meu corpo é dilacerado por
+incontáveis presas e devorado────\
 
 WS 2 0
 

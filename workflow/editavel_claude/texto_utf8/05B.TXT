@@ -64,279 +64,280 @@ BP 81
 
 FC 2 2 10
 MD 2
-“Ah, you got me.”\
+"Ah, você me pegou."\
 
 FS 2 0
 MD 2
- Wham, thud, thud.
- After taking Akiha’s (merciless) attack, Akiha’s
-brother Tohno Shiki (that’s me) rolls on the
-ground.\
+ Paf, tum, tum.
+ Após levar o ataque (impiedoso) da Akiha, o irmão
+dela, Tohno Shiki (que sou eu), sai rolando pelo
+chão.\
 
 FC 2 2 10
 FS 2 1
 MD 2
-“Dang, I let my guard down......!”\
+"Droga, baixei a guarda......!"\
 
 FS 2 0
 MD 2
- ...... I let out those words of regret.
- If I was truly serious, Akiha would probably
-escalate things as well.\
+ ...... Deixo escapar essas palavras de lamento.
+ Se eu levasse isso a sério de verdade, a Akiha
+provavelmente também pegaria mais pesado.\
 
 MD 2
- Keeping it at this level means I’ll have to be
-the one that holds back.\
+ Para manter as coisas nesse nível, quem tem que
+se conter sou eu.\
 
 MD 2 1
- I manage to resist Sion’s Etherlite enough to
-lose.
- Well, I am being the true model of an older
-brother.\
+ Consigo resistir à Etherlite da Sion o bastante
+para perder.
+ Bom, estou sendo o verdadeiro modelo de irmão
+mais velho.\
 
 MD 2
- You could call me the God of Older Brothers.\
+ Dá até para me chamar de Deus dos Irmãos Mais
+Velhos.\
 
 FS 2 1
 MD 2
-“Ah...... I can’t, move......”\
+"Ah...... Não consigo... me mexer......"\
 
 FS 2 0
 MD 2
- The God of Older Brothers acts defeated with all
-of his might.
- But,\
+ O Deus dos Irmãos Mais Velhos encena a derrota
+com todas as forças.
+ Mas,\
 
 
 FC 2 0 22
 FS 2 1
 MD 2
-“Shiki, you lost on purpose, didn’t you───!?”\
+"Shiki, você perdeu de propósito, não perdeu───!?"\
 
 FC 1 1 5
 FS 1 1
 WS 1 1
 MD 1
-“Nii-san, you held back, didn’t you......!”\
+"Nii-san, você se conteve, não foi......!"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- They both yell at me at the same time.
- I never had much of a chance in the first place.
- \
+ As duas gritam comigo ao mesmo tempo.
+ Para começo de conversa, eu nunca tive muita
+chance mesmo.\
 
 FS 1 1
 WS 1 1
 MD 1
-“Do you enjoy making a fool of me so much when you
-hold back!? I demand you stand up and start over,
-Nii-san!”\
+"Você sente tanto prazer assim em me fazer de boba
+se contendo!? Exijo que se levante e recomece,
+Nii-san!"\
 
 FC 2 2 16
 FS 2 1
 WS 2 1
 MD 2
-“D-don’t say that! Maybe I was holding back, but
-you really did hit me hard, so I can’t attack now!
- \
+"N-não diga isso! Talvez eu tenha me contido, mas
+você me acertou pesado de verdade, então não
+consigo atacar agora!\
 
 MD 2
- And if you knew I was holding back, you could’ve
-held back and listened to me!”\
+ E se você sabia que eu estava me contendo, podia
+ter se contido também e me escutado!"\
 
 FC 1 1 11
 MD 1
-“Ah...... That, that is true.”\
+"Ah...... Isso... isso é verdade."\
 
 FC 2 2 6
 MD 2
-“See? Geez, you’re going to get in trouble one of
-these days, flying off the handle like that.
-Whenever you’re like that it’s bad unless you calm
-down.”\
+"Viu só? Caramba, qualquer dia você ainda vai se
+meter em encrenca perdendo a cabeça desse jeito.
+Quando fica assim, não adianta nada se não se
+acalmar."\
 
 
 FC 1 0 3
 MD 1
-“──────I understand now.”\
+"──────Agora compreendo."\
 
 MD 1
-“Then, no matter what happened, you did not intend
-to fight her.”\
+"Portanto, acontecesse o que acontecesse, você não
+pretendia lutar contra ela."\
 
 
 MD 2
-“Of course. No matter how hard you tell me to, I
-wouldn’t do it.”\
+"Claro que não. Por mais que você me mandasse, eu
+não faria isso."\
 
 
 MD 1
-“...... Very well. Then I will capture her. Please
-wait on the sides, Shiki.”\
+"...... Pois bem. Então eu mesma irei capturá-la.
+Por favor, aguarde ao lado, Shiki."\
 
 
 MD 2
-“...... Hey now. It isn’t just that I don’t want
-to fight with Akiha, it’s that I don’t want Akiha
-to fight with anyone. If you are looking for a
-fight, I’ll give you one, Sion.”\
+"...... Ei, calma lá. Não é só que eu não queira
+lutar com a Akiha, eu não quero que a Akiha lute
+com ninguém. Se está procurando briga, pode vir
+para cima de mim, Sion."\
 
 FC 1 0 5
 MD 1
-“Can you fight me in your condition?
- Your chances of victory are extremely low.”\
+"Você consegue lutar comigo nesse estado?
+ Suas chances de vitória são extremamente baixas."\
 
 
 FC 2 2 16
 MD 2
-“I’ll fight anyway. And you probably couldn’t beat
-her. Against someone she doesn’t know, she has no
-mercy. Once she gets serious, she won’t lose.”\
+"Vou lutar mesmo assim. E você provavelmente não
+conseguiria vencê-la. Contra quem ela não conhece,
+não tem piedade nenhuma. Quando ela leva a sério,
+não perde."\
 
 
 FC 1 0 3
 MD 1
-“...... I see, you have given me a few more
-details. Certainly, she is a strong opponent and
-not one to face without preparation.”\
+"...... Entendo, você me forneceu alguns detalhes
+a mais. Certamente, ela é uma oponente poderosa e
+não alguém que se deva enfrentar sem preparo."\
 
 MD 2
-“Then...”\
+"Então..."\
 
 MD 1
-“...... I understand. Our goal is to search for
-the vampire. I will just have to wait until later
-to obtain a sample from Tohno Akiha. First, we
-must find the vampire.”\
+"...... Compreendo. Nosso objetivo é procurar o
+vampiro. Terei apenas de esperar até mais tarde
+para obter uma amostra de Tohno Akiha. Primeiro,
+precisamos encontrar o vampiro."\
 
 FC 2 2 5
 MD 2
-“───Thank goodness. You anger as easily as Akiha
-does.”\
+"───Ainda bem. Você se irrita tão fácil quanto a
+Akiha."\
 
 
 FC 1 0 0
 MD 1
-“She does not have a short temper. It is only
-because you say the things you do. You can tell
-just by looking.”\
+"Ela não tem pavio curto. É apenas por causa das
+coisas que você diz. Dá para perceber só de
+olhar."\
 
 
 FC 2 2 16
 MD 2
-“Eh────?”\
+"Hã────?"\
 
 FC 1 1 9
 MD 1
-“Oh? Who gets angry easily, Nii-san?”\
+"Ora? Quem se irrita fácil, Nii-san?"\
 
 FC 2 2 18
 MD 2
-“! N,no, I was wrong... I just let it slip out, I
-just......”\
+"! N-não, eu me enganei... só deixei escapar sem
+querer, eu só......"\
 
 FC 1 1 1
 MD 1
-“Hm. I will listen very carefully to everything
-you have to say when we get back. ...... And you
-over there, are you really looking for the
-vampire?”\
+"Hunf. Ouvirei com muita atenção tudo o que você
+tem a dizer quando voltarmos. ...... E você aí,
+está mesmo procurando pelo vampiro?"\
 
 
 FC 2 0 0
 MD 2
-“That is a fact. I am receiving help from Shiki
-for that purpose.”\
+"É um fato. Estou recebendo ajuda do Shiki para
+esse propósito."\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- Sion answers without hesitation.
- ...... Well, that is a fact, but she really
-hasn’t said the most important part, has she?\
+ Sion responde sem hesitar.
+ ...... Bem, isso é verdade, mas ela realmente não
+disse a parte mais importante, não é?\
 
 FC 1 1 4
 FS 1 1
 WS 1 1
 MD 1
-“In that case, let us make a compromise. I do not
-know what your goal is, but if you will not fight
-me, I will not fight you either.\
+"Nesse caso, façamos um acordo. Não sei qual é o
+seu objetivo, mas se não vai lutar comigo, eu
+também não lutarei com você.\
 
 MD 1
- ...... I suppose our goals are the same, so would
-it not be better to talk things over?”\
+ ...... Suponho que nossos objetivos sejam os
+mesmos, então não seria melhor conversarmos?"\
 
 
 FC 2 2 16
 MD 2
-“? Goals are the same......?”\
+"? Objetivos são os mesmos......?"\
 
 
 FC 2 0 3
 MD 2
-“────”\
+"────"\
 
 
 FC 1 1 2
 MD 1
-“Normally I would finish a fight, but I will stop
-here. ...... To be honest, I am interested in your
-abilities.”\
+"Normalmente eu levaria uma luta até o fim, mas
+pararei por aqui. ...... Para ser sincera, estou
+interessada nas suas habilidades."\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- Akiha starts to laugh suspiciously.\
+ Akiha solta uma risada suspeita.\
 
 FC 2 0 0
 FS 2 1
 WS 2 1
 MD 2
-“That is true. Having more people would help.”\
+"De fato. Ter mais pessoas ajudaria."\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- Amazingly, Sion agrees right away.\
+ Surpreendentemente, Sion concorda na mesma hora.\
 
 FS 1 1
 WS 1 1
 MD 1
-“Good, you seem to understand things well.
- Lately, I have dealt only with someone who will
-not listen, so I think we will get along well.”\
+"Ótimo, você parece compreender bem as coisas.
+ Ultimamente, tenho lidado apenas com alguém que
+não dá ouvidos, então acredito que nos daremos
+muito bem."\
 
 FS 2 1
 WS 2 1
 MD 2
-“I agree. It would be best if we all got along.”
- \
+"Concordo. Seria ótimo se todos nos déssemos bem."\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- Two girls making eye contact and being in
-agreement.\
+ Duas garotas trocando olhares em perfeita
+sintonia.\
 
 FC 2 2 16
 FS 2 1
 WS 2 1
 MD 2
-“...... Uwaa, I have a bad feeling about
-this......”\
+"...... Nossa, estou com um mau pressentimento
+sobre isso......"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- A chill runs through me.\
+ Um calafrio percorre a minha espinha.\
 
 WS 2 0
 BS 
@@ -358,435 +359,443 @@ BP 83
 WS 2 1
 
 MD 2
- Explaining things was rather quick.\
+ Explicar tudo foi bem rápido.\
 
 MD 2
- About how Sion was wanting to cure vampirism and
-how we needed to negotiate with Arcueid.\
+ Sobre como Sion queria curar o vampirismo e como
+precisávamos negociar com a Arcueid.\
 
 MD 2
- And how I was looking for the rumored vampire.\
+ E sobre como eu estava procurando pelo vampiro
+dos rumores.\
 
 MD 2
- And how our goals overlapped so we patrolled the
-town.\
+ E como nossos objetivos coincidiam, acabamos
+patrulhando a cidade juntos.\
 
 
 FC 1 1 0
 FS 1 1
 WS 1 1
 MD 1
-“I understand. Certainly, you do seem to need
-Nii-san’s help.”\
+"Entendo. Certamente, você parece mesmo precisar
+da ajuda do Nii-san."\
 
 MD 1
-“If there is any fault here, it is only with
-Nii-san for doing things on his own. I must also
-scold Hisui for allowing this behavior.”\
+"Se há alguma culpa aqui, é apenas do Nii-san por
+agir por conta própria. Também preciso repreender
+Hisui por permitir esse comportamento."\
 
 FC 2 2 1
 FS 2 1
 MD 2
-“Hisui has nothing to do with this. I snuck out
-from under her watch to go outside.”\
+"A Hisui não tem nada a ver com isso. Eu saí
+escondido sem ela perceber."\
 
 
 FC 1 1 1
 MD 1
-“That may be true, but she does check up on your
-room periodically, right? She had to have realized
-you were not there.”\
+"Isso pode até ser verdade, mas ela verifica o seu
+quarto periodicamente, não é? Ela certamente
+percebeu que você não estava lá."\
 
 
 FC 2 2 17
 MD 2
-“...... Uh, that’s because I masterfully crafted a
-fake Shiki-kun doll and wrapped cardboard around
-it to help camouflage it...”\
+"...... Ér, é que eu fiz com maestria um boneco
+falso do Shiki-kun e enrolei papelão em volta para
+camuflar..."\
 
 FC 1 1 4
 MD 1
-“There are no servants in our house who would be
-fooled by such a teddy bear. In the first place,
-how did you ever get such a thing, Nii-san?”\
+"Não há criados em nossa casa que seriam enganados
+por um ursinho de pelúcia desses. Para início de
+conversa, como você arranjou uma coisa dessas,
+Nii-san?"\
 
 
 FC 2 2 21
 MD 2
-“Uh, it was Miyako-chan’s birthday present, but
-for some reason I ended up getting it.”\
+"Ér, era o presente de aniversário da Miyako-chan,
+mas por algum motivo acabou ficando comigo."\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- It happened a little bit ago.
- I heard from Keiko-san that Miyako-chan wanted
-some elegant glasses, but Miyako-chan didn’t say
-anything.\
+ Aconteceu há pouco tempo.
+ Ouvi da Keiko-san que a Miyako-chan queria uns
+óculos elegantes, mas a própria Miyako-chan não
+disse nada.\
 
 MD 2
- And when it was time to go, Miyako-chan suddenly
-appeared carrying the large bear, saying “just
-take it, okay?”\
+ E na hora de ir embora, a Miyako-chan apareceu de
+repente carregando aquele ursão, dizendo "só leva
+logo, tá?"\
 
 MD 2
- That is how my room ended up with a half-dead
-teddy bear looking like it was on the receiving
-end of a Hachimon Kaida.\
+ Foi assim que o meu quarto acabou com um ursinho
+de pelúcia semimorto, parecendo que tinha acabado
+de levar um Hachimon Kaida.\
 
 
 FC 1 1 1
 FS 1 1
 WS 1 1
 MD 1
-“Is that so? Even though she is not too bright,
-sometimes she is quick on the uptake.”\
+"É mesmo? Embora ela não seja muito esperta, às
+vezes tem o raciocínio rápido."\
 
 
 FC 2 2 15
 FS 2 1
 WS 2 1
 MD 2
-“It’s because the Arimas did take care of me.
- ...... Well, it was Keiko-san who told me to come
-over because it was Miyako-chan’s birthday
-though.”\
+"É porque os Arima cuidaram de mim, afinal.
+ ...... Bom, na verdade foi a Keiko-san quem me
+chamou lá porque era aniversário da Miyako-chan."\
 
 FC 1 1 1
 MD 1
-“That is true. You do not appear to be one who
-would remember a girl’s birthday.”\
+"Isso é verdade. Você realmente não parece o tipo
+de pessoa que se lembraria do aniversário de uma
+garota."\
 
 
 FC 2 2 21
 MD 2
-“Uh───well, I do remember, but...”\
+"Ér───bem, eu lembro sim, mas..."\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- It usually ends up being the day after.\
+ Normalmente só no dia seguinte.\
 
 
 FC 1 0 0
 FS 1 1
 WS 1 1
 MD 1
-“Are the two of you finished?”\
+"Vocês dois já terminaram?"\
 
 
 FC 2 2 11
 MD 2
-“Eh!? Ah, uh, yeah, whenever is good.”\
+"Hã!? Ah, ér, sim, quando quiser."\
 
 FC 2 1 3
 MD 2
-“Yes, forgive me. We were carried away in our
-conversation.”\
+"Sim, perdoe-me. Acabamos nos empolgando na
+conversa."\
 
 MD 1
-“Then we will return to the main topic. Tohno
-Akiha, why are you wandering the streets at
-night?”\
+"Então retornaremos ao assunto principal. Tohno
+Akiha, por que você está vagando pelas ruas à
+noite?"\
 
 
 FC 2 1 4
 MD 2
-“The same reason as Nii-san. I wanted to confirm
-the rumor of the vampire in town.”\
+"Pelo mesmo motivo que o Nii-san. Queria confirmar
+o rumor do vampiro na cidade."\
 
 
 FC 2 2 1
 MD 2
-“I thought so, but why? Since it’s you, um...”\
+"Eu imaginei, mas por quê? Sendo você, ér..."\
 
 
 FC 2 1 1
 MD 2
-“You think I would use others? Yes, normally I
-would not do this myself, but because of what
-happened last year, it is something I must do
-myself.”\
+"Pensa que eu recorreria a terceiros? Sim,
+normalmente eu não faria isso pessoalmente, mas
+por causa do que aconteceu no ano passado, é algo
+de que preciso cuidar eu mesma."\
 
 FC 2 2 14
 MD 2
-“What’s that about?”\
+"Como assim?"\
 
 FC 2 1 11
 MD 2
-“Wh-‘what’s that about?’ That’s────”\
+"C-como assim 'como assim'? Isso é────"\
 
 
 FC 1 0 0
 FS 1 1
 WS 1 1
 MD 1
-“It deals with the dark side of the Tohno family.
-The events of last year dealt with the concealment
-of Tohno SHIKI’s existence.\
+"Trata-se do lado sombrio da Família Tohno. Os
+eventos do ano passado envolveram o acobertamento
+da existência de Tohno SHIKI.\
 
 MD 1
- The managing of this region’s darkness falls upon
-the Tohno family; if they were seen as incapable,
-it would destroy the equilibrium of the area.”\
+ A gestão das sombras desta região recai sobre a
+Família Tohno; se ela fosse vista como incapaz,
+isso destruiria o equilíbrio da área."\
 
 
 FC 2 1 4
 MD 2
-“...... As you say. Such investigation is normally
-delegated to branch families. But if it deals with
-Tohno SHIKI, it cannot be given to them to handle.\
+"...... Como você disse. Esse tipo de investigação
+normalmente é delegado às famílias secundárias.
+Mas se envolve Tohno SHIKI, não pode ser entregue
+a elas.\
 
 MD 2
- After all, Tohno SHIKI was my brother. If it was
-known he was not punished for succumbing to the
-Tohno blood───”\
+ Afinal, Tohno SHIKI era meu irmão. Se viesse à
+tona que ele não foi punido por sucumbir ao
+sangue dos Tohno───"\
 
 
 MD 1
-“There would be no standing for the founding Tohno
-family or for the eldest son Shiki.\
+"Não restaria autoridade alguma para a casa
+principal da Família Tohno, nem para o filho mais
+velho, Shiki.\
 
 MD 1
- Is that why the Tohno family stood aside during
-the abnormal incident last year?\
+ É por isso que a Família Tohno se manteve à
+margem durante o incidente anômalo do ano
+passado?\
 
 MD 1
- Which is why it has no choice to act itself if
-this vampire is an extension of the events last
-year.”\
+ O que explica por que ela não tem escolha senão
+agir pessoalmente caso este vampiro seja um
+desdobramento dos eventos do ano passado."\
 
 
 MD 2
-“Yes, but the only people to be trusted are Hisui
-and Kohaku. We cannot have them encounter a
-vampire, correct? That is why I have to face this
-problem myself.”\
+"Sim, mas as únicas pessoas em quem se pode
+confiar são Hisui e Kohaku. Não podemos deixá-las
+encontrar um vampiro, correto? É por isso que
+preciso lidar com este problema eu mesma."\
 
 
 FC 2 2 1
 MD 2
-“...... Oh, is that it? I understand perfectly
-well.”\
+"...... Ah, então é isso? Agora entendi
+perfeitamente."\
 
 MD 2 1
-“But Akiha, aren’t you being a little rash? If you
-knew it was a vampire from the beginning, isn’t it
-dangerous by yourself?\
+"Mas Akiha, você não está sendo um pouco
+imprudente? Se sabia desde o começo que era um
+vampiro, não é perigoso andar sozinha?\
 
 MD 2
- I’ll deal with the vampire, so you should go back
-to the mansion.”\
+ Eu cuido do vampiro, então é melhor você voltar
+para a mansão."\
 
 
 FC 2 1 1
 MD 2
-“That is unacceptable. It is the duty of the Tohno
-family to deal with non-humans in this town.
- ...... We lost the initiative last year, but we
-must settle this before any victims appear.”\
+"Isso é inaceitável. É dever da Família Tohno
+lidar com os não humanos nesta cidade.
+ ...... Perdemos a iniciativa no ano passado, mas
+precisamos resolver isto antes que surjam
+vítimas."\
 
 FC 2 2 0
 MD 2
-“Of course, so let me and Sion handle it. It’s
-okay if you just watch things at the mansion.”\
+"Claro, por isso mesmo deixe que eu e a Sion
+cuidamos disso. Está tudo bem se você apenas
+acompanhar da mansão."\
 
 
 FC 2 1 4
 MD 2
-“Nii-san, if you are worried about me, then I will
-be angry. This is my duty as the head of the Tohno
-family, not some cheap sense of justice. I am
-just-”\
+"Nii-san, se estiver preocupado comigo, ficarei
+furiosa. Este é o meu dever como chefe da Família
+Tohno, não um senso barato de justiça. Eu estou
+apenas-"\
 
 
 FC 1 0 3
 MD 1
-“Could you leave the argument at that?
- Shiki, I think Tohno Akiha’s actions are
-correct.”\
+"Poderiam encerrar a discussão por aqui?
+ Shiki, considero que as ações de Tohno Akiha
+estão corretas."\
 
 
 FC 2 2 1
 MD 2
-“...... I know that. But she is by herself. If
-anything happened, I-”\
+"...... Eu sei disso. Mas ela está sozinha. Se
+alguma coisa acontecesse, eu-"\
 
 MD 1
-“Both of you are by yourselves, correct? So you
-should work together.”\
+"Ambos estão agindo sozinhos, correto? Portanto,
+deveriam cooperar."\
 
 MD 1
-“How is this? Since our goals are the same, we
-should all work together.\
+"Que tal isto? Já que nossos objetivos são os
+mesmos, deveríamos trabalhar todos juntos.\
 
 MD 1 1
- Frankly, her abilities in combat are easier to
-understand than yours, Shiki. You are a wild card,
-but your strength is not reliable.\
+ Francamente, as habilidades dela em combate são
+mais fáceis de calcular do que as suas, Shiki.
+Você é um curinga, mas sua força não é confiável.\
 
 MD 1
- Tohno Akiha is a queen when it comes to getting
-results.”\
+ Tohno Akiha é uma rainha quando se trata de obter
+resultados."\
 
 
 FC 2 2 1
 MD 2
-“.....................”\
+"....................."\
 
 
 MD 1
-“Tohno Akiha. Your opinion of this is?”\
+"Tohno Akiha. Qual é a sua opinião sobre isso?"\
 
 
 FC 2 1 2
 MD 2
-“It goes without saying, right? I find no flaws in
-your plan.”\
+"Nem é preciso dizer, não é? Não encontro falhas
+no seu plano."\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- Akiha smiles and extends her hand.\
+ Akiha sorri e estende a mão.\
 
 FC 1 0 0
 FS 1 1
 WS 1 1
 MD 1
-“────”\
+"────"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- After freezing for a moment, Sion returns Akiha’s
-handshake with some difficulty.\
+ Após hesitar por um instante, Sion retribui o
+aperto de mão de Akiha com certa dificuldade.\
 
 
 FC 2 2 17
 FS 2 1
 WS 2 1
 MD 2
-“...... Man. More than anything else, I wanted to
-avoid getting you all involved.”\
+"...... Que coisa. Acima de tudo, eu queria evitar
+envolver vocês nisso."\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- Akiha, Hisui, and Kohaku-san are my symbols of
-peaceful living.
- So I didn’t want them to be involved in this
-bloody affair.\
+ Akiha, Hisui e Kohaku-san são os símbolos da
+minha vida pacífica.
+ Por isso eu não queria que se envolvessem nesse
+assunto sangrento.\
 
 
 FC 2 2 1
 FS 2 1
 WS 2 1
 MD 2
-“Oh well. But that’s enough for tonight. It’ll
-soon be dawn, so the vampire won’t be around.”\
+"Fazer o quê. Mas já chega por esta noite. Logo
+vai amanhecer, então o vampiro não vai dar as
+caras."\
 
 FC 1 1 0
 FS 1 1
 WS 1 1
 MD 1
-“That is true. ...... Yes, let’s end here for
-now.”\
+"É verdade. ...... Sim, encerremos por aqui por
+enquanto."\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- And then,
- Akiha whispers something in Sion’s ear.\
+ E então,
+ Akiha sussurra algo no ouvido de Sion.\
 
 
 FC 1 1 2
 FS 1 1
 WS 1 1
 MD 1
-“...... By the way. It seems you did something to
-Nii-san. What was it?”\
+"...... A propósito. Parece que você fez algo com
+o Nii-san. O que foi?"\
 
 
 FC 2 0 3
 FS 2 1
 WS 2 1
 MD 2
-“...... The Etherlite? It......”\
+"...... A Etherlite? Ela......"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- They start to talk between themselves.
- It’s hard to hear them, but it appears she is
-explaining how she persuaded (coerced) me to help
-her.\
+ As duas começam a conversar entre si.
+ É difícil ouvi-las, mas parece que ela está
+explicando como me persuadiu (coagiu) a ajudá-la.\
 
 FC 1 1 1
 FS 1 1
 WS 1 1
 MD 1
-“...... Yes, yes, I see......”\
+"...... Sim, sim, entendo......"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- The Lady Akiha seems to be eagerly paying
-attention.\
+ A senhorita Akiha parece estar prestando atenção
+com grande entusiasmo.\
 
 
 FS 1 1
 WS 1 1
 MD 1
-“Then, that means────”\
+"Então, isso quer dizer────"\
 
 
 FS 2 1
 WS 2 1
 MD 2
-“You cannot take away their free will, but you can
-restrain and oversee their actions.”\
+"Não é possível retirar o livre-arbítrio do alvo,
+mas é possível restringir e supervisionar suas
+ações."\
 
 
 FC 1 1 2
 FS 1 1
 WS 1 1
 MD 1
-“────That is absolutely wonderful!”\
+"────Isso é simplesmente maravilhoso!"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- A resounding shout.
- Akiha-san tightens her fists as she says
-“wonderful”.\
+ Um brado retumbante.
+ Akiha-san fecha os punhos com força ao dizer
+"maravilhoso".\
 
 
 FC 1 1 5
 FS 1 1
 WS 1 1
 MD 1
-“Sion, do you have a place to stay!?”\
+"Sion, você tem onde ficar!?"\
 
 FS 2 1
 WS 2 1
 MD 2
-“No, I do not have a fixed location.”\
+"Não, não possuo um alojamento fixo."\
 
 
 FC 1 1 2
 MD 1
-“Then it’s decided. From now on, please feel free
-to use our mansion. We can talk as much as we
-please there!”\
+"Então está decidido. De agora em diante, sinta-se
+à vontade para ficar em nossa mansão. Lá poderemos
+conversar o quanto quisermos!"\
 
 FS 1 0 4
 WS 1 0
@@ -796,21 +805,21 @@ WS 2 0
 WS 2 1
 
 MD 2
- Akiha pulls and tugs at Sion insistently.\
+ Akiha puxa Sion pelo braço com insistência.\
 
 
 FC 2 2 17
 FS 2 1
 WS 2 1
 MD 2
-“............ *Sigh*”\
+"............ Ah..."\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- I guess it can’t be helped.
- Sighing, I follow the two of them back.\
+ Fazer o quê, não tem jeito mesmo.
+ Suspirando, sigo as duas de volta.\
 
 WS 2 0
 GB 42 120 1
@@ -825,84 +834,84 @@ GB 16 60 1
 
 WS 2 1
 MD 2
- And it’s night again.
- The three of us go looking around town.
- It seems Sion and Akiha have hit it off,
-because...\
+ E cai a noite outra vez.
+ Nós três saímos para patrulhar a cidade.
+ Parece que Sion e Akiha se deram muito bem,
+porque...\
 
 FC 1 1 4
 FS 1 1
 WS 1 1
 MD 1
-“So you’re saying the rumors in town are centered
-in three areas, Sion?”\
+"Então você está dizendo que os rumores na cidade
+se resumem a três tipos, Sion?"\
 
 
 FC 2 0 3
 FS 2 1
 WS 2 1
 MD 2
-“Yes. There are three models for the ‘Return of
-Last Year’s Serial Killer’.\
+"Sim. Existem três modelos para o 'Retorno do
+Assassino em Série do Ano Passado'.\
 
 MD 2
- There is one rumor which involves a blonde,
-female vampire.”\
+ Há um rumor que envolve uma vampira loira."\
 
 
 FC 1 1 1
 MD 1
-“Hmph, that is not a rumor, but reality. Rumors
-happen because she willfully walks around town.”
- \
+"Hunf, isso não é rumor, e sim realidade. Os
+rumores surgem porque ela sai andando pela cidade
+como bem entende."\
 
 
 FC 2 0 6
 MD 2 1
-“However, you cannot speak of others. The long,
-black-haired killer must be based upon you.\
+"Contudo, você não pode falar dos outros. A
+assassina de longos cabelos negros deve ser
+baseada em você.\
 
 MD 2
- Even though you have not appeared before as many
-people as Shiki or the True Ancestor, your actions
-have carried a lot of weight.”\
+ Embora você não tenha aparecido diante de tantas
+pessoas quanto Shiki ou a Ancestral Original,
+suas ações tiveram grande impacto."\
 
 
 FC 1 1 3
 MD 1
-“Ah...... certainly, I must be cautious. I will
-take care from now on, so let us leave that
-aside.”\
+"Ah...... certamente, preciso ser cautelosa.
+Tomarei cuidado de agora em diante, portanto
+deixemos isso de lado."\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- Their conversation seems very harmonious.\
+ A conversa das duas parece bastante harmoniosa.\
 
 MD 2
- Speaking of harmonious, Sion has removed her
-Etherlite from me.\
+ Por falar em harmonia, Sion retirou a Etherlite
+de mim.\
 
 MD 2
- Sion nodded in understanding after Akiha said,
-“he is my Nii-san, so...”\
+ Sion assentiu em compreensão depois que Akiha
+disse "ele é o meu Nii-san, então..."\
 
 
 FC 2 2 1
 FS 2 1
 WS 2 1
 MD 2
-“Hey you two, let’s go. The back alley and the
-main street seem pretty empty, so next will be the
-park.”\
+"Ei, vocês duas, vamos indo. O beco e a rua
+principal parecem bem vazios, então o próximo é o
+parque."\
 
 
 FS 1 1
 WS 1 1
 MD 1
-“Yes, if we cannot find anything out of the
-ordinary, we should try something else.”\
+"Sim, se não encontrarmos nada fora do comum,
+deveremos tentar outra abordagem."\
 
 FS 1 0
 WS 1 0
@@ -914,26 +923,25 @@ GB 11
 WS 2 1
 
 MD 2
- The town is just as usual.
- After baking during the day, heat still rises
-from the streets at night.\
+ A cidade está exatamente como de costume.
+ Depois de arder durante o dia, o calor ainda sobe
+das ruas à noite.\
 
 MD 2
- There is no wind; there are neither cars nor
-people on the street.
- The only things to be seen are the solitary
-lights of various vending machines.\
+ Não há vento; não há carros nem pessoas nas ruas.
+ As únicas coisas visíveis são as luzes solitárias
+das várias máquinas de venda automática.\
 
 MD 2
- Come to think of it, it’s almost like a picture
-someone drew.
- Just like a photograph.\
+ Pensando bem, é quase como uma pintura feita por
+alguém.
+ Exatamente como uma fotografia.\
 
 MD 2
- The sunshine and the insubstantial rumors these
-past few days.
- Thanks to that, the silent town riddled with
-fiction barely seems real────\
+ A luz do Sol e os rumores vazios destes últimos
+dias.
+ Graças a isso, a cidade silenciosa repleta de
+ficção mal parece real────\
 
 WS 2 0
 GB 42
@@ -946,42 +954,42 @@ FC 2 1 4
 FS 2 1
 WS 2 1
 MD 2
-“I do not detect anything out of place here.
- ...... It seems to have ran away. Perhaps the
-rumored vampire does not want to hunt people like
-us.”\
+"Não detecto nada fora do lugar aqui.
+ ...... Parece ter fugido. Talvez o vampiro dos
+rumores não queira caçar pessoas como nós."\
 
 
 FC 1 0 0
 FS 1 1
 WS 1 1
 MD 1
-“...... Akiha. There is some merit to using
-someone as a decoy, but you are not suited for it.
- It would have to be someone who does not possess
-such solid air of unearthliness about them.”\
+"...... Akiha. Há certo mérito em usar alguém como
+isca, mas você não serve para isso.
+ Teria de ser alguém que não possuísse uma aura
+tão palpável de algo sobrenatural."\
 
 FC 2 1 1
 MD 2 1
-“Oh my, that’s a little rude, Sion. Could you not
-say I have an air of wisdom instead? Furthermore,
-you are not one to speak so of others.\
+"Ora, isso é um pouco indelicado, Sion. Não
+poderia dizer que tenho uma aura de sabedoria?
+Além disso, você não é ninguém para falar assim
+dos outros.\
 
 MD 2
- You may have a point, but the way I see it────”
- \
+ Talvez você tenha razão, mas do meu ponto de
+vista────"\
 
 
 SE 13
 
 FC 2 2 9
 MD 2
-“────! Look out, Sion!”\
+"────! Cuidado, Sion!"\
 
 
 FC 1 0 20
 MD 1
-“!?”\
+"!?"\
 
 FS 1 0
 WS 1 0
@@ -1001,230 +1009,231 @@ FC 2 2 15
 FS 2 1
 WS 2 1
 MD 2
-“Who────”\
+"Quem────"\
 
 
 FC 1 3 1
 FS 1 1
 WS 1 1
 MD 1
-“That is my line. Why are you with her?”\
+"Essa fala é minha. Por que você está com ela?"\
 
 
 FC 2 0 7
 FS 2 1
 WS 2 1
 MD 2
-“────”\
+"────"\
 
 FC 2 1 4
 MD 2
-“────”\
+"────"\
 
 FC 2 2 17
 MD 2
-“Se-Senpai......!?”\
+"Se-Senpai......!?"\
 
 
 MD 1 1
-“...... And Akiha-san, too? That means this cannot
-be the worst possible situation───unless of course
-if this Tohno Akiha is a fake, then it will be
-even worse.\
+"...... E Akiha-san também? Isso significa que
+esta não pode ser a pior situação possível───a
+menos, é claro, que esta Tohno Akiha seja uma
+farsa; nesse caso, será ainda pior.\
 
 MD 1
- Are you the real Akiha-san?”\
+ Você é a verdadeira Akiha-san?"\
 
 FC 2 2 9
 MD 2
-“? Real? Why are you asking for something so
-obvious? No, more importantly, why did you throw
-your Black Keys all of a sudden!?”\
+"? Verdadeira? Por que está perguntando uma coisa
+tão óbvia? Não, mais importante, por que atirou
+suas Black Keys assim de repente!?"\
 
 
 FC 2 1 4
 MD 2
-“...... Sion. Nii-san bursting in is a little
-troublesome. Could you please silence him a
-little?”\
+"...... Sion. O Nii-san se intrometendo é um tanto
+inconveniente. Poderia silenciá-lo um pouco, por
+favor?"\
 
 
 FC 2 0 3
 MD 2
-“...... (nod)”\
+"...... (assente)"\
 
 FC 2 2 11
 MD 2
-“────!, ────, ────!”\
+"────!, ────, ────!"\
 
 
 FC 2 1 2
 MD 2
-“Very well done. ───Now then, shall we talk things
-over, Senpai?”\
+"Muito bem feito. ───Pois bem, vamos conversar,
+Senpai?"\
 
 
 FC 1 3 1
 MD 1
-“...... (It seems Tohno-kun is just wrapped up in
-this......)”\
+"...... (Parece que o Tohno-kun apenas acabou
+envolvido nisso......)"\
 
 FC 1 3 3
 MD 1
-“Very well. It seems only Tohno-kun doesn’t know
-what is going on.
- Do you have anything to add, Akiha-san?”\
+"Pois bem. Ao que parece, apenas o Tohno-kun não
+sabe o que está acontecendo.
+ Tem algo a acrescentar, Akiha-san?"\
 
 
 FC 2 1 4
 MD 2
-“It goes without saying. I am none other than
-Tohno Akiha. And what of you, are you the real
+"Nem precisa perguntar. Não sou ninguém menos que
+Tohno Akiha. E quanto a você, é a verdadeira
 Senpai?\
 
 MD 2
- I always knew you were a little wild, but I never
-pictured you to be a rogue that would attack
-people for no reason.”\
+ Sempre soube que era um pouco impetuosa, mas
+jamais imaginei que fosse uma desordeira capaz de
+atacar pessoas sem motivo."\
 
 
 MD 1
-“...... I see. Then you are simply protecting
-Tohno-kun. Then I will leave you alone. You two,
-please do not interfere with this.”\
+"...... Entendo. Então você está apenas protegendo
+o Tohno-kun. Nesse caso, deixarei você em paz.
+Vocês dois, por favor, não interfiram nisto."\
 
 
 FC 2 1 4
 MD 2
-“────(Clench)”\
+"────(cerra os punhos)"\
 
 
 MD 1
-“Now then, Sion Eltnam Atlasia.
- An order has been issued by The Church to take
-you into protective custody, or failing that, to
-capture you by any means necessary.\
+"Pois bem, Sion Eltnam Atlasia.
+ Uma ordem foi emitida pela Igreja para colocá-la
+sob custódia protetora ou, caso não seja
+possível, capturá-la por quaisquer meios
+necessários.\
 
 MD 1
- A similar request has been issued by the Atlas
-Association. Do you have anything to say in your
-defense?”\
+ Um pedido semelhante foi emitido pelo Instituto
+Atlas. Tem algo a dizer em sua defesa?"\
 
 
 FC 2 0 7
 MD 2
-“──I have nothing to say. But I will not let you
-capture me. If you try, you will be destroyed.”\
+"──Não tenho nada a dizer. Mas não permitirei que
+me capture. Se tentar, será destruída."\
 
 
 MD 1 1
-“You will not comply with The Church’s orders?
-...... Very well──As an agent of The Church, I am
-placing you under arrest.\
+"Recusa-se a acatar as ordens da Igreja?
+...... Pois bem──Como agente da Igreja, estou
+efetuando a sua prisão.\
 
 MD 1
- I have no intention of currying favor with the
-Magi Association, but you are an existence which
-must be punished.”\
+ Não tenho intenção de agradar à Associação dos
+Magos, mas você é uma existência que deve ser
+punida."\
 
 
 FC 2 0 22
 MD 2
-“────”\
+"────"\
 
 FC 2 1 2
 MD 2
-“Is that all? You made a big speech, but that’s
-all you want to do? I have to remember that you
-have not progressed at all.
- In the end, you are just a dog of The Church.”\
+"É só isso? Fez um grande discurso, mas é tudo o
+que pretende fazer? Preciso lembrar que você não
+evoluiu nada.
+ No fim das contas, não passa de um cão da
+Igreja."\
 
 FC 1 3 1
 MD 1
-“───What does that mean, Akiha-san?”\
+"───O que isso quer dizer, Akiha-san?"\
 
 
 MD 2
-“Is it not true? You all view things only in black
-and white. If someone is ‘black’, no matter how
-good they are, you ignore it and kill them.
- Really, just what century are you all from?\
+"Não é verdade? Vocês enxergam tudo apenas em
+preto e branco. Se alguém é 'negro', por melhor
+que seja, vocês ignoram isso e o matam.
+ Sinceramente, de que século vocês vieram?\
 
 MD 2
- All the same, I thought you were different.
- After all, were you not ‘black’ once?”\
+ Ainda assim, pensei que você fosse diferente.
+ Afinal, você mesma já não foi 'negra' um dia?"\
 
 
 MD 1
-“───Are you grouping me with yourself, Tohno
-Akiha?”\
+"───Está me colocando no mesmo patamar que você,
+Tohno Akiha?"\
 
 
 MD 2
-“Yes. No matter what the present, you cannot
-change the past.”\
+"Sim. Por mais que mude o presente, não é possível
+alterar o passado."\
 
 FC 1 3 3
 MD 1
-“...... Very well, this makes matters more
-expedient. I will take time to cross-examine you
-about what you have been doing these past few
-days.”\
+"...... Muito bem, isso agiliza as coisas.
+Reservarei um tempo para interrogá-la sobre o que
+andou fazendo nestes últimos dias."\
 
 
 FC 2 1 4
 MD 2
-“────Oh? And what does that mean, Senpai?”\
+"────Ora? E o que isso significa, Senpai?"\
 
 MD 1
-“Is it not obvious? All rumors have some grain of
-truth.\
+"Não é óbvio? Todos os rumores contêm um fundo de
+verdade.\
 
 MD 1
- In the rumors about vampires, a girl with long
-black hair appears. As an agent of The Church, it
-is my duty to investigate the truth of this
-matter.”\
+ Nos rumores sobre vampiros, aparece uma garota de
+longos cabelos negros. Como agente da Igreja, é
+meu dever investigar a veracidade desse assunto."\
 
 MD 2
-“Yes. I am completely innocent, but please feel
-free to investigate all you want, Senpai.\
+"Sim. Sou completamente inocente, mas fique à
+vontade para investigar o quanto quiser, Senpai.\
 
 MD 2
- ───However,
- If you so much as try and come near me, it will
-cost you.”\
+ ───Contudo,
+ Se ousar sequer se aproximar de mim, você pagará
+caro."\
 
 
 MD 1
-“I look forward to it. Between my cost and your
-humiliation, I will make yours the greater───!”\
+"Aguardo ansiosamente. Entre o meu preço e a sua
+humilhação, farei com que a sua seja muito
+maior───!"\
 
 FS 1 0 4
 WS 1 0
 
 FC 2 1 5
 MD 2
-“She’s coming, Sion. Be careful!”\
+"Ela vem vindo, Sion. Tenha cuidado!"\
 
 FC 2 0 20
 MD 2
-“I understand. Shiki, I have released you, so
-please fight!”\
+"Compreendido. Shiki, eu o liberei, portanto lute,
+por favor!"\
 
 
 FC 2 2 15
 MD 2
-“───Oh, I can move...... Wait, what is this!?
- You’re all just making a big fuss, do you want to
-fight so badly──!?”\
+"───Ah, consigo me mexer...... Espera, que
+história é essa!?
+ Vocês só estão fazendo alvoroço, querem tanto
+assim brigar──!?"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 
 MS 2 3 7 0 3
- Who will fight────
+ Quem vai lutar────
     Shiki
     Sion
     Akiha\

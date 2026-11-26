@@ -1,4 +1,4 @@
-﻿//（ブロック３）
+//（ブロック３）
 // 画面白
 EF 0 1 1
 GW 0
@@ -66,43 +66,44 @@ FS 2 1
 WS 2 1
 
 MD 2
-“sstt......!”\
+"Tsc......!"\
 
 FC 1 0 3
 FS 1 1
 WS 1 1
 MD 1
-“Batalha terminada. Quarto e sexto processos
-de pensamento paralisados.”\
+"Batalha encerrada. Quarto e sexto processos de
+pensamento interrompidos."\
 
 
 FC 1 0 5
 MD 1
-“Resultados compilados. Suas escolhas em combate
-tem nota 70 apenas. Mesmo possuindo habilidade de
-infligir morte instantanea, suas taticas sao facilmente previstas.”\
+"Resultados compilados. Suas escolhas em combate
+recebem nota de apenas 70. Mesmo possuindo a
+habilidade de infligir morte instantânea, suas
+táticas ainda são facilmente previsíveis."\
 
 MD 2
-“Droga... O que voce quer!?”\
+"Droga...... O que você quer!?"\
 
 FC 1 0 3
 MD 1
-“Nao pretendo fere-lo mais. Nao notou
-nada diferente? ... Sua intuicao
-estava correta.\
+"Não pretendo feri-lo ainda mais. Não notou algo
+diferente? ...... Sua intuição estava correta.\
 
 MD 1
- Assim como sentiu, meu metodo de luta e
-totalmente diferente dos que ja enfrentou.”\
+ Assim como sentiu, meu método de luta é
+completamente diferente daqueles que você
+enfrentou antes."\
 
 MD 2
-“────”\
+"────"\
 
 MD 1
-“Pare de resistir. Nao tenho interesse em
-tirar sua vida. Preciso de voce nos meus
-calculos, entao se nao resistir, nao se
-machucara.”\
+"Deve parar de resistir. Não tenho interesse em
+tirar sua vida. Preciso de você nos meus
+cálculos, portanto, se não resistir, não será
+ferido."\
 
 
 FS 1 0
@@ -113,497 +114,547 @@ EF 0 0 1
 
 FC 2 2 16
 MD 2
-“Eh---Ei, nao toque na cabeca dos
-outros assim!” \
+"Hã───Ei, não saia tocando na cabeça dos outros
+assim!"\
 
 FS 1 1
 WS 1 1
 
 MD 1
-“Por favor, acalme-se. Nao disse que nao o
-machucaria? So conectei minha Etherlite ao
-seu cerebro.”\
+"Por favor, acalme-se. Não disse que não o
+machucaria? Tudo o que fiz foi conectar minha
+Etherlite ao seu cérebro."\
 
 
 FC 2 2 18
 MD 2
-“Hã...? Co-conectar ao meu cerebro?
-O que diabos...?”\
+"Hã......? Co-conectar ao meu cérebro? Que
+diabos......?"\
 
 MD 1
-“O sistema nervoso artificial chamado Etherlite.
- Pra entender, um filamento de apenas um micron.\
+"O sistema nervoso artificial chamado Etherlite.
+Em termos que possa compreender, é um filamento
+de apenas um mícron de espessura.\
 
 MD 1
- Pense como um fio invisivel a olho nu.”\
+ Pense nisso como um fio que não se pode
+enxergar a olho nu."\
 
 FC 2 2 12
 MD 2
-“......!”\
+"......!"\
 
 FC 2 2 16
 MD 2
-“... Sem chance. Sinto algo estranho
-na minha tempora, mas isso---”\
+"...... Não pode ser. Eu sinto mesmo algo
+estranho na têmpora, mas isso───"\
 
 MD 1
-“Sim. Ao tocar sua pele, busca seus
-nervos e se funde com eles.\
+"Sim. Ao entrar em contato com sua pele, ela
+busca seus nervos e se funde a eles.\
 
 MD 1
- O alcance maximo e de 5.000 metros, entao e
-simples preencher todo o seu corpo.”\
+ O alcance máximo é de 5.000 metros, portanto é
+uma tarefa simples para ela percorrer todo o
+seu corpo."\
 
 FC 1 0 5
 MD 1 1
-“Mais explicacoes dispensaveis, certo?
-Hackeei sua mente e corpo. A partir
-de agora, controlo suas acoes.\
+"Nenhuma explicação adicional é necessária para
+compreender, correto? Hackeei sua mente e seu
+corpo. A partir de agora, controlarei suas
+ações.\
 
- Presumo que nao haja objecoes, Tohno Shiki?”\
- \
+MD 1
+ Presumo que não haja objeções, Tohno Shiki?"\
 
 FC 2 2 16
 MD 2
-“... Sem objecoes!? Uma ova que nao tem,
-idiota! Nao sei quem voce e, mas
-ficou doida!?”\
+"...... Sem objeções!? É claro que há objeções,
+sua idiota! Não sei quem você é, mas ficou
+maluca!?"\
 
 FC 1 0 3
 MD 1
-“Que grosseria. Tento manter uma
-conversa civilizada.
- Tohno Shiki, corrija sua atitude.”\
+"Que grosseria. Estou tentando manter uma
+conversa civilizada. Tohno Shiki, por favor,
+corrija-se."\
 
 FC 2 2 8
 MD 2
-“Corrigir a atitude? Voce e idiota!?
-Primeiro me ataca e agora quer me controlar!?
-Se for normal, entao eu sou o maluco.\
+"Me corrigir? Você é idiota!? Primeiro me ataca
+e agora quer me controlar!? Se você está sã,
+então quem enlouqueceu fui eu.\
 
- Serio, voce e tao absurdamente aleatoria quanto a
-Arcueid. Nao, e um tipo pior de desgraçada aleatoria!”\
+MD 2
+ Sério, você é tão absurdamente sem noção quanto
+a Arcueid. Não, você é um desgraçado sem noção
+ainda pior!"\
 
 FC 1 0 7
 MD 1
-“A-aleatoria----!?”\
+"Se-sem noção────!?"\
 
 FC 1 0 8
 MD 1
-“Me chama de aleatoria!? Quao superficial
-seu conhecimento deve ser pra proclamar
-as acoes de uma alquimista como eu aleatorias!\
+"Está me chamando de sem noção!? Quão
+superficial deve ser seu conhecimento para
+classificar as ações de uma alquimista como eu
+de sem noção!\
 
- Nao, usar o termo aleatoria de forma tao imbecil e
-prova dessa probabilidade! Sim, como disse, so
-posso pensar que foi voce quem enlouqueceu!”\
+MD 1
+Não, empregar tal termo de maneira tão leviana é
+prova dessa probabilidade! Sim, como você mesmo
+disse, não posso deixar de concluir que foi você
+quem enlouqueceu!"\
 
 FC 2 2 24
 MD 2
-“Eh----hã?”\
+"Hã────quê?"\
 
 MD 1 1
-“Corrija-se! Sou Sion Eltnam Atlasia,
-uma alquimista da Academia de Atlas onde todo
-conhecimento e acumulado e guardado! Que insulto.\
+"Corrija-se! Eu sou Sion Eltnam Atlasia, uma
+alquimista do Instituto Atlas, onde todo o
+conhecimento é acumulado e preservado! Que
+insulto.\
 
- Nao ha ninguem que possa se igualar a minha velocidade
-de pensamento e aquisicao racional de conhecimento!\
+MD 1
+ Não existe ninguém capaz de igualar minha
+velocidade de pensamento e aquisição racional
+de conhecimento!\
 
- Entende, Tohno Shiki? Nao sou homem, mas
-uma mulher! Nos seus termos grosseiros,
-nao devia me chamar de desgraçado aleatorio,
-mas sim de vagabunda!”\
+MD 1
+Compreende, Tohno Shiki? Não sou um homem, mas
+uma mulher! Nos seus termos grosseiros, não
+deveria me chamar de desgraçado sem noção, mas
+de vagabunda!"\
 
 
 FC 2 2 13
 MD 2
-“────────”\
+"────────"\
 
 FC 1 0 7
 MD 1 1
-“Deixe-me avisa-lo, seu comportamento nao e antinatural?
- \
+"Deixe-me adverti-lo: seu comportamento não é
+antinatural?\
 
- Coletei informacoes suas do ultimo ano
-e tudo o que fez foi saltar de um combate de
-baixa probabilidade de vitoria pra outro!
- \
+MD 1
+ Reuni informações suas do último ano e tudo o
+que fez foi passar de um combate de baixa
+probabilidade de vitória para outro!\
 
- E tao inacreditavel, quase faz alguem chorar!
-Como Tohno Shiki conseguiu sobreviver 
-ate agora... so pode ser um milagre----”\
+MD 1
+É tão espantoso que quase faz chorar! Como Tohno
+Shiki conseguiu sobreviver até agora... só pode
+ser um milagre────"\
 
 MD 2
-“--------(Uau)”\
+"────────(Nossa)"\
 
 FC 1 0 9
 MD 1
-“Ah--------”\
+"Ah────────"\
 
 FC 1 0 7
 MD 1
-“---De volta ao topico principal.
- Tohno Shiki, terei sua cooperacao na minha
-pesquisa. Respeito seu direito de escolha, mas
-por favor, nao considere recusar.\
+"───Voltando ao assunto principal. Tohno Shiki,
+contarei com sua cooperação em minha pesquisa.
+Respeito seu direito de escolha, mas, por favor,
+não cogite recusar.\
 
- Agora tenho controle da maioria dos seus nervos, entao
-se desobedecer, posso ser forçada a machuca-lo.”\
+MD 1
+ Agora detenho o controle da maioria dos seus
+nervos; portanto, se desobedecer, posso ser
+forçada a machucá-lo."\
 
 FC 2 2 15
 MD 2
-“Eh, bom----(UOU) er, como assim?”\
+"Hã, bem────(NOSSA) ér, como assim?"\
 
 
 MD 1
-“Nao entende? Estou dizendo que fritarei seus
-nervos se nao me ouvir. Nao tenho escrupulos em
-enviar eletricidade pela Etherlite pra fritar seu cerebro.”\
+"Não compreende? Estou dizendo que fritarei seus
+nervos caso não me escute. Não tenho escrúpulos
+em enviar eletricidade por esta Etherlite para
+fritar seu cérebro."\
 
 MD 2
-“... (Idiota. Nesse caso, basta eu cortar. Posso
-nao ve-la a olho nu, mas se eu tirar meus oculos...) ...”
- \
+"...... (Idiota. Nesse caso, é só eu cortar.
+Posso não enxergar a olho nu, mas se eu tirar os
+óculos......) ......"\
 
 FC 1 0 6
 MD 1
-“Aconselho a nao fazer isso. Se cortar a Etherlite,
-todo o seu corpo queimara. A Etherlite agora 
-e parte do seu sistema nervoso.\
+"Desaconselho tal ato. Se cortar a Etherlite,
+seu corpo inteiro queimará. A Etherlite agora
+faz parte do seu sistema nervoso.\
 
- ... Sim, embora isso possa nao ser eficaz
-contra uma Ancestral Verdadeira, e bastante
-eficaz contra humanos.\
+FC 1 0 5
+MD 1 1
+ ...... Sim, embora isso possa não surtir efeito
+contra a Ancestral Original, é bastante eficaz
+contra humanos.\
 
- Antes que o dano aos nervos ocorra, voce provavelmente
-morrera de dor.”\
+MD 1
+ Antes mesmo que o dano neural se instale, você
+provavelmente morreria de dor."\
 
 FC 2 2 23
 MD 2
-“O que----agora mesmo, o que voce──”\
+"O quê────agora mesmo, o que você──"\
 
 FC 1 0 0
 MD 1 1
-“Eu li seus pensamentos.
- A Etherlite esta conectada ao seu cerebro,
-entao, nao importa o que pense, eu posso ler.\
+"Li seus pensamentos. A Etherlite está conectada
+ao seu cérebro; logo, não importa o que pense,
+eu consigo ler.\
 
- Bem, sou capaz de ler sujeitos e verbos
-sem as conjuncoes, pelo menos.”\
+MD 1
+ Bem, consigo ler sujeitos e verbos sem as
+conjunções, ao menos."\
 
 FC 2 2 17
 MD 2
-“... Uau, isso e incrivel. Entao, essa──”
-(Er, por que sempre me envolvo em
-coisas assim?)\
+"...... Uau, isso é incrível. Então, isso──"
+(Ér, por que eu sempre me meto em coisas assim?)\
 
 FC 1 0 6
 MD 1
-“Nao me entenda mal. Nao pretendo forca-lo.
-Nossos objetivos sao os mesmos, entao
-proponho uma relacao mutua pra alcancarmos nossos objetivos.”\
+"Não me entenda mal. Não pretendo forçá-lo.
+Nossos objetivos são os mesmos, portanto
+proponho uma relação mútua para alcançá-los."\
 
 FC 2 2 15
 MD 2
-“...? Trabalhar juntos pra alcancar
-nossos objetivos...?”\
+"......? Trabalhar juntos para alcançar nossos
+objetivos......?"\
 
 FC 1 0 3
 MD 1
-“Sim. Nossos objetivos coincidem um pouco.
-Caso contrario, nao estariamos negociando assim.”\
+"Sim. Nossos objetivos coincidem em parte. Do
+contrário, não estaríamos negociando desta
+maneira."\
 
 
 MD 2
-“... Fale por si mesma. Nao pode chamar
-isso de negociacao.”\
+"...... Fale por si mesma. Não dá para chamar
+isso de negociação."\
+
 
 MD 1
-“So escolhi o metodo com maior chance de
-sucesso. Esse foi o mais adequado pra
-obter sua cooperacao.”\
+"Apenas escolhi o método com a maior
+probabilidade de sucesso. Este era o meio mais
+adequado para obter sua cooperação."\
 
 MD 1 1
-“Bom, ja deve estar bem descansado agora.\
+"Pois bem, já deve ter descansado o suficiente.\
 
- Meu metodo de luta e minar a forca de
-combate do oponente, nao como o de destrocar
-o corpo que todos voces usam.”\
+MD 1
+ Meu método de combate consiste em minar a
+capacidade de luta do oponente, ao contrário do
+método de retalhar o corpo do adversário que
+vocês empregam."\
+
 
 FC 2 2 1
 MD 2
-“... Tem razao. Se nao fosse por esse fio
-estranho, eu ja teria fugido.”\
+"...... Você tem razão. Se não fosse por esse
+fio estranho, eu já teria fugido."\
 
 MD 1
-“Nao me importo. Uma vez conectado, nao
-pode ser removido exceto por mim. Onde
-quer que va, ele o seguira.”\
+"Não me importo. Uma vez conectada, não pode ser
+removida por ninguém além de mim. Para onde quer
+que vá, ela o seguirá."\
 
 FC 2 2 19
 MD 2
-“E, e. Foi o que pensei.”\
+"É, é. Imaginei mesmo."\
 
 FC 2 2 1
 FS 2 1
 MD 2
-“E entao? O que e isso de cooperarmos?”\
+"E então? Que história é essa de cooperarmos?"\
+
 
 MD 1
-“Exatamente como soa--mudou de ideia?
-Estava me depreciando antes, pra me
-ouvir com atencao agora...”\
+"Exatamente como parece──mudou de ideia? Estava
+me depreciando há pouco, e agora me escuta com
+atenção......"\
 
 MD 2
-“Tudo que posso fazer e ouvir, certo?
- E, bom, seus metodos sao meio rudes, mas
-voce foi educada. Acho que posso escutar.
- \
+"Só me resta ouvir, não é? E, bem, seus métodos
+são meio bruscos, mas você tem sido educada.
+Acho que posso escutar o que tem a dizer.\
 
- Voce nao acabou comigo, e parece
-sinceramente interessada em conversar.
- ... E, bem, nao parece ser uma pessoa ruim.”\
+MD 2
+ Você não acabou comigo e parece sinceramente
+interessada em conversar. ...... E, bem, não
+parece ser uma má pessoa."\
 
 
 FC 1 0 0
 MD 1 1
-“Nao o ataquei enquanto estava no chao porque
-poderia usar um contra-ataque muito forte...
-Mas se quer ver assim, tudo bem.\
-
- E inutil que eu ouca outro ponto de vista.”\
+"Não o ataquei enquanto estava caído porque você
+poderia desferir um contra-ataque muito
+forte...... Mas, se deseja enxergar dessa forma,
+tanto melhor.\
 
 MD 1
-“Entao serei concisa.
- Meu objetivo e descobrir a cura pro vampirismo.\
+ Não há sentido em oferecer outro ponto de
+vista."\
 
- Desejo obter dados dos vampiros
-desta area. Como um membro das Ancestrais
-Verdadeiras, a origem dos Apostolos Mortos.”\
+MD 1
+"Então, serei concisa. Meu objetivo é descobrir
+uma cura para o vampirismo.\
+
+MD 1
+ Desejo obter dados dos vampiros desta região.
+Como um membro dos Ancestrais Originais, a
+origem dos Apóstolos Mortos."\
+
 
 FC 2 2 17
 MD 2
-“Eh... Ancestral Verdadeira... quer dizer a Arcueid?”\
+"Hã...... Ancestral Original... você quer dizer
+a Arcueid?"\
 
 MD 1
-“Sim. Ela e a ultima das Ancestrais Verdadeiras.\
+"Sim. Ela é a última dos Ancestrais Originais.\
 
- ... Correcao, ainda podem existir alguns
-membros inferiores das Ancestrais Verdadeiras, mas
-preciso dos dados da realeza Ancestral
-de Arcueid Brunestud.”\
+MD 1
+ ...... Correção: ainda podem existir alguns
+membros inferiores dos Ancestrais Originais,
+mas o que necessito são os dados da realeza
+Ancestral Original de Arcueid Brunestud."\
 
 FC 2 2 7
 MD 2
-“Dados da Arcueid... quer fazer dela uma
-cobaia ou algo assim?”\
+"Dados da Arcueid...... você quer transformá-la
+em cobaia ou algo assim?"\
 
 FC 1 0 7
 MD 1
-“Claro que nao. Voce mais que ninguem
-sabe muito bem que isso e impossivel.\
+"Evidentemente que não. Você, mais do que
+ninguém, sabe perfeitamente que isso não é
+possível.\
 
- Busco apenas a ajuda da Ancestral Verdadeira.
-Desejo examinar seu sangue, corpo e
-fluidos pra entender mais sobre o impulso vampirico.\
+MD 1
+ Busco apenas o auxílio da Ancestral Original.
+Desejo examinar seu sangue, corpo e fluidos
+para compreender melhor o impulso vampírico.\
 
- Se possivel, gostaria de uma semana inteira,
-mas isso seria mais dificil que achar a cura. Se ela
-me ajudar, sera so porque voce esta
-cooperando comigo.”\
+MD 1
+ Se possível, gostaria de uma semana inteira,
+mas isso pode ser mais difícil do que encontrar
+uma cura. Se ela vier a me ajudar, será
+unicamente porque você está cooperando comigo."\
 
 FC 2 2 17
 MD 2
-“? Por que acha que ela me ajudaria se estou com voce?”\
+"? Por que acha que ela me ajudaria se eu
+estiver com você?"\
 
 
 FC 1 0 9
 MD 1
-“Isso, isso e---porque voce e a pessoa em
-quem a Ancestral Verdadeira esta mais... interessada.”\
+"Isso, isso é───porque você é a pessoa em quem a
+Ancestral Original está mais...... interessada."\
 
 FC 1 0 7
 MD 1
-“De qualquer forma, desejo abordar o vampirismo
-de um ponto de vista medico. Consequentemente,
+"De qualquer forma, desejo abordar o vampirismo
+sob um ponto de vista médico. Consequentemente,
 preciso de dados de muitos vampiros.\
 
+MD 1
  Uma vez mordidas por vampiros, as pessoas
-deixam de ser humanas. Ate agora, tem sido impossivel
-salva-las. Desafio essa impossibilidade.\
+deixam de ser humanas. Até hoje, tem sido
+impossível salvá-las. Eu desafio essa
+impossibilidade.\
 
- Isso deve estar alinhado aos seus objetivos.
-Porque, voce conhece alguem que se tornou vampiro.”\
+MD 1
+ Isso há de estar alinhado aos seus objetivos.
+Afinal, você conhece alguém que se tornou
+vampiro."\
 
 FC 2 2 25
 MD 2
-“────”\
+"────"\
 
 FC 1 0 10
 MD 1
-“----O que foi?”\
+"────O que foi?"\
 
 MD 2
-“Nada, de verdade. Voce so tem jeito
-com as palavras.”\
+"Nada, de verdade. Você só tem jeito com as
+palavras."\
 
 MD 1
-“Fico satisfeita com sua avaliacao correta,
-mas o que o faz dizer isso?”\
+"Fico satisfeita com sua avaliação correta, mas
+o que o leva a dizer isso?"\
 
 MD 2
-“Ah, nada. Mas da proxima vez que falar tao
-levianamente dela, nao terei escolha senao
-lutar contra voce.”\
+"Ah, nada. Mas, da próxima vez que falar dela de
+forma tão leviana, não vou ter escolha senão
+lutar contra você."\
 
 
 FC 1 0 15
 MD 1
-“────”\
+"────"\
 
 FC 1 0 13
 MD 1
-“... Certamente nao fui atenciosa o
-bastante. O que disse nao foi legal.”\
+"...... Certamente não fui atenciosa o
+suficiente. O que eu disse não foi adequado."\
 
 
 FC 2 2 7
 MD 2
-“... Ta tudo bem. Se diz que seu objetivo
-e curar o vampirismo, entao ta certo.
- E definitivamente algo que vejo como
-muito importante.”\
+"...... Tudo bem. Se o seu objetivo é curar o
+vampirismo, então está ótimo. Isso
+definitivamente é algo que eu considero muito
+importante."\
 
 FC 1 0 7
 MD 1
-“Entao, voce vai me ajudar, Tohno Shiki?”\
+"Então, você vai me ajudar, Tohno Shiki?"\
 
 FC 2 2 1
 MD 2 1
-“E, mas eu realmente nao te entendo. Se sabia
-tanto sobre mim, devia saber que conversar desde
-o começo teria sido bom o bastante.\
+"Sim, mas eu realmente não te entendo. Se sabia
+tanto sobre mim, devia saber que bastava ter
+conversado desde o começo.\
 
- Se tivesse dito que esse era o objetivo, eu 
-nao teria recusado.”\
+MD 2
+ Se tivesse dito que esse era o seu objetivo, eu
+não teria recusado."\
 
 
 FC 1 0 0
 MD 1
-“... E o que parece. Me enganei. Nao
-tinha um entendimento completo sobre voce.”\
+"...... Ao que parece, sim. Cometi um equívoco.
+Eu não tinha uma compreensão completa sobre
+você."\
 
 FC 1 0 3
 MD 1
-“Porem, pode ser o melhor. Promessas
-verbais sao uma coisa, mas se nao der alta
-prioridade a nossa cooperacao, tenho meios
-de garantir que me escute.”\
+"Contudo, talvez assim seja melhor. Promessas
+verbais são uma coisa, mas, caso não dê alta
+prioridade à nossa cooperação, disponho de meios
+para garantir que me escute."\
 
 MD 2
-“E, e. O perdedor deve obedecer ao vencedor, certo?
-Tudo bem, mas nao to exatamente nadando em
-tempo livre. Tenho meus proprios motivos pra
-andar por ai a noite.”\
+"É, é. O perdedor tem que obedecer ao vencedor,
+certo? Tudo bem, mas eu não estou exatamente
+nadando em tempo livre. Tenho meus próprios
+motivos para andar por aí tarde da noite."\
 
 MD 1
-“Procurando pelo vampiro dos rumores? Eu nao
-disse nada sobre isso, mas tambem tenho
-interesse em acha-lo.”\
+"Procurando o vampiro dos rumores? Ainda não
+mencionei nada sobre isso, mas também tenho
+interesse em encontrá-lo."\
 
 MD 2
-“? Voce, sabe sobre esse vampiro?”\
+"? Você... você sabe desse vampiro?"\
 
 MD 1
-“Sim. Ao chegar aqui, ouvi os rumores. A
-atmosfera desta cidade e estranha e eu sabia
-que algo incomum estava acontecendo.”\
+"Sim. Ao chegar aqui, ouvi os rumores. A
+atmosfera desta cidade está estranha e logo
+percebi que algo incomum estava acontecendo."\
 
 MD 2
-“... Entendo. Se uma forasteira como voce pensa
-assim, entao o vampiro dos rumores provavelmente
-existe mesmo.”\
+"...... Entendo. Se uma forasteira como você
+pensa assim, então esse vampiro dos rumores
+provavelmente existe mesmo."\
 
 MD 1 1
-“Nao posso dizer que seja absolutamente verdade,
-mas a Ancestral Verdadeira parece estar perseguindo. E
-responsabilidade dela descartar Apostolos Mortos.\
-
- Ela nao poderia fechar os olhos pra um
-na cidade em que vive.”\
-
-MD 2
-“----! Voce sabe ate que a Arcueid esta escondendo
-seu paradeiro!?”\
+"Não posso afirmar que seja absolutamente
+verdade, mas a Ancestral Original parece estar
+no encalço dele. É responsabilidade dela
+eliminar Apóstolos Mortos.\
 
 MD 1
-“Esta pensando nisso agora. Sobre como ela esta
-te evitando porque esta preocupada e 
-quer resolver tudo sozinha.\
+ Ela não poderia fechar os olhos para nenhum
+deles na cidade onde vive."\
 
- Entao, se acharmos o vampiro dos rumores, devemos
-achar a Ancestral Verdadeira. Nessa hora,
-ela pode me escutar se voce pedir.”\
+MD 2
+"────! Você sabe até que a Arcueid está
+escondendo o paradeiro dela!?"\
+
+MD 1
+"Você está pensando nisso agora mesmo. Em como
+ela o evita porque se preocupa com você e quer
+resolver tudo sozinha.\
+
+MD 1
+ Portanto, se encontrarmos o vampiro dos
+rumores, deveremos encontrar a Ancestral
+Original. Nesse momento, ela poderá me ouvir se
+você pedir."\
 
 FC 2 2 15
 MD 2
-“... Entendo. Por isso quer minha ajuda.”\
+"...... Entendo. É por isso que quer a minha
+ajuda."\
 
 FC 1 0 7
 MD 1
-“Sim. Desejo que intermedie nossas negociacoes.
-Por enquanto, essa e a sua principal prioridade.”
- \
+"Sim. Desejo que intermedie nossas negociações.
+Por enquanto, essa é a sua prioridade máxima."\
 
 FC 2 2 19
 MD 2
-“... Entendo. E bem simples, mas dizer
-'por enquanto' me deixa um pouco inquieto.”\
+"...... Entendo. É bem simples, mas ouvir esse
+'por enquanto' me deixa um pouco inquieto."\
 
 FC 1 0 5
 MD 1
-“Mas e claro. Ate disse antes que o
-perdedor tem de obedecer ao vencedor. Como
-te derrotei, tenho o direito de usa-lo. Esta
-insatisfeito?”\
+"Mas é claro. Você mesmo disse há pouco que o
+perdedor deve obedecer ao vencedor. Como o
+derrotei, tenho o direito de utilizá-lo. Isso
+lhe desagrada?"\
 
 FC 2 2 1
 MD 2
-“Sim, mas vou ficar quieto. Como procura
-pelo vampiro dos rumores, nao estarei fazendo
-nada de diferente. Vou te ajudar ate
-acharmos a Arcueid.”\
+"Sim, mas vou ficar quieto. Já que você está
+procurando o vampiro dos rumores, não vou fazer
+nada diferente do que já faria. Vou te ajudar
+até encontrarmos a Arcueid."\
 
 FC 1 0 3
 MD 1 1
-“Muito prudente. Apos concluir as negociacoes e
-os negocios com a Ancestral Verdadeira, deixarei
-este pais. Ficar num lugar por muito tempo e
-perigoso.\
-
- Quanto a negociacao, esse sera o meu problema.\
-
- Se as negociacoes fracassarem, removerei a
-Etherlite.
- E aceitavel, Tohno Shiki?”\
-
-MD 2
-“Sim, sem reclamacoes. Mas o que quer que eu faca?
-Ajudar a fazer ela ver as coisas do seu jeito?”\
+"Muito prudente. Após concluir as negociações e
+os assuntos com a Ancestral Original, deixarei
+este país. Permanecer num mesmo lugar por tempo
+demais é perigoso.\
 
 MD 1
-“Nao. Se eu precisar, avisarei. Tudo
-o que tem de fazer e pedir que ela me escute.”\
+ Quanto à negociação em si, isso será problema
+meu.\
+
+MD 1
+ Caso as negociações fracassem, removerei a
+Etherlite. Isso é aceitável, Tohno Shiki?"\
+
+MD 2
+"Sim, sem reclamações. Mas o que você quer que
+eu faça? Ajudar a convencê-la do seu ponto de
+vista?"\
+
+MD 1
+"Não. Se eu precisar disso, avisarei. Tudo o que
+precisa fazer é pedir que ela me escute."\
 
 FC 2 2 19
 MD 2
-“Entendo. Entao mostre o caminho, madame.”\
+"Entendi. Então, mostre o caminho, milady."\
 
 MD 1
-“Primeiro e investigar na cidade. Nao sou
-familiarizada com a area, entao te peco
-para nos guiar.”\
+"Primeiro, investigaremos a cidade. Não sou
+familiarizada com a região, portanto peço que
+nos guie."\
 
 BS
 FS 1 0
@@ -629,459 +680,490 @@ BP 83
 WS 2 1
 
 MD 2
- Foi assim que a nossa patrulha comecou.\
+ Foi assim que nossa patrulha começou.\
 
 
 FC 2 2 1
 FS 2 1
 MD 2
-“Entao voce e diferente dos magos que o
-Senpai mencionava?”\
+"Então, você é diferente dos magos de quem a
+Senpai falava?"\
 
 FC 1 0 3
 FS 1 1
 WS 1 1
 MD 1
-“Sou diferente da maioria dos magos.
- Existem fracoes das Associacoes de Magos que
-guiam a pratica de rituais e a revelacao
-do conhecimento.\
+"Sou diferente da maioria dos magos. Existem
+facções na Associação dos Magos que orientam a
+prática de rituais e a revelação do
+conhecimento.\
 
 MD 1
- Por favor, pense nos alquimistas nao como
-praticantes de rituais, mas descobridores deles.”\
+ Por favor, pense nos alquimistas não como
+praticantes de rituais, mas como descobridores
+deles."\
 
 FC 2 2 17
 MD 2
-“Descobrir? Quer dizer, criar nova magia?”\
+"Descobridores? Quer dizer, tipo criar uma magia
+nova?"\
 
 MD 1
-“A maioria dos tipos de magia ja foi identificada,
-mas descobrimos novos metodos. Como o nome
-alquimista indica, tentamos criar metais preciosos
-a partir de metais basicos, por exemplo.”\
+"A maioria dos tipos de magia já foi
+identificada, mas nós descobrimos novos métodos.
+Como o nome alquimista sugere, tentamos criar
+metais preciosos a partir de metais comuns, por
+exemplo."\
 
 
 FC 2 2 3
 MD 2
-“Ah, faz sentido agora. Tipo...
-transformar chumbo em ouro?”\
+"Ah, agora faz sentido. Tipo... transformar
+chumbo em ouro?"\
 
 MD 1 1
-“... Sim, mas isso se refere a Associacao Central
-de Alquimistas. Faco parte de uma organizacao
-diferente de alquimistas, a Academia de Atlas.\
+"...... Sim, mas isso se refere à Associação
+Central de Alquimistas. Eu pertenço a uma
+organização diferente de alquimistas, o
+Instituto Atlas.\
 
 MD 1
- Nao temos interesse na transmutacao de elementos.”\
+ Não temos interesse na transmutação de
+elementos."\
 
 FC 2 2 1
 MD 2
-“Entendo. Entao existem ate tipos
-diferentes de alquimistas.”\
+"Entendo. Então existem até tipos diferentes de
+alquimistas."\
 
 MD 1
-“Nao tipos, mas fracoes. Somos considerados
-uma especie de hereges. Entre os tres ramos
-principais das Associacoes de Magos, Atlas e
-considerada uma especie de tumor.”\
+"Não tipos, mas facções. Somos considerados uma
+espécie de hereges. Entre os três ramos
+principais da Associação dos Magos, Atlas é
+visto como uma espécie de tumor."\
 
 MD 2
-“Ah, essa palavra de novo. Atlas e um lugar?”\
+"Ah, essa palavra de novo. Atlas é um lugar?"\
 
 MD 1 1
-“Um lugar? Sim. Ha uma associacao baseada numa
-academia localizada nas montanhas de Atlas...
-Os magos de Londres a chamam de O Poco.\
+"Um lugar? Sim. Existe uma associação sediada
+num instituto localizado nas montanhas
+Atlas...... Os magos de Londres o chamam de O
+Poço.\
 
 MD 1
- Bom, e cercada apenas por deserto, entao
-nao e muito impreciso.”\
+ Bem, é cercado apenas por deserto, portanto
+talvez não seja tão impreciso."\
 
 MD 2
-“Deserto...? Entao, de onde voce vem?”\
+"Deserto......? Então, de onde você veio?"\
 
 MD 1
-“Dizem ser uma terra onde muita magia tem origem.
-Mas simplesmente, e um lugar com muita historia.”\
+"Diz-se ser uma terra onde muita magia se
+originou. Em termos simples, é um lugar com
+muita história."\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- Conversamos sobre essas coisas misteriosas
-e complicadas enquanto patrulhamos.\
+ Conversamos sobre esses assuntos misteriosos e
+complicados enquanto patrulhamos.\
 
 MD 2
- Ela nao e tagarela, mas tambem nao e fechada.
- Na verdade, responde quase todas as minhas
-perguntas e me faz algumas tambem.\
+ Ela não é faladeira, mas também não é fechada.
+Na verdade, responde à maioria das minhas
+perguntas e me faz algumas em troca.\
 
 MD 2
- Ela nao comeca conversas desnecessarias,
-mas quando e necessario, vai bem fundo
-nos detalhes.\
+ Não puxa assunto desnecessário, mas, quando é
+preciso, entra fundo nos detalhes.\
 
 FC 2 2 21
 FS 2 1
 WS 2 1
 MD 2
-“...... (Acho que essa garota simplesmente
-gosta de conversar)......”\
+"...... (Acho que essa garota só gosta mesmo de
+conversar)......"\
 
 FC 2 2 3
 FS 1 1
 WS 1 1
 MD 1
-“Tem mais alguma pergunta?”\
+"Tem mais alguma pergunta?"\
 
 FC 2 2 17
 MD 2
-“Ah, bom...... estava me perguntando que tipo
-de estudo sua alquimia envolve.”\
+"Ah, ér...... eu só estava pensando em que tipo
+de estudo a sua alquimia envolve."\
 
 MD 1
-“Pesquisa humana. Poderia dizer que e mais
-ciencia do que alquimia.”\
+"Pesquisa humana. Pode-se dizer que é mais
+ciência do que alquimia."\
 
 MD 2
-“Pesquisa humana? Quer dizer, nao magia ou feiticaria?”
- \
+"Pesquisa humana? Quer dizer, não é magia nem
+feitiçaria?"\
 
 MD 1 1
-“Sim. Os alquimistas de Atlas eram originalmente
-um grupo com pouca habilidade magica, por terem
-poucos Circuitos Magicos.\
+"Sim. Os alquimistas de Atlas eram originalmente
+um grupo de pessoas com pouca aptidão mágica,
+por possuírem um número reduzido de Circuitos
+Mágicos.\
 
 MD 1
- Por conta propria, decidiram seguir uma abordagem
-completamente natural e avancarem como humanos
-para alcancar seus objetivos.\
+ Eles decidiram por conta própria adotar uma
+abordagem completamente natural e avançar como
+humanos para alcançar seus objetivos.\
 
 MD 1
- O resultado disso e a atual Academia de Atlas.
- Usamos acima de tudo nossa propria inteligencia
-para criar um projeto do futuro.”\
+ O resultado disso é o atual Instituto Atlas.
+Acima de tudo, usamos nosso próprio intelecto
+para traçar um projeto do futuro."\
 
 FC 2 2 1
 MD 2
-“Criar───o futuro?”\
+"Traçar───o futuro?"\
 
 MD 1
-“E obvio que o futuro nao e algo que acontece,
-mas algo que e criado.\
+"É evidente que o futuro não é algo que
+simplesmente acontece, mas algo que é
+construído.\
 
 MD 1
- Com os ingredientes do presente, criamos o futuro
-para melhor ou pior. Analisamos esses ingredientes
-para medir o futuro.\
+ Com os ingredientes do presente, construímos o
+futuro, para o bem ou para o mal. Analisamos
+esses ingredientes para mensurar o futuro.\
 
 MD 1
- Alteramos dramaticamente a probabilidade para
-criar um modelo perfeito a partir dos ingredientes.\
+ Alteramos drasticamente a probabilidade para
+criar um modelo perfeito a partir desses
+ingredientes.\
 
 MD 1
- Circuitos Magicos sao caminhos conectados a
-‘raiz’ chamada ‘O Um’. Magos os usam para
-aproximar seu futuro ideal.\
+ Circuitos Mágicos são caminhos que se conectam
+à 'Raiz' chamada 'O Uno'. Os magos os utilizam
+para aproximar seu futuro ideal.\
 
 MD 1
- Porem, nos com poucos Circuitos Magicos precisamos
-confiar apenas na nossa propria inteligencia
-para criar esse futuro ideal.”\
+ Contudo, nós, que possuímos Circuitos Mágicos
+escassos, precisamos confiar exclusivamente no
+nosso intelecto para construir esse futuro
+ideal."\
 
 MD 2
-“Para criar um futuro ideal...? Isso significa
-que os do passado, eles...”\
+"Construir um futuro ideal......? Isso quer
+dizer que os do passado, eles......"\
 
 MD 1
-“Eles falharam.
+"Eles falharam.
 \
 MP 1
- Em algum momento, os alquimistas de Atlas
-pararam de prever o futuro e se dedicaram
-a ser excelentes em fazer varias coisas.\
+ Em certo momento, os alquimistas de Atlas
+deixaram de prever o futuro e se dedicaram a
+alcançar a excelência na criação de diversas
+coisas.\
 
 MD 1 1
- Outra visao e que em algum ponto, um
-Diretor da Academia construiu uma arma pra negar e
-resistir a 'resposta' que foi descoberta.\
+ Outra versão sustenta que, em dada época, um
+Diretor do Instituto construiu uma arma para
+negar e resistir à 'resposta' que fora
+descoberta.\
 
 MD 1
- Mas como estudante, nao e algo de 
-meu conhecimento.”\
+ Mas, como estudante, não é algo sobre o qual eu
+tenha conhecimento."\
 
 
 FC 2 2 19
 MD 2
-“O-o que...? Quer dizer, voces todos...”\
+"O-o quê......? Quer dizer que vocês..."\
 
 MD 1
-“Agora fabricamos armas. Mas nossa fundacao e
-uma fusao de rituais e ciencia. Pode-se dizer que
-os alquimistas de Atlas sao especialistas nessas
-tecnicas.”\
+"Hoje fabricamos armas. Porém, nossa base é uma
+fusão de rituais e ciência. Pode-se dizer que os
+alquimistas de Atlas são especialistas nessas
+técnicas."\
 
 
 FC 2 2 1
 MD 2
-“Ah... como aquela Etherlite que voce tem?”\
+"Ah... tipo essa Etherlite que você tem?"\
 
 MD 1 1
-“A Etherlite e uma tecnica passada na
-familia Eltnam. As tecnicas base de Atlas sao a
-Aceleracao de Pensamento e Particao de Pensamento.\
-
- Depois disso, a alquimia de aceleracao e 
-conversao e adquirida.”\
-
-MD 2
-“??? Aceleracao de Pensamento so
-significa pensar muito rapido... 
-mas Particao de Pensamento e...”\
+"A Etherlite é uma técnica transmitida na Casa
+Eltnam. As técnicas fundamentais de Atlas são a
+Aceleração de Pensamento e a Partição de
+Pensamento.\
 
 MD 1
-“Como o nome indica. Os alquimistas de Atlas sao
-capazes de particionar seus pensamentos pra formar
-multiplos processos de pensamento.\
+ Depois disso, adquire-se a alquimia de
+aceleração e conversão."\
 
- Pense assim. Pessoas normais tem apenas uma
-'sala' no cerebro, entao so conseguem focar
-em um unico pensamento por vez.\
+MD 2
+"??? Aceleração de Pensamento significa pensar
+muito rápido... mas Partição de Pensamento
+é......"\
 
- A Particao de Pensamento adiciona divisorias
-dentro dessa unica sala pra criar multiplas 
+MD 1
+"Como o próprio nome indica. Os alquimistas de
+Atlas são capazes de particionar seus
+pensamentos para formar múltiplos processos
+mentais.\
+
+MD 1 1
+ Pense da seguinte forma: pessoas comuns possuem
+apenas uma 'sala' no cérebro, podendo
+concentrar-se em um único pensamento.\
+
+MD 1
+ A Partição de Pensamento ergue divisórias
+dentro dessa única sala, criando múltiplas
 salas.\
 
- Alquimistas de Atlas devem ser capazes de particionar
-seus pensamentos em tres salas, e cinco 
-esta no nivel de um genio.\
-
- Dizem que houve um Diretor da Academia no
-passado que foi capaz de atingir oito.”\
-
-MD 2
-“... Hmmm? Entao, e como ter duas 
-ou tres calculadoras na cabeca?”\
+MD 1 1
+ Os alquimistas de Atlas precisam ser capazes de
+dividir o pensamento em três salas, e cinco já
+é o nível de um gênio.\
 
 MD 1
-“Isso e sem sentido. Pode haver 
-multiplos processos de 
-pensamento, mas um so objetivo.\
-
- Embora os multiplos processos trabalhem em
-conjuntos diferentes de problemas, eles trabalham
-juntos pra gerar uma solucao inteira.\
-
- Se fosse apenas calculo, as maquinas atuais nao
-estariam no mesmo nivel? Pelo contrario,
-e focado na resolucao de problemas, entao nada se compara.”
- \
+ Diz-se que houve um Diretor do Instituto no
+passado capaz de alcançar oito."\
 
 MD 2
-“Uau, entao voce e incrivelmente inteligente.
- ... Isso mesmo, lembro de pensar que nao
-importava o que eu fizesse, voce estava
-lendo meus movimentos───”
- \
+"...... Hum? Então é como ter duas ou três
+calculadoras dentro da cabeça?"\
 
 MD 1
-“Ja havia simulado todos os seus padroes,
-entao era so logico que voce fosse derrotado.\
+"Isso não teria sentido. Pode haver múltiplos
+processos de pensamento, mas o objetivo é um só.\
 
- Qualquer situacao pode mudar em um segundo.
-E como um diagrama mostrando as possibilidades.\
+MD 1
+ Enquanto os diversos processos lidam com
+conjuntos distintos de problemas, eles operam
+em conjunto para gerar uma única solução
+global.\
 
- Deste mar de possibilidades, calculamos
-o resultado mais provavel dos eventos e
-agimos de acordo com ele.\
+MD 1
+ Se fosse apenas cálculo, as máquinas atuais não
+estariam no mesmo patamar? Trata-se, antes, de
+resolução de problemas, de modo que nada mais
+sequer se compara."\
 
- Consequentemente, eventos ocorrem da mesma forma.
- \
+MD 2
+"Nossa, então você é incrivelmente inteligente.
+...... É verdade, lembro de ter sentido que, não
+importava o que eu fizesse, você lia os meus
+movimentos───"\
 
- ... Nao vemos o futuro em combate, estamos
-apenas um passo a frente.\
+MD 1
+"Eu já havia simulado todos os seus padrões,
+portanto era meramente lógico que fosse
+derrotado.\
 
- A possibilidade de derrota ainda estava
-por todo lado na nossa ultima luta.\
+MD 1 1
+ Qualquer situação pode mudar em um segundo. É
+como um diagrama de fios exibindo todas as
+possibilidades.\
 
- Escolher incorretamente uma ramificacao dessa
-possibilidade tornaria tudo inutil.\
+MD 1
+ Desse mar de possibilidades, calculamos o
+desfecho mais provável dos eventos e agimos de
+acordo com ele.\
 
- Se agisse completamente fora do comportamento preditivo,
-por um capricho, nao seria uma
-surpresa se eu perdesse.\
+MD 1
+ Por consequência, os eventos transcorrem
+exatamente dessa maneira.\
 
- Mas essa e a natureza do uso
-de Aceleracao e Particao de Pensamento.”\
+MD 1
+ ...... Não enxergamos o futuro em combate;
+apenas estamos um passo à frente.\
+
+MD 1
+ A possibilidade de derrota ainda espreitava por
+toda parte em nossa luta anterior.\
+
+MD 1 1
+ Escolher incorretamente uma ramificação de
+possibilidade tornaria tudo inútil.\
+
+MD 1
+ Se você tivesse agido completamente fora do
+comportamento previsível, por puro impulso como
+costuma fazer, não seria surpreendente que eu
+perdesse.\
+
+MD 1
+ Contudo, essa é a natureza do uso da Aceleração
+de Pensamento e da Partição de Pensamento."\
 
 FC 2 2 14
 MD 2
-“Uau, incrivel. Pareceu bem
-assim mesmo.”\
+"Nossa, isso é impressionante mesmo. Deu bem
+essa sensação."\
 
 FC 1 0 7
 MD 1
-“Se nao houver previsao de um 'futuro com vitoria',
-os alquimistas de Atlas nao lutarao.
- ... Entre voce e eu, voce e sem duvida
-superior em combate.\
+"Se não houver um 'futuro com vitória' previsto,
+os alquimistas de Atlas não lutam. ...... Entre
+nós dois, você é indiscutivelmente superior em
+combate.\
 
 MD 1
- Portanto, preciso usar metodos alternativos
-pra obter a vitoria.
- Pra nos, lutar e reunir os ingredientes 
-certos com antecedencia.\
+ Por isso, preciso recorrer a métodos
+alternativos para obter a vitória. Para nós,
+lutar é reunir os ingredientes adequados com
+antecedência.\
 
 FC 1 0 3
 MD 1
- No entanto, isso so nos torna equivalentes.\
+ Ainda assim, isso apenas nos coloca em pé de
+igualdade.\
 
 MD 1 1
- Nao somos fortes fisicamente nem em magia,
-prevemos o futuro pra nos afastar do 
-pior resultado.\
+ Sem força física nem poder mágico notável,
+prevemos o futuro para desviá-lo do pior
+desfecho.\
 
 MD 1
- Investimos tudo em guiar os eventos
-em direcao a unica oportunidade onde 
-o futuro pode ser revertido.\
+ Investimos tudo em conduzir os acontecimentos
+rumo à única brecha em que o futuro pode ser
+revertido.\
 
 FC 1 0 5
 MD 1
- Nao lutamos contra o inimigo, mas contra as nossas
-mentes. So podemos confiar em nos mesmos
-e apostar a vida num momento
-de pensamento---esse e o caminho dos alquimistas de Atlas.”\
+ Não lutamos contra o inimigo, mas contra nossas
+próprias mentes. Só podemos confiar em nós
+mesmos e apostar a vida em um instante de
+pensamento───esse é o caminho dos alquimistas
+de Atlas."\
 
 
 FC 2 2 3
 MD 2
-“Uau. Toda essa conversa de calculos e prediçao
-faz a coisa toda parecer que voce ta apostando.”\
+"Nossa. Toda essa conversa de cálculo e previsão
+faz parecer quase um jogo de azar."\
 
 FC 1 0 3
 MD 1
-“Nao se engane. E muito proximo
-ao que fazemos. Aqueles que apostam
-devem fazer de modo calmo mas ainda com paixao.”\
+"Não está errado. É muito próximo do que
+fazemos. Quem aposta precisa jogar com calma,
+mas sem perder a paixão."\
 
 FC 2 2 21
 MD 2
-“(Entendo. E assim que e.)”\
+"(Entendi. Então é assim.)"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- Enquanto conversamos, passamos pela
-parte mais movimentada da cidade.\
+ Enquanto conversamos, passamos pela região mais
+movimentada da cidade.\
 
 MD 2
- Faz duas horas que comecamos a andar.
- O tempo todo, a cidade esteve muito quieta e nao
-passamos por ninguem.\
+ Já se passaram duas horas desde que começamos a
+andar. Durante todo esse tempo, a cidade esteve
+silenciosa e não cruzamos com ninguém.\
 
 MD 2
- Nao ha o calor de fritar de agora cedo.
- A cidade a noite esta bem fresca e agradavel 
-pra caminhar.\
+ Não há vestígio do calor escaldante do dia. A
+cidade à noite é bem fresca e agradável para
+caminhar.\
 
 FC 1 0 3
 FS 1 1
 WS 1 1
 MD 1
-“Nao ha ninguem no posto policial. Podem 
-estar de patrulha, mas nao cruzamos com nenhum.”\
+"Não há ninguém na cabine policial. Talvez
+estejam em patrulha, mas ainda não cruzamos com
+eles."\
 
 FC 2 2 1
 FS 2 1
 MD 2
-“Eh---Ah, e verdade, agora que mencionou.
-Patrulhas nao tem sentido se voce nao encontra
-ninguem... Bom, talvez seja uma boa coisa.”\
+"Hã───Ah, é verdade, agora que você mencionou.
+Patrulhar não serve de nada se você não encontra
+ninguém... Bem, talvez isso seja bom."\
 
 FC 2 2 0
 MD 1
-“? Uma boa coisa? Como assim?”\
+"? Bom? O que quer dizer?"\
 
 MD 2
-“Bom, se alguem nos visse, seriamos uma
-dupla estranha. A gente nao se destaca bastante?”\
+"Bem, se alguém nos visse, formaríamos uma dupla
+bem estranha. Não chamamos atenção demais?"\
 
 MD 1
-“... Destaca...? Nos?”\
+"...... Chamar atenção......? Nós?"\
 
 MD 2
-“Nos. Vestida de forma estranha assim, se algum
-policial te ver, ele comecara a fazer
-perguntas.”\
+"Nós? Vestida de um jeito tão chamativo assim,
+se algum policial te visse, começaria a fazer
+perguntas."\
 
 FC 1 0 10
 MD 1
-“... Fazer perguntas...?”\
+"...... Fazer perguntas......?"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- Ela comeca a olhar pras roupas de maneira estranha
-com a cabeca virada de lado.\
+ Ela começa a olhar para as próprias roupas com
+estranheza, inclinando a cabeça de lado.\
 
 MD 2
- ... Eu sabia.
- Ela realmente acha que sua aparencia e
-normal.\
+ ...... Eu sabia. Ela acha mesmo que a aparência
+dela é normal.\
 
 FC 1 0 0
 FS 1 1
 WS 1 1
 MD 1
-“Talvez eu pareca estranha?”\
+"Por acaso pareço estranha?"\
 
 FC 2 2 7
 FS 2 1
 MD 2
-“Sim, voce realmente chama atencao.”\
+"É, você chama bastante atenção."\
 
 FC 1 0 3
 MD 1
-“..................”\
+".................."\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- Ah, ela parece um pouco insatisfeita.\
+ Ah, ela parece meio insatisfeita.\
 
 FC 1 0 5
 FS 1 1
 WS 1 1
 MD 1
-“Nos lidaremos com isso quando for a hora. Se me fizerem 
-perguntas, so terei de mentir.”\
+"Lidaremos com isso quando a hora chegar. Se me
+fizerem perguntas, bastará mentir."\
 
 
 FC 2 2 3
 FS 2 1
 MD 2
-“Certo. Entao, se perguntarem, vou dizer
-que e minha amiga, confime essa historia.”\
+"Certo. Então, se perguntarem, vou dizer que
+você é minha amiga; trate de combinar a
+história."\
 
 FC 1 0 10
 MD 1
-“─────────────────────
-──────────────────────
-──────────────────────
-──────────────────────”\
+"───────────────────── ──────────────────────
+────────────────────── ──────────────────────"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- Parece que voltamos ao inicio da rota.
- Nossos pes nos retornaram para o alto arranha-ceu.\
- \
+ Parece que fizemos a volta completa. Nossos
+passos nos trouxeram de volta ao arranha-céu.\
 
 MD 2
  E,\
@@ -1089,60 +1171,59 @@ MD 2
 
 WS 1 1
 MD 1
-“Shiki.”\
+"Shiki."\
 
 FS 2 0
 MD 2
- Atrás de mim, ela subitamente diz meu nome.\
+ Atrás de mim, ela de repente chama meu nome.\
 
 FC 2 2 17
 FS 2 1
 MD 2
-“Eh────”\
+"Hã────"\
 
 FC 1 0 9
 WS 1 1
 FS 1 1
 MD 1
-“Um, por favor me chame de Sion.
- Se--se somos amigos, entao
-temos que manter isso.”\
+"Ér, por favor, chame-me de Sion. Se-se somos
+amigos, precisamos alinhar a forma como nos
+chamamos."\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- Ela───Sion diz isso e fica parada na via.\
- \
+ Ela───Sion diz isso e fica parada no meio da
+rua.\
 
 MD 2
-“────────”\
+"────────"\
 
 FS 1 1
 WS 1 1
 MD 1
-“────────”\
+"────────"\
 
 MD 2
-“────────”\
+"────────"\
 
 MD 1
-“────────”\
+"────────"\
 
 
 FC 2 2 3
 WS 2 1
 FS 2 1
 MD 2
-“... Tudo bem. Entao, Sion, deveriamos
-voltar?”\
+"...... Certo. Pois bem, Sion, vamos voltar?"\
 
 
 FC 1 0 0
 WS 1 1
 FS 1 1
 MD 1
-“Sim, estava pensando a mesma coisa.”\
+"Sim, eu estava pensando o mesmo."\
 
 FS 1 0
 WS 1 0
@@ -1158,27 +1239,28 @@ GB 12 90 1
 WS 2 1
 
 MD 2
- ───A patrulha se encerra calma.\
+ ───Minha patrulha com Sion termina sem
+incidentes.\
 
 MD 2
- Sem dizer o por que, Sion diz que 
-vamos investigar mais amanha.\
+ Sem explicar o motivo, Sion diz que
+patrulharemos mais uma vez amanhã.\
 
 MD 2
-“Amanha na mesma hora, bem aqui.”\
+"Amanhã, no mesmo horário, aqui."\
 
 MD 2
- Falando apenas isso, ela foi embora.\
+ Dizendo apenas isso, Sion partiu.
 \
 MP 2
- Ate que se remova a Etherlite 
-esquisita, nao tem alternativa a nao ser ficar com ela.\
+ Até que ela remova essa Etherlite estranha, não
+tenho escolha senão acompanhá-la.\
 
 MD 2
- ... Bem, mesmo que nao me obrigasse
-eu ainda patrulharia de qualquer jeito, entao 
-nem estou fugindo do que estou 
-acostumado.\
+ ...... Bem, para começo de conversa, mesmo que
+ela não me coagisse eu provavelmente sairia em
+patrulha com ela, então não é como se eu
+estivesse fazendo algo diferente.\
 
 FS 1 0
 WS 1 0
@@ -1201,55 +1283,53 @@ MD 0
 
 
 
-            Naquela noite, o ar estava absurdamente quente.\
+            Naquela noite, o ar estava enlouquecedoramente
+            quente.\
 WS 0 0
 GB 15
 WS 0 1
 
 MD 0 1
 
- Aconteceu numa aldeia na montanha.
+ Aconteceu em um vilarejo nas montanhas.
 \
 MP 0 1
- Naquela pequena aldeia que parecia congelada
-no tempo, aconteceu.\
+ Naquele pequeno vilarejo que parecia congelado no tempo,
+aconteceu.
 \
 MP 0 1
- Comecou com uma lenda.
+ Começou com uma lenda.
 \
 MP 0 1
- Havia uma velha historia sobre uma mulher
-de outra cidade que teve trigemeos. Foi
-uma historia infeliz, ja que dois 
-nasceram mortos.
+ Havia uma velha história sobre uma mulher de outra cidade
+que deu à luz trigêmeos. Foi uma história trágica, pois
+dois nasceram mortos.
 \
 MP 0 1
- Certamente, o bebe bebeu o sangue 
-dos irmaos, se tornou um vampiro, e trouxe
-o mal a cidade.
+ Certamente, o bebê bebeu o sangue de seus irmãos, tornou-se
+um vampiro e trouxe o mal à cidade.
 \
 MP 0 1
- Uma maldicao eterna.
+ Uma maldição eterna.
 \
 MP 0 1
- A lei verbal permeou a aldeia 
-sem aviso.
+ A lei não escrita infiltrou-se no vilarejo sem que ninguém
+percebesse.
 \
 MP 0
- Nas palavras deste pais, tatari.\
+ Nas palavras deste país, TATARI.\
 
 MD 0 1
 
- De qualquer forma, a lenda se tornou realidade.
+ De todo modo, a lenda tornou-se realidade.
 \
 MP 0 1
- A crianca cresceu e se tornou vampiro.
+ A criança cresceu e tornou-se um vampiro.
 \
 MP 0
 
- E claro, temendo a maldicao, os aldeoes
-executaram a crianca antes que isso
-pudesse acontecer.\
+ Naturalmente, temendo a maldição, os aldeões executaram a
+criança antes que isso pudesse acontecer.\
 
 
 WS 0 0
@@ -1263,14 +1343,14 @@ MD 0 1
 
 
 
- Tres dias depois.
+ Três dias depois.
 \
 MP 0 1
- A cidade foi aniquilada pelo vampiro.
+ O vilarejo foi aniquilado pelo vampiro.
 \
 MP 0 1
- Os Cavaleiros da Igreja que foram enviados 
-tambem foram aniquilados.
+ Os Cavaleiros da Igreja enviados para lá também foram
+aniquilados.
 \
 MP 0
 
@@ -1283,26 +1363,25 @@ MD 0 1
          Corro pela trilha da montanha.
 \
 MP 0 1
-         Corro ate o amanhecer.
+         Corro até o amanhecer.
 \
 MP 0 1
-         Mas nao ha nenhuma saida.
-\
-MP 0 1
-
-         A maldicao rebateu nela mesma.
-\
-MP 0 1
-         Amaldicoando a mim mesma, nao posso
-escapar de mim.
+         Mas não há saída.
 \
 MP 0 1
 
-         E, diante de meus olhos,
+         A maldição voltou-se contra si mesma.
+\
+MP 0 1
+         Eu me amaldiçoo, não consigo escapar de mim mesma.
+\
+MP 0 1
+
+         E, diante dos meus olhos,
 \
 MP 0
 
-         "Algo" surge, negro como a noite.\
+         "Algo" aparece, negro como a noite.\
 
 WS 0 0
 GB 21 30
@@ -1313,19 +1392,19 @@ MD 0 1
 
 
 
- O amanhecer esta distante demais.
+ O amanhecer está distante demais.
 \
 MP 0 1
- O vampiro que so existia por
-uma noite devorou a cidade inteira.
+ O vampiro que só podia existir por uma única noite sugou o
+vilarejo até a última gota.
 \
 MP 0 1
 
  A lenda tornou-se realidade.
 \
 MP 0
- A maldicao provou-se real trazendo inteira
-destruicao aqueles que  a deram vida--- \
+ A maldição provou sua existência ao trazer destruição
+absoluta àqueles que lhe deram origem───\
 FS 0 0
 WS 0 0
 BS 1
@@ -1344,232 +1423,227 @@ WS 2 1
 FS 1 0
 FS 2 0
 MD 2
- ... Muito quente.
- Esta incrivelmente quente e sem nada
-de vento.
- Mesmo estando acostumada com o enorme
-deserto, nao suporto o calor desse pais.\
+ ...... Calor. Está antinaturalmente quente e
+não há vento. Mesmo acostumada ao deserto, não
+consigo suportar o calor deste país.\
 
 MD 2
- Minha garganta ta incrivelmente seca.
-E por eu ter dormido do lado de fora?
-Minha pele secou toda, como uma casca dura.\
+ Minha garganta está incrivelmente seca. Será
+por ter dormido ao relento? Minha pele ficou
+ressecada, quase como uma casca.\
 
 MD 2
-“Agua---Quero agua...”\
+"Água───quero água."\
 
 MD 2
- Minha boca fala por si mesma 
-enquanto minha mente volta a acordar.\
+ As palavras escapam sem pensar enquanto minha
+mente começa a despertar.\
 
 FC 2 0 18
 FS 2 1
 WS 2 1
 MD 2
-“... Correto. Esta hora tem que ser 
-quando ta ficando pior.”\
+"...... Certo. Neste horário, é natural que
+esteja no auge."\
 
 FS 2 0
 MD 2
- E meio-dia
- Ontem de noite descansei depois de me
-separar de Shiki. Eu dormi
-por umas oito horas mais ou menos.\
+ É meio-dia. Ontem à noite, separei-me de Shiki
+e dormi aqui. Dormi por cerca de oito horas.\
 
 FS 2 1
 MD 2
-“Dormi muito. Isto deixa
-minha mente entorpecida.”\
+"Dormi demais. Isso entorpece minha mente."\
 
 FS 2 0
 MD 2
- Esfregando as temporas de dor,
-puxo o ar fundo.
- \
+ Massageando as têmporas doloridas, respiro
+fundo.\
 
 FS 2 1
 MD 2
-“... Incrivel. Apesar da minha fala e conselho
-de que o intelecto é o unico recurso pra
-lutar, Shiki nao liga nenhum pouco.”
- \
+"...... Espantoso. Mesmo eu tendo dito que o
+intelecto é nossa única arma, Shiki ainda não
+compreende."\
 
 FS 2 0
 MD 2
- Em primeiro lugar, duvido do quanto ele ouviu
-da nossa conversa ontem a noite.\
+ Para começar, duvido do quanto ele prestou
+atenção à nossa conversa da noite passada.\
 
 
 FC 2 0 13
 FS 2 1
 MD 2
-“... Bem, certamente nao ha necessidade de
-ele entender, mas...”\
+"...... Bem, certamente não há necessidade de
+que ele compreenda, mas......"\
 
 FS 2 0
 MD 2
- Pra explicar as coisas, primeiro deve explicar
-pra si mesma.
- Mesmo que nao tenha mais lacos com Atlas,
-ainda serei uma alquimista minha vida toda.\
+ Para explicar algo, primeiro explique a si
+mesma. Mesmo que eu não tenha mais vínculos com
+Atlas, continuarei sendo uma alquimista por
+toda a minha vida.\
 
 MD 2
- ───Aceleracao de Pensamento e nossa magia.
- O pensamento rapido e apenas o requisito. A Aceleracao 
-de Pensamento em si, e aplicar essa habilidade 
-em diagramas de multipla-expansao.\
+ ───A Aceleração de Pensamento é a nossa magia.
+Pensar rápido é apenas um pré-requisito. A
+Aceleração de Pensamento em si consiste em
+aplicar essa capacidade a diagramas de múltipla
+expansão.\
 
 MD 2 1
- E alem disso, alquimistas superiores devem ter
-multiplos setores em seus cerebros.\
+ E, além disso, alquimistas superiores precisam
+possuir múltiplos setores em seus cérebros.\
 
 MD 2
- Se a Aceleracao e prova de um alquimista,
-entao o numero de setores e a prova de suas
-habilidades.\
+ Se a Aceleração de Pensamento é a prova de um
+alquimista, o número de setores é a prova de
+sua capacidade.\
 
 MD 2
- Atraves da Particao de Pensamento, um alquimista
-superior pode criar entre tres e cinco salas.\
+ Por meio da Partição de Pensamento, um
+alquimista superior pode criar entre três e
+cinco salas.\
 
 MD 2
- Eu dei o exemplo de dividir um 'pensamento'
-em salas para Shiki, mas esse seria o limite
+ Dei a Shiki o exemplo de dividir um
+'pensamento' em salas, mas esse seria o limite
 de um alquimista estritamente mediano.\
 
 MD 2
- Alquimistas superiores podem realizar tetracoes de
-primeira ordem de seus 'pensamentos' nas salas.\
+ Alquimistas superiores conseguem realizar
+tetrações de primeira ordem de seu 'pensamento'
+em salas.\
 
 MD 2
- Essas 'salas' sao sinergicas.
- Quatro Particoes de Pensamento permitem 256 processos
-de analise. Porem, isso nao significa
-que 256 calculos de alquimista separados podem ser feitos.\
+ Essas 'salas' são sinérgicas. Quatro Partições
+de Pensamento permitem 256 processos mentais.
+Contudo, isso não significa apenas alcançar 256
+cálculos de alquimista.\
 
 MD 2
- As 256 inteligencias aceleradas nao trabalham
-isoladas, mas operam constantemente pra
-alcancar um mesmo objetivo final.\
+ As 256 inteligências aceleradas não trabalham
+de forma independente, mas ciclam
+constantemente em direção ao mesmo objetivo.\
 
 MD 2
- O auge da alquimia e criar um milagre.
- Essa e a magia da alquimia.\
+ O ápice da alquimia é criar um milagre. Essa é
+a magia da alquimia.\
 
 MD 2 1
- Somos fracos.
- Nossos corpos sao hereditariamente frageis
-e nossos Circuitos Magicos estao abaixo da media.\
+ Nós somos fracos. Nossos corpos são
+hereditariamente frágeis e nossos Circuitos
+Mágicos estão abaixo da média.\
 
 MD 2
- A fonte da alquimia derivada de nossos
-ancestris e diferente do que praticamos.\
+ A origem da alquimia legada por nossos
+ancestrais difere daquilo que praticamos.\
 
 MD 2
- Buscando evitar o fim ultimo, criamos diversas
-armas. No entanto, a verdade e que tudo o que
-fazemos agora e criar armas para nos proteger.\
+ Buscando evitar o fim derradeiro, criamos
+diversas armas. Contudo, a verdade é que hoje
+tudo o que fazemos é fabricar armas para nos
+proteger.\
 
 MD 2
- Nao por resultados, mas apenas para criar armas.\
+ Não pelos resultados; apenas para fabricar
+armas.\
 
 MD 2
- Consequentemente, nossa Academia tem apenas uma regra.
-“Nada e proibido, exceto a divulgacao
-dos segredos de criacao.”\
+ Por consequência, nosso Instituto possui apenas
+uma regra. "Nada é proibido, exceto a
+divulgação dos segredos de criação."\
 
 MD 2
- Nao se associe a Atlas.
- Essa foi a determinacao da Associacao Central.
- Antes que percebessemos, eramos tratados
-como um cancer tolerado.\
+ Não se associe a Atlas. Essa era a diretriz da
+Associação Central. Antes que percebêssemos,
+passamos a ser tratados como um câncer
+tolerado.\
 
 MD 2
- Nao fazemos nada.
- Somos os magos que descem ao poco unicamente
-para criar armas fenomenais.\
+ Não fazemos nada. Somos os magos que descem ao
+poço unicamente para forjar armas fenomenais.\
 
 MD 2
- Nossa exposicao nao seria nada menos
-do que rasgar o selo de cada arma que criamos
-e desencadear sua forca destrutiva
-num mundo despreparado.\
+ Nossa exposição equivaleria a romper o selo de
+cada arma que criamos e liberar sua força
+destrutiva sobre um mundo desavisado.\
 
 MD 2
- Por isso recebemos nosso nome.
- ───Os alquimistas de Atlas.
- O nome do gigante que silenciosamente
-sustentava os ceus.\
+ É por isso que recebemos nosso nome. ───Os
+alquimistas de Atlas. O nome do gigante que
+sustentava silenciosamente os céus.\
 
 FC 2 0 5
 FS 2 1
 MD 2
-“... Um nome apropriado para os alquimistas
-reclursos e isolados da Academia de Atlas.”\
+"...... Um nome adequado para os alquimistas
+reclusos e alheios do Instituto Atlas."\
 
 FS 2 0
 MD 2
- ───Nao e de surpreender se sentir assim.
- Ainda sou jovem, entao ainda tenho sonhos.
- Com o passar dos anos, nao serei mais capaz
-de ve-los.\
+ ───Não é surpreendente sentir-me assim. Ainda
+sou jovem, portanto ainda tenho sonhos. Com o
+passar dos anos, deixarei de conseguir vê-los.\
 
 FS 2 1
 MD 2
-“... Ainda ha tempo antes do anoitecer.
-Talvez eu devesse coletar algumas informacoes.”\
+"...... Ainda há tempo antes do anoitecer.
+Talvez eu devesse coletar algumas informações."\
 
 FS 2 0
 MD 2
- Shiki esta me ajudando a alcancar meu objetivo,
-entao eu tambem deveria ajuda-lo a encontrar
-os vampiros.
- Afinal, ele e o meu───\
+ Shiki está me ajudando a alcançar meu objetivo,
+logo também devo ajudá-lo a encontrar os
+vampiros. Afinal, ele é───\
 
 FC 2 0 9
 FS 2 1
 MD 2
-“Meu parceiro.”\
+"Meu parceiro."\
 
 FS 2 0
 MD 2
- Alem disso, ele provavelmente tem a mesma faixa
-etaria que eu. Era estranho para mim imaginar
-alguem da minha idade antes de sair dali.
- Em outras palavras, nunca soube o que era
-estar com alguem da minha faixa etaria.
- Por ser do sexo oposto, e ainda mais alem
-da minha compreensao.\
+ Além disso, ele tem a mesma idade que eu. É
+estranho, mas eu nunca havia conseguido
+imaginar pessoas da minha idade até partir de
+lá.\
+
+MD 2
+ Em outras palavras, eu jamais soubera o que era
+estar com alguém da minha idade. Sendo ele do
+sexo oposto, isso escapa ainda mais à minha
+compreensão.\
 
 FS 2 3
 MD 2
-“... Hm. Ja coletei dados suficientes sobre o Shiki.
-Nao ha nada que nao entendo sobre ele.”\
+"...... Hum. Já reuni dados suficientes sobre
+Shiki. Não há nada que eu não compreenda."\
 
 FS 2 0
 MD 2
- Portanto, posso confiar que ele esta me ajudando.\
+ Portanto, posso confiar que ele está me
+ajudando.\
 
 MD 2
- O comando ‘trair’ nao esta sequer presente
-na sua logica operacional, entao mesmo sem
-um contrato, ele nao poderia me trair.\
-
+ O comando para 'trair' sequer existe na lógica
+operacional dele; assim, mesmo sem um contrato,
+ele não conseguiria me trair.\
 
 FC 2 0 18
 FS 2 1
 MD 2
-“───E por isso que preciso corresponder
-aos seus esforcos, pelo menos um pouco.”\
+"───É por isso que preciso corresponder ao
+esforço dele, ao menos um pouco."\
 
 FS 2 0
 MD 2
- Levanto enquanto falo essa desculpa para mim mesma.\
+ Levanto-me enquanto pronuncio essa desculpa.\
 
 MD 2
- ...... E entao me ocorre.
- Sera que esta nao e a primeira vez que
-preciso dar uma desculpa?────\
+ ...... E então me ocorre. Não seria esta a
+primeira vez que preciso dar uma desculpa?────\
 
 WS 2 0
 BS 1
@@ -1582,88 +1656,83 @@ BP 89
 WS 2 1
 
 MD 2 1
- A aparencia da cidade nao mudou.
- As ruas continuam vazias. O calor irradia
-delas como fumaca.\
+ A aparência da cidade não mudou. As ruas
+continuam vazias. O calor irradia delas como
+fumaça.\
 
 MD 2
- Mesmo que as pessoas passem por mim, se eu olhar 
-para tras, nao vejo ninguem... somente um vazio estranho.
- \
+ Mesmo quando pessoas passam por mim, se olho
+para trás, não há ninguém... apenas um vazio
+estranho.\
 
 MD 2
-“────────”\
+"────────"\
 
 MD 2
- Quente. A luz solar clara derretendo tudo em branco.
- Eu entro rapido em um predio grande pra obter
-informacoes das mentes la dentro.\
+ Calor. A luz límpida do Sol derretendo tudo em
+branco. Entro depressa em um grande edifício
+para extrair informações das mentes reunidas
+ali.\
 
 MD 2
- Meus dois nomes sao Spirit Hacker e Sion Eltnam.
-  E por isso que tenho este monofilamento, Etherlite,
-pra permitir intervencao forcada no 
-sistema nervoso.\
+ Meus dois nomes são Spirit Hacker e Sion
+Eltnam. É por isso que possuo este
+monofilamento, a Etherlite, para permitir
+intervenção forçada no sistema nervoso.\
 
 MD 2
- Como a intencao nao e destruir a mente,
-nao se pode chamar isso de 'cracking'.\
+ Como a intenção não é destruir a mente, não se
+pode chamar isso de cracking.\
 
 MD 2
- ... Nao, isso nao e verdade.
- Isso nem mesmo e necessario.
- Estou so reunindo informacoes sobre o vampiro
-que dizem ter retornado.\
+ ...... Não, isso não está certo. Isso sequer é
+necessário. Estou apenas reunindo informações
+sobre o vampiro que retornou.\
 
 MD 2
- Isso e algo que posso descobrir
-rapidamente.\
+ Isso é algo que posso descobrir rapidamente.\
 
 FC 2 0 18
 FS 2 1
 MD 2
-“............ Ah.”\
+"............ Ah."\
 
 FS 2 0
 MD 2
- Este cansaco nao devera passar.
- Minha garganta esta dolorosamente seca, e 
-meu corpo cansado range reclamando.\
+ Este cansaço não vai embora. Minha garganta dói
+de tão seca, e meu corpo exausto range e geme
+em protesto.\
 
 FS 2 1
 MD 2
-“Ah----ahhh”\
+"Ah────aaah"\
 
 FS 2 0
 MD 2
- Eu expulso o ar dos pulmoes.
- E como exalar ar de puro de fogo.\
+ Expulso o ar dos pulmões. É como respirar fogo.\
 
 FS 2 1
 MD 2
-“Nao consigo... respirar.”\
+"Não consigo...... respirar."\
 
 FS 2 0
 MD 2
- Sinto leves tonturas.
- Se nao descansar ou dormir 
-direito, serei derrotada.
-  Eu tenho, talvez, so mais dois a tres dias.\
+ Sinto uma leve tontura. Se eu não descansar, se
+não dormir adequadamente, serei derrotada.
+Restam-me dois ou três dias.\
 
 FS 2 1
 MD 2
-“Mas, eu ainda posso me mover  à minha acao .”\
+"Mas ainda posso agir."\
 
 FS 2 0
 MD 2
- Se eu puder agir os  passos num trajeto  eu estou
-bem na base da vida entao... \
+ Se posso me mover, ainda estou viva.\
 
 MD 2
- Minha ferida de noite ta forte no latejo mas eu decido
-nao fazer ser algo a  desacelerar o passo agora na conta .
- Se correr para o buraco  frio do esconderijo   de preparo cru lá as pressas .. 
-é via e hora e a noite tomou a grade e lona no final no breu  logo mais .\
+ Ainda estou ferida da batalha de ontem à noite,
+mas isso não me atrasará. Se eu retornar ao meu
+leito improvisado, logo cairá a noite.\
 
 WS 2 0
 
@@ -1675,72 +1744,67 @@ GB 0 90 2
 WS 2 1
 
 MD 2
- A coleta da rede  de fatos fechou rapido ate .
- Tem-se na estatistica forte e na boca da urbe 
-rumores sem lastros das conversas  ao vento duma segunda  no meio 
-"volta vampirica " no cenário   das praças e beiras esquinas... \
+ A coleta de informações terminou com
+facilidade. De fato, a maioria dos cidadãos
+ouviu falar do retorno do "vampiro".\
 
 MD 2
- Tais historias, meros  falatorios , sem furos mas tao raso 
-das conversas futeis q sem uma variacao  a   aquilo de
-poco basilar q o Shiki manja saber de ouvido...  e é lixo ..   \
+ Mas trata-se apenas de um rumor raso, não muito
+diferente das informações que Shiki já conhece.\
 
 
 FC 2 0 5
 FS 2 1
 MD 2
-“...... Ainda sim... nao sinto uma 
-falange na contramao pra  desmerecer nos tons o "diz q me 
-diz" falso . O folego nulo da verdade e fujona nao impede a
-boca aberta nas gentes engolir docemente... ”\
+"...... Ainda assim, ninguém nega o rumor. Mesmo
+que a credibilidade seja inexistente, é um boato
+aceito com naturalidade."\
 
 FS 2 0
 MD 2 1
- Paira num ar algo sombrio num horizonte pra ser 
-explodir e tal...   
- A sombra imensa do oco dos muros  tem seu assento 
-  jogado ja   dentro da covardia das portas de casa nesses 
-povos.\
+ Todos parecem pressentir que algo ruim vai
+acontecer. O vazio da cidade infiltrou-se em
+seus corações.\
 
 MD 2
- A localidade irar afogar   hoje nesse lanco seco como em vapor
-embaçante quente...   e é provavel ir para dia depois tambesmm \
+ A cidade assará no calor hoje, e provavelmente
+amanhã também.\
 
 MD 2 1
- Tablado ao  drama  armado em ponto no ato num ceu em   calou atipico da linha 
-climatica..  
- O palco com seu lixo no escuro a solta aos monstros pra
-  a anomalia a olhos em sem resposta crua no ser o fim  esmo ..       \
+ O palco está montado: uma cidade assolada por
+um calor feroz de temperaturas recordes. O
+surgimento de paradoxos estranhos de origem
+desconhecida.\
 
 MD 2
- Mentes assomadas em devanios e rezas pro lixo  
- de  ter apaziguo contra azar vindo , pressagios pro oco sem fim .    \
+ Ideias terríveis, maus presságios; visitas ao
+templo anunciam má sorte.\
 
 MD 2
- Visoes duma psique fraca com   nuvens na logica , lances do mau augúrio...    
- Nao é obra ou acaso que a via negra  dessas margens  na 
-ansiedade da rua da mente encarna e tome  sua carne  em pesadelo cru. ..        \
+ Pensamentos sombrios, pressentimentos de
+desgraça, maus presságios. Coincidência? A
+noite escura em que a "inquietação" alimentada
+pela ansiedade se torna realidade.\
 
 MD 2
- O fato e exatidao aos grafos zerando pra nulo   assasinatos , sem vitimas reais por ai  
-  E as bocas berram  "ocorreu"..  "deitou-se na via"... q o bebedro retornou à vida...\
+ Embora nenhum assassinato tenha ocorrido, todos
+dizem que "aconteceu" e que o vampiro retornou.\
 
 MD 2
- Ai...   
- Dando de adentrar em cantos noturnos da localidade.. no asfaltao   
- uma nevoa ronda sem correntes... os passos pelas escuridades...\
+ E, nas profundezas da noite pela cidade vazia,
+uma sombra à espreita vaga pelas ruas.\
 
 FC 2 0 18
 FS 2 1
 MD 2
-“... Falta em tempo pifio que o molde lua no ceu
-encarcere redonda nessa pua incandescente  
-com fumacas da pira em agonia de calor.. e a tal ponto, eu...”\
+"...... Em breve, a Lua formará um círculo
+perfeito na noite abafada, que parece ela
+própria em agonia. Até lá, eu..."\
 
 FS 2 0
 MD 2
- Darei encorpar  e escoar desse   murmurio 
-sem peso para solido .   Ao molde dum final.\
+ Preciso conduzir este 'rumor' disperso até uma
+forma definida.\
 
 WS 2 0
 
@@ -1758,147 +1822,145 @@ BP 83
 WS 2 1
 
 MD 2
- Sion cruza no alvo exato no compasso na rota.\
+ Sion chega conforme o combinado.\
 
 
 FC 1 0 3
 FS 1 1
 WS 1 1
 MD 1
-“Bem precisa no ponteiro, ne Sion.”\
+"Você chegou na hora exata, Shiki."\
 
 
 FC 2 2 1
 FS 2 1
 WS 2 1
 MD 2
-“E, dei os meus pinotes pra vazar no liso na casa. 
-Akiha tava pilhada com  nervoso estranho rodeando o piso pra
-  frente no salao... Pode  q caia uma desconfiança solta sobre minhas bandas la
-fora no negrume e etc.”   \
+"É, consegui sair escondido da mansão. A Akiha
+estava agindo de um jeito estranho, andando de
+um lado para o outro no saguão...... Talvez ela
+tenha descoberto que eu saio à noite."\
 
 MD 1
-“Nao avalio na proporcao por tais vias ,  segundo
-  meus enquadramentos dessa sua tal , 
-em tese a Tohno Aiha foge bastante
-de tracos que esbarrem e deem de fazer rastreios desonestos.”\
+"Creio que não. De acordo com os dados que
+obtive de você, Tohno Akiha não parece ser
+alguém que recorra a uma vigilância tão
+dissimulada."\
 
 
 FC 2 2 15
 MD 2
-“... Ei. O q ce disse ta na lata do fato.”\
+"...... Ei. É exatamente assim que ela é."\
 
 MD 1
-“Tudo o da pauta ai fica na esfera e dominio exclusivo 
- pro seu caso . Pro meu assunto,
- me poe  nas paradas da Suprema, tens com o andar na rua uns achos ou nem?”  \
+"Isso diz respeito unicamente a você, não tem
+relação comigo. Mais importante: como estão as
+coisas com a Ancestral Original?"\
 
 
 FC 2 2 1
 MD 2
-“Ah, na questao dessa.. nao consegui enlacar . eu joguei o  
- memorando solto as margens no chao e mesa no recinto , é 
-dar tempo que rola uns desdobramentos manha.. quem sabe. ” \
+"Ah, sobre isso, não consegui encontrá-la.
+Deixei um bilhete no quarto dela, então talvez
+aconteça alguma coisa amanhã."\
 
 
 FC 1 0 5
 MD 1
-“Dado logico da presenca na ronda do encalco a praga e vultos pra um intuito de te fazer salvo dum alvo por eles
-...ela decerto fara de  dar por longe tua 
-proximidade as trevas num fim com resolucoes em calmaria aos prantos pos obitos deles.”     \
+"Como ela está caçando o vampiro por preocupação
+com você, pode ser que não se aproxime até que
+tudo esteja resolvido."\
 
 MD 1
-“Tem calculos pondo variaveis dum cenario e chance.  Se esse sanguinus nao se tratar
-de deitar ou de ser ao que fora no ano atras num lixo morto? ... Se, por caso, é outro em 
-em ocultamento nas ruas aqui por tras e espreitas sem dantes ter saído    ou tal?”  \
+"Há uma possibilidade que devemos considerar. E
+se o vampiro dos rumores não for o do ano
+passado, mas alguém que permanece nesta cidade
+desde então?"\
 
 
 FC 2 2 15
 MD 2
-“---Sion, voce ta...”\
+"───Sion, você..."\
 
 MD 1
-“Ao foco em topo, a Suprema ostenta como raca um pico no cume das 
-habilidades ... Entao o q é insano é na logica ela aturar a urbe e vila humana num longo 
-ano nulo  de derramento  de caldos vitais sem ocorrencia ao escasso e limpo .. .”\
+"Em primeiro lugar, a Ancestral Original é a
+mais forte da raça vampírica. É mais estranho
+que ela viva numa cidade humana por um ano
+inteiro sem que nada aconteça."\
 
 
 FC 2 2 7
 MD 2
-“A sua cabeca se esvazia no ponto fdsil
-. Arcueid tem o instinto cego mas nao deglute
-as carnes , ce ta na fala duma merda solta por nao sacar a cena ali.. .. .
- Arcueaid---”\
+"Isso está errado. A Arcueid não bebe sangue
+humano, você só não sabe disso. A Arcueid───"\
 
 
 FC 1 0 3
 MD 1
-“Ah , ela  tem tracos contras a dos seus iguais nas valas? Tete clamar num choro asneiras sem nexo pro ar ...  
- isso e de  padrao pro ser e status  nessa casta de ancestrais ... ”  \
+"Não é uma vampira? Você pode dizer isso, mas é
+exatamente isso que uma Ancestral Original é."\
 
 FC 1 0 5
 MD 1
-“Nao bate uns tilts numa ideia de os  seres afins a pecha darem cruza  nos passos 
-ao recinto num chao habitado pra Suprema? Os ditames nos 
-falatorios nascem  uma base e molde no embasamento na poeira , .  ”  \
+"Não seria estranho um vampiro retornar a esta
+cidade enquanto a Ancestral Original vive aqui?
+Deve haver um modelo para todos esses rumores."\
 
 
 FC 2 2 15
 MD 2
-“A tal matriz ? Ce diz que foi no rebote 
-das mas noticias de atras que enredaram esse boato? ”\
+"Um modelo......? Não seria o incidente do ano
+passado?"\
 
 FC 1 0 5
 MD 1
-“Ate se tira o modelo e esgota no fatos à 'origem' basilar.. 
-   Aos tais e afins zunzuns explodirem na 
- malha sem sentido oco , puseram um peao em visao 
-no  meio testemunhando pondo-os nas bocas.\
+"Aquilo não é o modelo, mas a origem. Para que
+este rumor surgisse, precisou haver uma
+testemunha ocular.\
 
 MD 1
- Pondo pro escanteio a logica pra achar se veridico em fundo ou 
-so o falacio do vacuo .. o chao no rastro ta lá... se  ha uma "
-sombra encapuzada  nas trilhas caladas"? E isso e fato que   baseiam-se nessa 
-onda?  ... ”  \
+ Deixando de lado o que é verdadeiro ou falso,
+não precisa existir alguma 'figura sombria
+vagando pela noite' na qual esses boatos se
+baseiam?"\
 
 MD 2
-“......?”\
+"......?"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- A Sion poe a linha na agulha de uns  modos estranos de 
- sacar nas falas no meio dos nós .\
+ A Sion é meio difícil de entender.\
 
 FC 1 0 7
 FS 1 1
 WS 1 1
 MD 1
-“Se o negocio pende na veracidade ou ao fim falso, o embasamento nela pra 
-existir deve preencher a poeira num canto...  . A  Ancestral nos rastros e na espreita, decerto 
-caça pra meter abaixo o padrao das conversas no chão ..\
+"Quer um rumor seja verdadeiro ou não, o modelo
+para ele precisou existir. A Ancestral Original
+provavelmente está procurando esse modelo agora.\
 
 FC 1 0 3
 MD 1
- Ao pe da lera e otima a via cruzar nele. Posso 
-achar minha tao esperada fonte real ai  com a vampira suprema . 
-E num choque limpo sua treta do passado é batida de cara
-com dita "praga". E ate bem reto ao rumo em si.” \
+ Basta encontrarmos o modelo. Eu poderei
+encontrar Arcueid, e você poderá encontrar o
+vampiro dos rumores. Creio que seja bem
+simples."\
 
 
 FC 2 2 1
 FS 2 1
 WS 2 1
 MD 2
-“... Entendo. Ate tem bastante embasamento esse rumo seu 
-ao me jogar no papo e nas vistas isso , nos 
-nós os enredos fariam sentido nos laços.”        \
+"...... Entendi. Agora que você explicou assim,
+faz sentido."\
 
 MD 1
-“Nao acha o mais logico fato? Bora as vias em percalços no breu entao . Arrumei 
-bastantes detalhes soltos por esses turnos , ao qual os cantos  no cerco 
-na dita "origem dos rumores" tao encrustadas e é os eixos na caça.”\
+"Não faz? Então, iniciemos a patrulha. Coletei
+informações mais cedo hoje, portanto podemos
+vasculhar as áreas onde a origem dos rumores tem
+maior probabilidade de estar."\
 
 
 BS BGMStop
@@ -1915,51 +1977,50 @@ FC 2 2 1
 FS 2 1
 WS 2 1
 MD 2
-“Ai agora é pro beco sem iluminaçao ne ? Pra te ser  claro...
-é a regiao e espaço bem ruim , macabro  as fuzéis 
-de  estar em  hora e cantos assim ...”\
+"O próximo lugar é o beco? Aquele lugar não traz
+boas lembranças."\
 
 FC 1 0 7
 FS 1 1
 WS 1 1
 MD 1
-“A expressao da via poe no ar algo dum termo exato
-com chance alta em riscos pra o cerco e o traco real. . O termo " morta e vazia" ..e
-o q a condiz sem furos   nao é? ..  . Entao de base e  pó .. é perfeitamente as bases de moldes pra ----”\
+"É mais preciso dizer que as condições são
+propícias para que seja lá. É um espaço morto da
+cidade, logo é ideal para────"\
 
 FC 1 0 22
 FC 2 2 17
 MD 2
-“Sion? No que  travo nos circuitos de  passo na analise rapida ai , tem as avessas no fato?”\
+"Sion? O que houve, aconteceu alguma coisa?"\
 
 
 MD 1
-“O ranço podre no rastro e aereos escrotos  ... sangue”\
+"Cheiro de sangue."\
 
 FC 2 2 15
 MD 2
-“Eh...?”\
+"Hã......?"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- ... Sion subitamente traz e poe as maos cobrindo na metade dum espasmo o 
-nariz em ato contido , contendo duma face um nojo e o reves , ..  Num lado nela pode e  cre na cabeca em fumacas 
-no espesso e fétido ar q adentra nas narinas a torto ... Ja do meu limite .. nada me bate no fundo 
-nas escamas e no limite d sentido cru...\
+ ...... Sion leva a mão ao rosto, claramente
+contendo a náusea. Para ela o cheiro pode
+parecer fortíssimo, mas eu não sinto nada.\
 
 MD 2
- Por vezes os embates do pretérito de rotas com caldos macabros me puseram as narinas do olfato amortecidsas 
- no ranso do pingo escarlate por ai  mas...\
+ Talvez eu esteja um pouco dessensibilizado a
+esse cheiro......\
 
 FC 1 0 22
 FS 1 1
 WS 1 1
 MD 1
-“Cê nao decifra dum limite dum instuito no vacuo, cê nem sabe do encalço num forjado na via e  a
-base numa cena as tintas . Ai pro seu meio ce se calcou no sangue falso numa 
-bobeza, um simulacro escroto na raca  como a emulacao ,  da cor  das vielas ne--- ”\
+"Você simplesmente consegue distinguir o que é
+falso do que é real. Este é o odor de sangue
+artificial, algo apropriado para esta
+cidade────"\
 
 FS 1 0
 
@@ -1967,14 +2028,13 @@ FS 1 0
 FS 2 1
 WS 2 1
 MD 2
-“Onde diachos teus passos tao  buscando  ir ai pro fundo , Sion !?” \
+"Aonde você vai, Sion!?"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- Corro e avanco em corrida nas marcas d passo em desespero na reacao de Sion .
- Ela poe a peito escancarando no espaco sem ar pro dito beco n  vazio da rua e parede.\
+ Corro atrás de Sion. Ela entra no beco.\
 
 WS 2 0
 GB 42 30 1
@@ -1984,19 +2044,18 @@ FC 2 2 1
 WS 2 1
 FS 2 1
 MD 2
-“Na logica dela e  crua.. bate fundo um reator e duto fedento pra escrotidão dum sangue a pecha ─” \
+"Realmente tem cheiro de sangue───"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2 1
- Nenum arranjo fopdo da rotina nas vias de muros num breu escuro no beco  .. 
- Acho a linha mestre é prum enleio das fofocas  nos rastros e cantos 
- e poe um vazio nos miolos na ideia q se monta com lixo daqui de  toda area \
+ Não há nada de diferente no beco. Talvez seja
+por causa dos rumores sobre este lugar.\
 
 MD 2
- Contudo..na visao interna . ha esbocos sujos nos muros pro fundo num sangue respingado...
- ...se projetanto na via de meus passos no fundo do e --- \
+ Mas a imagem do beco manchado de sangue flutua
+na minha────\
 
 GB 17
 
@@ -2005,43 +2064,40 @@ BP 85
 FC 2 2 15
 FS 2 1
 MD 2
-“────!?”\
+"────!?"\
 
 FC 1 0 22
 FS 1 1
 WS 1 1
 MD 1
-“Quem ta ai!?”\
+"Quem está aí!?"\
 
 MD 2
-“!?”\
+"!?"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2 1
- Algo sorrateiro . 
- Pelo que era  , so fez fugir ao escuro  do 
-beco em  modo bem nulo pra ruido.\
+ Algo rápido. O que quer que estivesse escondido
+nas sombras foge do beco sem fazer som algum.\
 
 MD 2 1
- No reflexo...
- No pular do vento num pulso dos cabellos no relance escuro 
- a fita ia longo pro cha ate . 
- O nivel , um cabelo  vermelhao . longo e balancado ao corpo\
+ Naquele instante, vejo longos cabelos
+esvoaçando no ar. Chegam até a altura das
+costas. Longos, longos cabelos vermelhos.\
 
 MD 2
- As pecas batem, nao sobram os palpistes....
-Sem um pingo d  errado  nao tem   ───\
+ Sem dúvida alguma, aquela é───\
 
 FC 1 0 7
 FS 1 1
 WS 1 1
 MD 1
-“Shiki, no bote de traz dela !” \
+"Shiki, siga-a!"\
 
 MD 2
-“Sim---- ok, vou , vou no encalço!”\
+"C────certo, entendido!"\
 
 FS 1 0
 WS 1 0
@@ -2058,341 +2114,344 @@ FS 2 0
 WS 2 1
 
 MD 2
- A cidade jaz em vacuo com tudo um tumulo ... 
- O que rasga ao ar do asfato é os tombos secos
-no chao calcando das noossas bocas em persecucao atras\
+ A cidade está em silêncio. Apenas nossos passos
+ecoam no ar enquanto a perseguimos.\
 
 
 FC 1 1 11
 FS 1 1
 WS 1 1
 MD 1
-“I... Nii... Irmao......!?”\
+"Ni-Nii-san......!?"\
 
 FC 2 2 15
 FS 2 1
 MD 2
-“Akiha──voce aqui , os contos se desencontram no escuro 
-que rolou?”\
+"Akiha──o que você está fazendo aqui?"\
 
 FC 1 1 5
 MD 1
-“Ta invertendo com forca o jogo da asfalta! A baliza no relogio da noite pr o 
- toque recolher da nossa residencia , foi longe as avessas de hora  pra ti ce 
-desperdiçar num lugar nada com cara nas sombras  , aqui?! ”\
+"Es-essa fala é minha! O horário de recolher já
+passou há muito tempo; o que faz fora da
+mansão!?"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- ...... Akiha desfela trancos com nitidez obvia em 
-seu porte. Com  lixo jogado pros fundos da cama, deceto ? 
-A base fria   nas reacoes dela em sumiu ao po .. .   \
+ ...... Akiha treme visivelmente. Será que está
+escondendo algo? Sua postura fria e serena de
+sempre desapareceu por completo.\
 
 FC 2 2 1
 FS 2 1
 MD 2
-“... Que de via de regras meu caso tem no q? To atras em cacas  
-pro rumorizado caso no foco da cidade... O  teor aser no meu passe 
- nao ta pondo risco no cru. Essa é razao obvia a saciar e fechar de papo  isso ”\
+"...... O que estou fazendo? Estou procurando o
+vampiro dos rumores. Não estou fazendo nada de
+errado, então isso deve bastar como explicação."\
 
 
 FC 1 1 4
 WS 1 1
 FS 1 1
 MD 1
-“Eh... Sim na linha, eh a questao ... é bem aceitvel dadas nos base simples as sua ”\
+"Hã...... sim, essa é...... certamente uma
+explicação fácil de compreender."\
 
 
 MD 2
-“Certo e fchado entao ... Ao repasse no lance, a qual fim tu  desgarrou o seu trajeto pruma breu nesss hrs tardinhas?
-Ta, sei dum engalinhamento q as vias teceram antes e foi engano, porem.... o  rolo 
-d no meio foi qual nas raizes  ?”\
+"Certo, agora é a sua vez...... O que você está
+fazendo fora de casa tão tarde? Sei que foi um
+mal-entendido agora há pouco, mas o que era
+aquilo?"\
 
 MD 1
-“Ah───na real, zero a.... zero com fofocas e ter por q abafar por  mim .. 
-é nulo ao lixo do rol o ... hm......”\
+"Ah───não, eu...... não tenho nada a esconder,
+portanto, nada, ér......"\
 
 MD 2
-“Hm?”\
+"Ér?"\
 
 MD 1
-“O teor foge um aspo ao poe aos moldes pra explica-los ....   
- ai abro mao a nao foca......”
- \
+"É difícil de explicar, portanto prefiro não
+fazê-lo......"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- Akiha repensa num balanco de dedos de reves ao desfecho. 
-  ...... Se eu carimbar os ocios no rolo e foi  pelo q era , q a   
-esguia  cabeludinha   dantes era ela ,  a chance crava de  esconder algo soltao e grande\
+ Akiha mexe nos dedos, inquieta. ...... Não sei
+se era mesmo ela no beco, mas é evidente que
+está escondendo alguma coisa.\
 
 
 FC 2 2 19
 FS 2 1
 MD 2
-“Mas hein . Tem cerco trancado nas trepidasoes em  voce, ja trago
-os  faros ao q nao me cheira bem ... Ok e sussa a via no po pra jogar com lixo entao desabafa...  ..”
- \
+"Ei. Se ficar tão suspeita assim, é óbvio que
+tem alguma coisa acontecendo. Tudo bem, pode
+falar."\
 
 
 FC 1 1 4
 FS 1 1
 WS 1 1
 MD 1
-“────”\
+"────"\
 
 
 FC 1 0 3
 MD 1
-“Shiki, nos estmamos desperdiçando os ocos as mingoas.
- Ela vai de por nas negações e dar sumiços. Piorando as peças , no caso dela
-com  sinal de sob as garras da macula, so apaga do quadro real nos lapsos toda cena e foca
-uma braco oco num enredo as perdas , ja q de traco ela  nao manja com memorais q 
-exponham .”\
+"Shiki, estamos perdendo tempo. Ela não parece
+inclinada a nos contar. E, se estiver possuída,
+talvez não tenha memória disso e não consiga
+responder."\
 
 FC 2 2 15
 MD 2
-“Sion......? O que vc poe no bojo d um papo em dizer q tem tracos na 'macula'  nesss meio  ai ?”\
+"Sion......? O que quer dizer com possuída?"\
 
 BS BGMStop
 
 FS 1 0
 MD 1
-“... Pera, Irmao. Tem uns por de q ao fundo essa garota em tramas tuas aí ?”\
+"...... Espere. Quem é essa mulher, Nii-san?"\
 
 BP 81
 
 FC 2 2 17
 MD 2
-“Quem? Uai────”\
+"Quem? Bem────"\
 
 WS 1 0
 FS 2 0
 MD 2
- Em q eu to no as de me embasar aos focos dela nas respostas,
-um bafo do carmo passa num arfio gelado q varre me do oco pro talo. \
+ Enquanto tento responder, um calafrio me
+percorre a espinha.\
 
 FC 1 1 4
 FS 1 1
 WS 1 1
 MD 1
-“────────”\
+"────────"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- Foge nas minhas analises aos brancos sobre no embaraço esquisito  dela as fugas ali de agorinha 
- porem.. , ela vira seu olhe e chassa duma forma 
-dum rolo pior que dos usos pra min \
+ Não sei o que aconteceu com o nervosismo de
+instantes atrás, mas Akiha me encara com mais
+intensidade do que o normal.\
 
 
 FC 2 2 17
 WS 2 1
 MD 2
-“A-Akiha, e só... ────”\
+"A-Akiha, ela é────"\
 
 
 FC 1 1 9
 WS 1 1
 FS 1 1
 MD 1
-“Sim , e basilar num entedr meu bem nitido, irmao.”\
+"Sim, eu compreendo, Nii-san."\
 
 MD 2
- A via de um M-A-I-O-R mentirao caido! Teus lacos fura nos nós na cara 
-que esbaca ce sem uma virgula de fatos no juizo dum nada ai !\
+ Mentirosa! Você não entendeu nada!\
 
 MD 1
-“É fato cru a ter bases pra o dar os meus creditos pra seu lado ,  irmao. Mas no quadro pro cerco
- e tal  como a prancheta? Da pra uns desvios do luar num meio pruma via tarde, a sós dum rumo 
-com essas guria... E  vc com lixo a napa com esse papel nulo duma desculpa as soltas , onde q o 
-q num reclames em achar por si um cara tido  as avessas e o rídiculo nos cantos sem as 
-bases de negação num lixao na justificação , ou quer ter logica prum embate do papo ai??! ”  \
+"É claro que confio no senhor, Nii-san. Mas o
+que fazer agora? Caminhando tarde da noite na
+companhia de uma garota, não poderá reclamar
+mesmo que seja mal interpretado, não é
+verdade!?"\
 
 MD 2
-“...............”\
+"..............."\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- A Senhora Akiha pos a lances contornando pra uma curva longa,
-num dito com cerco dum termo que jorra pro ralo que , “Escuta la
-um zero em dar os corda pras aboboras caídas . ”  
-  As ameacas nulas com puro embasamento bruto num jogo desse num esbocar nas intimidaçoes\
+ A senhorita Akiha escolhe uma maneira bem
+indireta de dizer "não quero ouvir desculpas".
+Isso é pura intimidação.\
 
 FC 2 2 17
 FS 2 1
 MD 2
-“Nao, ta dando uns tombos nos rastros disso!
- Nesses meio ten uma calhada furos de sentido a dar pra ────”\
+"Não, você entendeu errado! Existe um motivo
+para isso────"\
 
 
 FC 1 0 3
 FS 1 1
 WS 1 1
 MD 1
-“Shiki... nos tracos de laco é seu sangue q se refere 
-em sua  irman, a dita ne?”\
+"Shiki, essa é sua irmã, correto?"\
 
 MD 2
-“S--sim,... Da a peca pra dar espacamento sem ruiir dum barraco ai no tempo . Meu  tranco
-   fincou nuns rolos . ”\
+"Sim, mas fique quieta um instante, por favor.
+Estou meio ocupado."\
 
 MD 1
-“Da para abafar nos sacos por ai de tempo ate q passe esses reveses , mais ao longo . Minhas raias foca pra meter num checap nela
-nos dados  . Assim pondo em via.. segura ela pra acochega - la pro cerco as redias pra mim. Tais acoes com revoltas delas se chocar no pau..   te abro as logicas d e tu po na tora num forçado. ”\
+"Isso pode esperar. Desejo examiná-la, portanto,
+por favor, capture-a. Se ela resistir, pode usar
+a força."\
 
 MD 2
-“Qqq  uuh que────!”\
+"Quêêê────!"\
 
 
 FC 1 1 4
 FS 1 1
 WS 1 1
 MD 1
-“────”\
+"────"\
 
 FC 2 2 11
 FS 2 1
 MD 2
-“O-o que ce ta falando e pondo, Sion! A Akiha nao 
- brinca por rale com essas coisas,  nem diga absurdos duma palhacada de circo 
-dessas nas frentes do perigo aqui!”\
-“Shiki... vc tem de si nas vias totais no claro da logica, q nao trinca base  na posicao p me dar recusas do fim q eu ponho e determino  .”\
- \
+"O-o que você está dizendo, Sion! A Akiha não
+está brincando, então, por favor, não diga
+absurdos desses!"\
+
+
+FC 1 0 6
+FS 1 1
+MD 1
+"Shiki. Você sabe que não tem o direito de me
+recusar."\
 
 MD 2
-“Sim , a cabeca raciona o percalco em fim, no entanto .. a via eh  nula pro ato !!! Mesmo com as promessas de mandar as torras
-de volts nos blocos mentais  ai , no zero nas margens vou pocar um encalço pra ela!!!   ”\
+"Sim, eu sei, mas não posso! Mesmo que você
+frite o meu cérebro, eu não posso fazer isso com
+ela!"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- E a proporcao e margem nos calculos dum troco q a Akiah ta arranjr pra me chancar vai pro escopo....  vai prum nivel
-muito,  muito mais asneira p pior pra la dos caldos num rolo de deitar na cova. .....! \
+ E o que a Akiha vai fazer comigo será muito,
+muito pior......!\
 
 FC 1 0 6
 FS 1 1
 WS 1 1
 MD 1
-“... Certo. Sem  jeitos outros de remediar nas  negacoes futeis .  Nas regras obvias de te pautar numa exibição forçada dum ato 
-com vias claras em prova, e ver como do pé do laco tu ta em cordas ... ”\
+"...... Não há remédio. Bem, certamente preciso
+demonstrar-lhe como as coisas funcionam ao menos
+uma vez."\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- Sion destrava prum tique  dum  dedo em comando .  
- Aí num susto da corda, 
- o  corpo  inteiro no laco ta armando passo do rumo as  voltas por si só ao vazio dum nada ......?\
+ Sion move levemente o dedo. E então, meu corpo
+começa a se mexer sozinho......?\
 
 
 FC 2 2 11
 FS 2 1
 WS 2 1
 MD 2
-“Eh────Queeee!?”\
+"Hã────Hããã!?"\
 
 FS 1 1
 WS 1 1
 MD 1
-“Faltou no pe q eu reparei numa expliccao q o  Etherlite 
-trazia nos nervos de seus canais  a conexao por pontes pra mim? Essa e do que e no topo o real o proposito  de via final dele prum traco.”\
+"Não disse que a Etherlite está conectada aos
+seus nervos? Este é o propósito original dela."\
 
 
 FC 2 2 13
 MD 2
-“Uwaaa, sua desvarida noia, ppppaaaaaaaaarrrrrrrrrrreem !! . . . . Iss.  esse controle é um furo pra quebrar 
-toda linha sobre por base e  direitos  humanos no meio ...! Tem um pingo ai 
-nessas tripas sádicas  que exala no esdruxulo gozo de humilhar outros prum lixo ..   Nao encerra aq num nada  as contas. 
-tu ta nas pendencias num acerto por mim, ouviu bem ... suaa... doooiiiiddiaaaaaaaaa   ... !!!!!”\
+"Aaaah, sua idiota, paaaaraaa! Isso, isso é
+violação dos direitos humanos, é crueldade, você
+gosta de fazer isso com os outros? Não pense que
+isso vai ficar assim, sua idioooootaaaaa!!!!!"\
 
 
 FC 1 0 5
 MD 1
-“... Maravilha dum deleite. Tenho no folego  pra dizer asneiras tuas , o folego q a  mim isenta as as
- culpas . Agradeco pelo suporte a causa de sua total e devota subimissao na via ..  Shiki.”\
- \
+"...... Maravilha. Graças aos seus insultos, não
+sinto culpa alguma. Obrigada pela ajuda, Shiki."\
 
 
 FC 2 2 11
 MD 2
-“Waaahh────! Zero a opcão prum embate!! E zero num erro ..!! Me destrava pra uns ultimos  segundos, a margens da desculpas !!!!”\
+"Aaaah────! De jeito nenhum, de jeito nenhum! Me
+dá outra chance!"\
 
 MD 1
-“Recuso . A asnesia em vomitar xingos as pencas pro meus atos  novamente me botaria pruma  trancosoa sem 
-estar placia numa calma basal pra um rumo sereno  ate o ponto final num limite   ”\
+"Recuso. Se tornar a me insultar dessa maneira,
+não creio que conseguiria manter a calma para
+continuar."\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- A  corda no dedo puxao a Sion  trinca em dar balanco dinovo . 
-  Com controle na pranchenta , a mente so assite na arquibancada pra o Tohno Shiki poe se  pra fora num armar no pe do chao de rua.. e  saca em empunho a faca  de bolso q teem  nas cavas . \
+ Os dedos de Sion se movem outra vez.
+Completamente controlado, Tohno Shiki empunha
+sua faca.\
 
 
 FC 2 2 13
 FS 2 1
 WS 2 1
 MD 2
-“Gyaaaa────! Nao! So quebra essas amarras ae e nao faca de lixo da rua num peao forçado pro erro  !”\
+"Aaaah────! Não me faça fazer isso!"\
 
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
-  A mente chora em plenos berros nas cordinhas vocais dum teatro torto na noite ...
-   Akiah────\
+ Eu grito. Akiha───\
 
 
 FC 1 1 12
 FS 1 1
 WS 1 1
 MD 1
-“────”\
+"────"\
 
 MD 2
- ...... Nos arranjos esdrúxulos , as raizes vivas de escarlate voando de rebote p tras no rosto dela balançam no ceu ..... ela sorri a rir dum espasmo ... sem nada na via pro medo .. .
-sem destemir nada a espreita . \
+ ...... Com os cabelos vermelhos esvoaçando, ela
+sorri destemidamente.\
 
 MD 2
- ...... A via do q reage aí ta focado... ao termo do odio puro no apice e  na furia extrema  . 
- Um rancor e fúria sem calculos pro incacreditavl..   \
+ ...... Isso é fúria. Uma fúria inacreditável.\
 
 MD 2
- A proporca do estrago de erro pruma figura de peche q era pr aSenhora das Vias akiha  de   toma-la sem recusar aos desmandos pra por 
-peças  e arranjos pra capturar ou dar de prender a dita cuja, pela "peao" ali impura dela Sion ... é incalculavel do escroto a peja...\
+ É uma ofensa grave à senhorita Akiha eu não
+recusar a ordem de Sion para capturá-la.\
 
 FC 1 1 12
 FS 1 1
 WS 1 1
 MD 1
-“... Oh...?  Eu tou num ponto cego , zerada do escopo dos pormenores  na questao num fundo ai , do enredo , sem tracos pras detalhes d nexo.. porem ... ...”\
+"...... Ora? Não conheço todos os detalhes,
+mas..."\
 
 MD 2
- ...... Ah caramba ! , abre so a janela d uns min e do espaco de um tiquinho de brechas no seu tranco q eu so ponho explicacões claras.. de ponta .\
- \
+ ...... Ah, por favor, só me deixe explicar
+tudo.\
 
 FC 1 1 12
 FS 1 1
 WS 1 1
 MD 1
-“As linhas cruzam onde as  bases dos arranjso tao gritanao o desespero porq tu tais nas vias prum  necesstio dum choque grosso prum bruto
- despertar da cabeça pra acordada na calhada ai , heim ... ,Irmaozinho e tal   ”\
+"Parece que precisa urgentemente de um choque de
+realidade, Nii-san."\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
-   Akiha num tranco so arrebenta os estalos trincando   das juntas por cruzir em osso e dedo nas maos pro abate ... . .   
-   P... puta me.. a dita fala de choque nao se condensa no ato basilar do termo pro  despertar dum nada...isso a  furia dela decerto e ... é pautada num macabro Castigooooooooooooo~~~~~~!!!!! \
+ Akiha estala os dedos. Isso, isso não é um
+choque de realidade, é um castigo~~~!\
 
 FS 1 0
 WS 1 0

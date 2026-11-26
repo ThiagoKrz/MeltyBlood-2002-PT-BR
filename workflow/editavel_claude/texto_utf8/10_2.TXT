@@ -64,9 +64,9 @@ FC 2 2 17
 FS 2 1
 WS 2 1
 MD 2
-“...... I managed to escape ahead of them, but I
-wonder if Akiha and Sion are going to be
-okay...... what is this killing aura......!?”\
+"...... Consegui escapar na frente delas, mas
+será que a Akiha e a Sion vão ficar bem......
+que aura assassina é essa......?!"\
 
 
 
@@ -74,7 +74,7 @@ FC 1 4 3
 FS 1 1
 WS 1 1
 MD 1
-“Eiii, administering anesthesia.”\
+"Iaaah, aplicando anestesia."\
 
 FS 1 0
 WS 1 0
@@ -91,40 +91,41 @@ FC 2 2 15
 FS 2 1
 WS 2 1
 MD 2
-“Uwaa, that was close!”\
+"Uaaah, essa foi por pouco!"\
 
 
 FC 1 4 2
 FS 1 1
 WS 1 1
 MD 1
-“Oh no, you escaped...... You were right in front
-of me, but I failed. It’s a little embarrassing.”
+"Ah, não, você escapou...... Estava bem na
+minha frente, mas eu falhei. É um pouco
+constrangedor."
  \
 
 
 FC 2 2 25
 MD 2
-“...... Kohaku-san, that isn’t what you should be
-embarrassed about.”\
+"...... Kohaku-san, não é com isso que você
+deveria ficar constrangida."\
 
 
 FC 1 4 0
 MD 1
-“Oh, now what? Since I have been caught like this,
-I just have to give an even stronger injection?”
+"Oh, e agora? Já que fui pega assim, só me
+resta aplicar uma injeção ainda mais forte?"
  \
 
 
 FC 2 2 15
 MD 2
-“Uh, no, that’s not it either.”\
+"Ér, não, também não é isso."\
 
 
 FC 1 4 3
 MD 1
-“Um, sorry, Shiki-san. This will hurt a little
-bit, so please bear with it......!”\
+"Hum, desculpe, Shiki-san. Isto vai doer um
+pouquinho, então aguente firme, por favor......!"\
 
 FS 1 0 4
 WS 1 0
@@ -132,7 +133,7 @@ WS 1 0
 
 FC 2 2 11
 MD 2
-“Hey! Please stop it with the needle attacks!”\
+"Ei! Por favor, pare com esses ataques de agulha!"\
 
 FS 1 0
 WS 1 0

@@ -54,25 +54,25 @@ FC 1 5 2
 FS 1 1
 WS 1 1
 MD 1
-“Eh───Huh?───”\
+"Hã─── Quê?───"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 WS 2 1
 MD 2
- With a start, the ball of energy that was
-Miyako-chan freezes.\
+ Com um sobressalto, o poço de energia que era
+Miyako-chan paralisa.\
 
 FC 2 2 15
 MD 2
-“Miyako-chan───!?”\
+"Miyako-chan───?!"\
 
 
 FS 1 1
 WS 1 1
 MD 1
-“────────”\
+"────────"\
 
 FS 1 0
 WS 1 0
@@ -93,82 +93,83 @@ WS 1 0
 FS 2 0
 WS 2 1
 MD 2
- She falls to her knees.
- At the same time, a black haze disperses from her
-body.\
+ Ela cai de joelhos.
+ Ao mesmo tempo, uma névoa negra se dissipa do
+corpo dela.\
 
 
 FC 2 2 15
 FS 2 1
 MD 2
-“...... Was that the vampire Tatari? ...... My
-headache is gone now. Maybe it’s case closed?”\
+"...... Aquilo era o vampiro TATARI? ...... Minha
+dor de cabeça passou agora. Será que o caso tá
+encerrado?"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- ...... Isn’t it?
- Has she lost consciousness? She’s just sitting
-there.\
+ ...... Não está?
+ Será que ela perdeu a consciência? Está só
+sentada ali.\
 
 MD 2
- I don’t really want to see what’s around me.
-Behind me is the lobby destroyed by G-Akiha, Akiha
-lying on the ground, and the wall ornament
-Kohaku-san.\
+ Não tenho muita vontade de olhar em volta.
+ Atrás de mim está o saguão destruído pela
+G-Akiha, a Akiha caída no chão e o enfeite de
+parede Kohaku-san.\
 
 
 FS 1 1
 WS 1 1
 MD 1
-“────Ah.”\
+"────Ah."\
 
 FC 2 2 19
 FS 2 1
 MD 2
-“Oh, Miyako-chan. Are you awake?”\
+"Ah, Miyako-chan. Você acordou?"\
 
 
 FC 1 5 0
 WS 1 1
 FS 1 1
 MD 1
-“────────”\
+"────────"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- Her mind may be a little fuzzy, as she just
-stares at her hands.
- ...... And a few minutes pass.\
+ A mente dela talvez esteja um pouco confusa,
+pois ela apenas encara as próprias mãos.
+ ...... E alguns minutos se passam.\
 
 FC 1 5 0
 FS 1 1
 WS 1 1
 MD 1
-“──────I was beat up by Onii-chan.”\
+"──────Eu apanhei do Onii-chan."\
 
 FC 2 2 11
 FS 2 1
 MD 2
-“Uh───well, I couldn’t help it. Your attacks were
-so amazing I couldn’t even hold back......”\
+"Ér─── Bem, não teve jeito. Seus ataques eram tão
+incríveis que eu nem pude me segurar......"\
 
 
 FC 1 5 0
 FS 1 1
 WS 1 1
 MD 1
-“─────────────────────
+"─────────────────────
 ──────────────────────
 ──────────────────────
-──────────────────────”\
+──────────────────────"\
 
 FC 1 5 3
 MD 1
-“..................!”\
+"..................!"\
 
 //（ダッシュ消し）
 FS 1 0
@@ -178,13 +179,13 @@ FC 2 2 11
 FS 2 1
 WS 2 1
 MD 2
-“Hey, Miyako-chan, where are you going......!?”\
+"Ei, Miyako-chan, aonde você vai......?!"\
 
 FC 1 5 3
 FS 1 1
 WS 1 1
 MD 1
-“I was beat up by Onii-chanーーーーー!!!!!”\
+"Eu apanhei do Onii-chaaaan!!!!!"\
 
 ///（都古シヤッター消し）
 FS 1 0 4
@@ -194,126 +195,127 @@ FC 2 2 17
 FS 2 1
 WS 2 1
 MD 2
-“...... She ran away.”\
+"...... Ela fugiu."\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- Miyako-chan ran away while trying to hold back
-her tears. ...... She’s still just a kid, after
-all.\
+ Miyako-chan saiu correndo tentando segurar as
+lágrimas. ...... Ela ainda é só uma criança,
+afinal.\
 
 FC 2 2 15
 FS 2 1
 MD 2
-“...... No way.  If I had held back, I would’ve
-joined Kohaku-san on the wall.”\
+"...... Sem chance. Se eu tivesse me segurado,
+teria ido parar na parede junto com a Kohaku-san."\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- Yeah. It’s better just to think this is the best
-result.\
+ Pois é. Melhor pensar que este foi o melhor
+resultado possível.\
 
 FC 2 2 21
 FS 2 1
 MD 2
-“More importantly, what do I do about this
-disaster?”\
+"Mais importante, o que eu faço com esse
+desastre?"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- Akiha probably doesn’t need any first aid. And as
-for Kohaku-san on the wall ...... maybe this will
-help her reflect on her actions.
- All that’s left is......\
+ A Akiha provavelmente não precisa de primeiros
+socorros. E quanto à Kohaku-san na parede......
+talvez isso a ajude a refletir sobre seus atos.
+ Tudo o que resta é......\
 
 
 FC 1 0 24
 FS 1 1
 WS 1 1
 MD 1
-“...... Shiki. What do we do about this disaster?”
+"...... Shiki. O que faremos com este desastre?"
  \
 
 
 FC 2 2 17
 FS 2 1
 MD 2
-“Oh, you’re awake, Sion? That’s good, it just
-ended. Akiha is back to normal and Kohaku-san...
-well, she’s like that.”\
+"Ah, acordou, Sion? Que bom, acabou de terminar.
+A Akiha voltou ao normal e a Kohaku-san... bem,
+ela está daquele jeito."\
 
 
 FC 1 0 20
 MD 1
-“...... I see. Then it was not a dream after
-all...... Yes, it is said the Night of Tatari is a
-nightmare, but it was quite the extraordinary
-nightmare.”\
+"...... Entendo. Então não era um sonho, afinal
+...... Sim, dizem que a Noite do TATARI é um
+pesadelo, mas este foi um pesadelo realmente
+extraordinário."\
 
 MD 2
-“I feel the same way. Hey, Sion. Is Kohaku-san
-okay now?”\
+"Eu sinto o mesmo. Ei, Sion. A Kohaku-san já está
+bem agora?"\
 
 
 FC 1 0 7
 MD 1
-“Yes, she is no longer acting as Tatari’s antenna.
-In the first place, she was only a receiver, as a
-third party believing she was a witch was
-necessary.\
+"Sim, ela não está mais agindo como antena do
+TATARI. Em primeiro lugar, ela era apenas uma
+receptora, pois era necessário que um terceiro
+acreditasse que ela era uma bruxa.\
 
 MD 1
- Because this third party believed Kohaku was an
-incredible plotter and inventor, she received all
-those mysterious abilities.\
+ Porque esse terceiro acreditava que Kohaku era
+uma grande conspiradora e inventora, ela recebeu
+todas aquelas habilidades misteriosas.\
 
 MD 1
- It seems that third party is no longer here.
-...... Unfortunately, Tatari will no longer occur
-in this town.”\
+ Parece que esse terceiro não está mais aqui.
+ ...... Infelizmente, o TATARI não ocorrerá mais
+nesta cidade."\
 
 FC 2 2 1
 FS 2 1
 MD 2
-“??? Unfortunately? What do you mean,
-unfortunately?”\
+"??? Infelizmente? Como assim, infelizmente?"\
 
 FC 1 0 5
 MD 1
-“I meant for me...... With Tatari gone, I cannot
-gain any results. I have no more reason to stay in
-town.”\
+"Para mim, quero dizer...... Com o
+desaparecimento do TATARI, não posso obter
+resultado algum. Não tenho mais motivo para
+permanecer nesta cidade."\
 
 FC 1 0 3
 MD 1
-“Shiki, I have removed the Etherlite from you.
- With this, we are no longer connected.
- Let us say goodbye.”\
+"Shiki, eu removi o Etherlite de você.
+ Com isto, não estamos mais conectados.
+ Vamos nos despedir."\
 
 FC 2 2 17
 FS 2 1
 MD 2
-“Eh───but Sion, you still have to fulfill your
-goals, right?”\
+"Hã─── Mas, Sion, você ainda precisa cumprir o
+seu objetivo, não precisa?"\
 
 FC 1 0 6
 FS 1 1
 MD 1
-“It is not a matter of fulfilling, as I am now no
-longer able to fulfill them.\
+"Não é uma questão de cumprir, pois agora não
+tenho mais meios de cumpri-lo.\
 
 
 MD 1
- ...... It is meaningless to say I am unsatisfied.
- Time is precious, so I must be going.
- Even if it was only for a short time, I thank you
-for your help.”\
+ ...... Não há sentido em dizer que estou
+insatisfeita.
+ O tempo é precioso, portanto preciso ir.
+ Mesmo que tenha sido por pouco tempo, agradeço
+por sua ajuda."\
 
 ///（シオンシャッター消し）
 FC 2 2 11
@@ -321,77 +323,75 @@ FS 1 0 4
 WS 1 0
 FS 2 1
 MD 2
-“Eh────wait, Sion!”\
+"Hã──── Espera, Sion!"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- Sion does not stop.
- Along with the enigmas of this summer, she
-disappears without anything being brought to
-light.\
+ Sion não para.
+ Junto com os enigmas deste verão, ela desaparece
+sem que nada tenha vindo à tona.\
 
 FC 2 2 17
 FS 2 1
 MD 2
-“...... It’s a shame, but if she says she has no
-business here...”\
+"...... É uma pena, mas se ela diz que não tem
+mais nada pra fazer aqui..."\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- I see the girl off that I spent only a short time
-with.
- And, behind me,\
+ Observo partir a garota com quem passei tão
+pouco tempo.
+ E, atrás de mim,\
 
 WS 2 0
 
 WS 1 1
 MD 1
-“Uuu...... God of the Spear is no exaggeration
+"Uuu...... Deus da Lança não é exagero
 ..............................................
-.......... Li Shu Wen, you are so strong......”\
+.......... Li Shuwen, você é tão forte......"\
 
 WS 2 1
 MD 2
-“...... Kohaku, get rid of that drug...... no, it
-is destructive...... the problem is actually the
-shortness of duration......”\
+"...... Kohaku, livre-se dessa droga...... Não,
+ela é destrutiva...... o problema, na verdade, é
+a curta duração......"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- The two of them hold a conversation as they talk
-in their sleep in the ruins of the lobby.\
+ As duas mantêm uma conversa falando dormindo em
+meio às ruínas do saguão.\
 
 FC 2 2 7
 FS 2 1
 MD 2
-“...... What a horrible nightmare.”\
+"...... Que pesadelo horrível."\
 
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- It’s quite alright if I leave the two of them
-alone.\
+ Não tem problema nenhum deixar as duas aí.\
 
 MD 2
- What I need to worry about is apologizing to
-Miyako-chan who left in tears.
- Come to think of it, where is Hisui?\
+ O que me preocupa é pedir desculpas para a
+Miyako-chan, que foi embora chorando.
+ Pensando bem, onde está a Hisui?\
 WS 2 0
 GB 42
 
 WS 2 1
 MD 2
- In any case,
- this too is
- a midsummer night’s dream─────\
+ De qualquer forma,
+ isso também é
+ um sonho de uma noite de verão─────\
 
 FS 1 0
 WS 1 0

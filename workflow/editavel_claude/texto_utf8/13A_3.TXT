@@ -51,12 +51,12 @@ EF 1 0 15
 
 WS 2 1
 MD 2
-“........................”\
+"........................"\
 
 
 WS 1 1
 MD 1
-“────────”\
+"────────"\
 
 FS 1 0
 WS 1 0
@@ -72,142 +72,103 @@ FC 1 0 24
 FS 1 1
 WS 1 1
 MD 1
-“────Ack......! Ahh, ah, agh......!”\
+"────Agh......! Ahh, ah, ugh......!"\
 
 MD 1
-“Ah, aghh───......!
- Ahh, ah...... I, I am, alive───?”\
+"Ah, aghh───......! Ahh, ah...... Eu, eu estou, viva───?"\
 
 FC 2 2 6
 FS 2 1
 WS 2 1
 MD 2
-“........................”\
+"........................"\
 
 
 FC 1 0 16
 MD 1
-“...... Why......? How come...... you didn’t
-finish...... me off, Shiki......?”\
+"...... Por quê......? Por que...... você não me...... eliminou, Shiki......?"\
 
 MD 2
-“I was just defeating you because you attacked me.
-Since you’ve calmed down, there’s no reason to do
-any more.”\
+"Eu só estava te derrotando porque você me atacou. Já que você se acalmou, não há motivo para fazer mais nada."\
 
 
 FC 1 0 21
 MD 1
-“That’s foolish......! A vampire’s body is
-different from a human’s!
- I will recover soon from these light wounds.\
+"Isso é tolice......! O corpo de uma vampira é diferente do de um humano! Logo me recuperarei destes ferimentos leves.\
 
 MD 1
- You have to completely end the life of a vampire
-to make it powerless.
- You know that much already......!”\
+ Você precisa encerrar completamente a vida de um vampiro para deixá-lo impotente. Você já sabe muito bem disso......!"\
 
 
 MD 2
-“────────”\
+"────────"\
 
 MD 1
-“Shiki, hurry and finish me......!
- Once I can move again, I will attack you.
- So before that happens, hurry──”\
+"Shiki, apresse-se e acabe comigo......! Assim que eu puder me mover novamente, vou atacá-lo. Portanto, antes que isso aconteça, depressa──"\
 
 
 FC 2 2 8
 MD 2
-“───Shut up!
- Stop saying such selfish things, you stupid
-idiot......!”\
+"───Cale a boca! Pare de dizer coisas tão egoístas, sua idiota......!"\
 
 
 FC 1 0 12
 MD 1
-“Eh, Shiki......?”\
+"Hã, Shiki......?"\
 
 FC 2 2 10
 MD 2
-“So before that happens, hurry? What do you mean,
-hurry? Hurry and do what? You want me to kill you?
-You’re saying it’s better to kill you because you
-are a vampire?\
+"Antes que isso aconteça, depressa? Como assim, depressa? Depressa para fazer o quê? Quer que eu te mate? Está dizendo que é melhor te matar só porque você é uma vampira?\
 
 MD 2
- What is this?────you’re telling me I have to kill
-another crying person......!!”\
+ O que é isso?────está me dizendo que eu tenho que matar mais uma pessoa chorando......!!"\
 
 FC 1 0 16
 MD 1
-“Ah────”\
+"Ah────"\
 
 FC 2 2 6
 MD 2
-“I refuse. Who could do that?
- I won’t do it again.
- As long as you are you, I will never finish you
-off────!”\
+"Eu me recuso. Quem conseguiria fazer uma coisa dessas? Não vou fazer isso de novo. Enquanto você ainda for você, eu nunca vou acabar com você────!"\
 
 FC 1 0 16
 MD 1
-“───No, that’s wrong, Shiki. I am not asking you
-to save me like that girl. Just, before I become a
-vampire I want you to────”\
+"───Não, está errado, Shiki. Não estou pedindo que me salve como aquela garota. Apenas, antes que eu me torne uma vampira, quero que você────"\
 
 FC 2 2 8
 MD 2
-“That’s the same thing! And don’t speak so
-casually about Yumizuka. You and her are
-different. Yumizuka really could not live without
-human blood.\
+"É a mesma coisa! E não fale da Yumizuka assim com tanta facilidade. Você e ela são diferentes. A Yumizuka realmente não conseguia viver sem sangue humano.\
 
 MD 2
- But you are different, Sion.
- You haven’t drank blood this whole time. And you
-haven’t fully transformed, right?\
+ Mas você é diferente, Sion. Você não bebeu sangue esse tempo todo. E não se transformou por completo, certo?\
 
 MD 2
- So what is this? Wasn’t...... wasn’t it your goal
-to cure those who became vampires, Sion......!!??”
- \
+ Então que história é essa? Não era...... não era o seu objetivo curar quem se tornou vampiro, Sion......!!??"\
 
 
 FC 1 0 12
 MD 1
-“────────────────”\
+"────────────────"\
 
 MD 2
-“But now you’re saying you just want blood!?
- Endure it!
- You’ve endured it until now, so why are you being
-a pushover!?”\
+"E agora você vem dizer que só quer sangue?! Aguenta firme! Você aguentou até agora, então por que está desistindo fácil assim?!"\
 
 
 FC 1 0 21
 MD 1
-“Wha...... pushover? That is entirely
-baseless......! You don’t even know what it feels
-like to have this burning impulse inside
-you......!”\
+"O qu...... desistindo fácil?! Isso é totalmente infundado......! Você nem imagina como é sentir este impulso ardente queimando por dentro......!"\
 
 FC 2 2 6
 MD 2 1
-“Yeah!? Then I’ll just stay with you until you
-calm down. ...... Look, if you drink blood your
-wounds will heal, right? Then bring it.\
+"Ah, é?! Então eu vou ficar aqui com você até você se acalmar. ...... Olha, se você beber sangue seus ferimentos curam, não é? Então pode vir.\
 
 MD 2
- I’ll beat you down over and over until you calm
-down......!”\
+ Eu te derrubo quantas vezes precisar até você se acalmar......!"\
 
 
 FC 1 0 21
 MD 1
-“......!
- You, you...... brought this on yourself......!”
- \
+"......! Você, você...... pediu por isso......!"\
 FS 1 0
 WS 1 0
 FS 2 0
@@ -230,117 +191,89 @@ FC 1 0 24
 FS 1 1
 WS 1 1
 MD 1
-“Ah...... ahhh, ahh, hahh, what, what kind of
-monster are you────”\
+"Ah...... ahhh, ahh, haa, que... que tipo de monstro é você────"\
 
 
 FC 2 2 27
 FS 2 1
 WS 2 1
 MD 2
-“Hah───you think you can get me swinging like
-that?───after only the fourth round your movements
-have gotten pretty sloppy.”\
+"Hah───acha mesmo que vai me acertar golpeando desse jeito?───depois de só quatro rounds seus movimentos já ficaram bem desleixados."\
 
 FC 1 0 21
 MD 1
-“Kk───that’s, not true───I am, calmly, predicting,
-your moves───”\
+"Ghh───isso, não é verdade───eu estou, prevendo, calmamente, os seus movimentos───"\
 
 
 MD 2
-“Considering, you haven’t, even, used, your,
-thread, or your, gun, Sion.”\
+"Considerando, que você nem, chegou a usar, seus fios, ou a sua, arma, Sion."\
 
 
 MD 1
-“Th-that, is, a lie───I, definitely...”\
+"I-isso, é, mentira───eu, com certeza..."\
 
 MD 2
-“No, you haven’t. I never thought, I would be in
-such a, kid-fight, at this age.\
+"Não, não usou. Eu nunca pensei, que fosse entrar, numa briga de criança dessas, nessa idade.\
 
 MD 2
- ───But, that’s a little dirty. Your swelling will
-soon, heal───No, you’ll be fine, incompetent as
-you are. You’re, finally, average as a, vampire.”
- \
+ ───Mas, isso é meio golpe baixo. Esse inchaço logo, vai curar───Não, você vai ficar bem, incompetente do jeito que é. Você está, finalmente, na média como, vampira."\
 
 
 MD 1
-“Of, course. I was only, bitten, by the
-phenomenon, Tatari, an imperfect vampire. Once I,
-drink blood, I will be a, full vampire.”\
+"É, claro. Eu só fui, mordida, pelo fenômeno, TATARI, uma vampira imperfeita. Assim que eu, beber sangue, serei uma, vampira completa."\
 
 MD 2
-“Oh...... well? How about, round eight?”\
+"Ah...... é mesmo? Que tal, o oitavo round?"\
 
 MD 1
-“No. My body, won’t move.”\
+"Não. Meu corpo, não se mexe."\
 
 MD 2
-“What’s this? You’re better off than I am.”\
+"Como assim? Você está bem melhor do que eu."\
 
 MD 1
-“But, it is mental. Your evading, of all my
-attacks, makes me so, tired.”\
+"Mas, é mental. Você se esquivar, de todos os meus, ataques, me deixa exausta."\
 
 MD 2
-“───So.
- Have you calmed down, Sion?”\
+"───E então. Já se acalmou, Sion?"\
 
 FC 1 0 23
 MD 1
-“...... Yes. I am able to do something about this
-desire to want you. But right now, I can’t help
-but hate you.”\
+"...... Sim. Consigo lidar com este desejo de querer você. Mas agora mesmo, não consigo evitar odiar você."\
 
 MD 2
-“...... Hey. Isn’t that replacing one problem with
-another?”\
+"...... Ei. Isso não é trocar um problema por outro?"\
 
 MD 1
-“Yes. Until I slug you at least once, I can’t calm
-down.
- You’re the guy────who made me have this crazy
-temper tantrum.”\
+"Sim. Enquanto eu não te acertar pelo menos um soco na cara, não vou conseguir me acalmar. Foi você────quem me fez dar esse chilique absurdo."\
 
 FC 2 2 16
 MD 2
-“Sion. Your speech is... a little scary.”\
+"Sion. Esse seu jeito de falar... dá um pouco de medo."\
 
 MD 1
-“That is also your fault. You always speak so
-crudely, so you transferred all this slang to me.
- Ah, you really───did transfer all this.”\
+"A culpa disso também é sua. Você sempre fala de um jeito tão grosseiro que acabou me passando todas essas gírias. Ah, você realmente───me contagiou com isso."\
 
 MD 2
-“Transfer? Transfer what?”\
+"Contagiei? Contagiei com o quê?"\
 
 MD 1
-“Ah, who knows. ───Anyway, let’s rest. Neither you
-nor I can move very well.”\
+"Ah, quem sabe. ───De qualquer modo, vamos descansar. Nem você nem eu conseguimos nos mover direito."\
 
 MD 2
-“Yeah, that sounds good───wait. Once you heal
-again, you can’t attack me. If you still want to
-suck blood, we have to fight right now.”\
+"É, parece uma boa───espera. Quando você se curar de novo, não pode me atacar. Se ainda quiser sugar sangue, a gente tem que lutar agora."\
 
 MD 1
-“───No, I give up.
- No matter what, I cannot attack you.\
+"───Não, eu desisto. Aconteça o que acontecer, não consigo atacar você.\
 
 MD 1
- ...... But, I still want to drink your blood and
-only yours. I will not attack anyone else.
-...... Because you won against me.”\
+ ...... Contudo, ainda quero beber o seu sangue, e somente o seu. Não atacarei mais ninguém. ...... Porque você venceu contra mim."\
 
 MD 2
-“? I don’t get it, but, whatever. Let’s just get a
-little────”\
+"? Não entendi, mas tanto faz. Vamos só descansar um pouco────"\
 
 MD 1
-“Yes. Let us both, catch our breaths.”\
+"Sim. Vamos ambos recuperar o fôlego."\
 
 FS 1 0 1
 WS 1 0
@@ -361,9 +294,7 @@ BP 83
 WS 2 1
 FS 2 0
 MD 2
- When I wake, the sun has already risen.
- The place where we first met becomes the place
-where we part.\
+ Quando acordo, o Sol já nasceu. O lugar onde nos conhecemos torna-se o lugar onde nos separamos.\
 
 
 FC 1 2 1
@@ -372,246 +303,197 @@ WS 1 1
 FS 2 0
 WS 2 0
 MD 1
-“Are you really okay now, Sion?”\
+"Você está mesmo bem agora, Sion?"\
 
 
 FC 2 0 1
 WS 2 1
 FS 2 1
 MD 2
-“Yes. The vampiric impulse will not go away, but
-it is at a bearable level. It is simply like
-fasting.”\
+"Sim. O impulso vampírico não irá desaparecer, mas está em um nível suportável. É simplesmente como fazer jejum."\
 
 FC 1 2 15
 MD 1
-“.....................”\
+"....................."\
 
 
 MD 2
-“You do not need to worry. Is not curing vampirism
-my goal? First I have to discover a way to drink
-blood without advancing the transformation into a
-vampire.\
+"Você não precisa se preocupar. Curar o vampirismo não é o meu objetivo? Primeiro, preciso descobrir uma maneira de ingerir sangue sem avançar a transformação em vampiro.\
 
 MD 2
- Then, your relative could take in artificial
-blood and still maintain herself.”\
+ Então, a sua parente poderia ingerir sangue artificial e ainda assim se manter estável."\
 
 
 FC 1 2 17
 MD 1
-“Eh───my relative? You mean Akiha?”\
+"Hã───minha parente? Você quer dizer a Akiha?"\
 
 MD 2
-“Yes. I pulled her data from you. ...... I am
-interested in the vampires of Japan, but I will
-let it be.\
+"Sim. Extraí os dados dela de você. ...... Tenho interesse nos vampiros do Japão, mas vou deixar isso de lado.\
 
 MD 2
- I am sure things would turn out like before if I
-did not.”\
+ Tenho certeza de que as coisas terminariam como antes se eu não o fizesse."\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- Yes, I want to avoid that.
- I don’t ever want to do that childish, unskilled,
-wild fighting again.\
+ Sim, quero evitar isso. Nunca mais quero entrar naquela briga infantil, desajeitada e selvagem novamente.\
 
 MD 2
- ...... Yes, never again would be good enough.
- As long as it remains unique, I will not be able
-to forget it easily.\
+ ...... Sim, nunca mais já seria o suficiente. Enquanto permanecer única, não serei capaz de esquecê-la facilmente.\
 
 
 FC 2 0 1
 WS 2 1
 FS 2 1
 MD 2
-“───Well then, Shiki.
- If it is not said, it seems things will drag on.”
- \
+"───Pois bem, Shiki. Se não for dito, parece que as coisas vão se arrastar."\
 
 
 FC 1 2 19
 FS 1 1
 WS 1 1
 MD 1
-“Yeah. So, should I say it?”\
+"É. Então, eu devo dizer?"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- I shake my head “no”.
- This is my story.
- So it falls upon me to lower the curtain.\
+ Balanço a cabeça em um "não". Esta é a minha história. Portanto, cabe a mim fechar as cortinas.\
 
 FC 2 0 4
 FS 2 1
 WS 2 1
 MD 2
-“Shiki.
- Now that Tatari is gone from this town, our work
-is over.
- I am grateful for all of your help.”\
+"Shiki. Agora que TATARI desapareceu desta cidade, nosso trabalho terminou. Sou grata por toda a sua ajuda."\
 
 
 FC 1 2 3
 FS 1 1
 WS 1 1
 MD 1
-“Same here. But in the end, all I did was just
-stay with you.”\
+"Igualmente. Mas, no fim, tudo o que eu fiz foi ficar ao seu lado."\
 
 
 MD 2
-“Is that so? Did you not find me before?”\
+"É mesmo? Você não me encontrou antes?"\
 
 FC 1 2 4
 MD 1
-“Hm...... I wonder. I thought you maybe forgot
-after being in shock.”\
+"Hum...... Será? Achei que talvez você tivesse esquecido por causa do choque."\
 
 FC 2 0 16
 MD 2
-“R-really? Then, let’s just leave that aside.”\
+"S-sério? Então, vamos apenas deixar isso de lado."\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- Remembering that dream, the vampiric impulse
-rises up in me.
- I look away and force it down.\
+ Ao recordar aquele sonho, o impulso vampírico desperta em mim. Desvio o olhar e o reprimo à força.\
 
 MD 2
- ...... Because, this is the last time.
- The last time his memory will be with mine.\
+ ...... Porque esta é a última vez. A última vez em que a memória dele estará junto da minha.\
 
 MD 2
- If I cannot draw any more new data,
- if I make this memory the best,
- then we can be friends for the rest of our lives.
- \
+ Se não posso mais extrair novos dados, se eu fizer desta memória a melhor de todas, então poderemos ser amigos pelo resto de nossas vidas.\
 
 
 FC 2 0 1
 FS 2 1
 MD 2
-“Today, the agent of The Church will probably come
-to catch me. Before then, I have to leave this
-country.”\
+"Hoje, o agente da Igreja provavelmente virá me capturar. Antes disso, preciso deixar este país."\
 
 
 FC 1 2 3
 FS 1 1
 WS 1 1
 MD 1
-“Oh. Then, I guess this is goodbye.”\
+"Ah. Então acho que isto é um adeus."\
 
 MD 2
-“Yes. Goodbye, Shiki.”\
+"Sim. Adeus, Shiki."\
 
 
 FC 1 2 0
 MD 1
-“Yeah. Thanks for everything, Sion.”\
+"É. Obrigado por tudo, Sion."\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- He really says that completely naturally.\
+ Ele realmente diz isso com total naturalidade.\
 
 MD 2
- Words telling me that the dream is now over.\
+ Palavras que me dizem que o sonho agora acabou.\
 
 MD 2
- But, those words were not cold or sad.
- Just, truly happy.\
+ Mas essas palavras não foram frias nem tristes. Apenas... verdadeiramente felizes.\
 
 
 FC 2 0 4
 FS 2 1
 MD 2
-“Shiki. As a friend, I want to leave you with some
-advice.”\
+"Shiki. Como amiga, quero deixar-lhe um conselho."\
 
 
 FC 1 2 3
 FS 1 1
 WS 1 1
 MD 1
-“Sure, go ahead.”\
+"Claro, pode falar."\
 
 FC 2 0 1
 MD 2
-“Then, short and simple, okay? You should be a
-little more careful. The circumstances around you
-are always very rough. But your crisis awareness
-is too low.\
+"Então, curto e direto, certo? Você deveria ser um pouco mais cuidadoso. As circunstâncias ao seu redor são sempre muito perigosas. Mas o seu senso de crise é baixo demais.\
 
 MD 2
- Consequently, those around you get very worried.”
- \
+ Consequentemente, as pessoas ao seu redor ficam muito preocupadas."\
 
 
 FC 1 2 15
 MD 1
-“───Hmm. Is that how it is?”\
+"───Hum. É assim mesmo?"\
 
 MD 2
-“That is how it is.
- From now on, please consider your safety twice as
-much as you do now.
- That is all I have to say.”\
+"É assim mesmo. De agora em diante, por favor, considere sua segurança o dobro do que considera agora. Isso é tudo o que tenho a dizer."\
 
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- ───Saying that, I turn around.\
+ ───Dizendo isso, dou as costas.\
 
 WS 1 1
 MD 1
-“Thanks for the warning. You take care too, Sion.”
- \
+"Obrigado pelo aviso. Cuide-se também, Sion."\
 
 WS 1 0
 MD 2
- I answer him with a “you too” and start walking.
- ...... Because I can no longer keep up the
-pretense of being a perfect honor student.\
+ Respondo com um "você também" e começo a caminhar. ...... Porque não consigo mais manter a fachada de uma aluna exemplar perfeita.\
 
 MD 2
- It seems after seeing me off, he also starts to
-walk away slowly.\
+ Parece que, depois de me ver partir, ele também começa a se afastar lentamente.\
 
 WS 2 0
 GB 7
 
 WS 2 1
 MD 2
- The white morning.
- In the dazzling sunlight, we part ways.\
+ A manhã branca. Sob a luz ofuscante do Sol, seguimos caminhos separados.\
 
 MD 2
- Nothing is left behind.
- Not my friendship, not my love, not my revenge.
- After pursuing Tatari so long, I must pursue
-something else.\
+ Nada fica para trás. Nem minha amizade, nem meu amor, nem minha vingança. Depois de perseguir TATARI por tanto tempo, preciso perseguir outra coisa.\
 
 MD 2
- In the end,
- there was only one thing we had in common.\
+ No fim, havia apenas uma coisa que tínhamos em comum.\
 
 MD 2
- At the start of the sweltering new day,
- We both walk forward facing a new tomorrow───\
+ No início deste novo dia escaldante, nós dois caminhamos em frente, encarando um novo amanhã───\
 
 FS 1 0
 WS 1 0

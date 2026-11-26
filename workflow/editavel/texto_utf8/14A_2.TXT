@@ -56,48 +56,49 @@ FC 1 5 2
 FS 1 1
 WS 1 1
 MD 1
-“Hu───AILGU, gah, YuDoBwPLG”\
+"Hu───AILGU, gah, YuDoBwPLG"\
 
 
 FC 2 2 10
 FS 2 1
 WS 2 1
 MD 2
-“Did, did I do it this time────!?”\
+"E-Eu consegui desta vez────!?"\
 
 
 FC 2 0 20
 MD 2 1
-“...... It appears so. This Tatari no longer has
-enough strength to move information.\
+"...... Ao que tudo indica, sim. Este TATARI não
+possui mais força suficiente para mover
+informações.\
 
 MD 2
- As long as Tatari cannot occur in this town, all
-that can be done is to wait for the dispersed
-conditions to happen again.”\
+ Enquanto o TATARI não puder ocorrer nesta cidade,
+tudo o que resta é aguardar que as condições
+dispersas voltem a se reunir."\
 
 
 MD 1
-“A────, ────, ────!”\
+"A────, ────, ────!"\
 
 MD 2
-“...... Disappear, Tatari. Next time will be ten
-years from now. As long as I live, I will destroy
-you.”\
+"...... Desapareça, TATARI. A próxima vez será
+daqui a dez anos. Enquanto eu viver, irei
+destruí-lo."\
 
 
 SE 2
 MD 1
-“.....................
+".....................
 ......................
-.................. Ki.”\
+.................. Ki."\
 
 SE 2
 MD 1
-“Kikikikikikikikikikikikikikikikikikikikikikiki
+"Kikikikikikikikikikikikikikikikikikikikikikiki
 kikikikikikikikikikikikikikikikikikikikikikiki
 kikikikikikikikikikikikikikikikikikikikikikiki
-kikikikikikikikikikikikiki!!!!!!!!!!!!!!!!”\
+kikikikikikikikikikikikiki!!!!!!!!!!!!!!!!"\
 
 FS 1 0
 WS 1 0
@@ -121,71 +122,74 @@ FC 2 2 16
 FS 2 1
 WS 2 1
 MD 2
-“...... Gone. Is he dead?”\
+"...... Sumiu. Ele morreu?"\
 
 
 FC 1 0 3
 FS 1 1
 WS 1 1
 MD 1
-“Yes, it will never appear again in this town.
-And, neither will I.”\
+"Sim, ele nunca mais aparecerá nesta cidade.
+E nem eu."\
 
 
 FC 2 2 18
 MD 2
-“Eh? Sion, did you say something────”\
+"Hã? Sion, você disse alguma coisa────"\
 
 EF 0 1 1
 EF 0 0 1
 
 FC 2 2 10
 MD 2
-“Ah...... Sion, don’t tell me, you────”\
+"Ah...... Sion, não me diga que você────"\
 
 
 FC 1 0 13
 MD 1
-“...... Forgive me. I used my Etherlite connected
-to you. You will lose consciousness for about one
-hour. During that time, I will take your
-memories.”\
+"...... Perdoe-me. Eu usei a minha Etherlite
+conectada a você. Você perderá a consciência por
+cerca de uma hora. Durante esse tempo, levarei as
+suas memórias."\
 
 
 MD 2
-“Wha────wh, why......”\
+"O quê────p-por quê......"\
 
 
 MD 1 1
-“...... I was unable to fulfill my purpose. I do
-not mind that, but it would be troubling if you
-revealed my connection to Tatari to anyone else.\
+"...... Não consegui cumprir o meu propósito. Não
+me importo com isso, mas seria problemático se
+você revelasse a alguém a minha ligação com o
+TATARI.\
 
 MD 1
- So I am removing the memories related to me and
-Tatari.”\
+ Portanto, estou removendo as memórias
+relacionadas a mim e ao TATARI."\
 
 
 MD 2
-“Idi───you don’t, have, to───”\
+"Idio───você não, precisa, fazer───"\
 
 MD 1 1
-“Yes, you will probably not say anything. I
-believe you, but I cannot rely on you, Shiki.\
+"Sim, você provavelmente não diria nada. Eu
+acredito em você, mas não posso depender disso,
+Shiki.\
 
 MD 1
- There are those in this world that will peer into
-your memories no matter what you wish...... Those,
-like me.”\
+ Existem pessoas neste mundo que vasculharão as
+suas memórias independentemente da sua
+vontade...... Pessoas como eu."\
 
 MD 1
-“This is goodbye. I really must thank you for your
-help and your courtesy, Shiki.”\
+"Este é o nosso adeus. Devo agradecer
+sinceramente pela sua ajuda e pela sua gentileza,
+Shiki."\
 
 FC 2 2 27
 MD 2
-“What────wait, Sion.
- Then, what───”\
+"O quê────espere, Sion.
+ Então, o que───"\
 WS 0 1
 
 FS 1 0
@@ -211,23 +215,23 @@ MD 0 1
 
 
 
- ───My eyes open to a frying sunshine.
+ ───Abro os olhos sob a luz escaldante do Sol.
 \
 MP 0 1
 
- In the middle of summer, the warm air resumes its daily rise
-in temperature.
+ Em pleno verão, o ar abafado retoma sua elevação diária
+de temperatura.
 \
 MP 0 1
- The asphalt shimmers with mirages, and I am the only one
-around.
+ O asfalto tremula com miragens, e não há ninguém por perto
+além de mim.
 \
 MP 0 1
- Probably because it is so hot.
+ Provavelmente porque está quente demais.
 \
 MP 0
- That’s why even though things are as peaceful as always, there
-is not a soul to be seen.\
+ É por isso que, embora tudo esteja pacífico como sempre,
+não se vê viva alma.\
 WS 0 0
 
 GB 0
@@ -237,43 +241,43 @@ MD 0 1
 
 
 
- I walk to the park melting under the hot sun.
+ Caminho até o parque que derrete sob o Sol ardente.
 \
 MP 0 1
- Here, I can calm down.
+ Aqui, consigo me acalmar.
 \
 MP 0 1
- Why did I walk here?
+ Por que vim andando até aqui?
 \
 MP 0 1
 
- Was I just planning to walk under the fierce heat?
+ Eu só pretendia caminhar sob esse calor feroz?
 \
 MP 0 1
- Or was I going to meet someone?
+ Ou eu ia me encontrar com alguém?
 \
 MP 0
- Or───maybe I was searching for something?\
+ Ou───será que eu estava procurando por algo?\
 
 MD 0 1
 
 
 
 
- No matter how hard I think, I just don’t know.
+ Por mais que eu pense, simplesmente não sei.
 \
 MP 0 1
- I take a deep breath and look up at the sky.
+ Respiro fundo e ergo o olhar para o céu.
 \
 MP 0 1
- Overhead, the sun burns as if it went crazy.
+ Acima de mim, o Sol arde como se tivesse enlouquecido.
 \
 MP 0 1
- ...... I feel a little giddy.
+ ...... Sinto uma leve tontura.
 \
 MP 0
- I’m probably just affected by the heat because I’ve stood here
-so long.\
+ Provavelmente é só efeito do calor por ter ficado parado
+aqui tempo demais.\
 
 WS 0 0
 
@@ -289,10 +293,10 @@ MD 0 1
 
 
 
-    Seriously.
+    Sério mesmo.
 \
 MP 0
-    This summer really seems like a bad dream────\
+    Este verão parece mesmo um pesadelo────\
 
 WS 0 0
 FS 0 0

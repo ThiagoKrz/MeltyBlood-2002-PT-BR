@@ -71,15 +71,16 @@ FC 1 5 5
 FS 1 1
 WS 1 1
 MD 1
-“A───aAaAAA, AA”\
+"A───aAaAAA, AA"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 WS 2 1
 MD 2
- A warped sound.
- With discomfortingly grating noises, it retreats.
+ Um som distorcido.
+ Com ruídos estridentes e desconfortáveis, aquilo
+recua.
  \
 
 
@@ -87,24 +88,24 @@ FC 2 2 6
 FS 2 1
 WS 2 1
 MD 2
-“────”\
+"────"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2 1
- I focus on the “lines” floating on its body.
- Were they always thin to begin with? Or maybe
-just a contradiction?\
+ Concentro-me nas "linhas" que flutuam sobre o
+corpo daquilo. Elas sempre foram finas assim desde
+o início? Ou será apenas uma contradição?\
 
 MD 2
- There are no lines running throughout the body,
-only a swirling point.\
+ Não há linhas percorrendo o corpo inteiro,
+apenas um ponto em espiral.\
 
 
 FC 2 2 8
 MD 2
-“Disappear, killer───!”\
+"Desapareça, assassino───!"\
 
 FS 2 0
 WS 2 0
@@ -116,36 +117,36 @@ GB 5 4
 
 WS 2 1
 MD 2
- I strike the point.\
+ Eu perfuro o ponto.\
 
 SE 2
 FC 1 5 2
 FS 1 1
 WS 1 1
 MD 1
-“Ki────────KIKI, KIKIKIkiKIKIKIKIKIKI
+"Ki────────KIKI, KIKIKIkiKIKIKIKIKIKI
 KIKIKIKIKIKIKIKIkiKIKIKIKIKIKIKIKIkiKIKIKIKI
 KIKIKIKIKIKIkiKIKIKIKIKIKIKIKIKIkiKIKIKIKIKI
-KIKIKIKIKIKIKIKIKIKIKIKIKI!!!!!!!!!!!”\
+KIKIKIKIKIKIKIKIKIKIKIKIKI!!!!!!!!!!!"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2 1
- It sounds like a broken record.
- It laughs loudly like something rising and
-falling down a hill.\
+ Parece um disco arranhado.
+ Aquilo gargalha alto como algo subindo e
+despencando ladeira abaixo.\
 
 MD 2
- Of course, any falling would be into the abyss,
-the theatre basement.\
+ Claro, qualquer queda seria direto para o
+abismo, o porão do teatro.\
 
 
 FC 2 0 7
 FS 2 1
 WS 2 1
 MD 2
-“────────”\
+"────────"\
 
 
 SE 2
@@ -153,66 +154,66 @@ FC 1 5 2
 FS 1 1
 WS 1 1
 MD 1
-“KI, KIKI, KIKIKiiiKIKIkiiiiiiiinot. stisti.
-Stistististististill, still, still, stillstill
-Stillstillstillstillstillstillstillstillstill
-Stillstillstillstillstillstillstillstillstill \
+"KI, KIKI, KIKIKiiiKIKIkiiiiiiiinão. aiaia.
+Aiaiaiaiaiaiaiainda, ainda, ainda, aindaainda
+Aindaaindaaindaaindaaindaaindaaindaaindaainda
+Aindaaindaaindaaindaaindaaindaaindaaindaainda \
 
 SE 2
 MD 1
-Stillstillllllllllwithout understanding...Corpse
-(insufficient(execution NOT ENOUGH KILLING  BORING
-  UNSATISFIED  UNSATED KI, KIIKIIKIIKII!\
+Aindaaindaaaaaaaaasem entender...Cadáver
+(insuficiente(execução NÃO MATEI O BASTANTE  TÉDIO
+  INSATISFEITO  INSACIADO KI, KIIKIIKIIKII!\
 
 SE 2
 MD 1
-STANDINGSTANDING, understanding, no understanding
-savage fifth floor tile break linglingling
-killing, killing, KILLING KILLING KILLING KILLING?
-1957w353490───”\
+EMPÉEMPÉ, entendendo, sem entender
+selvagem quinto andar azulejo quebrando tlintlin
+matando, matando, MATANDO MATANDO MATANDO MATANDO?
+1957w353490───"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- Crumbling.
- As if the flesh itself became sound and crumbled
-away.\
+ Desmoronando.
+ Como se a própria carne tivesse virado som e se
+esfarelado.\
 
 SE 14
 MD 2
- The vampire is crumbling.
- But, as if not sated, it takes the same knife as
-mine and stabs itself repeatedly with it.\
+ O vampiro está se desfazendo.
+ Mas, como se não estivesse saciado, pega uma faca
+igual à minha e apunhala a si mesmo repetidas vezes.\
 
 FC 1 5 5
 FS 1 1
 WS 1 1
 MD 1 1
-“Hee, heeheehee, heeheehee there is no prostration
-kneeling final! Even IF IT IS AN utter tragedy
-failure incompetence fame glory allegation this
-chivalrous order given TO me TO me TO me to me \
+"Hi, hihihi, hihihi não há prostração ajoelhada
+final! Mesmo QUE SEJA UMA completa tragédia
+fracasso incompetência fama glória alegação esta
+ordem de cavalaria dada A mim A mim A mim a mim \
 
 MD 1
-my brain decays my soul ALREADY lost from THE
-Beginning built again built again built again
-built again far too much!\
+meu cérebro apodrece minha alma JÁ perdida desde O
+Princípio reconstruída de novo de novo de novo
+de novo vezes demais!\
 
 MD 1
-Flower OF THE soul  Inflamed AND withered, THE
-nectar OF THE winecups decomposes and brilliant
-songs without exception distributed, alas, this
-priceless season.....................!!!!!!!!!!”\
+Flor DA alma  Inflamada E murcha, O néctar DAS
+taças de vinho se decompõe e canções brilhantes
+sem exceção distribuídas, ah, esta estação
+inestimável.....................!!!!!!!!!!"\
 
 SE 14
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- Stab. Stab.
- It screams as if in pleasure as its body
-disappears.\
+ Crava. Crava.
+ Aquilo grita como se sentisse prazer enquanto seu
+corpo desaparece.\
 
 
 SE 14
@@ -220,74 +221,75 @@ FC 2 2 16
 FS 2 1
 WS 2 1
 MD 2
-“────────”\
+"────────"\
 
 SE 14
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- ...... I feel sick.
- Seeing the end of that which has my own face is
-discomforting.\
+ ...... Sinto ânsia.
+ Ver o fim de algo com o meu próprio rosto é
+perturbador.\
 
 FC 2 0 3
 WS 2 1
 FS 2 1
 MD 2
-“...... Shiki, this had nothing to do with you.
- It did not kill anything. It was unable to resist
-its Tatari nature. The easiest thing for it to
-kill was itself.”\
+"...... Shiki, isto não teve nada a ver com você.
+ Ele não matou nada. Não conseguiu resistir à sua
+própria natureza de TATARI. A coisa mais fácil de
+matar era a si mesmo."\
 
 
 FC 2 2 16
 MD 2
-“────”\
+"────"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- ...... I understand now.
- After becoming a killer, it was going to
-disappear without killing anything.\
+ ...... Agora entendo.
+ Depois de se tornar um assassino, aquilo iria
+desaparecer sem ter matado ninguém.\
 
 MD 2
- But, that was a contradiction.
- So it took the closest and easiest target and
-began to kill its “self”.\
+ Mas isso era uma contradição.
+ Então escolheu o alvo mais próximo e mais fácil,
+e começou a matar o seu próprio "eu".\
 
 SE 14
 FC 1 5 5
 WS 1 1
 FS 1 1
 MD 1
-“Fu, fufufun, fun, fffffuun, FUN, FuNN, FUNNN,
-fUN──────────!”\
+"Fu, fufufun, fun, fffffun, FUUN, FuUN, FUUUN,
+fUUN──────────!"\
 
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- ...... The fading, unpleasant sound.
- As it dwindles, I let out a sigh of relief.\
+ ...... O som desagradável vai se dissipando.
+ Enquanto ele enfraquece, solto um suspiro de
+alívio.\
 
 MD 2
- Certainly, it was difficult watching something
-with my own face break down like that.
- But, compared to the worst that could happen, it
-was bearable.\
+ Com certeza, foi difícil ver algo com o meu
+próprio rosto se despedaçar daquele jeito.
+ Mas, comparado ao pior que poderia acontecer, foi
+suportável.\
 
 MD 2
- If things were slightly different, it could’ve
-been Akiha.\
+ Se as coisas tivessem sido um pouco diferentes,
+poderia ter sido a Akiha.\
 
 MD 2
- It’s really only something I’d think about.
- But, if by some accident things were slightly
-different, and Tatari became Akiha────\
+ É só algo em que apenas eu pensaria.
+ Mas, se por algum acaso as coisas fossem um pouco
+diferentes, e o TATARI se tornasse a Akiha────\
 
 WS 2 0
 GB 42
@@ -299,20 +301,20 @@ FC 2 2 16
 FS 2 1
 WS 2 1
 MD 2
-“────Eh?”\
+"────Hã?"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- In that instant.\
+ Naquele exato instante.\
 
 
 WS 1 1
 MD 1
 
 
-“─────I SEE, YOu ArE AnxIOus?”\
+"─────ENTENDO, VoCê EsTá AnSiOsO?"\
 
 FS 1 0
 WS 1 0
@@ -332,88 +334,91 @@ FC 2 2 16
 FS 2 1
 WS 2 1
 MD 2
-“Wh-why────!?”\
+"P-Por quê────!?"\
 
 
 FC 1 5 6
 FS 1 1
 WS 1 1
 MD 1
-“It is simple, Nii-san.
- You are the one who anxiously thought about me
-becoming a vampire.\
+"É simples, Nii-san.
+ Foi você quem pensou ansiosamente na
+possibilidade de eu me tornar uma vampira.\
 
 FC 1 1 9
 MD 1
- Since you suggested it so clearly, Nii-san, it
-was able to become a widespread rumor.”\
+ Como você sugeriu isso com tanta clareza,
+Nii-san, pôde se transformar em um rumor
+amplamente difundido."\
 
 
 FC 2 2 16
 MD 2
-“I, I suggested it───!?
- That’s stupid. I only thought of it just now, so
-it couldn’t have spread......!”\
+"E-Eu sugeri isso───!?
+ Que besteira. Eu só pensei nisso agora há pouco,
+não teria como ter se espalhado......!"\
 
 
 MD 1 1
-“That is only for rumors without an original, you
-know.
- I will explain it to you, Nii-san.\
+"Isso vale apenas para rumores sem um original,
+sabia?
+ Vou lhe explicar, Nii-san.\
 
 MD 1
- As long as information flows of a rumor where the
-original exists, it is a confirmed reality.\
+ Contanto que circule a informação de um rumor
+cujo original existe, trata-se de uma realidade
+confirmada.\
 
 MD 1
- There is a Tohno Akiha who drinks blood, so all
-it requires is for the one who remembers it to
-become fearful and thus confirm it.\
+ Existe uma Tohno Akiha que bebe sangue; portanto,
+basta que aquele que se lembra disso sinta temor
+e, assim, o confirme.\
 
 MD 1
- Yes, it is merely presenting something which was
-hiding behind a curtain.”\
+ Sim, trata-se meramente de apresentar algo que já
+estava oculto atrás da cortina."\
 
 
 FC 2 2 10
 MD 2
-“────────”\
+"────────"\
 
 FC 1 1 12
 MD 1
-“────But this turnover is really something.
-I have no choice but to use this form to begin the
-curse even with this lack of ability.”\
+"────Mas esta reviravolta é realmente notável.
+Não tenho escolha senão usar esta forma para
+iniciar a maldição, mesmo com essa falta de
+poder."\
 
 MD 1
-“Her abilities are limited, but I am quite
-interested in this appearance...... But, things
-cannot climax without a woman’s body to drink
-blood, right?”\
+"As habilidades dela são limitadas, mas esta
+aparência me interessa bastante...... Afinal, nada
+pode atingir o clímax sem o corpo de uma mulher
+para beber sangue, não é?"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- With Akiha’s face, that thing starts to giggle
-with amusement.
- What a vulgar, unpleasant sound.\
+ Com o rosto da Akiha, aquela coisa começa a rir
+com divertimento.
+ Que som vulgar e repugnante.\
 
 
 FC 2 2 10
 FS 2 1
 WS 2 1
 MD 2
-“Bastard────”\
+"Desgraçado────"\
 
 
 FC 1 1 12
 FS 1 1
 WS 1 1
 MD 1
-“Oh my, it seems you do not like what I am saying.
- But please do not worry, Nii-san. Very soon, you
-will be unable to hear anything!”\
+"Ora, parece que você não gosta do que estou
+dizendo. Mas não se preocupe, Nii-san. Muito em
+breve, você não conseguirá mais ouvir nada!"\
 
 FS 1 0
 WS 1 0
@@ -423,14 +428,14 @@ FC 2 0 20
 FS 2 1
 WS 2 1
 MD 2
-“───Shiki!”\
+"───Shiki!"\
 
 
 FC 2 2 10
 MD 2
-“I know......!
- It’s Akiha’s form, but it’s a vampire.
- I’ll have to return it to noise once more......!”
+"Eu sei......!
+ Tem a forma da Akiha, mas é um vampiro.
+ Vou ter que reduzir isso a ruído mais uma vez......!"
  \
 
 FS 1 0
@@ -438,7 +443,7 @@ WS 1 0
 FS 2 0
 
 MS 2 2 7 0
- Who will fight────
+ Quem vai lutar────
     Shiki
     Sion\
 

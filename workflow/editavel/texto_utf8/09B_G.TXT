@@ -60,27 +60,27 @@ FC 1 5 29
 FS 1 1
 WS 1 1
 MD 1
-“Now then. Before you go, let me clearly hear your
-agony.”\
+"Pois bem. Antes que você parta, deixe-me ouvir
+claramente a sua agonia."\
 FS 1 0
 WS 1 0
 
 WS 2 1
 MD 2
-“Gg, aaaaaaaaaaaaahhhhhhh────!!!!!!”\
+"Gg, aaaaaaaaaaaaahhhhhhh────!!!!!!"\
 WS 2 0
 
 GB 8
 WS 2 1
 MD 2
- His flashing blade.
- It slices through my head like scissors through
-paper.\
+ O lampejo da lâmina dele.
+ Ela atravessa minha cabeça como tesoura
+cortando papel.\
 
 MD 2
- ...... At least there was one good thing.
- Before my body died, my mind was already dead
-from the sheer pain────\
+ ...... Ao menos houve uma coisa boa.
+ Antes que meu corpo morresse, minha mente já
+havia morrido devido à pura dor────\
 
 WS 2 0
 

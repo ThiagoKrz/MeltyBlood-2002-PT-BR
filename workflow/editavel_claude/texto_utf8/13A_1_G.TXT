@@ -53,17 +53,14 @@ WS 2 0
 
 WS 2 1
 MD 2
- I am blown away.
- My body slides on the ground for over a thousand
-meters.\
+ Um impacto me manda pelos ares. Meu corpo desliza pelo chão por mais de mil metros.\
 WS 2 0
 
 FC 1 5 3
 FS 1 1
 WS 1 1
 MD 1
-“Huhu, Ahahahahaha! How interesting! You two
-friends can just die together......!”\
+"Fufu, ahahahahaha! Que interessante! Vocês dois amigos podem simplesmente morrer juntos......!"\
 FS 1 0
 WS 1 0
 
@@ -71,15 +68,10 @@ GB 41
 
 WS 2 1
 MD 2
- ...... Rolling on the ground.
- Normally, I would run into something, but I keep
-going.\
+ ...... Rolando pelo chão. Normalmente, eu bateria em alguma coisa, mas continuo sem parar.\
 
 MD 2
- How many hundreds of meters have I rolled so far?
- My arms and legs are gone, and my body clings to
-the road like a slug. Soon, only my head remains.
- \
+ Quantas centenas de metros já rolei até agora? Meus braços e pernas desapareceram, e meu corpo se agarra à estrada como uma lesma. Logo, só resta a minha cabeça.\
 
 WS 2 0
 
@@ -87,8 +79,7 @@ GB 42
 
 WS 2 1
 MD 2
- The instant my eyes are sheared off by the
-ground, I am no longer able to────\
+ No instante em que o chão arranca meus olhos, já não consigo mais────\
 
 WS 2 0
 

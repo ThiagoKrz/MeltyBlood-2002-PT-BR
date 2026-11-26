@@ -1,0 +1,30 @@
+# --- Jogo instalado (arquivos protegidos por direitos autorais, ~780 MB) ---
+MeltyBlood+English Patch/
+
+# --- Saida de build (distribuir pelo GitHub Releases) ---
+workflow/saida/*.p
+workflow/saida/*.zip
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# --- Temporarios / backups ---
+*.bak
+*.tmp
+*.orig
+*~
+scratch*/
+
+# --- Sistema / editores ---
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
+
+# --- Config local do Claude Code ---
+.claude/settings.local.json

@@ -68,186 +68,191 @@ FC 2 2 15
 FS 2 1
 WS 2 1
 MD 2
-“Crap, I just────!”\
+"Droga, eu acabei────!"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- Because the two of them were so strong (we’re
-talking double digits stronger than I thought), I
-wasn’t able to hold back......!\
+ Como as duas eram tão fortes (estamos falando
+de dezenas de vezes mais fortes do que eu
+imaginava), eu não consegui me conter......!\
 
 
 FC 2 2 1
 FS 2 1
 WS 2 1
 MD 2
-“Sorry, you two, I’ll────”\
+"Desculpem, vocês duas, eu vou────"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- Give you first aid...... huh?\
+ Prestar os primeiros socorros...... hã?\
 
 
 FC 1 3 4
 FS 1 1
 WS 1 1
 MD 1
-“Uu...... Shiki-sama, how mean......”\
+"Uu...... Shiki-sama, que crueldade......"\
 
 
 FC 1 4 1
 MD 1
-“Goodness. You are a boy so you should be gentle
-with girls, Shiki-san.”\
+"Nossa. Você é um rapaz, então deveria ser mais
+gentil com as garotas, Shiki-san."\
 
 
 FC 2 2 13
 MD 2
-“......... You’re fine?”\
+"......... Vocês estão bem?"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- Even after receiving attacks which would give
-Nrvnqsr or Ciel-senpai pause, these two are still
-very lively. Just what are they!?\
+ Mesmo depois de receberem ataques que fariam
+Nrvnqsr ou a Ciel-senpai hesitarem, essas duas
+continuam cheias de energia. O que elas são?!\
 
 
 FC 2 2 21
 FS 2 1
 WS 2 1
 MD 2
-“Um...... Are you two unhurt?”\
+"Ér...... Vocês duas não se machucaram?"\
 
 
 FC 1 3 5
 FS 1 1
 WS 1 1
 MD 1
-“...... Yes. Fortunately, I only seem to have some
-bruising.”\
+"...... Sim. Felizmente, parecem ser apenas
+alguns hematomas."\
 
 
 FC 1 4 1
 MD 1
-“What are you saying, Hisui-chan!? A bruise is a
-serious wound for a girl! If you have a bruise,
-then we have to make Shiki take responsibility!”
+"O que está dizendo, Hisui-chan?! Um hematoma é
+um ferimento grave para uma garota! Se você
+ficou com um hematoma, então temos que fazer o
+Shiki-san assumir a responsabilidade!"
  \
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- ...... Hisui has some bruises.
- Kohaku-san is miraculously unhurt.\
+ ...... Hisui está com alguns hematomas.
+ Kohaku-san saiu milagrosamente ilesa.\
 
 
 FC 2 2 15
 FS 2 1
 WS 2 1
 MD 2
-“............ This is weird. This is just weird.”
+"............ Isso é estranho. Isso é muito
+estranho."
  \
 
 
 FC 2 0 3
 MD 2
-“...... It certainly is abnormal. Why am I in this
-place?”\
+"...... De fato, é anômalo. Por que estou neste
+lugar?"\
 
 
 FC 2 2 15
 MD 2
-“Why are you──Sion, didn’t you say to come here?”
+"Como assim──Sion, não foi você quem disse para
+virmos até aqui?"
  \
 
 
 FC 2 0 0
 MD 2
-“......... Forgive me.\
+"......... Perdoe-me.\
 
 MD 2
- As you say, I had a lapse in judgment. Since we
-have no business here, we should quickly return to
-town. If we stay here too long, Tatari will truly
-be determined.”\
+ Como você disse, tive um lapso de julgamento.
+Já que não temos nada a fazer aqui, devemos
+retornar logo para a cidade. Se ficarmos tempo
+demais aqui, o TATARI irá se consolidar."\
 
 
 FC 2 2 1
 MD 2
-“......? Well, it is helpful you see things that
-way. I don’t feel good leaving these two alone,
-but it’s best if we do so.”\
+"......? Bem, ainda bem que você vê as coisas
+assim. Não me sinto bem deixando essas duas
+sozinhas, mas é melhor irmos logo."\
 
 
 FS 1 0 4
 WS 1 0
 FS 2 0 4
 MD 2
- Alright. The two of us head towards the door.\
+ Certo. Nós dois caminhamos em direção à porta.\
 
 
 FC 1 4 3
 FS 1 1
 WS 1 1
 MD 1
-“Huhuhu. That will just not do, Shiki-san. You
-must take responsibility for hurting Hisui-chan.”
+"Fufu. Isso não vai dar certo, Shiki-san. Você
+precisa assumir a responsabilidade por ter
+machucado a Hisui-chan."
  \
 
 
 FC 2 2 17
 FS 1 1
 MD 2
-“Eh?”\
+"Hã?"\
 
 
 FC 1 4 0
 MD 1
-“And that guest over there said she wanted to meet
-Akiha-sama, so now that we are here we may as well
-guide you. Yes, everything is my joke~~~~”\
+"E aquela convidada ali disse que queria
+encontrar a Akiha-sama, então já que estamos
+aqui, vou guiá-los até ela. Sim, é tudo uma
+brincadeirinha minha~~~~"\
 
 
 FC 2 2 17
 MD 2
-“Huhhh?”\
+"Hããã?"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- The instant I didn’t feel any danger from her was
-the instant I lost.\
+ O instante em que não senti nenhum perigo
+vindo dela foi o instante em que perdi.\
 
 GB 42 10 3
 BS BGMStop
 
 MD 2
- The sound of something opening at my feet.\
+ O som de algo se abrindo sob os meus pés.\
 
 FC 2 2 11
 FS 2 1
 WS 2 1
 MD 2
-“!?”\
+"?!"\
 
 
 FC 2 0 7
 MD 2
-“A trap, a trap door, Shiki!”\
+"Uma armadilha... um alçapão, Shiki!"\
 
 
 FC 2 2 15
 MD 2
-“Uwaa, You planned this, didn’t you,
-Kohaku-sanーーーー!”\
+"Uaaah, você planejou isso, não foi,
+Kohaku-san────!"\
 
 FS 2 0
 WS 2 0
@@ -277,21 +282,22 @@ WS 1 0
 FS 2 0
 WS 2 1
 MD 2
- To involve even Onii-chan in her evil plans, this
-Kohaku must be truly a bad person.\
+ Envolver até o Onii-chan nos planos malignos
+dela... essa Kohaku deve ser mesmo uma pessoa
+má.\
 FC 2 1 0
 FS 2 1
 MD 2
-“...... But, even if she is an enemy, she is quite
-good.”\
+"...... Mas, mesmo sendo inimiga, ela até que é
+boa."\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- It seems like Kohaku and Hisui are plotting
-something.
- ...... I wonder what they are saying......\
+ Parece que a Kohaku e a Hisui estão tramando
+alguma coisa.
+ ...... O que será que elas estão dizendo......\
 
 WS 2 0
 
@@ -303,82 +309,82 @@ FC 2 3 4
 FS 2 1
 WS 2 1
 MD 2
-“...... Nee-san, this is going too far.
- Not even generous Akiha-sama or Shiki-sama will
-allow us to get away with this......”\
+"...... Nee-san, isso já está indo longe demais.
+ Nem mesmo a generosa Akiha-sama ou o Shiki-sama
+nos deixarão sair impunes disso......"\
 
 
 FC 1 4 3
 FS 1 1
 WS 1 1
 MD 1
-“Oh my, you are quite weak-willed, Hisui-chan.
-Once begun we have to see it to the finish, right?
-We finally have our chance.”\
+"Ora, ora, você tem pouca firmeza, Hisui-chan.
+Uma vez começado, temos que ir até o fim, não
+é? Finalmente temos a nossa chance."\
 
 
 FC 2 3 5
 MD 2
-“..................”\
+".................."\
 
 
 FC 1 4 1
 MD 1
-“If you are like that, Akiha-sama will monopolize
-Shiki-san.\
+"Se você continuar assim, a Akiha-sama vai
+monopolizar o Shiki-san.\
 
 MD 1
- I want you to be set up with Shiki-san and for
-Akiha-sama to be envious of you two. I enjoy
-watching the three of you.\
+ Eu quero juntar você com o Shiki-san e ver a
+Akiha-sama morrendo de inveja de vocês dois.
+Adoro observar vocês três.\
 
 MD 1
- Come on, our goals are the same so sisters have
-to stick together.”\
+ Vamos, nossos objetivos são os mesmos, então
+como irmãs temos que ficar unidas."\
 
 
 FC 2 3 6
 MD 2
-“...... That is true...... but, I think something
-is wrong, Nee-san.”\
+"...... Isso é verdade...... mas acho que há
+algo errado, Nee-san."\
 
 
 MD 1 1
-“Nothing is wrong.
- You have to seize what you want with all your
-power!\
+"Não há nada de errado.
+ Você precisa agarrar o que deseja com todas as
+suas forças!\
 
 MD 1
- Do I not always tell you that if you wish strong
-enough, what you want will come true?”\
+ Eu não digo sempre a você que, se desejar com
+força suficiente, o que você quer se realiza?"\
 
 FC 2 3 0
 MD 2
-“...............”\
+"..............."\
 
 
 FC 1 4 0
 MD 1 1
-“Now that we have decided, we must hurry.
- Shiki-san and Akiha-sama are most likely escaping
-from the basement, so we have to rely on our door
-guard.\
+"Agora que decidimos, precisamos nos apressar.
+ O Shiki-san e a Akiha-sama provavelmente já
+estão escapando do porão, então teremos que
+contar com a nossa guarda de portão.\
 
 MD 1
- Hisui-chan, are you ready?”\
+ Hisui-chan, você está pronta?"\
 
 
 FC 2 3 7
 MD 2
-“............ Yes. If it is that person, then
-there will soon be a fight.”\
+"............ Sim. Se for aquela pessoa, então
+logo haverá uma luta."\
 
 
 FC 1 4 0
 MD 1
-“Huhu, huhuhuhuhu......! You can’t use your usual
-method to fight your next opponent,
-Shiki-san......!”\
+"Fufu, fufufufufu......! Você não poderá usar
+seu jeito habitual de lutar contra a sua
+próxima oponente, Shiki-san......!"\
 
 FS 1 0
 WS 1 0
@@ -392,31 +398,31 @@ FC 2 1 2
 FS 2 1
 WS 2 1
 MD 2
-“────”\
+"────"\
 
 FS 2 0
 MD 2
- Amazing.
- Kohaku is amazing.\
+ Incrível.
+ A Kohaku é incrível.\
 
 MD 2
-‘You have to seize what you want with all your
-power!’
- This is the first time I heard anyone say that
-with so much passion.\
+'Você precisa agarrar o que deseja com todas as
+suas forças!'
+ É a primeira vez que ouço alguém dizer isso
+com tanta paixão.\
 
 FC 2 1 0
 FS 2 1
 MD 2
-“..................”\
+".................."\
 
 FS 2 0
 MD 2
- I thought I would defeat Kohaku and then meet
-Onii-chan, but that can wait.\
+ Eu pensei em derrotar a Kohaku e depois
+encontrar o Onii-chan, mas isso pode esperar.\
 
 MD 2
- I want to watch Kohaku a little more.\
+ Quero observar a Kohaku mais um pouco.\
 
 WS 2 0
 BS BGMStop
@@ -432,12 +438,14 @@ BP 87
 
 WS 2 1
 MD 2 1
- ────And,
- When I come to, I’m in an earthen hell......\
+ ────E então,
+ Quando dou por mim, estou num inferno
+subterrâneo......\
 
 MD 2
- I’m at the bottom of some subterranean cave,
- some greedy person’s forced labor camp......!!!!!
+ Estou no fundo de alguma caverna subterrânea,
+ o campo de trabalhos forçados de algum
+ganancioso......!!!!!
  \
 
 
@@ -445,15 +453,15 @@ FC 2 2 28
 FS 2 1
 WS 2 1
 MD 2
-“Yeah...... But I do need the money......!!”\
+"Pois é...... Mas eu realmente preciso do dinheiro......!!"\
 BS BGMStop
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- ...... But,
- this isn’t the time to be saying stupid things.
+ ...... Mas
+ agora não é hora de ficar falando besteira.
  \
 
 
@@ -463,59 +471,60 @@ FC 2 2 17
 FS 2 1
 WS 2 1
 MD 2
-“...... Crap. Just what is Kohaku-san thinking?
-There’s a limit to playing pranks.”\
+"...... Droga. O que diabos a Kohaku-san está
+pensando? Há limites para pregar peças."\
 
 
 FC 1 0 6
 FS 1 1
 WS 1 1
 MD 1
-“I think there is something wrong with you if you
-take this as just some prank.”\
+"Acredito que há algo errado com você se ainda
+encara isto como uma simples brincadeira."\
 
 
 FC 1 5 4
 GF 1 3
 MD 1
-“That is true. It is because Nii-san is like this
-that Kohaku and Hisui think they can do such
-things.”\
+"É verdade. É porque o Nii-san age assim que a
+Kohaku e a Hisui acham que podem fazer esse
+tipo de coisa."\
 
 
 FC 2 2 15
 MD 2
-“...... What do you mean? Kohaku-san is always
-mischievous. It doesn’t have anything to do with
-me, Akiha────\
+"...... Como assim? A Kohaku-san sempre foi
+travessa. Isso não tem nada a ver comigo,
+Akiha────\
 
 FC 2 2 11
 MD 2
- Wait. Whatーーー!? Why are you here, Akiha!?”\
+ Espera. O quê────?! Por que você está aqui, Akiha?!"\
 
 
 FC 1 5 5
 MD 1
-“Is it not obvious? I was also made to fall down
-here by Kohaku. There is no other reason to be
-here.”\
+"Não é óbvio? Também fui jogada aqui embaixo
+pela Kohaku. Não há outro motivo para eu estar
+aqui."\
 
 
 FC 2 2 13
 MD 2
-“Oh, I see. But for you to fall down here means
-Kohaku is being pretty indiscriminate.”\
+"Ah, entendi. Mas até você cair aqui significa
+que a Kohaku não está poupando ninguém."\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2 1
- It may be her revenge on Akiha.
- Or maybe, she really is raising the flag of
-rebellion.\
+ Pode ser a vingança dela contra a Akiha.
+ Ou talvez ela esteja mesmo erguendo a bandeira
+da rebelião.\
 
 MD 2
- ...... No, let’s not think of such scary things.
+ ...... Não, melhor não pensar em coisas tão
+assustadoras.
  \
 
 
@@ -523,205 +532,210 @@ FC 1 5 1
 FS 1 1
 WS 1 1
 MD 1
-“How come Kohaku made you fall down here? I was
-told I was put here under your orders.”\
+"Por que a Kohaku fez você cair aqui? A mim,
+foi dito que eu fui colocada aqui sob ordens
+suas."\
 
 
 FC 2 2 15
 FS 2 1
 WS 2 1
 MD 2
-“Don’t be stupid. I was told it was because they
-were protecting you.”\
+"Não diga besteira. Para mim, disseram que era
+porque estavam protegendo você."\
 
 
 FC 1 5 3
 MD 1
-“.....................”\
+"....................."\
 
 
 FC 2 2 1
 MD 2
-“.....................”\
+"....................."\
 
 
 FC 1 0 3
 MD 1
-“In other words, this girl named Kohaku plotted to
-remove the both of you.”\
+"Em outras palavras, essa garota chamada Kohaku
+tramou para tirar vocês dois do caminho."\
 
 
 FC 2 2 21
 MD 2
-“......... Ah, it really is that, then?”\
+"......... Ah, então é mesmo isso?"\
 
 
 FC 1 5 0
 MD 1
-“You have no problem saying difficult things, do
-you?”\
+"Você não tem o menor pudor em dizer coisas
+difíceis, não é?"\
 
 
 FC 1 0 3
 MD 1
-“Because it is the truth. It is my assessment that
-she has also changed dramatically rather
-recently.”\
+"Porque é a verdade. Na minha avaliação, ela
+também mudou drasticamente há muito pouco
+tempo."\
 
 
 FC 1 5 4
 MD 1
-“Hmm? Kohaku is always strange... do you know
-anything special about all this?”\
+"Hum? A Kohaku sempre foi estranha... você
+sabe de algo em especial sobre tudo isso?"\
 
 FS 2 0
 MD 2
- My little sister jumps to the heart of the
-matter.\
+ Minha irmãzinha vai direto ao ponto.\
 
 
 FC 1 0 3
 FS 1 1
 WS 1 1
 MD 1
-“Yes. She is acting as if possessed by the vampire
-Tatari. ...... No, it is more accurate to say she
-is benefiting from Tatari.”\
+"Sim. Ela está agindo como se estivesse
+possuída pelo vampiro TATARI. ...... Não, é
+mais preciso dizer que ela está se beneficiando
+do TATARI."\
 
 
 FC 2 2 17
 FS 2 1
 WS 2 1
 MD 2
-“Vampire... the rumored vampire!?”\
+"Vampiro... o vampiro dos boatos?!"\
 
 
 FC 1 0 3
 MD 1
-“Energy without a vessel that can become a
-vampire.\
+"Energia sem um receptáculo, capaz de se tornar
+um vampiro.\
 
 MD 1
- Tatari is something which resides in the ‘form of
-people’s anxiety’, and may sometimes reside in
-those humans who share the same wavelength.\
+ O TATARI é algo que reside na 'forma da
+ansiedade das pessoas', e por vezes pode se
+alojar em humanos que compartilham da mesma
+frequência.\
 
 MD 1
- In those cases, the ones possessed exhibit no
-outward change, but everything proceeds along
-according to their thoughts. ...... Although this
-is only an extension of their abilities.”\
+ Nesses casos, os possuídos não apresentam
+nenhuma mudança externa, mas tudo passa a
+correr conforme os seus pensamentos. ......
+Embora isso seja apenas uma extensão de suas
+próprias habilidades."\
 
 
 FC 2 2 14
 MD 2
-“............ Uh, what does that mean, exactly?”
+"............ Ér, o que exatamente isso
+significa?"
  \
 
 
 MD 1
-“For tonight, the one known as Kohaku will be an
-expert at mostly everything she does.
- You saw how she fought earlier, right? That is
-also the backing of Tatari.”\
+"Por esta noite, aquela conhecida como Kohaku
+será especialista em praticamente tudo o que
+fizer. Você viu como ela lutou antes, não viu?
+Isso também é fruto do apoio do TATARI."\
 
 
 FC 2 2 15
 MD 2
-“Wha───so, if Kohaku-san wanted to snare Akiha,
-then───”\
+"O quê───então, se a Kohaku-san quisesse
+armar uma cilada para a Akiha, então───"\
 
 FS 1 0
 WS 1 0
 MD 2
- Actually, she already did.\
+ Na verdade, ela já fez isso.\
 
 FS 2 1
 WS 2 1
 MD 2
-“Then she can?”\
+"Então ela consegue?"\
 
 
 FC 1 5 4
 FS 1 1
 WS 1 1
 MD 1
-“...... This will not do.
- I have been treated poorly by Kohaku.\
+"...... Isso não pode ficar assim.
+ Fui tratada de forma lamentável pela Kohaku.\
 
 MD 1 1
- I only told them I did not need their opinion on
-this affair, and that they were not useful and
-should just be quiet...\
+ Eu apenas disse a elas que não precisava da
+opinião delas sobre este assunto, que não eram
+úteis e que deveriam apenas ficar quietas...\
 
 MD 1
- And that if they disagreed, they were free to
-quit... but if they did quit, I wouldn’t introduce
-them to another mansion for work.\
+ E que, se discordassem, eram livres para se
+demitir... mas que, se o fizessem, eu não as
+recomendaria a outra mansão para trabalhar.\
 FC 1 5 3
 MD 1
- ...... I only said that because I was worried
-about them. I do not think Kohaku should be
-holding a grudge.”\
+ ...... Eu só disse isso porque estava
+preocupada com elas. Não acho que a Kohaku
+devesse guardar rancor."\
 
 
 FC 2 2 13
 FS 2 1
 WS 2 1
 MD 2
-“────────”\
+"────────"\
 
 MD 2
- No, she holds one. She definitely holds one.\
+ Não, ela guarda. Com certeza ela guarda.\
 
 
 FC 1 0 3
 FS 1 1
 WS 1 1
 MD 1
-“I do not know what she is thinking, but there is
-approximately one hour before she completely
-becomes Tatari. At midnight, Tatari will appear
-and will not end until morning.”\
+"Não sei o que ela está planejando, mas falta
+aproximadamente uma hora até que ela se torne o
+TATARI por completo. À meia-noite, o TATARI
+surgirá e não cessará até o amanhecer."\
 
 
 FC 2 2 21
 MD 2
-“...... Akiha. Don’t we have to do something about
-Kohaku? If she becomes Tatari, the Tohno family
-will be in deep trouble.”\
+"...... Akiha. Não temos que fazer alguma coisa
+em relação à Kohaku? Se ela se tornar o TATARI,
+a Família Tohno vai estar em apuros sérios."\
 
 
 FC 1 5 7
 FS 1 1
 WS 1 1
 MD 1
-“Yes, it would mean certain doom for Misaki Town.
- I will question you later about this woman here,
-but for now, let us work together to stop Kohaku.”
+"Sim, isso significaria a ruína certa da Cidade
+de Misaki. Vou interrogá-lo mais tarde sobre
+esta mulher aqui, mas, por ora, vamos trabalhar
+juntos para deter a Kohaku."
  \
 
 FS 1 0
 WS 1 0
 FC 2 2 15
 MD 2
- Her hair flashes red and Akiha becomes full of
-fury.
- It is exactly what we need, but the problem is
-who she will direct that fury against.\
+ Seus cabelos cintilam em vermelho e Akiha se
+enche de fúria.
+ É exatamente o que precisamos, mas o problema
+é contra quem ela vai direcionar essa fúria.\
 
 MD 2
- ...... Yeah.
- I have to make sure it’s not against me for being
-with Sion.\
+ ...... Pois é.
+ Preciso garantir que não seja contra mim por
+estar com a Sion.\
 
 FC 1 0 3
 FS 1 1
 WS 1 1
 MD 1
-“That is correct.
- ...... It has become the worst-case scenario, so
-I will also help.”\
+"Exatamente.
+ ...... Chegamos ao pior cenário possível,
+portanto também ajudarei."\
 
 FS 1 0
 WS 1 0
@@ -737,13 +751,13 @@ FC 2 2 1
 FS 2 1
 WS 2 1
 MD 2
-“Oh, I can see above ground now.
- What’s this? That was pretty easy.”\
+"Ah, já consigo ver a superfície.
+ Ora, até que isso foi bem fácil."\
 
 
 FC 2 5 11
 MD 2
-“Look out, Nii-san!”\
+"Cuidado, Nii-san!"\
 
 FS 2 0
 WS 2 0
@@ -762,56 +776,57 @@ FC 2 2 17
 FS 2 1
 WS 2 1
 MD 2
-“These are ...... Black Keys?”\
+"Essas são...... Black Keys?"\
 
 
 FC 2 5 5
 MD 2
-“Show yourself, Curry!”\
+"Apareça, Curry!"\
 
 
 FC 1 6 2
 FS 1 1
 WS 1 1
 MD 1
-“Tohno-kun, return to jail.”\
+"Tohno-kun, volte para a prisão."\
 
 
 FC 2 2 17
 MD 2
-“Senpai!? ...... Although you seem a little
-different. Hey.”\
+"Senpai?! ...... Embora você pareça um pouco
+diferente. Ei."\
 
 
 MD 1
-“Tohno-kun, return to jail.
- I repeat.
- Tohno-kun, return to jail.”\
+"Tohno-kun, volte para a prisão.
+ Repito.
+ Tohno-kun, volte para a prisão."\
 
 FC 2 5 4
 MD 2
-“It seems you are being manipulated.
- It appears to be Hisui’s work...... but it is
-still pretty surprising.\
+"Parece que você está sendo manipulada.
+ Aparenta ser obra da Hisui...... mas ainda
+assim é bastante surpreendente.\
 
 MD 2
- Even though you talk so big, you seemed to be
-easily used, Curry-senpai.”\
+ Apesar de falar tão grosso, parece ter sido
+usada com facilidade, Curry-senpai."\
 
 
 MD 1
-“Tohno-kun, return to jail. I repeat.
- Tohno-kun, return to jail. I need to speak with
-you, Akiha-san. Tohno-kun, return to jail. I
-repeat. I need to speak with you, Akiha-san.”\
+"Tohno-kun, volte para a prisão. Repito.
+ Tohno-kun, volte para a prisão. Preciso
+conversar com você, Akiha-san. Tohno-kun, volte
+para a prisão. Repito. Preciso conversar com
+você, Akiha-san."\
 
 
 FC 2 5 9
 MD 2
-“───Oh? It seems you are brainwashed to use any
-means against anyone except for Nii-san.
- Very well, shall we settle this once and for
-all!?”\
+"───Oh? Pelo visto, sofreu lavagem cerebral
+para usar quaisquer meios contra todos, exceto
+o Nii-san. Muito bem, vamos acertar as contas
+de uma vez por todas?!"\
 
 FS 1 0
 WS 1 0
@@ -832,22 +847,23 @@ FC 2 2 17
 FS 2 1
 WS 2 1
 MD 2
-“S-stop! Shouldn’t we be more worried about
-Kohaku-san instead of Senpai!?”\
+"P-parem! Não deveríamos estar mais preocupados
+com a Kohaku-san em vez da Senpai?!"\
 
 
 FC 2 0 7
 MD 2
-“It is useless, Shiki. Until we defeat that agent,
-we cannot move forward. Leave it to me and her.
-Please go on ahead, Shiki!”\
+"É inútil, Shiki. Enquanto não derrotarmos
+aquela agente, não poderemos avançar. Deixe-a
+comigo e com ela. Por favor, vá na frente,
+Shiki!"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 
 MS 2 2 0 3
- Who will fight────
+ Quem vai lutar────
     Sion
     Akiha\
 

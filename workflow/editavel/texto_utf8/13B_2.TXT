@@ -53,208 +53,207 @@ FC 2 2 10
 FS 2 1
 WS 2 1
 MD 2
-“I killed it────!
- How’s that for a solid hit......!?”\
+"Eu matei────!
+ O que achou desse golpe em cheio......!?"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- I whirl to face the collapsing Sion.
- In the culmination of our fight, I deliver my
-strongest blow to the line running through the
-black haze around her, and───\
+ Giro o corpo para encarar Sion, que desaba.
+ No clímax da nossa luta, desfiro meu golpe mais
+forte contra a linha que atravessava a névoa negra
+ao redor dela, e───\
 
 
 FC 1 0 25
 FS 1 1
 WS 1 1
 MD 1
-“────, ────!”\
+"────, ────!"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- Sion doesn’t fall to the ground.
- On her knees, she arches her back as if resisting
-the urge to vomit. Then, she springs back
-explosively.\
+ Sion não cai no chão.
+ De joelhos, arqueia as costas como se resistisse à
+vontade de vomitar. Em seguida, salta para trás
+com força explosiva.\
 
 
 FC 1 0 21
 FS 1 1
 WS 1 1
 MD 1
-“──Unexpected. I never thought you could kill
-this.”\
+"──Inesperado. Jamais imaginei que você conseguiria
+matar isso."\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- There is no black haze swirling around her.
- It seems I really killed the Tatari she was
-speaking of.\
+ Não há mais nenhuma névoa negra girando ao redor
+dela.
+ Parece que eu realmente matei o TATARI de que ela
+falava.\
 
 
 FC 2 2 16
 FS 2 1
 WS 2 1
 MD 2
-“tsst............”\
+"Agh............"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- But the sense of revulsion from her has not
-changed.
- Just looking at her, no, just looking at her
-eyes, makes my headache start to pound.\
+ Mas a sensação de repulsa que vem dela não mudou.
+ Só de olhar para ela, não, só de olhar para os
+olhos dela, minha dor de cabeça volta a latejar.\
 
 
 FC 1 0 1
 FS 1 1
 WS 1 1
 MD 1
-“But nothing will change. Once I bit Tatari, I
-became a vampire.
- All you did was kill this time’s Tatari.”\
+"Mas nada mudará. No instante em que mordi o
+TATARI, tornei-me uma vampira.
+ Tudo o que você fez foi matar o TATARI desta vez."\
 
 
 FC 2 2 10
 FS 2 1
 WS 2 1
 MD 2
-“Damn...... then, you mean, you...”\
+"Droga...... então, quer dizer que você..."\
 
 
 MD 1
-“Me being a vampire will not change.
- I can resist the vampiric impulse because Tatari
-is gone, but it is no different from before.\
+"O fato de eu ser uma vampira não vai mudar.
+ Consigo resistir ao impulso vampírico porque o
+TATARI se foi, mas não é diferente de antes.\
 
 MD 1
- ...... If it did change, it only means I will not
-attack people senselessly.”\
+ ...... Se algo mudou, significa apenas que não
+atacarei pessoas sem sentido."\
 
 FC 2 2 16
 MD 2
-“...... Oh. Then, doesn’t that make it the same as
-before?\
+"...... Ah. Então isso não deixa as coisas iguais a
+antes?\
 
 MD 2
- You didn’t act like a vampire before this, right?
-So you don’t have to. You can just continue to
-search for a cure for vampirism, and......”\
+ Você não agia como uma vampira antes disso, não é?
+Então não precisa agir agora. Pode continuar
+procurando uma cura para o vampirismo, e......"\
 
 
 MD 1
-“...... That is true. I am alive because my goal
-is to heal those who became vampires.\
+"...... Isso é verdade. Estou viva porque meu
+objetivo é curar aqueles que se tornaram vampiros.\
 
 MD 1
- That has not changed even once.
- The only difference is that the agents of The
-Church will pursue me in addition to the hunters
-sent by the Magi Association.”\
-
-
-MD 2
-“......... Ciel-senpai, and other people too?”\
-
-MD 1
-“Yes. That is why until I can complete my
-research, it is unlikely they will leave me
-alone.”\
-
-MD 2
-“Then you can come stay with us. Akiha even said
-that as long as you were with us, they will not
-move against you.”\
-
-MD 1
-“That is a contradiction, Shiki.
- If I live as a vampire, I can only become Tatari.
-Yet if you tell me not to become Tatari, I must
-find a cure for vampirism.\
-
-MD 1
- That is correct.
- However, I cannot complete my research in the
-Tohno Mansion.”\
-
-MD 2
-“────────────”\
-
-MD 1
-“If I simply wanted to conceal myself as a
-vampire, living in the Tohno Mansion would be
-ideal.\
-
-MD 1
- But I cannot remain in this country if I wish to
-continue my research to find a way to turn people
-back.\
-
-MD 1
- A cure requires a sample from my parent vampire
-Tatari, and there is simply not enough samples of
-vampires in this country.\
-
-MD 1
- I will ask you one last time.
- What should I do, Shiki?”\
+ Isso nunca mudou sequer uma vez.
+ A única diferença é que os agentes da Igreja vão
+me perseguir, além dos caçadores enviados pela
+Associação dos Magos."\
 
 
 MD 2
-“─────────────────────
+"......... A Ciel-senpai, e outras pessoas também?"\
+
+MD 1
+"Sim. É por isso que, até que eu consiga concluir
+minha pesquisa, é improvável que me deixem em paz."\
+
+MD 2
+"Então você pode ficar lá em casa. A própria Akiha
+disse que, enquanto você estiver conosco, eles não
+vão agir contra você."\
+
+MD 1
+"Isso é uma contradição, Shiki.
+ Se eu viver como vampira, só poderei me tornar o
+TATARI. Contudo, se você me pede para não me tornar
+o TATARI, preciso encontrar uma cura para o vampirismo.\
+
+MD 1
+ Isso está correto.
+ No entanto, não posso concluir minha pesquisa na
+Mansão Tohno."\
+
+MD 2
+"────────────"\
+
+MD 1
+"Se eu quisesse apenas me ocultar como vampira,
+viver na Mansão Tohno seria o ideal.\
+
+MD 1
+ Mas não posso permanecer neste país se desejo
+continuar minha pesquisa para encontrar um meio de
+reverter a transformação das pessoas.\
+
+MD 1
+ Uma cura exige uma amostra do meu vampiro
+progenitor, o TATARI, e simplesmente não há
+amostras suficientes de vampiros neste país.\
+
+MD 1
+ Perguntarei uma última vez.
+ O que devo fazer, Shiki?"\
+
+
+MD 2
+"─────────────────────
 ──────────────────────
 ──────────────────────
-──────────────────────”\
+──────────────────────"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- I can’t speak.
- That is something I could ponder forever if I
-wanted to.
- But, the answer wouldn’t change.\
+ Não consigo dizer nada.
+ Eu poderia refletir sobre isso para sempre se
+quisesse.
+ Mas a resposta não mudaria.\
 
 
 FC 2 2 6
 FS 2 1
 WS 2 1
 MD 2
-“............ That’s right.
- Being a vampire really doesn’t suit you.”\
+"............ É verdade.
+ Ser vampira realmente não combina com você."\
 
 
 FC 1 0 1
 FS 1 1
 WS 1 1
 MD 1
-“────Yes. That is a wonderful answer.”\
+"────Sim. Essa é uma resposta maravilhosa."\
 
 
 FC 1 0 23
 MD 1
-“This time, it truly is farewell, Shiki.
- I will not apologize for earlier.
- Because you are the one who stole my comfortable
-weakness.”\
+"Desta vez, é realmente um adeus, Shiki.
+ Não vou me desculpar pelo que houve há pouco.
+ Porque foi você quem roubou a minha confortável
+fraqueza."\
 
 MD 1
-“But, I will thank you.
- ...... It really is strange. I have no regrets.
- But still, I do feel some disappointment.\
+"Ainda assim, quero agradecer.
+ ...... É realmente estranho. Não tenho
+arrependimentos. Mas, mesmo assim, sinto certa
+decepção.\
 
 FC 1 0 14
 MD 1
- ────When I first met you...
- Maybe it would have been better if I lost.”\
+ ────Quando conheci você pela primeira vez...
+ Talvez tivesse sido melhor se eu tivesse perdido."\
 
 
 FS 1 0 4
@@ -262,36 +261,36 @@ WS 1 0
 FS 2 1
 WS 2 1
 MD 2
-“────────”\
+"────────"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- With that, she disappears.
- I can say nothing to stop her. I can do nothing
-to stop her.\
+ Com isso, ela desaparece.
+ Não consigo dizer nada para detê-la. Não posso
+fazer nada para impedi-la.\
 
 
 MD 2
-“...... She has no regrets? Once more...”\
+"...... Sem arrependimentos? Mais uma vez..."\
 
 MD 2
- Once more, she shows how bad she is at lying.\
+ Mais uma vez, ela mostra o quanto é péssima em
+mentir.\
 
 MD 2
-“You’re going to search for vampires in that
-condition?”\
+"Você vai sair procurando vampiros nesse estado?"\
 
 MD 2
- There’s no point in saying that though.
- All around me is darkness.
- This hot, silent town...\
+ Mas não adianta dizer isso agora.
+ Ao meu redor há apenas escuridão.
+ Esta cidade quente e silenciosa...\
 
 MD 2
- Without a single answer to be found, I continue
-watching her long after she disappears from
-view────\
+ Sem encontrar uma única resposta, continuo olhando
+na direção dela muito depois de ela desaparecer de
+vista────\
 
 FS 1 0
 WS 1 0

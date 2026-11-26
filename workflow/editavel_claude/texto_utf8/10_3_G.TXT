@@ -61,14 +61,14 @@ FC 2 2 11
 FS 2 1
 WS 2 1
 MD 2
-“Gah......!”\
+"Argh......!"\
 
 FC 2 0 24
 MD 2
-“Ah......!”\
+"Ah......!"\
 FC 2 5 6
 MD 2
-“This can’t......!”\
+"Não pode ser......!"\
 FS 2 0
 WS 2 0
 
@@ -76,14 +76,14 @@ FC 1 4 4
 FS 1 1
 WS 1 1
 MD 1
-“Lo, lovelyーーーーーーーーーーー
-ーーーーーーーーーーーーーーーーーーーーーー
-ーーーーーーーーーーーーーーーーーーーーーー
-ーーーーーーーーーーーーーーーー!!!!!!”\
+"A-adorável────────────
+───────────────────────
+───────────────────────
+────────────────!!!!!!"\
 MD 1
-“I can do it! I can see it now!
- Increasing the mass production line could result
-in cornering the world black market!”\
+"Eu consigo! Já consigo ver!
+ Aumentar a linha de produção em massa pode
+acabar dominando o mercado negro mundial!"\
 FS 1 0
 WS 1 0
 
@@ -95,25 +95,26 @@ FC 2 2 16
 FS 2 1
 WS 2 1
 MD 2
-“Da───What is this? At this rate───”\
+"Dro───O que é isso? Nesse ritmo───"\
 
 FS 2 0
 MD 2
- The world would be controlled by
-Maid-san’s......!!!\
+ O mundo vai ser controlado pelas
+empregadas......!!!\
 
 FC 2 2 22
 FS 2 1
 MD 2
-“...... Ah.
- Well, that’s that.”\
+"...... Ah.
+ Bom, é isso aí."\
 
 FS 2 0
 MD 2
- It’s not really a big deal, and I can’t really
-move right now.
- I’ll let the rest take care of itself, and maybe
-being just a spectator isn’t that bad────\
+ Não é bem grande coisa, e eu nem consigo me
+mexer agora.
+ Vou deixar o resto se resolver sozinho; talvez
+ser apenas um espectador nem seja tão ruim
+assim────\
 
 FS 1 0
 WS 1 0

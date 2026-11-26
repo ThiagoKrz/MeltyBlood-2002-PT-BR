@@ -69,7 +69,7 @@ FC 1 0 24
 FS 1 1
 WS 1 1
 MD 1
-"Ahh..."
+"Ahh......"\
 
 
 
@@ -77,705 +77,585 @@ FC 2 2 7
 FS 2 1
 WS 2 1
 MD 2
-"Ja basta. Nao sei o que tenta, mas e inutil."
-
+"Já chega. Não sei o que você está tentando fazer, mas não faz sentido continuar."\
 
 FC 1 0 13
 FS 1 1
 WS 1 1
 MD 1 1
-"Sim. Admito a derrota. Coletei seus dados mas nao consegui le-los.
-
+"Sim. Admito a derrota. Mesmo tendo coletado todos os seus dados, não consegui terminar de analisá-los.\
 
 MD 1
-... Mesmo na corda bamba, nao acredito que acabou antes de eu sequer comecar."
-
-
+...... Embora tudo estivesse na corda bamba, não posso acreditar que fui derrotada antes mesmo de ter a chance de começar."\
 
 FC 2 2 1
 FS 2 1
 WS 2 1
 MD 2
-"..............."
+"..............."\
 
 FC 1 0 9
 FS 1 1
 WS 1 1
 MD 1
-"Qual o problema? Nao tenho forca pra resistir. Pode ser egoismo, mas acabe com isso da forma mais limpa."
-
-
+"Qual é o problema? Não tenho forças para resistir. Pode ser um pedido egoísta, mas por favor, termine com isso da forma mais limpa possível."
 \
 
 FC 2 2 15
 FS 2 1
 WS 2 1
 MD 2
-"... Limpa? Olha... Parece saber algo de mim, mas nao esta errada? Nao sou assassino atras de sangue. Mesmo pedindo, nao te mataria."
-
-
-
+"...... Da forma mais limpa possível? Olha...... Você parece saber alguma coisa sobre mim, mas não está cometendo um grande engano? Não sou nenhum assassino sedento por sangue. Mesmo que você me peça, eu não vou te matar."\
 
 FC 1 0 10
 FS 1 1
 WS 1 1
 MD 1
-“Not... a killer?”\
+"Não é... um assassino?"\
 
 FC 2 2 1
 FS 2 1
 WS 2 1
 MD 2 1
-"E. Nao vou bater em quem esta no chao. Sem rixa, nao preciso ir ate o fim.
-
-
+"É. Não vou bater em alguém que já está no chão. Não tenho nenhuma rixa com você, então não há motivo para levar isso até o fim.\
 
 MD 2
-Se prometer nao atacar, te deixo ir. --Nao parece vampiro."
-
+Se prometer que não vai me atacar, eu te deixo ir. --- Você nem parece um vampiro, afinal."\
 
 FC 1 0 13
 FS 1 1
 WS 1 1
 MD 1
-"... Dificil. Posso calar, mas nao minto. Nao posso prometer que nao vou te atacar."
-
-
+"...... Isso é problemático. Posso manter silêncio, mas não irei mentir. Portanto, não posso prometer que não voltarei a atacá-lo."
 \
 
 FC 2 2 17
 FS 2 1
 WS 2 1
 MD 2
-"Eh? ... Nao pode... entao quer dizer... er..."
-
+"Hã? ...... Não pode... então quer dizer que... ér..."
+ \
 
 FC 1 0 3
 FS 1 1
 WS 1 1
 MD 1
-"Isso. Quando me curar, vou te prender."
-
+"Exatamente. Assim que meus ferimentos cicatrizarem, irei imobilizá-lo."\
 
 FC 2 2 1
 FS 2 1
 WS 2 1
 MD 2
-"----"
+"----"\
 
 FS 1 1
 WS 1 1
 MD 1
-"Se nao gosta, me mate. Pra voce seria facil."
-
-
+"Se isso o desagrada, basta me matar. Para alguém como você, seria muito fácil."
+ \
 
 FC 2 2 7
 FS 2 1
 WS 2 1
 MD 2
-"......... Idiota, como assim, facil?"
+"......... Idiota, como assim, fácil?"\
 
 FS 1 1
 WS 1 1
 MD 1
-"Eh? Disse algo, Tohno Shiki?"
+"Como? Disse alguma coisa, Tohno Shiki?"\
 
 FC 2 2 9
 FS 2 1
 WS 2 1
 MD 2
-"Disse sim. To reclamando de me meter em coisa estranha! ... Pelo amor, se nao e uma coisa e outra----"
-
-
-
+"Disse sim. Eu estava reclamando por ter me metido em mais uma coisa estranha! ...... Pelo amor de Deus, quando não é uma coisa, é outra----"\
 
 FC 1 0 10
 FS 1 1
 WS 1 1
 MD 1
-"----Nao consigo entender. Parece te causar dor."
-
+"----Não consigo compreender. Isso parece estar lhe causando dor."\
 
 FC 2 2 15
 FS 2 1
 WS 2 1
 MD 2
-"Voce que e incompreensivel. Mas nao parece que vai voltar atras."
-
-
+"Você é quem não dá para entender. Mas não parece ser do tipo que volta atrás na própria palavra."
 \
 
 FC 1 0 3
 FS 1 1
 WS 1 1
 MD 1
-"Sim. Enquanto nao estiver errada, nao mudo."
-
+"Sim. Enquanto eu não estiver enganada, não mudarei de ideia."
 \
 
 FC 2 2 1
 FS 2 1
 WS 2 1
 MD 2
-"Entendo. Sua expressao fala por si. (Porque so conheco esse tipo?)"
-
+"Entendo. A sua expressão fala por si só. (Por que eu só encontro esse tipo de gente?)"
 \
 
 FC 2 2 19
 FS 2 1
 WS 2 1
 MD 2
-"Bom, enfim... Er, pode me contar? Ficou dando ordens, ao menos diga por que."
-
-
+"Bom, enfim...... Ér, pode me contar qual é a sua situação? Você ficou me dizendo o que fazer até agora, então será que dá pelo menos para explicar o porquê?"
 \
 
 FC 1 0 3
 FS 1 1
 WS 1 1
 MD 1
-"... Minha situacao... Meu motivo aqui?"
-
+"...... Minha situação... Refere-se ao meu objetivo aqui?"
+ \
 
 FS 2 1
 WS 2 1
 MD 2 1
-"E. Voce nao parece ma pessoa. Se contar, eu ouco...
-
-
-
+"É. Por algum motivo, você não parece ser uma má pessoa. Se puder me explicar a sua situação, eu vou ouvir...\
 
 MD 2
-Er, tambem estou curioso por que me atacou."
-
+Ér, também estou meio curioso sobre o porquê de você ter me atacado."\
 
 FC 1 0 0
 FS 1 1
 WS 1 1
 MD 1
-"... Entendo. Disseram que nao era ma pessoa, e confirma. Devia ter explicado desde o inicio, Tohno Shiki."
-
-
-
+"...... Compreendo. Disseram-me que você não era uma má pessoa, e isto confirma tal informação. Eu deveria ter explicado as circunstâncias desde o princípio, Tohno Shiki."\
 
 FC 2 2 1
 FS 2 1
 WS 2 1
 MD 2
-"?"
+"?"\
 
 FS 1 1
 WS 1 1
 MD 1
-"Meu objetivo e achar a cura pro vampirismo. Pesquiso como devolver humanos mordidos ao normal."
-
-
+"Meu objetivo é encontrar uma cura para o vampirismo. Tenho pesquisado uma maneira de fazer humanos mordidos por um vampiro voltarem ao normal."\
 
 FS 2 1
 WS 2 1
 MD 2
-"Cura pro vampirismo...?"
+"Uma cura para o vampirismo......?"\
 
 FC 1 0 7
 FS 1 1
 WS 1 1
 MD 1
-"Sim. Voce que viu alguem deixar de ser humano apos uma mordida, pode entender, certo?
-
-
+"Sim. Como você conhece alguém que deixou de ser humano após ser mordido por um vampiro, consegue compreender, não é?\
 
 MD 1 1
-O resultado da profanacao vampirica e a morte.
-
-
-MD 1
-Sabemos como humanos viram vampiros, mas nao se vampiros voltam a ser humanos.
-
-
+O destino de alguém profanado por um vampiro é a morte.\
 
 MD 1
-Muitos magos tentaram e falharam, mas nao pretendo falhar. Tornar o impossivel possivel. Isso e Atlasia."
+Naturalmente, sabemos como um humano se torna um vampiro, mas desconhecemos se um vampiro pode voltar a ser humano.\
 
-
-
+MD 1
+Muitos magos tentaram pesquisar esse problema e falharam, mas eu não pretendo falhar. Tornarei o impossível possível. É isso que Atlasia significa."\
 
 FS 2 1
 WS 2 1
 MD 2
-"..............."
+"..............."\
 
 FC 1 0 3
 FS 1 1
 WS 1 1
 MD 1
-"Tohno Shiki, creio que entende. Como eu, viu um amigo virar vampiro diante dos olhos."
-
-
+"Tohno Shiki, acredito que você possa compreender o que eu sinto. Assim como eu, você viu uma amiga se transformar em vampira diante dos seus olhos."
 \
 
 FC 2 2 25
 FS 2 1
 WS 2 1
 MD 2
-"------- Parece saber bastante."
-
+"------- Você parece saber bastante sobre isso."\
 
 FC 1 0 15
 FS 1 1
 WS 1 1
 MD 1
-"Ah... Fui indelicada. Te incomoda."
-
+"Ah...... Fui indelicada. Isto está perturbando você."\
 
 FC 2 2 1
 FS 2 1
 WS 2 1
 MD 2
-"... Nao, tudo bem. Estou sendo infantil."
-
+"...... Não, tudo bem. Eu é que estou sendo infantil."
+ \
 
 FC 2 2 19
 FS 2 1
 WS 2 1
 MD 2
-"Entendo. Quer a cura pro vampirismo--nao posso odiar voce por isso."
-
-
+"Eu entendo o que você está dizendo. Quer encontrar uma cura para o vampirismo --- não tenho como odiar você por algo assim."
 \
 
 FC 2 2 1
 FS 2 1
 WS 2 1
 MD 2
-"Mas por que me atacou? Nao estou virando vampiro, e nao sei muito sobre eles."
-
-
+"Mas por que você me atacou? Eu não estou virando vampiro, e também não sei muita coisa sobre eles."\
 
 FC 1 0 3
 FS 1 1
 WS 1 1
 MD 1
-"Claro. Nao vim te usar como cobaia. Vim pedir a cooperacao da Ancestral."
-
-
+"Claro. Não vim até aqui para usá-lo como cobaia de pesquisa. Vim a este país para pedir a cooperação da Ancestral Original."\
 
 FC 2 2 17
 FS 2 1
 WS 2 1
 MD 2
-"Eh---Ancestral, tipo Arcueid?"
+"Hã --- Ancestral Original, tipo a Arcueid?"\
 
 FS 1 1
 WS 1 1
 MD 1
-"Sim. Se quero a cura, devo estudar a fonte dos Apostolos Mortos, uma Ancestral.
-
-
+"Sim. Se quero encontrar uma cura para o vampirismo, preciso estudar a origem dos Apóstolos Mortos: uma Ancestral Original.\
 
 MD 1
-Se so precisasse de dados, a Igreja compilou muitos. Porem e insuficiente. Preciso investigar uma Ancestral inalterada."
-
-
-
+Se eu precisasse apenas de dados sobre os Apóstolos Mortos, a Igreja já compilou muitos deles. Contudo, isso é insuficiente. Preciso investigar uma Ancestral Original inalterada."\
 
 
 FC 2 2 19
 FS 2 1
 WS 2 1
 MD 2
-"... Entendo. Mas Arcueid pode nao topar. Ela e meio volatil."
-
+"...... Entendo. Mas não sei se a Arcueid toparia algo assim. Ela é meio inconstante nesse sentido."
 \
 
 FS 1 1
 WS 1 1
 MD 1
-"Eu sei. Uma nobre Ancestral nao atende mortais. Preciso que negocie por mim."
-
-
+"Eu sei disso. Uma nobre Ancestral Original não atenderia ao pedido de uma mera mortal. Preciso que você negocie por mim."
 \
 
 FC 2 2 17
 FS 2 1
 WS 2 1
 MD 2
-"Eu? Negociar?"
+"Eu? Negociar?"\
 
 FS 1 1
 WS 1 1
 MD 1
-“(Nod)”\
+"(Acena)"\
 
 FC 2 2 11
 FS 2 1
 WS 2 1
 MD 2
-"Idi-Nao vai funcionar! Acha que ela me ouviria? De onde tirou isso!?"
-
-
+"Idio- Isso não vai funcionar! Acha mesmo que ela me ouviria? De onde você tirou uma ideia dessas?!"
+ \
 
 FC 1 0 9
 FS 1 1
 WS 1 1
 MD 1
-"B-bom, voce... a Ancestral... voces nao... sao n-namorados?"
-
+"B-bem, você... e a Ancestral Original... vocês dois não são... n-n-namorados?"\
 
 FC 2 2 23
 FS 2 1
 WS 2 1
 MD 2
-"----"
+"----"\
 
 FS 1 1
 WS 1 1
 MD 1
-"Com voce mediando, talvez eu falasse com ela. Por isso quis assegura-lo... Tudo por meu descuido."
-
-
-
+"Com você como mediador, talvez eu conseguisse conversar um pouco com ela. Por isso quis assegurá-lo primeiro...... Tudo isto é resultado do meu descuido."
 \
 
 FC 2 2 15
 FS 2 1
 WS 2 1
 MD 2
-"Co... descuido? Quer dizer antes?"
+"Quê...... descuido? Você quer dizer agora há pouco?"\
 
 FC 1 0 3
 FS 1 1
 WS 1 1
 MD 1 1
-"Sim. Coletei seus dados. Indicavam equilibrio, mas meu conhecimento me dava vantagem.
-
-
-
+"Sim. Eu havia coletado todos os seus dados. Os números indicavam que estávamos em pé de igualdade, mas o meu conhecimento minucioso significava que minhas chances de vitória eram elevadas.
+ \
 
 MD 1
-Porem, perder significa que era uma fracao inferior."
-
+Contudo, minha derrota significa que minhas capacidades foram uma mínima fração inferiores."\
 
 FC 2 2 21
 FS 2 1
 WS 2 1
 MD 2
-"...? Er, entao nao e descuido... quer dizer que sua habilidade e---"
-
-
+"......? Ér, então isso não é descuido...... não quer dizer apenas que a sua habilidade de combate é---"\
 
 FC 1 0 8
 FS 1 1
 WS 1 1
 MD 1 1
-"O-o que esta dizendo! So perdi por descuido! Descuido excessivo! Rendimento abaixo do padrao!
-
-
+"O-o que está dizendo?! Só perdi por descuido! Descuido excessivo! Meu desempenho ficou muito abaixo do meu padrão!\
 
 MD 1
-Admito que calculei mal sua forca, mas normalmente eu venceria!
-
+Admito que calculei mal o seu poder, mas em circunstâncias normais, eu seria a vencedora!\
 
 FS 1 1
 WS 1 1
 MD 1
-Veja, calculei cada manobra. Meus dados de evasao erraram em menos de 0.5%!?
-
-
+Veja bem, há uma hora, eu havia calculado cada uma das suas manobras. Isso não significa apenas que meus dados de taxa de evasão estavam errados em menos de 0,5%?!
 \
 
 FS 1 1
 WS 1 1
 MD 1
-Se nao fosse aquele erro, posicoes invertidas! Nao entende algo tao simples!?"
-
-
+Se não fosse por esse pequeno erro, nossas posições teriam sido completamente invertidas! Não consegue entender algo tão simples?!"\
 
 FC 2 2 11
 FS 2 1
 WS 2 1
 MD 2
-“Eh───right. Sorry I doubted you.”\
+"Hã --- certo. Desculpa ter duvidado de você."\
 
 FC 1 0 9
 FS 1 1
 WS 1 1
 MD 1
-"Ah... nao, fui rude. Se mudassemos de assunto."
-
+"Ah...... não, eu fui um pouco rude. Agradeceria se pudéssemos simplesmente mudar de assunto."\
 
 FC 2 2 15
 FS 2 1
 WS 2 1
 MD 2
-"(... Hmm. Bem diferente de antes.)"
-
+"(...... Hum. Ela parece totalmente diferente de antes.)"
 \
 
 FC 2 2 1
 FS 2 1
 WS 2 1
 MD 2
-"Voltando ao tema, so quer que eu traga Arcueid?"
-
+"Voltando ao seu problema, você só quer mesmo que eu traga a Arcueid até você?"\
 
 FC 1 0 3
 FS 1 1
 WS 1 1
 MD 1
-"Sim. Pedir formalmente a cooperacao da Ancestral."
-
+"Sim. Minha intenção era solicitar formalmente a cooperação da Ancestral Original."\
 
 FS 2 1
 WS 2 1
 MD 2
-"Entendo. Nao vai desistir? ... Certo... tudo bem."
-
-
+"Entendo. Então você não vai desistir nem agora? ...... Certo...... se é assim, fazer o quê."
+ \
 
 FS 1 1
 WS 1 1
 MD 1
-"? Tudo bem? Como assim?"
+"? Fazer o quê? O que quer dizer com isso?"\
 
 FC 2 2 3
 FS 2 1
 WS 2 1
 MD 2
-"Digo, posso ser intermediario. ... Ela vai dizer nao, mas voce nao desistiria sem tentar, certo?"
-
-
-
+"Quero dizer que posso servir de intermediário entre você e a Arcueid. ...... Muito provavelmente ela vai dizer não, mas você não desistiria sem tentar, certo?"
 \
 
 FS 1 1
 WS 1 1
 MD 1
-“(Nod)”\
+"(Acena)"\
 
 FS 2 1
 WS 2 1
 MD 2
-"E so pedir cooperacao, certo? Entao te ajudo. Gostaria de apoiar quem faz essa pesquisa."
-
-
-
+"Ora, é só pedir cooperação, não é? Então eu te dou uma mão. Para ser sincero, eu gostaria de apoiar alguém que faz o tipo de pesquisa que você faz."\
 
 FC 1 0 10
 FS 1 1
 WS 1 1
 MD 1
-"Eh... apoiar...?"
+"Hã......... me... apoiar......?"\
 
 FC 2 2 1
 FS 2 1
 WS 2 1
 MD 2
-"E. Me atacar do nada surpreendeu, mas estamos quites. ... Se der certo, eu---poderia finalmente ajuda-la."
-
-
-
+"É. Você me atacar do nada foi uma surpresa, mas podemos considerar que estamos quites. ...... Se a sua pesquisa der certo, sinto que --- eu finalmente poderia ajudá-la."\
 
 FC 1 0 0
 FS 1 1
 WS 1 1
 MD 1
-".................."
+".................."\
 
 FC 2 2 3
 FS 2 1
 WS 2 1
 MD 2 1
-"Dou um jeito com Arcueid. To procurando ela. Achei que saberia algo dessas perturbacoes.
-
-
-
+"Eu dou um jeito com a Arcueid. Na verdade, já estou procurando por ela agora mesmo. Imaginei que ela saberia alguma coisa sobre essas perturbações que andam acontecendo.\
 
 MD 2
-Fui ao lugar dela, mas---"
-
+Fui até o lugar onde ela fica, mas---"\
 
 FC 1 0 3
 FS 1 1
 WS 1 1
 MD 1
-"Ela escondeu sua localizacao."
+"Então ela ocultou a própria localização."\
 
 FS 2 1
 WS 2 1
 MD 2
-"E. Patrulhando a cidade, pensei em achar o vampiro dos rumores, ou Sua Alteza inconstante."
-
-
+"É. E patrulhando a cidade, pensei que talvez encontrasse o vampiro dos rumores, ou pelo menos Sua Alteza, a princesa inconstante."\
 
 FS 1 1
 WS 1 1
 MD 1
-"... Posso te ajudar. Se rastreia os rumores, acho o vampiro mais rapido."
-
-
-
+"...... Compreendo. Nesse caso, posso ajudá-lo em seu objetivo. Se está rastreando os rumores, consigo encontrar o vampiro mais rapidamente do que você."\
 
 FS 2 1
 WS 2 1
 MD 2
-"Eh? Serio?"
+"Hã? Sério?"\
 
 FC 1 0 5
 FS 1 1
 WS 1 1
 MD 1
-"Sim, se o vampiro existir. Coletar dados e minha area. Com um apoio, escaneio as mentes de todos em um dia."
-
-
-
+"Sim, se o vampiro dos rumores realmente existir. Coleta de dados é minha especialidade. Se eu tiver ao menos um apoio, posso escanear a mente de todas as pessoas desta cidade em um único dia."
 \
 
 FC 2 2 15
 FS 2 1
 WS 2 1
 MD 2
-"---Hmm, nao entendo bem, mas nao precisa ir tao longe, ne?" (... Olhar assustador.)
-
-
+"---Hum, não entendi muito bem, mas você não precisa ir tão longe, precisa?" (...... Ela está com um olhar assustador.)\
 
 FC 2 2 1
 FS 2 1
 WS 2 1
 MD 2
-"Mas, sim. Agradeco. Tava sem esperanca sozinho."
-
+"Mas, sim. Eu agradeceria qualquer ajuda. Estava me sentindo meio sem saída tentando sozinho."\
 
 FC 1 0 3
 FS 1 1
 WS 1 1
 MD 1
-"Entao vou atras dos rumores. E voce?"
+"Então irei atrás desses rumores. E quanto a você?"\
 
 FS 2 1
 WS 2 1
 MD 2
-"Tudo bem eu procurar Arcueid e levar ate voce? Mas tem uma coisa antes."
-
-
+"Tudo bem se eu procurar a Arcueid e trazê-la até você, certo? Mas tem outra coisa antes disso."
 \
 
 FS 1 1
 WS 1 1
 MD 1
-"Antes disso?"
+"Antes disso?"\
 
 FC 2 2 0
 FS 2 1
 WS 2 1
 MD 2
-"E Sion, ne? Se somos parceiros, nos chamemos pelo nome."
-
-
+"É Sion, não é? Se vamos ser parceiros, devíamos nos chamar pelo primeiro nome, não acha?"\
 
 
 FC 1 0 10
 FS 1 1
 WS 1 1
 MD 1
-"---------------------"
+"---------------------"\
 
 FC 1 0 3
 FS 1 1
 WS 1 1
 MD 1
-"Tem razao. Pode me chamar de Sion. E voce---"
-
-
+"Você tem razão. Muito bem. Pode me chamar de Sion. E você---"\
 
 FC 2 2 3
 FS 2 1
 WS 2 1
 MD 2
-"Ah, Shiki ta bom."
+"Ah, só Shiki tá bom."\
 
 FS 1 1
 WS 1 1
 MD 1
-"--------"
+"--------"\
 
 FC 1 0 9
 FS 1 1
 WS 1 1
 MD 1
-"... Shi-Shiki."
+"...... Shi-Shiki."\
 
 FS 2 1
 WS 2 1
 MD 2
-"Isso. Melhor, ne?"
+"Isso. Fica bem melhor assim, não fica?"\
 
 FC 1 0 9
 FS 1 1
 WS 1 1
 MD 1
-"... Shiki..."
+"...... Shiki..."\
 
 FS 2 1
 WS 2 1
 MD 2
-"E."
+"Sim."\
 
 FS 1 1
 WS 1 1
 MD 1
-"Shiki."
+"Shiki."\
 
 FC 2 2 21
 FS 2 1
 WS 2 1
 MD 2
-"E, eu disse que ta bom."
+"É, eu disse que tá tudo bem."\
 
 FC 1 0 15
 FS 1 1
 WS 1 1
 MD 1
-"..................... ....................."
-
+"..................... ....................."\
 
 FC 1 0 0
 FS 1 1
 WS 1 1
 MD 1 1
-"............... Entao vou coletar dados sobre o vampiro.
-
-
+"............... Então vou começar a coletar informações sobre o vampiro.\
 
 MD 1
-Prepare-se pras negociacoes com a Ancestral, Shiki."
-
+Por favor, prepare-se para as negociações com a Ancestral Original, Shiki."\
 
 FC 2 2 1
 FS 2 1
 WS 2 1
 MD 2
-"Certo. Mas nao precisamos ir agora, ne."
-
+"Certo. Mas não precisa ir agora mesmo, sabia?"\
 
 FC 1 0 3
 FS 1 1
 WS 1 1
 MD 1
-"Seria o melhor. Nos encontramos amanha a noite, aqui, na frente deste predio."
-
-
+"Acredito que seria o melhor. Ambos precisaremos de algum tempo. Vamos nos encontrar novamente amanhã à noite, bem aqui, em frente a este prédio."\
 
 FC 2 2 0
 FS 2 1
 WS 2 1
 MD 2
-"Ok. Acho que consigo algo ate la."
+"Combinado. Acho que consigo resolver alguma coisa até lá."\
 
 FS 1 1
 WS 1 1
 MD 1
-"Shiki. Pode... esperar um minuto?"
+"Shiki. Pode... esperar um minuto?"\
 
 EF 0 1 1
 EF 0 0 1
@@ -784,32 +664,30 @@ FC 2 2 11
 FS 2 1
 WS 2 1
 MD 2
-"Eh...? Tinha algo na minha cabeca?"
+"Hã......? Tinha alguma coisa na minha cabeça?"\
 
 FC 1 0 3
 FS 1 1
 WS 1 1
 MD 1
-"... Algo assim. Bom, ate amanha."
-
+"...... Algo assim. Bem, então, até amanhã à noite."
 \
 
 FC 2 2 0
 FS 2 1
 WS 2 1
 MD 2
-"E, ate amanha---Hm. Familiar. Lembra um ano atras.
-
+"É, até amanhã --- Hum. Isso parece um pouco familiar. Me lembra o que aconteceu há um ano."\
 
 FS 1 1
 WS 1 1
 MD 1
-"?"
+"?"\
 
 FS 2 1
 WS 2 1
 MD 2
-"Nada. Ate amanha, Sion!"
+"Não é nada. Até amanhã à noite, Sion!"
 \
 FS 2 0 4
 WS 2 0
@@ -818,7 +696,7 @@ FC 1 0 0
 FS 1 1
 WS 1 1
 MD 1
-"... Sim. Ate amanha, Shiki."
+"...... Sim. Até amanhã à noite, Shiki."\
 
 FS 1 0
 WS 1 0
@@ -864,7 +742,7 @@ MD 0
 
 
 
----Naquela noite, o ar era de enlouquecer.
+          ---Naquela noite, o ar estava enlouquecedoramente quente.\
 
 WS 0 0
 EF 0 3 0
@@ -874,43 +752,41 @@ WS 0 1
 
 MD 0 1
 
-"Agua..."
+"Água......"
 \
 MP 0 1
-Corro, buscando umidade.
+Corro, buscando qualquer vestígio de umidade que possa encontrar.
 \
 MP 0 1
 Corro pela floresta escura.
 \
 MP 0 1
-Corro pelo inferno da passagem.
+Corro pelo inferno da passagem íngreme nas montanhas.
 \
 MP 0 1
-Comparado aos desertos da infancia, a trilha cheia de arvores e como agulhas.
-
-
+Comparada a caminhar pelos desertos familiares da minha juventude, a trilha montanhosa tomada por árvores é como andar sobre agulhas.
 \
 MP 0 1
-Todos os cavaleiros morreram.
+Todos os cavaleiros que me acompanhavam estão mortos.
 \
 MP 0 1
-Ninguem sobrou vivo.
+Não restou ninguém vivo.
 \
 MP 0 1
-Volto a aldeia.
+Volto para a aldeia.
 \
 MP 0 1
-Todos os aldeoes mortos.
+Todos os aldeões estão mortos.
 \
 MP 0 1
-O poco secou.
+O poço secou.
 \
 MP 0 1
-O rio esta cheio de corpos.
+O rio está repleto de cadáveres.
 \
 MP 0
 
-Mesmo assim, me arrasto, na esperanca de agua.
+Mesmo assim, arrasto-me até ele, na esperança de encontrar água.\
 
 MD 0 1
 
@@ -921,52 +797,45 @@ MP 0 1
 Engasgando, bebo e bebo.
 \
 MP 0 1
-Como se voltasse a vida.
+Como se estivesse voltando à vida.
 \
 MP 0 1
-Algo parece entrelacar.
+Algo parece se entrelaçar em mim.
 \
 MP 0 1
-Como um grande pano, entrelacar sem fim.
+Como um grande pano, entrelaçando-se sem fim.
 \
 MP 0 1
-Atrapalha, puxo varias vezes.
+Está no meu caminho, então o puxo repetidas vezes.
 \
 MP 0
-Rasgo e puxo mas o pano insiste.
+Rasgo e puxo, mas o pano continua atrapalhando.\
 
 MD 0 1
 
 
-Cada vez que me curvo, fico mais envolta.
+A cada vez que me curvo para beber, fico ainda mais envolvida por ele.
 \
 MP 0 1
-Puxo e o pano enrola nos dedos.
+Puxo outra vez e o pano que farfalha se enrola nos meus dedos.
 \
 MP 0 1
- Again and again.
+De novo e de novo.
 \
 MP 0 1
- Rustle.
+Farfalhar.
 \
 MP 0 1
- Rustle. Rustle.
+Farfalhar. Farfalhar.
 \
 MP 0 1
- Rustle. Rustle. Rustle.
+Farfalhar. Farfalhar. Farfalhar.
 \
 MP 0 1
- Rustle. Rustle. Rustle. Rustle.
+Farfalhar. Farfalhar. Farfalhar. Farfalhar.
 \
 MP 0
-Farfalhar. Farfalhar. Farfalhar. Farfalhar. Farfalhar. Farfalhar. Farfalhar. Farfalhar...! Pele. Corpos moldados num lencol. Cascas vazias. A pele de centenas empilhadas ate que a escuridao e a umidade apodreceu e tudo fundiu num horrendo lencol lencol lencol lencol lencol lencol lencol...!!!!
-
-
-
-
-
-
-
+Farfalhar. Farfalhar. Farfalhar. Farfalhar. Farfalhar. Farfalhar. Farfalhar. Farfalhar............! Pele. Os cadáveres humanos moldados em um imenso lençol. Corpos mortos. Cascas vazias drenadas de tudo o que havia dentro. A pele de todas aquelas centenas de pessoas empurradas e empilhadas até que a escuridão e a umidade apodrecessem sua pele e tudo se fundisse em um único e horrendo lençol lençol lençol lençol lençol lençol lençol............!!!!\
 
 WS 0 0
 GB 41
@@ -980,50 +849,48 @@ MD 0 1
 \
 MP 0 1
 
-----Mesmo vendo isso, preciso de agua, entao bebo.
+----Mesmo vendo isso, preciso de água, então continuo bebendo.
 \
 MP 0 1
 
-Atrapalham, mas bebo.
+Eles estão no meu caminho, mas bebo mesmo assim.
 \
 MP 0 1
-Os rostos de desenho sao comicos.
+Os rostos distorcidos como caricaturas chegam a ser cômicos.
 \
 MP 0 1
-Sim, mutilados, sem carne, sem orgaos.
+Sim, mutilados, sem carne, sem órgãos.
 \
 MP 0 1
-Os corpos empilhados aqui.
+Os cadáveres que pareciam vestidos estavam empilhados aqui.
 \
 MP 0 1
-Todos drenados.
+Todos foram drenados.
 \
 MP 0
-O vampiro bebeu cada gota de sangue. ---Que pesadelo. Como uma maldicao.
-
-
+Aquele vampiro bebeu até a última gota do sangue deles. ---Que pesadelo. Como se fosse uma maldição.\
 
 MD 0 1
 
 
-"Atlasia. Mesmo que so voce, sobreviva."
+"Atlasia. Mesmo que seja só você, precisa sobreviver."
 \
 MP 0 1
 
-O falante era um Cavaleiro, o unico conhecido.
+Quem falou foi um dos Cavaleiros, a única pessoa que eu conhecia.
 \
 MP 0 1
-Cavaleiro do Escudo. Mulher.
+Uma Cavaleira do Escudo. Uma mulher.
 \
 MP 0 1
-Igual a mim. Por isso sobrevivi.
+Assim como eu. Foi por isso que sobrevivi.
 \
 MP 0 1
 
-Deixada escapar.
+Permitiram que eu escapasse.
 \
 MP 0
-Ela e... com certeza----
+Ela está... com certeza----\
 
 WS 0 0
 GB 9
@@ -1031,47 +898,47 @@ WS 0 1
 
 MD 0 1
 
-Corro pela trilha.
+             Corro pela trilha da montanha.
 \
 MP 0 1
 
-                        I run until dawn.
+                        Corro até o amanhecer.
 \
 MP 0 1
 
-Mas nao ha saida.
+                   Mas não há saída.
 \
 MP 0 1
 
-A maldicao rebateu em si.
+                      A maldição se voltou contra si mesma.
 \
 MP 0 1
 
-Amaldicoando a mim, nao fujo de mim.
+         Amaldiçoando a mim mesma, não consigo escapar de mim.
 \
 MP 0 1
 
-                            And before my eyes
+                            E diante dos meus olhos
 \
 MP 0
 
 
----Algo surge, negro como a noite.
+             ---Algo surge, negro como a noite.\
 
 
 MD 0 1
 
 
-Bebe e bebe.
+Ele bebe e bebe.
 \
 MP 0 1
-Cheio ate a borda, sangue vaza dos olhos.
+Transbordando até a borda, o sangue escorre pelos seus olhos.
 \
 MP 0 1
-Nao e suficiente.
+Não é suficiente.
 \
 MP 0 1
-Por mais que beba, nao se sacia.
+Por mais que beba, jamais se sacia.
 \
 MP 0 1
 
@@ -1079,32 +946,30 @@ MP 0 1
 \
 MP 0 1
 
-Chorando lagrimas de sangue, ri.
+Chorando lágrimas de sangue, ele começa a rir.
 \
 MP 0 1
 O bater de asas negras.
 \
 MP 0 1
- The black eyes draw near.
+Os olhos negros se aproximam.
 \
 MP 0
-Gota, gota. O sangue rubro flui.
+Pingo, pingo. O sangue denso e rubro continua a fluir.\
 
 MD 0 1
 
 
 
 
-     ────Dawn approaches.
+     ----A aurora se aproxima.
 \
 MP 0 1
-Nos tornozelos rastejando, algo molhado e escorregadio.
-
-
+         Nos meus tornozelos que se arrastam tentando fugir, algo úmido e escorregadio.
 \
 MP 0
 
-O monstro que chora, ri e bebe sangue----
+          O monstro que chora, ri e bebe sangue----\
 
 WS 0 0
 FS 0 0
@@ -1124,24 +989,17 @@ FS 2 0
 BP 89
 
 MD 2
-E entao acordo. ... Ainda e dia. Como no sonho, hoje esta abafado.
-
-
+E então eu acordo. ...... Ainda é dia. Assim como no meu sonho, hoje está sufocantemente quente.\
 
 MD 2 1
-Nao sou feita pra andar de dia. Afinal, vivo em ambientes fechados como alquimista.
-
-
-
+Acho que não fui feita para caminhar por aí durante o dia. Em primeiro lugar, passo a maior parte do tempo em ambientes fechados como alquimista.\
 
 MD 2
-Minha pele nao esta acostumada ao sol.
-
+Minha pele não está acostumada a ficar sob o Sol escaldante.
+ \
 
 MD 2
-Mesmo assim, fiz promessa. A Shiki. Coletar dados sobre o vampiro pra ele.
-
-
+Ainda assim, fiz uma promessa. A ele --- a Shiki. Uma promessa de coletar informações sobre o vampiro em seu lugar.\
 
 
 WS 2 0
@@ -1155,9 +1013,7 @@ GB 126
 WS 2 1
 
 MD 2
-A cidade nao mudou. Ruas vazias. O calor irradia como fumaca.
-
-
+A aparência da cidade não mudou. As ruas continuam vazias. O calor irradia delas como fumaça.\
 GB 62 10
 GB 63 60
 GB 63 540
@@ -1166,9 +1022,8 @@ GB 128
 GB 128
 
 MD 2
-Mesmo que passem, se olho pra tras, ninguem... so vazio.
-
-
+Mesmo quando pessoas passam por mim, se olho para trás, não há ninguém... apenas um vazio estranho.
+ \
 GB 64 60
 GB 64 720
 GB 130
@@ -1176,7 +1031,7 @@ GB 129
 GB 129
 
 MD 2
-"--------"
+"--------"\
 GB 65 60
 GB 65 480
 GB 130
@@ -1184,8 +1039,7 @@ GB 131
 GB 131
 
 MD 2
-Tao quente. Demais ate pra filha do deserto.
-
+Está quente demais. Quente demais até mesmo para quem viveu no deserto.\
 GB 66 60
 GB 66 600
 GB 130
@@ -1193,9 +1047,7 @@ GB 132
 GB 132
 
 MD 2
-Entro num predio pra baixar dados das mentes la.
-
-
+Entro depressa em um grande edifício para baixar dados simultaneamente das mentes reunidas ali.\
 GB 67 60
 GB 67 600
 GB 130
@@ -1204,10 +1056,7 @@ GB 133
 
 FS 1 0
 MD 2
-E por isso que me chamam de Hacker de Almas. Este filamento, Etherlite, compele o sistema nervoso.
-
-
-
+É por isso que me chamam de Hacker Espiritual, Sion Eltnam. Este filamento, a Etherlite, é capaz de compelir e coagir o sistema nervoso humano.\
 GB 68 60
 GB 68 900
 GB 130
@@ -1215,8 +1064,7 @@ GB 134
 GB 134
 
 MD 2
-Como nao e destruir a mente, nao e invasao.
-
+Como a intenção não é destruir a mente, não se pode chamar isso de invasão destrutiva.\
 GB 69 60
 GB 69 540
 GB 130
@@ -1224,8 +1072,7 @@ GB 135
 GB 135
 
 MD 2
-... Nao preciso disso. Em primeiro lugar...
-
+...... Eu realmente não precisaria fazer isso. Em primeiro lugar, eu...\
 GB 70
 GB 70
 GB 60
@@ -1233,13 +1080,10 @@ GB 71 40
 GB 72 20
 GB 72
 MD 2 1
-----Caos total. Silencio. Cortar. Nao, nao cortar! Pesadelo ainda influencia. Calma. Calma. Cortar. Cortar.
-
-
-
+----Caos absoluto. Quero silêncio. Cortar. Não, preciso dizer a mim mesma para não cortar! Ainda estou sob a influência daquele pesadelo. Calma. Calma. Cortar. Cortar.\
 
 MD 2
-Devo bloquear esses pensamentos.
+Preciso bloquear estes pensamentos da minha mente.\
 WS 2 0
 GB 43 30
 GB 0 30
@@ -1268,107 +1112,83 @@ BP 89
 
 WS 2 1
 MD 2
-"............ Ah..."
+"............ Ah..."\
 
 
 MD 2
-De repente, exausta. Garganta seca, corpo cansado desmorona.
-
-
-
-
-MD 2
-"Ha--ah."
-
-MD 2
-Expulso o ar. E como cuspir fogo.
+De repente, sinto-me extremamente cansada. Minha garganta está seca e dolorida, e meu corpo exausto cede sobre si mesmo.\
 
 
 MD 2
-“Can’t...... breathe...”\
+"Ha---ah."\
 
 MD 2
-Visao turva. Sem descanso, nao aguento. Restam dois ou tres dias.
-
-
-
+Expulso o ar dos pulmões. É como respirar fogo.\
 
 MD 2
-"Mas, posso me mover."
+"Não... consigo... respirar..."\
 
 MD 2
-Se posso me mover, estou viva. Ferida da batalha, mas nao vai me atrasar.
+Minha visão turva. Se eu não descansar... se não dormir adequadamente, não conseguirei continuar. Talvez eu só tenha mais dois ou três dias.\
 
+MD 2
+"Mas ainda consigo me mover."\
 
+MD 2
+Se consigo me mover, ainda estou viva. Continuo ferida pela batalha da noite passada, mas isso não vai me atrasar.\
 
 
 FC 2 0 13
 FS 2 1
 MD 2
-"Ah... fui descuidada ontem, ne?"
-
+"Ah... eu realmente fui descuidada ontem, não fui?"
+ \
 
 FS 2 0
 MD 2
-Sabia das habilidades de Shiki. Mas nao de sua experiencia.
-
-
-
-MD 2
-Talvez so lutou poucas vezes, mas foram contra os 27 Ancestrais e agente da Igreja.
-
-
+Eu conhecia as habilidades de Shiki. Mas nunca tive clareza sobre a sua experiência em combate.
+ \
 
 MD 2
-Se era forte pra enfrentar seres assim, nao me veria como inimiga.
+Talvez ele só tenha lutado em poucas ocasiões, mas foram contra membros dos 27 Ancestrais e uma agente da Igreja.\
 
-
+MD 2
+Se ele foi forte o bastante para enfrentar criaturas como aquelas, dificilmente me consideraria uma inimiga de verdade.\
 
 FC 2 0 0
 FS 2 1
 WS 2 1
 MD 2
-"E um pouco... lamentavel."
+"É um pouco... lamentável."\
 
 FS 2 0
 MD 2
-...? Que desabafo? Shiki concordou. Nao ha problema. O que e lamentavel?
-
-
-
+......? Que desabafo foi esse? Shiki já concordou em me ajudar. Não pode haver nenhum problema, então o que há de lamentável?\
 
 FC 2 0 0
 FS 2 1
 MD 2
-"Minha Etherlite esta nele. Se recuar, calculo sua posicao."
-
-
+"Minha Etherlite está conectada a ele. Se tentar voltar atrás em nosso acordo, posso calcular a localização dele com facilidade."\
 
 FS 2 0
 MD 2
-Apos cooperar, toquei sua cabeca e fixei minha Etherlite.
-
+Depois que concordamos em cooperar, toquei a cabeça dele e fixei minha Etherlite.
 \
 
 MD 2
-Nao controle remoto, mas contato direto no sistema nervoso. Portanto----
-
-
+Não é controle remoto, mas contato direto, com minha Etherlite infiltrada em seu sistema nervoso. Portanto----\
 
 FC 2 0 18
 FS 2 1
 MD 2
-"Mas, e so por precaucao."
+"Mas isso é apenas por precaução."\
 
 FS 2 0
 MD 2 1
-... Comeco a me sentir mal. Devo parar de pensar extras.
-
-
+...... Começo a me sentir cada vez pior. ...... Devo parar de alimentar esses pensamentos desnecessários.\
 
 MD 2
-De todo modo, devo cumprir a promessa.
-
+De todo modo, preciso cumprir a promessa que fiz a ele.\
 
 
 FS 2 0
@@ -1381,67 +1201,47 @@ GB 0 60 1
 WS 2 1
 BP 83
 MD 2
-Coleta de dados terminou. A maioria ouviu do retorno do "vampiro".
-
-
+A coleta de informações terminou com bastante facilidade. Ao que tudo indica, a maioria dos cidadãos ouviu falar do retorno do "vampiro".\
 
 MD 2
-Mas e so rumor vago, nao muito diferente do que Shiki sabe.
-
+Mas trata-se apenas de um rumor superficial, não muito diferente das informações que Shiki já conhece.\
 
 FC 2 0 5
 FS 2 1
 MD 2
-"Mesmo assim, ninguem nega. Mesmo sem credibilidade, e aceito naturalmente."
-
-
+"Ainda assim, ninguém nega o rumor. Mesmo sem qualquer credibilidade, é um boato aceito com naturalidade."\
 
 FS 2 0
 MD 2 1
-Todos sentem que algo ruim vem. O vazio da cidade rastejou por seus coracoes.
-
-
-
+Todos parecem sentir que algo ruim está prestes a acontecer. O vazio da cidade infiltrou-se em seus corações.\
 
 MD 2
-Hoje vai assar, e provavelmente amanha.
-
+A cidade vai arder no calor hoje, e provavelmente amanhã também.\
 
 MD 2 1
-O palco montado: cidade sob calor recorde. Paradoxos estranhos de origem ignota.
-
-
-
+O palco está montado: uma cidade castigada por um calor feroz de temperaturas recordes. O surgimento de paradoxos estranhos de origem desconhecida.\
 
 MD 2
-Ideias terriveis, maus presagios, visitas ao templo.
-
+Ideias terríveis, maus presságios, visitas ao templo anunciando má sorte.\
 
 MD 2 1
-Coincidencia? Noite sombria onde a inquietude vira real.
-
-
-MD 2
-Sem nenhum assassinato, todos dizem que "aconteceu", o vampiro voltou.
-
-
+Coincidência? A noite sombria em que a "inquietação" alimentada pela ansiedade se torna realidade.\
 
 MD 2
-E. Na noite profunda da cidade vazia, uma sombra espreita.
+Embora nenhum assassinato tenha ocorrido, todos dizem que "aconteceu", e que o vampiro retornou.
+ \
 
-
+MD 2
+E. Na calada da noite na cidade vazia, uma sombra à espreita que vagueia pelas ruas.\
 
 FC 2 0 18
 FS 2 1
 MD 2
-"... Logo a lua formara um circulo na noite escaldante, em agonia. Ate la, eu..."
-
-
+"...... Logo a Lua formará um círculo perfeito nesta noite sufocante, que parece ela própria em agonia. Até lá, eu..."\
 
 FS 2 0
 MD 2
-Devo guiar este "rumor" para forma definida.
-
+Devo conduzir este "rumor" difuso até que assuma uma forma definida.
 \
 
 WS 2 0
@@ -1460,341 +1260,279 @@ BP 83
 FS 2 0
 WS 2 1
 MD 2
-Sion chega no horario.
+Sion chega exatamente no horário combinado.\
 
 
 FC 1 0 0
 FS 1 1
 WS 1 1
 MD 1
-"Boa noite. Pontual, Shiki."
+"Boa noite. Você é bem pontual, Shiki."\
 
 
 FC 2 2 3
 FS 2 1
 MD 2
-“Same for you. A big difference from someone I
-know.”\
+"O mesmo vale para você. Uma grande diferença em relação a uma certa pessoa que eu conheço."\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
-... Ela chegaria cedo e ia se esconder.
-
+...... Na verdade, aquela lá chegaria cedo demais e depois iria se esconder.
 \
 
 FS 1 1
 WS 1 1
 MD 1
-"Shiki. Como foi com a Ancestral?"
-
+"Shiki. Como foram as coisas com a Ancestral Original?"\
 
 FC 2 2 1
 FS 2 1
 MD 2
-"Bom, e dificil acha-la. Deixei bilhete. Talvez amanha."
-
-
+"Bem, às vezes é bem difícil conseguir falar com ela. Mas deixei um bilhete no quarto dela. Talvez amanhã seja diferente..."
 \
 
 FC 1 0 5
 FS 1 1
 WS 1 1
 MD 1
-"E? Esconde bem os rastros. Nao sera facil."
-
+"É mesmo? Então ela encobre bem os próprios rastros. Isto não será fácil."\
 
 
 FC 2 2 1
 FS 2 1
 MD 2
-"Pois e. Volatil, capaz de ter ido brincar por ai."
-
-
+"Pois é. Do jeito inconstante que ela é, capaz de ter decidido sair para se divertir por aí sem nem saber o que está acontecendo."\
 
 
 FC 1 0 3
 FS 1 1
 WS 1 1
 MD 1
-"Talvez. Nao acha que te deixou de proposito, Shiki?"
-
+"Talvez. Não acha que ela o deixou propositalmente, Shiki?"
 \
 
 FC 2 2 15
 FS 2 1
 WS 2 1
 MD 2
-"---De proposito? Como, Sion?"
+"---Propositalmente? O que você quer dizer com isso, Sion?"\
 
 FS 1 1
 WS 1 1
 MD 1
-"O vampiro que voltou poderia ser a Ancestral."
-
+"Quero dizer que o vampiro que retornou poderia possivelmente ser a Ancestral Original."\
 
 FS 2 1
 WS 2 1
 MD 2
-"Impossivel. Arcueid jamais faria isso."
-
+"Isso é impossível. A Arcueid jamais faria o tipo de coisa de que estão falando."\
 
 FC 1 0 15
 FS 1 1
 WS 1 1
 MD 1
-"... Jamais? Voce e uma pessoa boa, negando assim."
-
+"...... Jamais? Você é realmente uma pessoa admirável por negar isso de forma tão absoluta, Shiki."\
 
 
 FC 2 2 23
 FS 2 1
 WS 2 1
 MD 2
-"Er, obrigado..."
+"Ér, bem, obrigado..."\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
-Gaguejo. As palavras dela quase tem admiracao.
-
-
+Respondo gaguejando. Por algum motivo, as palavras dela não soam sarcásticas; quase carregam um tom de admiração.\
 
 FC 2 2 15
 WS 2 1
 FS 2 1
 MD 2
-"D-de qualquer forma, Arcueid nao bebe sangue. Voce pode nao saber, Sion, mas---"
-
+"D-de qualquer forma, a Arcueid não bebe sangue humano. Você talvez não saiba disso, Sion, mas ela---"
 \
 
 FC 1 0 3
 FS 1 1
 WS 1 1
 MD 1
-"Nao e o vampiro dos rumores, certo? Se diz, tudo bem."
-
+"Ela não é o vampiro dos rumores, certo? Se você diz, então tudo bem."
 \
 
 FC 1 0 5
 FS 1 1
 WS 1 1
 MD 1 1
-"Porem, se o vampiro voltou, nao e estranho nao haver outro alem da Ancestral?
-
-
+"Contudo, se o vampiro retornou a esta cidade, não lhe parece estranho que não haja nenhum outro vampiro por aqui além da Ancestral Original?\
 
 MD 1
-Deve existir algo como modelo desses rumores."
-
+Precisa existir algo que serviu de modelo para todos esses rumores."\
 
 FC 2 2 15
 FS 2 1
 WS 2 1
 MD 2
-"Modelo dos rumores...? Nao seria o ano passado?"
-
+"Um modelo para os rumores......? Não seria o incidente de um ano atrás?"\
 
 FS 1 1
 WS 1 1
 MD 1
-"Nao e modelo, e fonte. Os rumores sao claros. Ninguem viu nada.
-
-
+"Aquilo não é o modelo, e sim a origem. Os rumores têm sido muito claros quanto a isso. Ninguém realmente viu ou ouviu nada por conta própria.\
 
 MD 1
-Verdade ou nao, nao deveria haver uma 'figura sombria na noite' como base?"
-
-
+Deixando de lado o que é verdadeiro ou falso, não teria de haver alguma 'figura sombria vagando pela noite' na qual esses rumores se baseiam?"\
 
 FS 2 1
 WS 2 1
 MD 2
-"...?"
+"......?"\
 
 FS 2 1
 WS 2 1
 MD 2
-Sion e dificil de acompanhar. Nao, alias---
-
+É meio difícil acompanhar o raciocínio da Sion. Não, antes de mais nada---\
 
 FC 2 2 1
 FS 2 1
 WS 2 1
 MD 2
-"Sion, me pergunto. Pesquisa, vampiros... quem e voce?"
-
-
+"Sion, eu estava pensando. Você fala sobre pesquisa e estudar vampiros... quem exatamente é você?"
 \
 
 FC 1 0 3
 FS 1 1
 WS 1 1
 MD 1
-"Sou alquimista. Sabe sobre magos? Ciel pertence a Igreja, mas ha outra, a Associacao dos Magos."
-
-
-
+"Sou uma alquimista. Você conhece os magos, não conhece? A mulher chamada Ciel pertence à Igreja, mas existe outra organização chamada Associação dos Magos."
 \
 
 MD 1
-"Sou membro da Associacao. Ha tres ramos. Pertenco a Atlas."
-
+"Sou membro da Associação dos Magos. Ela possui três ramos distintos. Eu pertenço a Atlas."
 \
 
 MD 1
-"A Igreja ve vampiros como inimigos, mas tem acordo conosco.
-
-
+"A Igreja vê os vampiros como inimigos, mas mantém um acordo conosco, a Associação dos Magos.
 \
 
 MD 1
-... Pode-se dizer que somos uma forca nem preta, nem branca."
-
+...... Pode-se dizer que somos uma força militar que não é nem negra, nem branca."\
 
 FS 2 1
 WS 2 1
 MD 2
-"... Associacao dos Magos..."
+"...... Associação dos Magos......"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
-... Hmm. Talvez Sensei esteja nessa Associacao. Talvez Sion a conheca.
-
-
+...... Hum. Se é assim, então talvez a Sensei também faça parte dessa Associação. Talvez a Sion até a conheça.
 \
 
 FC 1 0 6
 FS 1 1
 WS 1 1
 MD 1
-"Nao. Sua Sensei e a crianca-problema de Londres, natural eu nao conhecer."
-
-
+"Não conheço. Sua Sensei é a criança-problema de Londres, então é natural que alguém de Atlas como eu nunca a tenha encontrado."
 \
 
 FC 2 2 17
 FS 2 1
 WS 2 1
 MD 2
-"C-como, Sion? Como voce..."
+"O-o que você disse, Sion? Como foi que você..."\
 
 FC 1 0 5
 FS 1 1
 WS 1 1
 MD 1
-"Sei o que pensa. Seu rosto e facil de ler."
-
+"Consigo perceber o que você está pensando. Seu rosto é muito fácil de ler."\
 
 FS 1 0
 WS 1 0
 MD 2
-... Hmph. Acostumado com Akiha dizendo isso, mas e um choque ouvir de Sion.
-
-
+...... Hunf. Já estou acostumado com a Akiha e o pessoal dizendo isso, mas é meio chocante ouvir isso da Sion, que acabei de conhecer.\
 
 FC 2 2 19
 FS 2 1
 WS 2 1
 MD 2
-"... Tanto faz. O que fazemos? Nao e justo se nao contar o que coletou."
-
-
+"...... Tanto faz. Então o que fazemos agora? Não é justo se você não me contar o resultado de todas as informações que coletou antes."\
 
 
 FC 1 0 3
 FS 1 1
 WS 1 1
 MD 1
-"Tudo bem. Mas nao foi diferente dos rumores. Nada a dizer."
-
-
+"Não me importo. Mas o que coletei não foi realmente diferente dos rumores que você já ouviu. Portanto, não tenho nada a lhe dizer."
 \
 
 FC 2 2 15
 FS 2 1
 WS 2 1
 MD 2
-"Puxa. Um pouco problematico."
+"Nossa. Isso é meio problemático."\
 
 FS 1 1
 WS 1 1
 MD 1
-"Ne? Entao teremos que ver com nossos olhos. Pra achar o vampiro e a fonte, vasculhar a cidade a noite."
-
-
-
+"Não é? Sendo assim, teremos de confirmar com nossos próprios olhos, afinal. Se quisermos encontrar o vampiro dos rumores e a origem por trás deles, precisamos vasculhar a cidade à noite."\
 
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
-... Voltamos a isso. Nao esperava melhor. Lembra o ano passado.
-
-
-
+...... Então voltamos a isso. Eu não esperava nada melhor. Isso me lembra cada vez mais o que aconteceu no ano passado.\
 
 FS 1 1
 WS 1 1
 MD 1
-"Entao... Meu plano, Shiki. Vamos juntos? Nao conheco a cidade. Perderia tempo sem guia.
-
-
+"Portanto...... este é o meu plano, Shiki. Por que não procuramos juntos? Não conheço muito bem esta cidade. Eu desperdiçaria meu tempo sem um guia."\
 
 
 FC 2 2 1
 FS 2 1
 WS 2 1
 MD 2
-"Eh? ... Duas cabecas pensam melhor, mas tudo bem? Seu objetivo e pesquisar vampiros..."
-
-
+"Hã? ...... Bem, dizem que duas cabeças pensam melhor que uma, mas tudo bem mesmo? O seu objetivo é pesquisar vampiros, então......"
 \
 
 FC 1 0 6
 FS 1 1
 WS 1 1
 MD 1
-"Nao podemos afirmar que a fonte nao e a Ancestral. Se cumprirmos seu objetivo, seria mais facil acha-la."
-
-
-
+"Não podemos afirmar com certeza que a origem desses rumores não seja a Ancestral Original, correto? É lógico que, se cumprirmos o seu objetivo, será mais fácil encontrar a Ancestral Original."\
 
 MD 1
-"Seria inutil se so eu a achasse, e voce ficaria livre rapido. Nem precisa dizer."
-
-
+"Não teria sentido se apenas eu encontrasse a Ancestral Original, e assim você ficaria livre muito mais depressa. Acredito que isso nem precise ser dito."\
 
 FC 2 2 15
 FS 2 1
 WS 2 1
 MD 2
-"----"
+"----"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
-Entendo. E o que ela pensa. Veremos.
-
+Entendo, então é isso que ela está pensando. Bem, vamos ver no que dá.\
 
 FC 2 2 3
 FS 2 1
 WS 2 1
 MD 2
-"Certo. Toma la, da ca."
+"Certo. Uma troca justa, então."\
 
 FC 1 0 0
 FS 1 1
 WS 1 1
 MD 1
-"Sim. No que puder, ajudo com sua agenda."
-
+"Sim. Na medida do possível, irei ajudá-lo com os seus objetivos."\
 
 BS 1
 
@@ -1814,29 +1552,25 @@ FC 2 2 1
 FS 2 1
 WS 2 1
 MD 2
-"Andamos tanto e nada. A cidade esta calma, mas nao ha nada estranho no ar."
-
-
+"Já andamos tanto e ainda não encontramos nada. A cidade está estranhamente silenciosa, mas não há nenhuma sensação estranha no ar."\
 
 FC 1 0 0
 FS 1 1
 WS 1 1
 MD 1
-"Ainda nao fomos as areas dos rumores. Mais vitimas virao com o tempo."
-
-
+"Ainda não entramos nas áreas mencionadas nos rumores. Detesto dizer isto, mas mais vítimas surgirão com o passar do tempo."\
 
 FS 2 1
 WS 2 1
 MD 2
-"Hein? Sion, o que----"
+"Hã? Sion, o que você quer----"\
 
 FS 1 0
 FC 2 2 09
 FS 2 1
 WS 2 1
 MD 2
-"Epa!"
+"Opa!"\
 
 SE 15
 EF 0 1 1
@@ -1846,13 +1580,13 @@ EF 0 0 1
 
 WS 1 1
 MD 1
-"Pare!"
+"Parem!"\
 
 FC 2 2 9
 FS 2 1
 WS 2 1
 MD 2
-“Who────!?”\
+"Quem----?!"\
 
 FC 2 2 17
 FS 2 1
@@ -1860,137 +1594,114 @@ WS 2 1
 FC 1 3 1
 FS 1 1
 MD 2
-"Se... Sen, pai...?"
+"Se...... Sen-pai......?"\
 
 FC 1 3 1
 FS 1 1
 WS 1 1
 MD 1
-"Tohno-kun...!? P-por que esta com ela--"
-
+"Tohno-kun......?! P-por que está com ela---"\
 
 FC 1 3 3
 FS 1 1
 WS 1 1
 MD 1
-"--Sion Eltnam. Nao me diga que..."
+"---Sion Eltnam. Não me diga que você..."\
 
 FC 2 0 3
 FS 2 1
 WS 2 1
 MD 2
-"Ha um engano, agente. Pedi ajuda a Shiki, ele me acompanhou."
-
-
+"Acredito que haja um mal-entendido, agente. Pedi a ajuda de Shiki, por isso ele me acompanhou."
+ \
 
 FS 2 1
 WS 2 1
 MD 2
-"Ninguem o forcou. Quanto ao que pensa, nao."
-
+"Ninguém o forçou. Quanto ao que está pensando, não."
 \
 
 FS 1 1
 WS 1 1
 MD 1
-"... E mesmo? Nada a ver com voce. Nao pedira ajuda dele quando lutarmos."
-
-
+"...... É mesmo? Então ele não tem nada a ver com você. Sendo assim, não pedirá a ajuda dele quando lutarmos."
 \
 
 FC 2 0 7
 FS 2 1
 WS 2 1
 MD 2
-"----"
+"----"\
 
 FC 2 2 11
 FS 2 1
 WS 2 1
 MD 2
-"Se, Senpai, espere! Pode parecer algo, mas nao precisa sacar Black Keys assim."
-
-
-
+"Se-Senpai, espera! Pode até parecer que tem alguma coisa acontecendo, mas você não precisa sacar suas Black Keys assim de repente."\
 
 FC 1 3 1
 FS 1 1
 WS 1 1
 MD 1
-"Tohno-kun, fique quieto! ... Ceus, por que aparece nessas situacoes?
-
-
+"Tohno-kun, por favor, fique quieto! ...... Céus, por que você sempre aparece nessas situações problemáticas?\
 
 MD 1
-Ou nao resiste ao pedido de garota bonita?"
-
+Ou será que não consegue resistir ao pedido de uma garota bonita?"
 \
 
 FC 2 2 17
 FS 2 1
 WS 2 1
 MD 2
-"D-claro que nao!"
+"N-não é nada disso, com certeza!"\
 
 MD 1
-"De todo modo, saia, Tohno-kun. Nao ouco mais. Se atrapalhar, sera punido."
-
-
+"De qualquer maneira, afaste-se, Tohno-kun. Não irei mais ouvir desculpas. Se ficar no meu caminho, prepare-se para ser punido."
 \
 
 FC 1 3 3
 FS 1 1
 WS 1 1
 MD 1
-"Sion Eltnam Atlasia. A Igreja emitiu ordem de custodia, ou captura por qualquer meio."
-
-
-
+"Sion Eltnam Atlasia. Uma ordem foi emitida pela Igreja para colocá-la sob custódia protetora ou, na impossibilidade disso, capturá-la por quaisquer meios necessários."\
 
 MD 1
-"Pedido similar de Atlas. Algo a dizer em defesa?"
-
-
+"Um pedido semelhante foi emitido pelo Instituto Atlas. Tem algo a dizer em sua defesa?"\
 
 
 FC 2 0 7
 FS 2 1
 WS 2 1
 MD 2
-"--Nada a dizer. Mas nao serei capturada. Se tentar, sera destruida."
-
+"---Nada a dizer. Mas não permitirei que me capture. Se tentar, será destruída."
 \
 
 FC 2 2 17
 FS 2 1
 WS 2 1
 MD 2
-"E, dizer isso de repente e--
-
+"É, dizer uma coisa dessas assim do nada é um pouco---
+ \
 
 FC 2 2 11
 FS 2 1
 WS 2 1
 MD 2
-E-espere, Sion... O que disse!?"
+E-espera, Sion... O que você acabou de dizer?!"
 \
 
 MD 1
-"Nao cumprira as ordens da Igreja? Muito bem. Como agente, te prendo."
-
-
+"Não irá obedecer às ordens da Igreja? Muito bem, então. Como agente da Igreja, declaro-a presa."\
 
 MD 1
-"Farei voce refletir. Seu parceiro tambem sofrera."
-
-
+"Eu a farei refletir sobre suas ações. E o seu parceiro também terá uma experiência bastante dolorosa."\
 
 FC 2 2 15
 FS 2 1
 WS 2 1
 MD 2
-"Uwaaa! Senpai, por que ficou tao seria!?"
-
+"Uaaah! Senpai, por que você ficou tão séria?!"
+ \
 
 
 FS 1 0
@@ -1998,10 +1709,9 @@ WS 1 0
 FS 2 0
 
 MS 2 2 7 0
-Quem deve lutar? Shiki Sion
-
-
-
+ Quem deve lutar?
+    Shiki
+    Sion\
 WS 2 0
 
 GB 42

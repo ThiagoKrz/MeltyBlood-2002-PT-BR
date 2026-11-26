@@ -53,52 +53,54 @@ FC 2 2 15
 FS 2 1
 WS 2 1
 MD 2
-“I knew it was useless! It’s invincible!”\
+"Eu sabia que era inútil! Ela é invencível!"\
 
 SE 22
 EF 1 2 30
 
 FS 2 0 4
 MD 2
- I fly through the air.
- G-Akiha shakes the earth.\
+ Sou arremessado pelo ar.
+ G-Akiha faz a terra tremer.\
 
 FC 1 1 10
 FS 1 1
 WS 1 1
 MD 1
-“That is as far as you go, Nii-san.
- ────Hu. Huhu. Huhuhuhu! I finally defeated
-Nii-san! Yes, time for you to go to sleep!”\
+"Você só vai até aqui, Nii-san.
+ ────Hu. Huhu. Huhuhuhu! Finalmente derrotei o
+Nii-san! Sim, está na hora de você dormir!"\
 
 FC 1 3 3
 MD 1
-“Congratulations, Akiha-sama, you now have
-Shiki-san in the palm of your hand!
- It may be a different method, but one befitting
-of the head of the Tohno family!”\
+"Meus parabéns, Akiha-sama! Agora a senhorita tem
+o Shiki-san na palma da mão!
+ Pode ser um método diferente, mas digno da chefe
+da Família Tohno!"\
 
 FC 1 1 8
 MD 1
-“Of course. As the head, I cannot be choosy about
-which method to win. As long as the results are
-acceptable, even this joke is allowable.\
+"É claro. Como chefe da família, não posso ser
+exigente quanto ao método para vencer. Desde que
+os resultados sejam aceitáveis, até mesmo esta
+brincadeira é tolerável.\
 FC 1 1 10
 MD 1
- And, it does feel a little good, so I will
-overlook your disruption.”\
+ E, de fato, é uma sensação um tanto agradável,
+portanto vou relevar a sua perturbação."\
 
 FC 1 3 0
 MD 1
-“Yay, you are in high spirits, Akiha-sama!
- I like you this way the best!”\
+"Eba, a senhorita está de ótimo humor,
+Akiha-sama!
+ Eu gosto mais da senhorita assim!"\
 FS 1 0
 WS 1 0
 
 MD 2
- Kohaku-san continues to cheer on G-Akiha.
- ...... Get a hold of yourself, little sister.
- You’re being completely fooled by
+ Kohaku-san continua incentivando a G-Akiha.
+ ...... Cai na real, irmãzinha.
+ Você está sendo completamente enganada pela
 Kohaku-san......\
 
 SE 22
@@ -107,32 +109,32 @@ EF 1 2 30
 FC 2 2 13
 FS 2 1
 MD 2
-“Ah, she’s here.”\
+"Ah, lá vem ela."\
 
 FS 2 0
 MD 2
- A rather energetic G-Akiha is coming.
- ...... I close my eyes with a feeling of
-resignation.\
+ Uma G-Akiha bem animada está vindo.
+ ...... Fecho os olhos com um sentimento de
+resignação.\
 WS 2 0
 
 GB 43
 
 WS 2 1
 MD 2 1
- ────*Sigh*
- In the end, I was returned to this underground
-kingdom.\
+ ────Ah...
+ No fim, fui mandado de volta para este reino
+subterrâneo.\
 
 MD 2
- I have no way of stopping those two on their
-rampage.\
+ Não tenho como impedir aquelas duas em seu
+descontrole.\
 
 MD 2
- I offer a silent prayer for Misaki Town going up
-in flames.
- ...... I’m sorry, everyone.
- I tried hard. I really did.\
+ Faço uma prece silenciosa pela Cidade de Misaki
+sendo consumida pelas chamas.
+ ...... Me desculpem, pessoal.
+ Eu tentei muito. Tentei de verdade.\
 WS 2 0
 
 BS

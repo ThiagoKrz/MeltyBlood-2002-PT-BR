@@ -53,19 +53,17 @@ FS 0 0
 
 WS 2 1
 MD 2
-“Tch────!”\
+"Tsc────!"\
 
 MD 2
- My knife falls.
- My collapsed body can no longer even move a
-single finger.\
+ Minha faca cai. Meu corpo desabado já não consegue mover nem um único dedo.\
 
 
 FC 1 0 25
 FS 1 1
 WS 1 1
 MD 1
-“Agh────ahh────That’s why, I told, you to─”\
+"Agh────ahh────Por isso, eu disse, para você─"\
 FS 1 0 3
 WS 1 0
 WS 2 0
@@ -74,30 +72,22 @@ GB 42
 
 WS 2 1
 MD 2 1
- ...... I hear footsteps getting closer.
- ...... Is it the Etherlite that’s commanding my
-limbs?\
+ ...... Ouço passos se aproximando. ...... É o Etherlite que está comandando meus membros?\
 
 MD 2
- My five senses are fading, and I don’t even know
-if I’m alive.\
+ Meus cinco sentidos estão se apagando, e nem sei mais se estou vivo.\
 
 GB 41
 
 MD 2
- ...... A sharp pain in my neck.
- The pain cuts through even my dulled senses, and
-it seems like the bones in my neck have snapped.
- \
+ ...... Uma dor aguda no pescoço. A dor atravessa até meus sentidos embotados, e parece que os ossos do meu pescoço se partiram.\
 WS 2 0
 
 GB 42
 
 WS 2 1
 MD 2
- ...... Sorry, Sion.
- In the very end,
- I wasn’t able to save you────\
+ ...... Desculpe, Sion. Bem no final, eu não consegui salvar você────\
 
 WS 2 0
 

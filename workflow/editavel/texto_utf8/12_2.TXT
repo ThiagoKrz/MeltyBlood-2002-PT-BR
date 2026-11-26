@@ -53,14 +53,14 @@ FC 1 5 3
 FS 1 1
 WS 1 1
 MD 1
-“No way────This, cannot”\
+"Impossível────Isso não pode"\
 
 
 FC 2 2 8
 FS 2 1
 WS 2 1
 MD 2
-“────Now!”\
+"────Agora!"\
 
 SE 11
 FS 1 0
@@ -81,58 +81,56 @@ FC 1 5 3
 FS 1 1
 WS 1 1
 MD 1
-“Ah────I’m dis, a, pearing, after finally
-obtaining the body of a True Ancestor, for me to
-disappear, is────!”\
+"Ah────Estou de, sa, parecendo, depois de
+finalmente obter o corpo de um Ancestral Original,
+desaparecer assim é────!"\
 
 
 FC 2 0 3
 FS 2 1
 WS 2 1
 MD 2
-“More precisely, you are falling.
- Your calculations included only my numbers.
- Arcueid knew how Shiki was a wild card, but you
-did not.\
+"Mais precisamente, você está caindo. Seus
+ cálculos incluíram apenas os meus números.
+ Arcueid sabia que Shiki era uma carta fora do
+ baralho, mas você não.\
 
 MD 2
- No, you truly could not comprehend.
- If you knew, you would never have attacked him
-directly.”\
+ Não, você verdadeiramente não pôde compreender.
+ Se soubesse, jamais o teria atacado diretamente."\
 
 
 SE 2
 FC 1 5 3
 MD 1
-“────────────”\
+"────────────"\
 
 SE 2
 FC 1 5 7
 MD 1
-“────────────”\
+"────────────"\
 
 SE 2
 FC 1 5 2
 MD 1
-“Heh────Are you, okay, with that, Sion Eltnam? If
-I disappear, you will────”\
+"Heh────Você está, bem, com isso, Sion Eltnam? Se
+eu desaparecer, você vai────"\
 
 MD 2
-“All humans will die someday. That is all.
- But, Walachia...”\
+"Todos os humanos morrerão algum dia. Apenas isso.
+ Contudo, Wallachia..."\
 
 SE 2
 MD 1
-“I can still make it. I can still────”\
+"Eu ainda consigo. Eu ainda posso────"\
 
 MD 2
-“I will not accept you.
- As long as I live, I will not allow another
-Tatari.”\
+"Eu não aceitarei você. Enquanto eu viver, não
+ permitirei outro TATARI."\
 
 SE 3
 MD 1
-“,.────,,,,,────,”\
+",.────,,,,,────,"\
 
 FS 1 0
 WS 1 0
@@ -150,123 +148,119 @@ FC 1 2 16
 FS 1 1
 WS 1 1
 MD 1
-“We...... did it?”\
+"Nós...... conseguimos?"\
 
 FC 2 0 3
 FS 2 1
 WS 2 1
 MD 2
-“Yes, Tatari has been defeated this time.
- The Night of Walachia will no longer occur within
-this town.”\
+"Sim, TATARI foi derrotado desta vez. A Noite de
+ Wallachia não voltará a ocorrer nesta cidade."\
 
 MD 1
-“This town...... Then he is still alive?”\
+"Nesta cidade...... Então ele ainda está vivo?"\
 
 MD 2
-“...... You cannot annihilate The Night of
-Walachia. The only way would be to return Zepia
-and kill him. However, that cycle will not occur
-for thousands of years.”\
+"...... Não é possível aniquilar a Noite de
+Wallachia. A única maneira seria trazer Zepia de
+volta e matá-lo. Contudo, esse ciclo não voltará a
+ocorrer por milhares de anos."\
 
 
 FC 1 2 1
 MD 1
-“───Oh. Then, you will...”\
+"───Ah. Então você vai..."\
 
 MD 2
-“Nothing has changed from before. I am still
-researching the cure for vampirism, and if The
-Night of Walachia occurs again, I will defeat it.”
- \
+"Nada mudou em relação a antes. Continuo
+pesquisando a cura para o vampirismo e, se a Noite
+de Wallachia ocorrer novamente, eu a derrotarei."\
 
 MD 1
-“You mean, alone?”\
+"Você quer dizer... sozinha?"\
 
 
 FC 2 0 0
 MD 2
-“No. The success rate of two people is higher than
-just one.\
+"Não. A taxa de sucesso de duas pessoas é superior
+à de apenas uma.\
 
 MD 2
- If I will not suffice, I will team up with
-someone else. And I know the world has an endless
-supply of people willing to help.”\
+ Se eu não for suficiente, formarei parceria com
+outra pessoa. E sei que o mundo possui um
+suprimento inesgotável de pessoas dispostas a
+ajudar."\
 
 MD 2
-“So, worrying is needless.
- Please ignore Walachia’s nonsense.
- I will not be defeated so easily.”\
+"Portanto, preocupar-se é desnecessário. Por
+ favor, ignore os disparates de Wallachia. Não
+ serei derrotada tão facilmente."\
 
 MD 1
-“────Sion.”\
+"────Sion."\
 
 FC 2 0 25
 MD 2
-“I have to thank you, Shiki.
- You were my first partner, my first friend.”\
+"Preciso agradecer a você, Shiki. Você foi o meu
+ primeiro parceiro, o meu primeiro amigo."\
 
 
 MD 2
-“So for now, we must part.
- Now that Tatari has vanished, the agent will come
-here to capture me.”\
+"Então, por ora, precisamos nos separar. Agora que
+ TATARI desapareceu, a agente virá até aqui para
+ me capturar."\
 
 
 FC 1 2 1
 MD 1
-“I see. I guess it can’t be helped.
- ...... Yeah, in the end, I couldn’t really do
-much.”\
+"Entendo. Acho que não tem jeito. ...... É, no
+ fim, eu não consegui fazer muita coisa."\
 
 FC 2 0 3
 MD 2
-“Of course, this is my story after all.
- You were just the audience wrapped up in my
-selfishness────”\
+"É claro, afinal esta é a minha história. Você foi
+ apenas a plateia envolvida pelo meu egoísmo────"\
 
 FS 2 0
 MD 2
- ───But at the same time, the one to lower the
-curtain.\
+ ───Mas, ao mesmo tempo, quem baixou a cortina.\
 
 FC 1 2 17
 FS 1 1
 MD 1
-“Did you say something, Sion?”\
+"Você disse alguma coisa, Sion?"\
 
 FC 2 0 25
 MD 2
-“No, it’s nothing. Then I will go back now. Shiki,
-you should go back before dawn.”\
+"Não, não é nada. Então vou voltar agora. Shiki,
+você deveria retornar antes do amanhecer."\
 
 FC 1 2 0
 MD 1
-“...... Ah. Then, until next time.
- If anything happens, let me know. If I can help,
-I will.”\
+"...... Ah. Então, até a próxima. Se acontecer
+ qualquer coisa, me avise. Se eu puder ajudar, eu
+ ajudo."\
 
 FC 2 0 23
 MD 2
-“Yes, I will ask without holding back, so prepare
-yourself.”\
+"Sim, pedirei sem hesitar, portanto prepare-se."\
 
 
 FC 1 2 3
 MD 1
-“Haha, that sounds weird, Sion.
- As always, your Japanese is a little off.”\
+"Haha, isso soou estranho, Sion. Como sempre, o
+ seu japonês é meio esquisito."\
 
 FC 2 0 2
 MD 2
-“Yes, but, I do not think I am mistaken.”\
+"Sim, mas não creio estar enganada."\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- After the two of us smile, we part.\
+ Depois de trocarmos um sorriso, seguimos caminhos
+separados.\
 
 WS 2 0
 
@@ -277,13 +271,13 @@ BP 83
 
 WS 1 1
 MD 1 1
-“Yeah, that’s right. I await the results of your
-research.\
+"É, isso mesmo. Vou aguardar os resultados da sua
+pesquisa.\
 
 MD 1
- If you gave up half-way through, I’d feel a
-little scornful of you, so you should also prepare
-yourself.”\
+ Se você desistir no meio do caminho, vou sentir
+um pouco de desprezo por você, então é melhor se
+preparar também."\
 
 WS 1 0
 
@@ -291,88 +285,88 @@ GB 12
 
 WS 2 1
 MD 2
- In the end, Shiki said that, as if he saw how I
-really felt. Then, he walked away.
- In the place where we first fought, I saw him
-off.\
+ No fim, Shiki disse aquilo, como se enxergasse o
+que eu realmente sentia. Então, afastou-se
+caminhando. No lugar onde lutamos pela primeira
+vez, eu me despedi dele.\
 
 MD 2
-“───He got me good. If he tells me that, then I
-cannot do anything else.”\
+"───Ele me pegou em cheio. Se ele me diz uma coisa
+dessas, então não posso fazer mais nada."\
 
 MD 2 1
- I am an overachiever, so scorn isn’t something I
-can tolerate.
- ...... Well, more than anything else, \
+ Sou perfeccionista demais, então desprezo não é
+algo que eu consiga tolerar. ...... Bem, acima de
+qualquer outra coisa,\
 
 MD 2
- I cannot break the promise I made with my first
-partner.\
+ não posso quebrar a promessa que fiz ao meu
+primeiro parceiro.\
 
 MD 2
-“───Shiki, I have to thank you again.”\
+"───Shiki, preciso agradecer a você mais uma vez."\
 
 MD 2
- The way I have to be from now on,
- My connection to The Night of Walachia.
- He realized them both yet didn’t say anything. I
-have to thank him for his kindness.\
+ O modo como devo viver daqui em diante, minha
+ ligação com a Noite de Wallachia. Ele percebeu
+ ambas as coisas e, ainda assim, não disse nada.
+ Preciso agradecer a ele pela sua gentileza.\
 
-
-
-MD 2
-“Well then, I must be going.”\
-
-MD 2
- Will Tatari occur next in Australia or Europe?
- If things happen quickly, it will be another ten
-years. Until then, I have to keep this body going.
- However, I can’t succumb.\
-
-MD 2
- Ah───man, what a heavy promise to make.\
 
 
 MD 2
-“Drinking blood will accelerate the process of
-becoming a vampire.
- Even if the blood intake problem is solved, I
-have to find the way to resist vampirism.”\
+"Pois bem, preciso ir."\
 
 MD 2
- In that case, what to do is simple.
- It has been five minutes and ten seconds since
-Shiki and I parted.
- Just like him, I walk away with a light gait.\
+ Será que TATARI ocorrerá na Austrália ou na
+ Europa da próxima vez? Se as coisas acontecerem
+ rápido, serão mais dez anos. Até lá, preciso
+ manter este corpo funcionando. Contudo, não posso
+ sucumbir.\
 
 MD 2
- Walachia is no longer in this country.
- As long as I live as myself, he will not occur
-here.\
-
-MD 2
- ...... It was only once.
- I was only here for a few days.
- But still, I will never forget this country.\
+ Ah───céus, que promessa pesada de se fazer.\
 
 
 MD 2
- This is where I made a promise with my first
-friend.
- Even if we never meet again, I will never stop
-wanting to return here.\
+"Beber sangue acelerará o processo de me tornar
+vampira. Mesmo que o problema da ingestão de
+sangue seja resolvido, preciso encontrar uma forma
+de resistir ao vampirismo."\
 
 MD 2
-“If I were to make a wish, it would be to continue
-our honeymoon here as long as we could.”\
+ Nesse caso, o que fazer é simples. Passaram-se
+ cinco minutos e dez segundos desde que Shiki e eu
+ nos separamos. Assim como ele, afasto-me com
+ passos leves.\
+
+MD 2
+ Wallachia não está mais neste país. Enquanto eu
+ viver como eu mesma, ele não ocorrerá aqui.\
+
+MD 2
+ ...... Foi apenas uma vez. Estive aqui por apenas
+ alguns dias. Mesmo assim, jamais esquecerei este
+ país.\
+
+
+MD 2
+ Foi aqui que fiz uma promessa ao meu primeiro
+amigo. Mesmo que jamais nos encontremos de novo,
+nunca deixarei de querer retornar para cá.\
+
+MD 2
+"Se eu pudesse fazer um pedido, seria prolongar a
+nossa lua de mel aqui pelo máximo de tempo
+possível."\
 WS 2 0
 GB 43
 
 WS 2 1
 MD 2
- The sound of footsteps.
- All that remains is the hot, hot summer air,
- and a single, abiding memory────\
+ O som de passos. Tudo o que resta é o ar quente,
+ intensamente quente do verão, e uma única
+ lembrança duradoura────\
 
 FS 1 0
 WS 1 0

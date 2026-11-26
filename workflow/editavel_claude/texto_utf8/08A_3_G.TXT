@@ -58,29 +58,29 @@ WS 2 0
 
 WS 2 1
 MD 2
-“Gahh────aghh, Sio, n────”\
+"Gah────agh, Sio, n────"\
 
 MD 2
- ...... The sound of ripping flesh.
- The overpowering smell of blood.\
+ ...... O som de carne sendo rasgada.
+ O cheiro avassalador de sangue.\
 
 FC 1 4 0
 FS 1 1
 WS 1 1
 MD 1
-“Farewell. This time victory is mine, Mystic
-Eyes.”\
+"Adeus. Desta vez, a vitória é minha, Olhos
+Místicos."\
 FS 1 0
 WS 1 0
 
 MD 2
- Splat.
- Most likely the sound of a crushed skull.\
+ Um estalo úmido.
+ Muito provavelmente o som de um crânio esmagado.\
 
 MD 2
- Mine? His?
+ O meu? O dele?
 
- ...... I no longer have any way to tell.\
+ ...... Já não tenho mais como saber.\
 
 FS 2 0
 WS 2 0

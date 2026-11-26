@@ -52,9 +52,8 @@ FC 1 1 9
 FS 1 1
 WS 1 1
 MD 1
-“Oh, is it over already? Have you become weak
-since you have not been fighting to the death,
-Nii-san?”\
+"Ora, já acabou? Você ficou fraco por não estar
+lutando até a morte, Nii-san?"\
 FS 1 0
 WS 1 0
 
@@ -62,27 +61,27 @@ FC 2 2 10
 FS 2 1
 WS 2 1
 MD 2
-“Ghh────If you’re going to say that......!”\
+"Ghh────Se vai falar assim......!"\
 
 FS 2 0
 MD 2
- I gather up the strength in my legs and stand up.
- ...... But,
- I soon lose that strength.\
+ Reúno forças nas pernas e me levanto.
+ ...... Mas,
+ logo perco essa força.\
 
 FC 2 0 18
 FS 2 1
 MD 2
-“────We cannot beat that Akiha here...... Fighting
-it here means we will lose, Shiki.”\
+"────Não podemos derrotar aquela Akiha aqui......
+Lutar contra ela aqui significa perder, Shiki."\
 
 FC 1 1 9
 FS 1 1
 WS 1 1
 MD 1
-“Exactly. Well then, time to make you do that. I
-intended to save you until the end, but I have
-quite a lot to take care of.”\
+"Exatamente. Pois bem, é hora de acabar com vocês.
+Eu pretendia deixá-lo para o fim, mas tenho
+bastante coisa a resolver."\
 FS 1 0
 FS 2 0
 WS 1 0
@@ -93,14 +92,14 @@ GB 41
 
 WS 2 1
 MD 2 1
- ...... With that, my whole world is painted
-crimson.
- There is no time for agony, no time for screams.
+ ...... Com isso, meu mundo inteiro se tinge de
+carmesim.
+ Não há tempo para agonia, nem tempo para gritos.
  \
 
 MD 2
- In that instant, the two of us are immolated from
-the ground up────\
+ Naquele instante, nós dois somos imolados desde o
+chão────\
 
 WS 2 0
 BS

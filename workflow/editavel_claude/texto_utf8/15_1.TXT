@@ -53,22 +53,22 @@ WS 0 0
 FS 2 0
 WS 2 1
 MD 2
- ...... It’s over.
- It was a very (physically and mentally) taxing
-battle, but it’s finally over.\
+ ...... Acabou.
+ Foi uma batalha muito desgastante (física e
+mentalmente), mas finalmente acabou.\
 
 MD 2
- The Pleasant Type Weapon Mech-HISUI-chan kneels
-in the lobby as black smoke rises.\
+ A Arma do Tipo Divertido Mech-Hisui-chan se
+ajoelha no saguão enquanto solta fumaça preta.\
 
 SE 18
 FC 1 3 3
 FS 1 1
 WS 1 1
 MD 1
-“System Shutdown. Executing kamikaze function.
- Default target-lock, Akiha-sama.
-Self-destructing.”\
+"Desligamento do sistema. Executando função
+ kamikaze. Alvo padrão travado: Akiha-sama.
+Iniciando autodestruição."\
 
 FS 1 0
 WS 1 0
@@ -108,22 +108,22 @@ FC 2 2 15
 FS 2 1
 WS 2 1
 MD 2
-“Akihaーーーー!?”\
+"Akihaaaaaa?!"\
 
 
 FC 1 0 7
 FS 1 1
 WS 1 1
 MD 1
-“Shiki, it was only a flash grenade. Tohno Akiha
-is safe───”\
+"Shiki, foi apenas uma granada de luz. Tohno
+Akiha está a salvo───"\
 
 
 FC 1 4 0
 FS 1 1
 WS 1 1
 MD 1
-“Eii! Secret injection!”\
+"Hiii-ya! Injeção secreta!"\
 
 FS 1 0
 WS 1 0
@@ -139,15 +139,15 @@ FC 2 1 11
 FS 2 1
 WS 2 1
 MD 2
-“Wha────eh......?”\
+"O qu──── hã......?"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- What speed!
- Kohaku sneaks behind Akiha and plunges a needle
-into her neck!\
+ Que velocidade!
+ Kohaku-san surge atrás da Akiha e crava uma
+agulha no pescoço dela!\
 
 
 
@@ -155,89 +155,90 @@ FC 2 1 6
 WS 2 1
 FS 2 1
 MD 2
-“H───huh...... I feel, hot...... Kohaku, what,
-did, you────”\
+"H───hã...... Estou sentindo, calor...... Kohaku,
+o que, você, fez────"\
 
 
 FC 1 4 4
 FS 1 1
 WS 1 1
 MD 1
-“Huhuhu, you two are really strong.
- I did not think I would have to use this final
-backup plan.”\
+"Fufu, vocês dois são mesmo muito fortes.
+ Não achei que precisaria recorrer a este último
+plano reserva."\
 
 
 FC 2 0 20
 FS 2 1
 WS 2 1
 MD 2 1
-“......! Shiki, get back!
- That injection was some sort of strengthening
-drug.\
+"......! Shiki, afaste-se!
+ Aquela injeção era algum tipo de droga de
+fortalecimento.\
 
 MD 2
- The waves emanating from Tohno Akiha are
-increasing......!”\
+ As ondas emanando de Tohno Akiha estão
+aumentando......!"\
 
 
 FC 2 2 15
 MD 2
-“Ko, Kohaku-san, what in the world did you do to
-Akiha......!”\
+"Ko, Kohaku-san, o que diabos você fez com a
+Akiha......!"\
 
 FC 1 4 4
 MD 1
-“My final backup plan.
- You and Akiha-sama are both strong, right?\
+"Meu último plano reserva.
+ Você e Akiha-sama são ambos muito fortes, não
+é?\
 
 MD 1
- My strategy is to have you two face off and bring
-the winner to my side.”\
+ Minha estratégia é fazer os dois se enfrentarem
+e trazer o vencedor para o meu lado."\
 
 
 FC 2 0 5
 MD 2
-“...... To your side... you are thinking it is
-easier to bring Tohno Akiha to your side than
-Shiki, are you not?\
+"...... Para o seu lado... Você julga ser mais
+ fácil trazer Tohno Akiha para o seu lado do que
+Shiki, não é mesmo?\
 
 MD 2
- But Shiki is weak against Tohno Akiha, and my
-siding with Shiki would make things more
-difficult.
- So you decided to strengthen Tohno Akiha───”\
+ Porém, Shiki é fraco contra Tohno Akiha, e o
+meu apoio a Shiki tornaria as coisas mais
+difíceis.
+ Então você decidiu fortalecer Tohno Akiha───"\
 
 
 FC 1 4 4
 MD 1
-“Correct answer!
- Mech-HISUI-chan was merely the opening
-performance!
- And now for the climax, Shiki-san!”\
+"Resposta certa!
+ A Mech-Hisui-chan foi apenas o número de
+abertura!
+ E agora vamos ao clímax, Shiki-san!"\
 
 
 FC 1 1 6
 MD 1
-“Do...... don’t, be ridiculous Kohaku...... why do
-I have to fight, Nii-san───”\
+"Nã...... não, seja ridícula, Kohaku...... Por
+que eu teria de lutar contra o Nii-san───"\
 
 
 FC 1 4 5
 MD 1
-“Huhuhu, well, you knowー”\
+"Fufu, bem, sabe como é──"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- Kohaku-san grins like a mischievous cat.\
+ Kohaku-san abre um sorriso de gato travesso.\
 BS BGMStop
 
 SE 20
 MD 2
- There’s a strange noise coming from Akiha as she
-breathes painfully───\
+ Um ruído estranho escapa da Akiha enquanto ela
+respira com dificuldade───\
 BP 81
 
 EF 0 1 1
@@ -249,11 +250,11 @@ FC 2 2 14
 FS 2 1
 WS 2 1
 MD 2
-“Huh?”\
+"Hã?"\
 
 FC 2 0 10
 MD 2
-“What?”\
+"O quê?"\
 FS 1 0
 WS 1 0
 FS 2 0
@@ -270,7 +271,7 @@ FC 1 1 8
 FS 1 1
 WS 1 1
 MD 1
-“Eh...... wait, this can’t be happening......!?”\
+"Hã...... Espere, isso não pode estar acontecendo......?!"\
 FS 1 0
 WS 1 0
 
@@ -286,14 +287,14 @@ FC 2 2 11
 FS 2 1
 WS 2 1
 MD 2
-“Eeeehーーーーーーー!?”\
+"O quêêêêêêê?!"\
 
 
 FC 2 0 15
 FS 2 1
 WS 2 1
 MD 2
-“──────────(dizzy)”\
+"────────── (zonza)"\
 
 SE 9
 FS 2 0 5
@@ -303,102 +304,102 @@ FC 1 4 4
 FS 1 1
 WS 1 1
 MD 1
-“All done! It’s a success!
- The solution to the 21st century’s hunger
-problem!”\
+"Prontinho! Foi um sucesso!
+ A solução para o problema da fome no século
+XXI!"\
 
 
 FC 1 1 8
 MD 1
-“Wha────Ko, Kokokoko, Kohaku, just what did you
-inject me wiiiiiiith!?!?!?!?”\
+"O qu──── Ko, Kokokoko, Kohaku, o que diabos você
+injetou em miiiiiiim?!?!?!?!"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 WS 2 1
 MD 2
- Akiha’s voice booms throughout the lobby.
- It doesn’t sound very human.
- Well, it’s so loud, it’s only natural.\
+ A voz da Akiha ecoa pelo saguão inteiro.
+ Não parece muito humana.
+ Bem, num volume desses, é até natural.\
 
 FC 1 4 4
 FS 1 1
 WS 1 1
 MD 1 1
-“Oh, this? Its sample name is Makikyuu X.\
+"Ah, isto? O nome da amostra é Makikyuu X.\
 
 MD 1
- It is a rare item made from a mixture of
-wormwood, brandy, scallops, shrimp, and various
-leftover chemical substances from these past five
-years and then divided in half.\
+ É um item raro feito de uma mistura de losna,
+conhaque, vieiras, camarão e várias substâncias
+químicas que sobraram destes últimos cinco anos,
+e então dividido ao meio.\
 
 MD 1
- It is used to enlarge living things, as if
-magnifying them. Akiha-sama is now a giant, with
-everything given a 10x power up!”\
+ Serve para aumentar seres vivos, como se os
+ampliasse numa lupa. Akiha-sama agora é uma
+gigante, com tudo fortalecido em 10 vezes!"\
 
 
 FC 2 2 13
 FS 2 1
 WS 2 1
 MD 2
-“Ah, I get it now. That’s why her clothes got
-larger too.”\
+"Ah, agora entendi. Por isso as roupas dela
+aumentaram também."\
 
 
 FC 1 1 8
 FS 1 1
 WS 1 1
 MD 1 1
-“......! Don’t just casually accept things,
-Nii-san!\
+"......! Não aceite uma coisa dessas com tanta
+naturalidade, Nii-san!\
 
 MD 1
- In the first place, I cannot approve of such an
-omission where only the upper half of my body
-appears onscreen......!”\
+ Em primeiro lugar, não posso aprovar uma
+omissão dessas em que apenas a metade superior
+do meu corpo aparece na tela......!"\
 
 
 FC 2 2 21
 MD 2
-“That can’t be helped, can it? If your entire body
-was shown, this would turn into more of a shooting
-game rather than a fighting game.”\
+"Não dá pra evitar, né? Se o seu corpo inteiro
+aparecesse, isso viraria mais um jogo de tiro do
+que um jogo de luta."\
 
 
 FC 1 4 4
 FS 1 1
 WS 1 1
 MD 1
-“Yesー. It is unfortunate, we cannot show how
-poorly you walk now.\
+"Pois é──. É uma pena não podermos mostrar o
+quão desengonçada a senhorita anda agora.\
 
 MD 1
- But please rest assured, Akiha-sama.
- As you are now, your chest and below has to be in
-the basement, right?\
+ Mas fique tranquila, Akiha-sama.
+ Do jeito que a senhorita está agora, do peito
+para baixo precisa ficar no porão, não é?\
 
 MD 1
- In this position, no one can point out your chest
-proportions!”\
+ Nessa posição, ninguém consegue reparar nas
+proporções do seu busto!"\
 
 
 FC 1 1 10
 FS 1 1
 WS 1 1
 MD 1
-“───Hu. Uhuhu, huhuhuhuhu......!!
- Kohaku, have you prepared your will yet......!?”
+"───Hu. Uhuhu, huhuhuhuhu......!!
+ Kohaku, você já preparou o seu testamento......?!"
  \
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- The giant Akiha roars.
- From now on, let’s call her G-Akiha.\
+ A Akiha gigante ruge.
+ De agora em diante, vamos chamá-la de G-Akiha.\
 
 WS 2 0
 
@@ -406,21 +407,21 @@ FC 1 4 4
 FS 1 1
 WS 1 1
 MD 1
-“Oh my, that will not do, Akiha-sama.
- The effects of the drug are somewhat permanent.
- Because of the Makikyuu X, you will remain as
-G-Akiha-sama.\
+"Ora, ora, assim não dá, Akiha-sama.
+ Os efeitos da droga são meio que permanentes.
+ Por causa do Makikyuu X, a senhorita permanecerá
+como G-Akiha-sama.\
 
 MD 1
- However, I do have an anti-Makikyuu X, called
-Tonamin Z!”\
+ Contudo, eu tenho um anti-Makikyuu X, chamado
+Tonamin Z!"\
 
 
 FC 1 1 8
 FS 1 1
 WS 1 1
 MD 1
-“Hmph...... what are you trying to say, Kohaku.”
+"Hunf...... O que você está tentando dizer, Kohaku."
  \
 
 
@@ -428,62 +429,63 @@ FC 1 4 4
 FS 1 1
 WS 1 1
 MD 1
-“It is best for you to listen to my request if you
-want to return to your original body.\
+"É melhor a senhorita atender ao meu pedido se
+quiser voltar ao seu corpo original.\
 
 MD 1
- No, you can say that if you wish to remain as
-G-Akiha-sama your entire life, you can just bake
-and burn me right here.”\
+ Ou melhor, se desejar permanecer como
+G-Akiha-sama pelo resto da vida, pode
+simplesmente me assar e me torrar aqui mesmo."\
 
 FC 1 1 8
 MD 1
-“Grr────grr, gr────”\
+"Grr──── grr, gr────"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 WS 2 1
 MD 2 1
- *Grind* *Grind*
- Akiha grinds her teeth with incredible chagrin.
+ Range, range.
+ Akiha range os dentes com uma frustração
+absurda.
  \
 
 MD 2
- Amazing. Even the grinding of her teeth is
-overwhelming───wait, this isn’t the time to be a
-spectator.\
+ Incrível. Até o ranger de dentes dela é
+avassalador─── Espera, agora não é hora de ficar
+assistindo.\
 
 
 FC 2 2 13
 FS 2 1
 WS 2 1
 MD 2
-“...... (Well, in other words,
- I’m going to have to end up fighting that.)”\
+"...... (Bem, em outras palavras,
+ eu vou acabar tendo que lutar contra aquilo.)"\
 
 
 FC 2 2 29
 MD 2
-“────Alright, let’s run away.
- Sion, while Akiha and Kohaku-san are talking, we
-can────”\
+"────Beleza, vamos fugir.
+ Sion, enquanto a Akiha e a Kohaku-san conversam,
+a gente pode────"\
 
 FC 2 0 25
 MD 2
-“.....................
+".....................
 ......................
 ......................
-......................”\
+......................"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- ...... It’s useless.
- The sheer absurdity of the situation has fried
-Sion’s brain.
- She neatly crumbles to the floor.\
+ ...... Não adianta.
+ O puro absurdo da situação fritou o cérebro da
+Sion.
+ Ela desaba direitinho no chão.\
 
 WS 2 0
 
@@ -491,17 +493,17 @@ FC 1 4 4
 FS 1 1
 WS 1 1
 MD 1
-“Now let’s go, G-Akiha-sama!
- Unless you beat Shiki-san and lock him in the
-dungeon, I will not give you the antidote to
-return you to normal!”\
+"Vamos lá, G-Akiha-sama!
+ Se a senhorita não derrotar o Shiki-san e
+trancá-lo na masmorra, não vou lhe dar o antídoto
+para voltar ao normal!"\
 
 
 FC 1 1 8
 MD 1
-“───Enough already, I have no choice......!
- Nii-san, I have no ill will against you, but I
-will have to beat you up!”\
+"───Chega, não tenho escolha......!
+ Nii-san, não guardo rancor contra você, mas
+terei de lhe dar uma surra!"\
 
 SE 22
 EF 1 2 30
@@ -511,17 +513,17 @@ FC 2 2 11
 FS 2 1
 WS 2 1
 MD 2
-“Uwaa, are you serious......!!
- Stop it, Akiha! The house will break, the house
-will break!”\
+"Uau, você tá falando sério......!!
+ Para com isso, Akiha! A casa vai desabar, a
+casa vai desabar!"\
 
 
 FC 1 1 10
 FS 1 1
 WS 1 1
 MD 1
-“Uhuhuhu────In that case, you should just
-surrender without resisting!”\
+"Uhuhuhu──── Nesse caso, deveria simplesmente se
+render sem resistir!"\
 
 SE 22
 EF 1 2 30
@@ -530,15 +532,15 @@ FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- Is she serious now? G-Akiha attacks.
- Sion is still unconscious behind me.\
+ Agora ela está falando sério? G-Akiha ataca.
+ Sion continua inconsciente atrás de mim.\
 
 
 FC 2 2 15
 FS 2 1
 WS 2 1
 MD 2
-“Dang, all I can do is fight......!?”\
+"Droga, só me resta lutar......?!"\
 
 FS 1 0
 WS 1 0

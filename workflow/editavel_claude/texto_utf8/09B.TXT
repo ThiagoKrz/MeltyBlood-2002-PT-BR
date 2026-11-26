@@ -72,26 +72,27 @@ EF 1 1 15
 FC 2 0 24
 FS 2 1
 MD 2
-“...............!”\
+"...............!"\
 
 FC 1 3 3
 FS 1 1
 WS 1 1
 MD 1
-“That is far enough. By the authority of The
-Church, I will restrain you, Sion Eltnam Altasia.”
+"Já chega. Pela autoridade da Igreja, eu a
+detenho, Sion Eltnam Atlasia."
  \
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- Senpai draws near the collapsed Sion.
- I want to help her but I have no strength left.
+ A Senpai se aproxima da Sion caída.
+ Quero ajudá-la, mas não me restam forças.
  \
 
 MD 2
- Between them stands Akiha. She has strength left?
+ Entre as duas, surge Akiha. Ela ainda tem
+forças?
  \
 
 
@@ -99,46 +100,46 @@ FC 2 1 4
 FS 2 1
 WS 2 1
 MD 2
-“Goodness, how rigid. Do you really intend on
-capturing Sion, Senpai? How about being a little
-more flexible?”\
+"Francamente, quanta rigidez. Pretende mesmo
+capturar Sion, Senpai? Que tal ser um pouco
+mais flexível?"\
 
 
 FS 1 1
 WS 1 1
 MD 1
-“How rude. I am not going as far as taking you
-two.”\
+"Que grosseria. Não pretendo ir tão longe a
+ponto de levar vocês dois."\
 
 
 FC 2 1 2
 MD 2
-“Oh my. You were not planning on attacking us as
-we withdrew?”\
+"Ora, veja só. Não planejava nos atacar enquanto
+recuávamos?"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- Akiha still seems ready for action.\
+ Akiha ainda parece pronta para lutar.\
 
 FC 2 1 7
 FS 2 1
 WS 2 1
 MD 2
-“...... Nii-san, I will occupy this person, so
-please take care of Sion.”\
+"...... Nii-san, vou distrair esta pessoa,
+portanto cuide de Sion, por favor."\
 
 
 FC 2 2 16
 MD 2
-“───Got it. Escape as soon as you can, too!”\
+"───Entendido. Fuja assim que puder também!"\
 
 
 FC 2 1 2
 MD 2
-“Yes, even I know enough not to face this brute
-monster directly.”\
+"Sim, até eu tenho bom senso suficiente para não
+enfrentar esse monstro brutal de frente."\
 FS 1 0
 WS 1 0
 FS 2 0
@@ -152,8 +153,9 @@ EF 0 0 1
 
 
 MD 2
- I nod to Akiha and run with Sion.
- As I carry her, Akiha and Senpai face off.\
+ Aceno para Akiha e corro com Sion.
+ Enquanto a carrego, Akiha e a Senpai ficam
+frente a frente.\
 
 WS 2 0
 
@@ -179,267 +181,276 @@ BP 85
 
 WS 2 1
 MD 2
- ───I run with her all the way to the main street.
+ ───Corro com ela até a rua principal.
  \
 
 MD 2
- Akiha must be doing a good job at stopping her,
-because Senpai hasn’t been following us.\
+ Akiha deve estar fazendo um bom trabalho para
+detê-la, pois a Senpai não nos seguiu.\
 
 
 FC 2 2 15
 FS 2 1
 WS 2 1
 MD 2
-“Whew...... we made it. It was tiring, but I get a
-chance to rest some.”\
+"Ufa...... conseguimos. Foi cansativo, mas ao
+menos dá para descansar um pouco."\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- Getting tired from running is different than
-getting tired from fighting.\
+ Ficar cansado de correr é diferente de ficar
+cansado de lutar.\
 
 MD 2
- Fights with Ciel-senpai are especially draining
-on the body.\
+ Lutar contra Ciel-senpai é especialmente
+exaustivo para o corpo.\
 
 MD 2
- Compared to that, running is a nice break.\
+ Comparado a isso, correr é um bom descanso.\
 
 
 FC 2 2 1
 FS 2 1
 WS 2 1
 MD 2
-“Sion, are you better now?
- Senpai wasn’t holding back so your wounds may be
-pretty bad......”\
+"Sion, você está melhor agora?
+ A Senpai não estava pegando leve, então seus
+ferimentos devem estar bem ruins......"\
 
 
 FC 1 0 0
 FS 1 1
 WS 1 1
 MD 1
-“No, I have already sutured these wounds so there
-is not much damage.
- ...... More importantly, I wonder if Akiha is
-alright.”\
+"Não, já suturei estes ferimentos, então não há
+muito dano.
+ ...... Mais importante, pergunto-me se Akiha
+está bem."\
 
 
 FC 2 2 0
 MD 2
-“Yeah, no need to worry. Akiha is handy with her
-abilities, and even Senpai won’t truly fight her.
-They will hold themselves back and it will be
-over.”\
+"Sim, não precisa se preocupar. A Akiha sabe se
+virar com as habilidades dela, e nem a Senpai
+vai lutar a sério contra ela. As duas vão se
+conter e logo acaba."\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2 1
- Senpai only truly fights vampires.
- Certainly Akiha needs donated blood to preserve
-her mind, but it isn’t like being a vampire that
-attacks other people.\
+ A Senpai só luta a sério contra vampiros.
+ Certamente Akiha precisa de sangue doado para
+preservar sua sanidade, mas não é como um
+vampiro que ataca outras pessoas.\
 
 MD 2
- You can’t group her with that kind.\
+ Não dá para colocá-la no mesmo grupo que aquele
+tipo.\
 
 
 FC 2 2 0
 FS 2 1
 WS 2 1
 MD 2
-“Akiha is not a vampire The Church would attack. I
-know Senpai realizes that.”\
+"A Akiha não é uma vampira que a Igreja
+atacaria. Eu sei que a Senpai entende isso."\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- I nod to myself as I think aloud.\
+ Concordo comigo mesmo enquanto penso em voz
+alta.\
 
 
 FC 1 0 3
 FS 1 1
 WS 1 1
 MD 1
-“────”\
+"────"\
 
 
 FC 2 2 17
 FS 2 1
 WS 2 1
 MD 2
-“...... What? Did I say something weird?”\
+"...... O que foi? Eu disse algo estranho?"\
 
 
 FC 1 0 5
 MD 1
-“No, you just do not know, Shiki.”\
+"Não, você apenas não sabe, Shiki."\
 
 
 FC 2 2 15
 MD 2
-“Huh?”\
+"Hã?"\
 
 MD 1
-“I have misgivings over whether the Akiha from
-before was real or not. If she loses to the agent,
-there will be no need to worry.”\
+"Tenho dúvidas se a Akiha de agora há pouco era
+real ou não. Se ela perder para a agente, não
+haverá motivo para preocupação."\
 
 
 FC 2 2 17
 MD 2
-“??? Whether Akiha was real or not? What’s that
-all about?”\
+"??? Se a Akiha era real ou não? Que história é
+essa?"\
 
 
 FC 1 0 3
 MD 1
-“Beyond what the agent said, there can be no
-mistake that there is an Akiha that is part of
-Tatari.\
+"Além do que a agente disse, não há dúvida de
+que existe uma Akiha que faz parte do TATARI.\
 
 MD 1
- If that was Tatari before, I worry about Akiha’s
-safety.
- If Tatari makes a pleasing copy, it will destroy
-the original.”\
+ Se aquela de antes era o TATARI, temo pela
+segurança de Akiha.
+ Se o TATARI cria uma cópia satisfatória, ele
+destrói o original."\
 
 
 FC 2 2 15
 MD 2
-“Wait───What are you saying? It sounds very
-ominous.”\
+"Espera───O que você está dizendo? Isso soa muito
+sinistro."\
 
 MD 1
-“I am just speaking about vampires.
- You and Akiha are searching for a rumored
-vampire, right?”\
+"Estou apenas falando sobre vampiros.
+ Você e Akiha estão procurando o vampiro dos
+boatos, não estão?"\
 
 
 FC 2 2 1
 MD 2
-“About vampires...... Sion, you know about this
-rumored vampire?”\
+"Sobre vampiros...... Sion, você sabe sobre esse
+vampiro dos boatos?"\
 
 MD 1
-“I know more of the facts than you. I told you my
-goal was to find a cure for vampirism, but there
-were some things I did not tell you.”\
+"Conheço mais dos fatos do que você. Eu lhe
+disse que meu objetivo era encontrar uma cura
+para o vampirismo, mas houve coisas que não lhe
+contei."\
 
 
 FC 2 2 15
 MD 2
-“Then you do know! Why didn’t you tell me until
-now!?”\
+"Então você sabe mesmo! Por que não me contou
+até agora?!"\
 
 MD 1
-“I predicted there was another day left.\
+"Eu havia previsto que ainda restava mais um
+dia.\
 
 MD 1
- It was my plan to explain things tomorrow,
-but...... If your and Akiha’s actions are
-influenced by Tatari, it throws things out of
-order.”\
+ Meu plano era explicar tudo amanhã, mas......
+Se as suas ações e as de Akiha forem
+influenciadas pelo TATARI, isso desestabiliza a
+ordem dos acontecimentos."\
 
 MD 2
-“Our actions......? I don’t quite get it, but
-Tatari is this rumored vampire?”\
+"Nossas ações......? Não entendi muito bem, mas
+TATARI é esse vampiro dos boatos?"\
 
 MD 1
-“Yes. The vampire you are searching for exists.
- ...... No, saying it is present is perhaps more
-accurate.\
+"Sim. O vampiro que vocês procuram existe.
+ ...... Não, dizer que ele está presente talvez
+seja mais preciso.\
 
 MD 1
- The Dead Apostle in this town has no true form.
- It does not even have its own body and can exist
-only by clothing itself in rumors.\
+ O Apóstolo Morto desta cidade não tem forma
+verdadeira.
+ Ele nem sequer possui corpo próprio e só pode
+existir revestindo-se de boatos.\
 
 MD 1
- We call it Tatari, having no true form and
-arising from ill rumors.”\
+ Nós o chamamos de TATARI, por não ter forma
+verdadeira e nascer de maus boatos."\
 
 MD 2
-“Tatari...... a Dead Apostle without form......?”
+"TATARI...... um Apóstolo Morto sem forma......?"
  \
 
 MD 1 1
-“Simply, something which can bring isolated
-legends into reality.\
+"De modo simples, algo capaz de trazer lendas
+isoladas à realidade.\
 
 MD 1
- These legends most often deal with some sort of
-taboo, so as they spread between people it picks
-up a hint of reality.\
+ Essas lendas quase sempre tratam de algum tipo
+de tabu, de modo que, ao se espalharem entre as
+pessoas, adquirem um indício de realidade.\
 
 MD 1
- Tatari occurs in the form of what people hold to
-be ‘the worst possible fate, that which we can
-never stand up against’.\
+ O TATARI surge na forma daquilo que as pessoas
+consideram 'o pior destino possível, algo contra
+o qual jamais poderíamos resistir'.\
 
 MD 1
- So Tatari appearing in this town would use the
-True Ancestor, Akiha, or you as its foundation.”
+ Portanto, ao surgir nesta cidade, o TATARI
+usaria a Ancestral Original, Akiha ou você como
+sua base."
  \
 
 
 FC 2 2 1
 MD 2
-“...... I don’t understand. It’s like this Dead
-Apostle Tatari takes the form of a rumor along
-with its ability...... Oh, so maybe that’s why
-Senpai was asking about real and fake.”\
+"...... Não entendo. É como se esse Apóstolo
+Morto TATARI assumisse a forma de um boato junto
+com as habilidades dele...... Ah, então talvez
+seja por isso que a Senpai perguntava sobre real
+e falso."\
 
 MD 1
-“Yes. The models for the rumors this time are
-people alive today, so it imitates those models,
-possesses them, and changes into them.”\
+"Sim. Os modelos dos boatos desta vez são
+pessoas vivas atualmente, então ele imita esses
+modelos, apossa-se deles e transforma-se neles."\
 
 
 FC 2 2 15
 MD 2
-“────! Then, if rumors about Arcueid spread, this
-Tatari guy will make a copy of her and then prep
-her to be the rumored vampire?”\
+"────! Então, se boatos sobre a Arcueid se
+espalharem, esse tal de TATARI vai fazer uma
+cópia dela e usá-la como o vampiro dos boatos?"\
 
 MD 1
-“Yes. It takes time to select a rumor and have it
-ripen. Tatari takes the most prevalent rumor.\
+"Sim. Leva tempo para selecionar um boato e
+fazê-lo amadurecer. O TATARI assume o boato mais
+predominante.\
 
 MD 1
- ...... I do not know which one Tatari will choose
-this time. Only no matter what form it takes, it
-can only occur for one night.\
+ ...... Não sei qual deles o TATARI escolherá
+desta vez. Apenas sei que, não importa que forma
+assuma, ele só pode ocorrer por uma única noite.\
 
 MD 1
- The ‘rumored vampire’ until now has only been a
-forerunner of Tatari. Tatari is originally just an
-illusion, so the victims have also been illusions.
+ O 'vampiro dos boatos' até agora foi apenas um
+prenúncio do TATARI. Originalmente, o TATARI é
+apenas uma ilusão, logo as vítimas também foram
+ilusões.
  \
 
 MD 1
- Until Tatari becomes a true curse, until it
-occurs at the night of the full moon, there will
-be no real victims.”\
+ Até que o TATARI se torne uma verdadeira
+maldição, até que ocorra na noite de Lua cheia,
+não haverá vítimas reais."\
 
 
 FC 2 2 1
 MD 2
-“R─right. If there’s no victims then how can a
-rumor spread...... huh? Isn’t tonight a full
-moon......?”\
+"C─certo. Se não há vítimas, então como um boato
+pode se espalhar...... hã? Hoje não é noite de
+Lua cheia......?"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- I look overhead.
- The moon in the night sky looks perfectly round.
+ Olho para o alto.
+ A Lua no céu noturno parece perfeitamente
+redonda.
  \
 
 
@@ -447,90 +458,94 @@ FC 1 0 3
 FS 1 1
 WS 1 1
 MD 1
-“The full moon is tomorrow, but the conditions are
-already set.\
+"A Lua cheia é amanhã, mas as condições já estão
+estabelecidas.\
 
 MD 1
- ...... I am sure there are those who saw us
-fighting Akiha yesterday.
-Rumors of ‘a vampire girl with red hair’ must have
-spread quickly and added to its probability.\
+ ...... Tenho certeza de que houve quem nos
+visse lutando contra Akiha ontem.
+ Boatos sobre 'uma garota vampira de cabelos
+vermelhos' devem ter se espalhado rápido,
+aumentando essa probabilidade.\
 
 MD 1
- And if that was Tatari before, Akiha may be
-killed soon. In that case, the agent from before
-will also be killed.\
+ E, se aquela de antes era o TATARI, Akiha pode
+ser morta em breve. Nesse caso, a agente de
+antes também será morta.\
 
 MD 1
- Akiha unconsciously suppresses her strength, but
-a Tatari which became Akiha would not do so.”\
+ Akiha reprime inconscientemente a própria
+força, mas um TATARI que se tornasse Akiha não
+faria isso."\
 
 
 FC 2 2 15
 FS 2 1
 WS 2 1
 MD 2
-“...... Akiha getting serious?
- If that happened───even Senpai probably wouldn’t
-be safe.”\
+"...... A Akiha lutando a sério?
+ Se isso acontecesse───nem a Senpai
+provavelmente estaria a salvo."\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- No. Let’s not think about that.\
+ Não. Melhor não pensar nisso.\
 
 
 FC 2 2 1
 FS 2 1
 WS 2 1
 MD 2
-“That won’t happen. Akiha is Akiha. She’s not some
-Tatari fake.”\
+"Isso não vai acontecer. A Akiha é a Akiha. Ela
+não é nenhuma cópia do TATARI."\
 
 
 FC 1 0 0
 FS 1 1
 WS 1 1
 MD 1
-“Forgive me, my words were inadequate. There is no
-true or fake regarding Tatari. If Tatari becomes
-Akiha, then that is Akiha. There is no point in
-making a distinction.”\
+"Perdoe-me, minhas palavras foram inadequadas.
+Não existe verdadeiro ou falso em relação ao
+TATARI. Se o TATARI se tornar Akiha, então
+aquilo é Akiha. Não há sentido em fazer
+distinção."\
 
 
 FC 2 2 15
 MD 2
-“────?”\
+"────?"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- Sion is hard to follow.
- In any case, we have to go back to the park.\
+ É difícil acompanhar o raciocínio da Sion.
+ De todo modo, precisamos voltar ao parque.\
 
 MD 2
- If Akiha is real, we have to go back for her
-sake.
- If Akiha is fake, we have to go back for Senpai’s
-sake.\
+ Se a Akiha for a verdadeira, precisamos voltar
+por ela.
+ Se a Akiha for falsa, precisamos voltar pela
+Senpai.\
 
 
 FC 2 2 1
 FS 2 1
 WS 2 1
 MD 2
-“Sion, let’s go back to the park. I’m worried
-about Akiha and Senpai.”\
+"Sion, vamos voltar ao parque. Estou preocupado
+com a Akiha e com a Senpai."\
 
 
 FC 1 0 0
 FS 1 1
 WS 1 1
 MD 1
-“...... That is true. Akiha has done enough for
-us. We have to make sure she is safe.”\
+"...... É verdade. Akiha já fez o bastante por
+nós. Precisamos ter certeza de que ela está a
+salvo."\
 
 FS 1 0
 WS 1 0
@@ -542,20 +557,21 @@ BS
 
 WS 2 1
 MD 2
- We quickly head back towards the park.\
+ Voltamos depressa na direção do parque.\
 
 MD 2
- ───Before we reach it,
- there’s someone at the start of the road.\
+ ───Antes de chegarmos lá,
+ há alguém no começo da rua.\
 FS 2 0
 WS 2 0
 
 
 WS 1 1
 MD 1
-“────No need for that.
- There was not enough universality to become her.
- It really is unfortunate.”\
+"────Não há necessidade disso.
+ Não havia universalidade suficiente para me
+tornar ela.
+ É realmente uma pena."\
 FS 1 0
 WS 1 0
 
@@ -565,112 +581,115 @@ FC 2 2 15
 FS 2 1
 WS 2 1
 MD 2
-“Wha───y, y, you──”\
+"O quê───v-v-você──"\
 
 FC 1 4 29
 FS 1 1
 WS 1 1
 MD 1
-“Don’t be so shocked, killer. In this town, this
-shape is the strongest ‘rumor’.”\
+"Não fique tão chocado, assassino. Nesta cidade,
+esta forma é o 'boato' mais forte."\
 
 
 FC 2 0 3
 MD 2
-“───I see.
- The rumor of something wandering the night and
-attacking people... it is most fitting for it to
-be Shiki.”\
+"───Entendo.
+ O boato de algo que vaga pela noite atacando
+pessoas... o mais adequado é que seja Shiki."\
 
 
 FC 2 2 15
 MD 2
-“‘I see’───Doesn’t that make it your fault!? This
-is all because you were forcing me to fight!”\
+"'Entendo'───Isso não faz a culpa ser sua?! Tudo
+isso é porque você ficou me obrigando a lutar!"\
 
 
 FC 2 0 3
 MD 2
-“Rebuttals will have to wait until later. Please
-focus on the Shiki───Tatari in front of you.”\
+"As réplicas terão que ficar para depois. Por
+favor, concentre-se no Shiki───no TATARI à sua
+frente."\
 
 
 MD 1
-“Yeah. You can’t approve of a killer like me,
-Shiki. As your sin, as the end you fear in the
-depths of your consciousness.”\
+"Sim. Você não pode aprovar um assassino como
+eu, Shiki. Como o seu pecado, como o fim que
+você teme nas profundezas da sua consciência."\
 
 
 FC 2 2 7
 MD 2
-“────You. Just who’s going to end who?”\
+"────Você. Quem é que vai acabar com quem?"\
 
 
 MD 1
-“I will be the end of Tohno Shiki.
- Aren’t you afraid of ending up like this if you
-mess up even slightly?\
+"Eu serei o fim de Tohno Shiki.
+ Você não tem medo de acabar assim se der um
+único passo em falso?\
 
 MD 1 1
- You are a natural-born killer. Nothing else suits
-you better than being a God of Death.\
+ Você é um assassino nato. Nada combina melhor
+com você do que ser um Deus da Morte.\
 
 MD 1
- ───Hmph. Even if this is only on a small economy
-of scale, this body is extremely rare for Tatari.”
+ ───Hunf. Ainda que seja apenas em pequena
+escala, este corpo é extremamente raro para o
+TATARI."
  \
 
 MD 1
-“But, a man’s body is not good.
- To be honest, I really wanted to become Tohno
-Akiha.\
+"Contudo, o corpo de um homem não presta.
+ Para ser sincero, eu realmente desejava me
+tornar Tohno Akiha.\
 
 MD 1
- It is disappointing. The probability of me
-becoming what I want is low. It has been a long
-time since I experienced the pleasure of a woman.”
+ É decepcionante. A probabilidade de eu me
+tornar o que desejo é baixa. Faz muito tempo
+desde que experimentei o prazer de ser mulher."
  \
 
 
 FC 2 0 20
 MD 2
-“...... Tatari. You wanted to become Tohno Akiha?”
+"...... TATARI. Você queria se tornar Tohno
+Akiha?"
  \
 
 MD 1
-“Of course. But it seems rumors of me are more
-concentrated than rumors of her. I’m a little
-regretful, but Tatari can never choose. I can only
-assume the shape of what people want.”\
+"É claro. Mas parece que os boatos sobre mim são
+mais concentrados do que os boatos sobre ela.
+Sinto certo pesar, mas o TATARI jamais pode
+escolher. Só posso assumir a forma daquilo que
+as pessoas desejam."\
 
 MD 1
-“Well, I do have another chance. Before that, I
-have to finish some business.”\
+"Bem, ainda terei outra chance. Antes disso,
+preciso resolver um assunto pendente."\
 
 
 FC 2 2 7
 MD 2
-“Business───?”\
+"Um assunto pendente───?"\
 
 MD 1
-“Didn’t that girl tell you?
- Tatari is a rumor.
- The definite truth is only an obstacle.”\
+"Aquela garota não lhe contou?
+ O TATARI é um boato.
+ A verdade definitiva é apenas um obstáculo."\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- Saying that,
- My mirror image smiles and grips his knife.\
+ Dizendo isso,
+ minha imagem espelhada sorri e empunha a faca.\
 
 FC 1 4 29
 FS 1 1
 WS 1 1
 MD 1
-“I have no need for the real thing. All I need is
-the rumored serial killer. I don’t need an
-incomplete Tohno Shiki......!”\
+"Não tenho necessidade do original. Tudo de que
+preciso é do assassino em série dos boatos. Não
+preciso de um Tohno Shiki incompleto......!"\
 
 FS 1 0 4
 WS 1 0
@@ -679,23 +698,23 @@ FC 2 0 20
 FS 2 1
 WS 2 1
 MD 2
-“Shiki, you are fighting that thing, so don’t be
-distracted......!”\
+"Shiki, você está lutando contra aquela coisa,
+portanto não se distraia......!"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- I hear Sion’s voice behind me.
- I answer by meeting the attack of the killer
-Tatari────\
+ Ouço a voz de Sion atrás de mim.
+ Respondo indo ao encontro do ataque do
+assassino TATARI────\
 
 FS 1 0
 WS 1 0
 FS 2 0
 
 MS 2 2 7 0
- Who will fight────
+ Quem vai lutar────
     Shiki
     Sion\
 

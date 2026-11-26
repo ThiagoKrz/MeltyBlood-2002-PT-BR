@@ -51,7 +51,7 @@ FC 1 1 10
 FS 1 1
 WS 1 1
 MD 1
-“Just stay still──!”\
+"Fique parado──!"\
 
 SE 22
 EF 1 1 15
@@ -60,16 +60,16 @@ FC 2 2 0
 FS 2 1
 WS 2 1
 MD 2
-“The fight is over. You may deny it, but at this
-rate I can only win.
- Enough. Calm down and stop listening to
-Kohaku-san.”\
+"A luta acabou. Você pode negar, mas nesse ritmo
+eu só posso vencer.
+ Chega. Se acalma e para de dar ouvidos à
+Kohaku-san."\
 
 FC 1 1 8
 MD 1
-“That is not true......!
- With this power up, I cannot lose against you,
-Nii-san......!”\
+"Isso não é verdade......!
+ Com este fortalecimento, eu não posso perder
+para você, Nii-san......!"\
 
 SE 22
 EF 1 1 15
@@ -77,36 +77,35 @@ FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- Even though she won’t hit me, she pounds her
-fists up and down.
- ...... Sheesh. Akiha’s hatred of losing makes her
-lose her composure.\
+ Mesmo sem conseguir me acertar, ela continua
+martelando os punhos para cima e para baixo.
+ ...... Puxa vida. O ódio da Akiha por perder a
+faz perder a compostura.\
 
 
 FC 2 2 7
 FS 2 1
 MD 2
-“Akiha, you can’t call that a power up.
- No matter how much stronger you get, it’s
-meaningless if you can’t touch me.
- And your attacks are pretty wild.\
+"Akiha, não dá pra chamar isso de fortalecimento.
+ Não importa o quanto você fique forte, não serve
+de nada se não conseguir me tocar.
+ E seus ataques tão muito desajeitados.\
 
 MD 2
- And since you offer a bigger target, I have a
-better chance of hitting you.
- Simply put, it’s just like chopping down a large
-tree.\
+ Além disso, como você vira um alvo maior, fica
+mais fácil pra mim te acertar.
+ Em resumo, é igual a derrubar uma árvore grande.\
 
 MD 2
- And you’re so worn out, all you can do is throw a
-temper tantrum.”\
+ E você já tá tão exausta que tudo o que consegue
+fazer é dar chilique."\
 
 FC 1 1 8
 FS 1 1
 WS 1 1
 MD 1
-“...... After such humiliation, I am not even able
-to defeat Nii-san......”\
+"...... Depois de tanta humilhação, nem sequer
+sou capaz de derrotar o Nii-san......"\
 
 FS 1 0
 WS 1 0
@@ -123,150 +122,153 @@ WS 1 0
 FS 2 0
 WS 2 1
 MD 2
- G-Akiha collapses forward.\
+ G-Akiha desaba para a frente.\
 
 
 FC 1 4 2
 FS 1 1
 WS 1 1
 MD 1
-“...... *Sigh* No matter how powered up,
-Akiha-sama is still Akiha-sama.
- No matter what you say, Shiki-san, she will
-always be weak to it.”\
+"...... Ah... Não importa o quanto fique
+fortalecida, Akiha-sama continua sendo Akiha-sama.
+ Não importa o que você diga, Shiki-san, ela
+sempre será fraca contra isso."\
 
 FC 1 1 10
 MD 1
-“...... You will regret this, Kohaku. As soon as I
-regain my strength, I will flatten you......”\
+"...... Você vai se arrepender disto, Kohaku.
+ Assim que eu recuperar minhas forças, vou
+achatar você......"\
 
 FC 1 4 0
 MD 1
-“Please do not be unreasonable. In any case,
-Akiha-sama, the effects of the drug will not last
-much longer, you know?”\
+"Por favor, não seja irracional. De todo modo,
+Akiha-sama, os efeitos da droga não vão durar
+muito mais tempo, sabia?"\
 
 SE 10
 
 FC 1 1 8
 MD 1
-“Eh...... wait, I feel, weak────”\
+"Hã...... Espere, estou me sentindo, fraca────"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- The sound of rushing air.
- Akiha’s giant body shrinks to its normal size.\
+ O som de ar escapando.
+ O corpo gigante da Akiha encolhe até o tamanho
+normal.\
 
 
 FC 1 1 6
 FS 1 1
 WS 1 1
 MD 1
-“Wha───you tricked me, Kohaku. You said it would
-be permanent so I did as you said......!”\
+"O qu─── Você me enganou, Kohaku. Você disse que
+seria permanente, por isso fiz o que pediu......!"\
 
 FC 1 4 3
 MD 1
-“You are mistaken, Akiha-sama.
- Did I not say the drug was somewhat permanent?
- Because I said ‘somewhat’, that meant you would
-soon return to normal, right?”\
+"A senhorita se enganou, Akiha-sama.
+ Eu não disse que a droga era meio que
+permanente? Como eu disse 'meio que', isso
+significava que logo voltaria ao normal, não é?"\
 
 
 FC 1 1 6
 MD 1
-“──You, Thief, Cat────(shakes)”\
+"──Sua, gata, ladra──── (treme)"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- Ah. Akiha fell.\
+ Ah. A Akiha caiu.\
 
 FC 1 4 2
 FS 1 1
 WS 1 1
 MD 1
-“Then it is futile, Akiha-sama? Certainly the
-effects of the drug were only temporary, but it
-really was enough time.\
+"Então foi inútil, Akiha-sama? Certamente os
+efeitos da droga eram apenas temporários, mas
+realmente era tempo o bastante.\
 
 MD 1
- If you were serious about chasing Shiki-san as
-you are about cats you do not like, then he would
-already be in the dungeon by now.”\
+ Se a senhorita fosse tão séria em perseguir o
+Shiki-san quanto é com os gatos de que não gosta,
+ele já estaria na masmorra a esta altura."\
 
 
 FC 2 2 1
 FS 2 1
 MD 2
-“Yeah, I’m glad that didn’t happen.
- ────Well, Kohaku-san?
-You have run out of options, so I expect you to
-calm down.”\
+"É, ainda bem que isso não aconteceu.
+ ────Pois bem, Kohaku-san?
+ Suas opções acabaram, então espero que você se
+acalme."\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- Sion’s thought processes have shut down after
-seeing so many incomprehensible things. In other
-words, she’s passed out.\
+ Os processos de pensamento da Sion desligaram
+após ver tantas coisas incompreensíveis. Em
+outras palavras, ela desmaiou.\
 
 MD 2
- Akiha lies on the floor breathing painfully.
-She’s either exhausted or it’s the side effects of
-Kohaku’s strange drug.\
+ Akiha está caída no chão, respirando com
+dificuldade. Ou está exausta, ou são os efeitos
+colaterais da droga estranha da Kohaku-san.\
 
 
 FC 1 4 0
 FS 1 1
 WS 1 1
 MD 1
-“Uuu───Shiki-san, are you serious?”\
+"Uuu─── Shiki-san, está falando sério?"\
 
 FC 2 2 1
 FS 2 1
 WS 2 1
 MD 2
-“Of course I am. You’re now caught, so you have to
-take responsibility for the mess you’ve caused.”
+"Claro que tô. Agora você foi pega, então vai ter
+que se responsabilizar pela bagunça que causou."
  \
 
 
 FC 1 4 3
 MD 1
-“No way, that is why I have my final attack!
- I will settle this myself!”\
+"De jeito nenhum, é para isso que eu tenho o meu
+ataque final!
+ Vou resolver isto eu mesma!"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- With a swishing noise, Kohaku-san pulls out a
-needle from her kimono.\
+ Com um farfalhar rápido, Kohaku-san puxa uma
+agulha de dentro do quimono.\
 
 
 FC 2 2 11
 FS 11
 MD 2
-“! Uwaaa, not this again!?”\
+"! Uau, de novo não?!"\
 
 FC 1 4 5
 FS 1 1
 WS 1 1
 MD 1
-“Huhuhu, I will not be as easy on you as I was on
-Akiha-sama! I will show you a fighting hell which
-would melt the blizzards of Siberia!”\
+"Fufu, não serei tão boazinha com você quanto fui
+com a Akiha-sama! Vou lhe mostrar um inferno de
+luta capaz de derreter as nevascas da Sibéria!"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- Kohaku-san swiftly injects the needle────\
+ Kohaku-san aplica a injeção num instante────\
 BS
 SE 17
 EF 0 1 1
@@ -280,30 +282,31 @@ EF 1 1 15
 FC 2 2 14
 FS 2 1
 MD 2
-“Huh?”\
+"Hã?"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- The sound of resounding foot stomp.\
+ O som retumbante de uma pisada forte no chão.\
 
 FC 1 4 4
 FS 1 1
 WS 1 1
 MD 1
-“Huhー?”\
+"Hã──?"\
 
 FS 1 0 4
 WS 1 0
 FS 2 0
 MD 2
- Kohaku-san cheerfully flies into the wall.\
+ Kohaku-san sai voando alegremente contra a
+parede.\
 
 MD 2
- The intruder who broke through the glass window
-and sent Kohaku-san flying with a single attack
-is───\
+ A intrusa que atravessou a janela de vidro e
+mandou a Kohaku-san voando com um único golpe
+é───\
 
 WS 2 0
 FS 0 0
@@ -321,129 +324,130 @@ FC 1 5 2
 FS 1 1
 WS 1 1
 MD 1
-“────────”\
+"────────"\
 
 FC 2 2 17
 FS 2 1
 WS 2 1
 MD 2
-“Mi, Miyako-chan......?”\
+"Mi, Miyako-chan......?"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- Without a doubt, it’s Miyako-chan.
- The eldest daughter of the Arimas, the family I
-had been living with since I was 9 until last
-year. She was my younger sister.\
+ Sem dúvida, é a Miyako-chan.
+ A filha mais velha dos Arima, a família com quem
+morei dos 9 anos até o ano passado. Ela era minha
+irmã mais nova.\
 
 
 FC 1 5 0
 FS 1 1
 WS 1 1
 MD 1
-“──────(Stareーーーーー)”
- *Translation: G-good evening Onii-channnn!\
+"────── (Encaraaaaa)"
+ *Tradução: B-boa noite, Onii-chaaaan!\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- ...... Wow.
- She really is having difficulty.\
+ ...... Caramba.
+ Ela realmente está com dificuldade.\
 
 MD 2
- I’m fond of her, but it seems like she hates me.
-She’s always glaring at me like this.\
+ Eu gosto muito dela, mas parece que ela me
+odeia. Está sempre me encarando feio desse jeito.\
 
 FC 2 2 21
 FS 2 1
 MD 2
-“Uh, hi. I’ll hear about why you’re here later,
-but you really helped me out.”\
+"Ér, oi. Depois eu pergunto por que você veio
+aqui, mas você me ajudou demais."\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- I try and speak to her. But, as usual,
-Miyako-chan responds like usual.\
+ Tento puxar conversa com ela. Mas, como sempre,
+Miyako-chan responde do jeito de sempre.\
 
 
 FC 1 5 0
 FS 1 1
 WS 1 1
 MD 1
-“──────(Stareーーーーー)”
- *Translation: I, I came here because you wouldn’t
-come over and play, Onii-chan!\
+"────── (Encaraaaaa)"
+ *Tradução: E-eu vim aqui porque você não vinha
+brincar comigo, Onii-chan!\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- Her eyes tell me she wants to say something, but
-she just glares.
- ...... I feel like she’s going to just headbutt
-me in my stomach or something......\
+ Os olhos dela dizem que quer falar alguma coisa,
+mas ela só fica me encarando.
+ ...... Tenho a sensação de que ela vai me dar
+uma cabeçada na barriga ou algo assim......\
 
 
 FC 1 5 0
 FS 1 1
 WS 1 1
 MD 1
-“───────(Stareーーーーー)”
- *Translation: I thought we were going to eat
-watermelon! We have great watermelon at my house,
-you know.\
+"─────── (Encaraaaaa)"
+ *Tradução: Eu achei que a gente ia comer
+melancia! Tem uma melancia ótima lá em casa,
+sabia?\
 
 
 FC 2 2 15
 FS 2 1
 MD 2
-“Miyako-chan? (Is she going to attack!?”)\
+"Miyako-chan? (Ela vai atacar?!)"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- I’m on the lookout for her usual charge.
- But, this time she seems a little different.\
+ Fico em alerta esperando a investida habitual
+dela.
+ Mas, desta vez, ela parece um pouco diferente.\
 
 
 FC 1 5 0
 FS 1 1
 WS 1 1
 MD 1
-“..................... (mmーーーーー)”
- *Translation: ...... Oh no, I knew I wouldn’t be
-able to talk...... I can’t unless he says
-something first......\
+"..................... (Hummmmm)"
+ *Tradução: ...... Ah não, eu sabia que não ia
+conseguir falar...... Não consigo se ele não
+disser alguma coisa primeiro......\
 
 MD 1
- It’s always, always like this so I get
-frustrated. I don’t know why, but I know I have to
-bring Onii-chan back today────\
+ É sempre, sempre assim, por isso eu fico
+frustrada. Não sei por quê, mas sei que preciso
+levar o Onii-chan de volta hoje────\
 
 
 FC 2 2 21
 FS 2 1
 MD 2
-“Miyako-chan? Hello, anybody home?”\
+"Miyako-chan? Alô, tem alguém aí?"\
 
 
 FC 1 5 0
 FS 1 1
 MD 1
-“..................... (mmーーーーー)”
- *Translation: ...... Not yet... not yet... Maybe
-it’s better to let Onii-chan talk...\
+"..................... (Hummmmm)"
+ *Tradução: ...... Ainda não... ainda não...
+Talvez seja melhor deixar o Onii-chan falar...\
 
 MD 1
- Ah, but we have to go back together. He’s
-surrounded by bad people, but if he says he won’t
-go back, what do I do───\
+ Ah, mas a gente tem que voltar junto. Ele tá
+cercado de gente ruim, mas se ele disser que não
+vai voltar, o que eu faço───\
 
 FS 1 0
 WS 1 0
@@ -461,48 +465,48 @@ FC 2 2 15
 FS 2 1
 WS 2 1
 MD 2
-“What is this headache────”\
+"Que dor de cabeça é essa────"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- My temples throb.
- ...... There’s something not good in front of me.
+ Minhas têmporas latejam.
+ ...... Tem algo nada bom diante de mim.
  \
 
 MD 2
- Is it the vampire that possessed Kohaku-san?
- No, I never sensed that from Kohaku-san.
- This is────\
+ É o vampiro que possuiu a Kohaku-san?
+ Não, nunca senti isso vindo da Kohaku-san.
+ Isso é────\
 
 
 
 FS 1 1
 WS 1 1
 MD 1
-“...... *mumble* ...... Onii-chan...... *mumble*
-...... You have to take what you want by force
-...... *mumble* ......\
+"...... Mmm...... Onii-chan...... mmm...... Tem
+que pegar o que a gente quer à força...... mmm
+......\
 
 MD 1
-I want to become a master ...... *mumble* ......
-Kohaku is a bad person but she said something good
-...... *mumble* ...... I, want a big big mansion
-...... *mumble* ......”\
+Quero virar uma mestra...... mmm...... A Kohaku
+é uma pessoa ruim, mas falou uma coisa boa......
+mmm...... Eu quero uma mansão bem, bem grande
+...... mmm......"\
 
 
 FC 2 2 21
 FS 2 1
 MD 2
-“Um...... Miyako-chan?”\
+"Ér...... Miyako-chan?"\
 
 
 FC 1 5 2
 FS 1 1
 WS 1 1
 MD 1
-“YAaaaAAAーーーーーーAH!”\
+"IaaaAAA──────AH!"\
 EF 1 1 15
 
 SE 17
@@ -510,132 +514,133 @@ FS 1 0
 WS 1 0
 FS 2 0
 MD 2 1
- Miyako-chan slams a foot into the ground.
- The foot stomp looked like it was from the Baji
-Quan style, but───it wasn’t like anything before.
+ Miyako-chan pisa com força no chão.
+ A pisada parecia ser do estilo Baji Quan,
+mas─── não se parecia com nada de antes.
  \
 
 MD 2
- It was a foot stomp that truly rocked the earth.
+ Foi uma pisada que realmente sacudiu a terra.
  \
 
 FC 1 5 2
 FS 1 1
 WS 1 1
 MD 1
-“Onii-chan, I have reached enlightenment!
- I challenge you to a match!”\
+"Onii-chan, eu alcancei a iluminação!
+ Eu te desafio pra uma luta!"\
 
 FC 2 2 14
 FS 2 1
 MD 2
-“Huh?”\
+"Hã?"\
 
 FC 1 5 2
 WS 1 1
 FS 1 1
 MD 1
-“No complaining!
- If I win, you have to come back home with
-meーーー!!!”\
+"Sem reclamar!
+ Se eu vencer, você tem que voltar pra casa
+comigooo!!!"\
 
 FS 1 0 4
 WS 1 0
 FS 2 0
 EF 1 1 15
 MD 2
- Yet another resounding foot stomp.\
+ Mais uma pisada retumbante no chão.\
 
 FC 2 2 11
 FS 11
 MD 2
-“!?”\
+"?!"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- I manage to evade Miyako-chan’s charge by a
-hair’s breadth.\
+ Consigo desviar da investida da Miyako-chan por
+um fio de cabelo.\
 
 FC 2 2 15
 FS 2 1
 MD 2
-“Ow......!”\
+"Ai......!"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- Uwaa.
- Barely dodging caused my whole arm to
-swell......!?\
+ Nossa.
+ Só de desviar de raspão, meu braço inteiro
+inchou......?!\
 
 
 FC 1 5 1
 FS 1 1
 WS 1 1
 MD 1
-“Yayーーーー! Not even you can defeat my Baji Quan!”
+"Ebaaaa! Nem você consegue derrotar o meu Baji
+Quan!"
  \
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- Sounding truly happy, Miyako-chan loudly assumes
-a firm stance.\
+ Parecendo genuinamente feliz, Miyako-chan assume
+uma postura firme com vigor.\
 
 MD 2
- I’m glad all that grueling training has paid off.
-If things were a little different, I’d be
-rejoicing with her.\
+ Fico contente que todo aquele treino pesado
+tenha dado fruto. Se a situação fosse um pouco
+diferente, eu estaria comemorando com ela.\
 
 FC 2 2 15
 FS 2 1
 MD 2
-“Ah, why is everything so confusing────”\
+"Ah, por que tudo tá tão confuso────"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- It seems all of a sudden the girl in front of me
-has truly become a master at kenpo.
- ...... Wait, does that mean she is the strongest
-enemy!?\
+ Pelo visto, de repente a garota diante de mim se
+tornou mesmo uma mestra de kenpo.
+ ...... Espera, isso quer dizer que ela é a
+inimiga mais forte?!\
 
 
 FC 1 5 2
 FS 1 1
 WS 1 1
 MD 1
-“I’m coming, so you better get serious,
-Onii-chan......!”\
+"Eu tô indo, então é melhor levar a sério,
+Onii-chan......!"\
 
 ///（都古シャッター消し）
 FS 1 0 4
 WS 1 0
 FS 2 0
 MD 2
- Without any movements to give her away, Baji Quan
-Miyako-chan rushes in like a gale.\
+ Sem nenhum movimento que entregue seu ataque, a
+Miyako-chan do Baji Quan avança como um vendaval.\
 
 FC 2 2 10
 MD 2
-“Ggg......!”\
+"Ghh......!"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- There’s no need to say it.
- If I hold back against Miyako-chan as she is now,
-I’ll be killed.\
+ Nem precisa dizer.
+ Se eu me segurar contra a Miyako-chan do jeito
+que está agora, vou acabar morto.\
 
 MD 2
- I feel sorry for her, but I have no choice but to
-be a little rough────!\
+ Sinto muito por ela, mas não tenho escolha a não
+ser pegar um pouco pesado────!\
 
 FS 1 0
 WS 1 0

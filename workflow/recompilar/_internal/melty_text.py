@@ -5,9 +5,18 @@ from pathlib import Path
 import re
 import unicodedata
 
+from melty_font import CP932_TO_PTBR_CHAR, PTBR_CHAR_TO_CP932
+
 
 CP932 = "cp932"
 BASIC_SAFE_PROFILE = "basic-safe"
+
+WINDOW_MAX_WIDTHS = {
+    0: 62,
+    1: 50,
+    2: 50,
+}
+DEFAULT_WINDOW_MAX_WIDTH = 50
 
 
 PUNCTUATION_FALLBACKS = {
@@ -63,6 +72,10 @@ def is_command_line(line: str) -> bool:
 def to_editable_text(text: str) -> str:
     out: list[str] = []
     for char in text:
+        mapped_pt = CP932_TO_PTBR_CHAR.get(char)
+        if mapped_pt is not None:
+            out.append(mapped_pt)
+            continue
         code = ord(char)
         if code == 0x3000:
             out.append(" ")
@@ -85,6 +98,10 @@ def normalize_safe_characters(text: str) -> str:
     normalized = to_editable_text(text).replace("\r", "").replace("\n", "")
     out: list[str] = []
     for char in normalized:
+        if char in PTBR_CHAR_TO_CP932:
+            out.append(char)
+            continue
+
         if _cp932_encodable(char):
             out.append(char)
             continue
@@ -107,7 +124,23 @@ def normalize_safe_characters(text: str) -> str:
 
 def encode_patch_text(text: str) -> str:
     out: list[str] = []
-    for char in text:
+    open_quote = True
+    for i, char in enumerate(text):
+        mapped_cp932 = PTBR_CHAR_TO_CP932.get(char)
+        if mapped_cp932 is not None:
+            out.append(mapped_cp932)
+            continue
+        if char == '"':
+            # ASCII '"' -> U+FF02 (CP932 0xEEFC) is missing in FONT.FNT;
+            # map to native CP932 curly quotes “ (0x8167) / ” (0x8168).
+            prev_ch = text[i - 1] if i > 0 else ""
+            if open_quote or prev_ch in ("", " ", "(", "[", "-", "─", "―"):
+                out.append("\u201c")
+                open_quote = False
+            else:
+                out.append("\u201d")
+                open_quote = True
+            continue
         code = ord(char)
         if char == "\\":
             out.append(char)
@@ -164,17 +197,24 @@ def _line_without_suffix_backslash(line: str) -> tuple[str, bool]:
     return line, False
 
 
-def _build_template_specs(lines: list[str]) -> list[TemplateLineSpec]:
+def _build_template_specs(
+    lines: list[str],
+    window_max_width: int | None = None,
+) -> list[TemplateLineSpec]:
     specs: list[TemplateLineSpec] = []
     for line in lines:
         if not line.strip():
             continue
         clean_line, suffix_backslash = _line_without_suffix_backslash(line)
         editable_line = to_editable_text(clean_line)
+        indent = _leading_spaces(editable_line)
+        width = len(editable_line)
+        if window_max_width is not None:
+            width = max(width, window_max_width)
         specs.append(
             TemplateLineSpec(
-                width=len(editable_line),
-                indent=_leading_spaces(editable_line),
+                width=width,
+                indent=indent,
                 suffix_backslash=suffix_backslash,
             )
         )
@@ -329,9 +369,14 @@ def compile_texts(
 
         rebuilt_lines: list[str] = []
         text_index = 0
+        current_window = 0
 
         for is_text, segment_lines in original_segments:
             if not is_text:
+                for cmd_line in segment_lines:
+                    win_match = re.match(r"^(?:MD|MP)\s+(\d+)", cmd_line.strip())
+                    if win_match:
+                        current_window = int(win_match.group(1))
                 rebuilt_lines.extend(segment_lines)
                 continue
 
@@ -358,7 +403,8 @@ def compile_texts(
                 rebuilt_lines.extend(rebuilt_segment)
                 continue
 
-            specs = _build_template_specs(segment_lines)
+            window_max_width = WINDOW_MAX_WIDTHS.get(current_window, DEFAULT_WINDOW_MAX_WIDTH)
+            specs = _build_template_specs(segment_lines, window_max_width=window_max_width)
             editable_block = _normalize_editable_block(editable_segment)
 
             try:

@@ -54,77 +54,77 @@ FC 1 5 3
 FS 1 1
 WS 1 1
 MD 1
-“─────────────────────
+"─────────────────────
 ──────────────────────
 ──────────────────────
-──────────────────────”\
+──────────────────────"\
 
 
 FC 2 0 0
 FS 2 1
 WS 2 1
 MD 2
-“It is over, Walachia.
- It is not so easy to tie down Arcueid
-Brunestud...... The Princess of the True Ancestors
-using ‘Tatari’.\
+"Acabou, Wallachia.
+ Não é tão simples aprisionar Arcueid
+Brunestud...... a Princesa dos Ancestrais
+Originais usando o 'TATARI'.\
 
 MD 2
- For you, using her body is impossible.”\
+ Para você, usar o corpo dela é impossível."\
 
 
 MD 1
-“...... I agree. After becoming Arcueid Brunestud,
-I finally understand. This body is limitless. I
-probably only drew upon thirty percent of her
-potential.\
+"...... Concordo. Depois de me tornar Arcueid
+Brunestud, finalmente compreendo. Este corpo não
+tem limites. Provavelmente só consegui extrair
+trinta por cento do potencial dela.\
 
 MD 1
- For you to defeat me, it must be my failure.”\
+ Ter sido derrotado por vocês é um fracasso meu."\
 
 MD 1
-“But, this is only tonight’s sideshow.
- As regrettable as it is, I will have to use it
-during my next opportunity.”\
+"Mas isso é apenas a atração secundária desta
+noite. Por mais lamentável que seja, terei de
+usá-lo na minha próxima oportunidade."\
 
 
 FC 2 0 0
 MD 2
-“!? Once a form of Tatari is defeated, it
-disappears......!
- How────”\
+"!? Quando uma forma do TATARI é derrotada, ele
+desaparece......!
+ Como────"\
 
 SE 1
 FC 1 5 2
 MD 1
-“Simple.
- Are you not the ones who call me The Night of
-Walachia?\
+"Simples.
+ Não são vocês mesmos que me chamam de A Noite de
+Wallachia?\
 
 MD 1
- Once Tatari occurs, it exists for the entire
-night.
- Even if its form is defeated, Tatari will not
-pass away.\
+ Uma vez que o TATARI ocorre, ele existe por toda
+a noite.
+ Mesmo que sua forma seja derrotada, o TATARI não
+se dissipará.\
 
 MD 1
- The only time Tatari has disappeared before
-morning was when there was no one left to drink
-from.\
+ A única vez em que o TATARI desapareceu antes do
+amanhecer foi quando não restava ninguém cujo
+sangue beber.\
 
 MD 1
- The only way for Tatari to leave is for everyone
-to be drained of blood.”\
+ O único modo de o TATARI partir é quando todos
+tiverem sido drenados de sangue."\
 
 
 FC 2 0 20
 MD 2
-“────”\
+"────"\
 
 
 FC 2 2 8
 MD 2
-“Oh, then all we have to do is defeat you!”\
+"Ah, então é só a gente derrotar você!"\
 FS 2 0
 FS 1 0
 WS 2 0
@@ -140,61 +140,62 @@ FC 2 2 10
 FS 2 1
 WS 2 1
 MD 2
-“!?”\
+"!?"\
 
 
 FC 1 5 2
 FS 1 1
 WS 1 1
 MD 1
-“It is useless. No longer Tatari, I am just a
-phenomenon. Even if you perceive death, you cannot
-defeat what doesn’t exist.\
+"É inútil. Não mais como TATARI, sou apenas um
+fenômeno. Mesmo que perceba a morte, não pode
+derrotar aquilo que não existe.\
 
 MD 1
- The only thing which can force me to exit the
-stage is dawn.
- That is in quite a long time. Now, let the night
-of drinking blood begin!”\
+ A única coisa capaz de me forçar a sair de cena é
+o amanhecer.
+ Falta bastante tempo para isso. Agora, que comece
+a noite do banquete de sangue!"\
 
 
 FC 2 2 10
 MD 2
-“Damn────Sion, what do we do......!?”\
+"Droga────Sion, o que a gente faz......!?"\
 
 
 FC 2 0 18
 MD 2
-“───Nothing. If The Night of Walachia is not
-formed as Tatari, then we cannot destroy it.\
+"───Nada. Se A Noite de Wallachia não assumir a
+forma de TATARI, não temos como destruí-lo.\
 
 MD 2
- Without form, Walachia does not exist. That is
-why The Church has been unable to even catch him
-these past centuries────”\
+ Sem forma, Wallachia não existe. É por isso que a
+Igreja não conseguiu sequer capturá-lo ao longo
+destes séculos────"\
 
 
 FC 1 5 2
 MD 1
-“Correct, Sion Eltnam.
- Normally, ‘fighters’ like you are best left till
-the end, but that goes against my whole existence.
+"Correto, Sion Eltnam.
+ Normalmente, 'lutadores' como vocês ficam melhor
+para o final, mas isso vai contra toda a minha
+existência.
  \
 
 MD 1
- No matter who, I will not allow anyone who
-dirties my stage to survive.”\
+ Não importa quem seja, jamais permitirei que
+alguém que suje meu palco sobreviva."\
 
 
 FC 2 2 10
 MD 2
-“...............!”\
+"...............!"\
 
 
 MD 1
-“I will drink every last drop you have.
- Hurry and fall into the abyss below my stage and
-forever behold my curse───!”\
+"Beberei cada última gota que vocês têm.
+ Apressem-se em cair no abismo sob meu palco e
+contemplem minha maldição para sempre───!"\
 
 FS 1 0
 WS 1 0
@@ -208,7 +209,7 @@ BS BGMStop
 FS 1 0
 WS 1 1
 MD 1
-“No. Your curse will end tonight.”\
+"Não. A sua maldição termina esta noite."\
 FS 1 0
 WS 1 0
 
@@ -220,78 +221,78 @@ FC 2 5 2
 FS 2 1
 WS 2 1
 MD 2
-“Who are you────!?”\
+"Quem é você────!?"\
 
 BP 81
 FC 1 3 2
 FS 1 1
 WS 1 1
 MD 1
-“The arbiter of this game. Shall I use the name
-Crimson Moon?”\
+"A árbitra deste jogo. Devo usar o nome Lua
+Carmesim?"\
 
 SE 1
 FC 2 5 7
 MD 2
-“......! What!? What is this, my thoughts────”\
+"......! O quê!? O que é isso, meus pensamentos────"\
 
 SE 2
 FC 2 5 0
 MD 2
-“Gg, ghaaa────!?”\
+"Gg, ghaaa────!?"\
 
 
 FC 2 0 20
 MD 2
-“...... That is...... Zepia Eltnam Oberon...... Is
-this, really happening......?”\
+"...... Aquele é...... Zepia Eltnam Oberon......
+Isso está mesmo acontecendo......?"\
 
 
 FC 2 2 16
 MD 2
-“Eh──? Th-then, that is the Dead Apostle before he
-became Walachia?”\
+"Hã──? E-então aquele é o Apóstolo Morto antes de
+virar o Wallachia?"\
 
 
 FC 2 5 0
 MD 2
-“────This cannot be.
- To return this body, to return me to myself────?
- Such an irrational thing cannot occur.\
+"────Isso não pode ser.
+ Devolver este corpo, devolver-me a mim mesmo────?
+ Algo tão irracional não pode ocorrer.\
 
 MD 2
- Even if you are a member of the True Ancestor
-royal family, to return a phenomenon like myself
-back to existence────!”\
+ Mesmo sendo um membro da família real dos
+Ancestrais Originais, forçar um fenômeno como eu a
+voltar à existência────!"\
 
 
 MD 1 1
-“This is ridiculous? Wake up from your dream
-already, Dead Apostle. You can never gain the
-miracle you desire.\
+"Acha absurdo? Desperte logo do seu sonho,
+Apóstolo Morto. Você jamais obterá o milagre que
+tanto deseja.\
 
 MD 1
- No matter how many thousands of years you try,
-you will never become The Sixth.\
+ Por mais milhares de anos que tente, você nunca
+se tornará O Sexto.\
 
 MD 1 1
- Feel free to think you can obtain The Sixth after
-spending an infinite amount of time.
- Go ahead and grasp onto that small hope.\
+ Sinta-se livre para acreditar que pode alcançar
+O Sexto após despender um tempo infinito.
+ Vá em frente e agarre-se a essa pequena esperança.\
 
 MD 1
- But, know what happens at the fulfillment of that
-miracle.
- Know its shape will be the end of you.”\
+ Mas saiba o que acontece no cumprimento desse
+milagre.
+ Saiba que a forma dele será o seu próprio fim."\
 
 
 MD 2
-“───What did you do?”\
+"───O que você fez?"\
 
 
 MD 1
-“You don’t get it yet, you piece of dirt? Then
-look up at the Crimson Moon shining overhead────!”
+"Ainda não entendeu, pedaço de poeira? Então
+erga os olhos para a Lua Carmesim brilhando acima────!"
  \
 FS 1 0
 FS 2 0
@@ -306,175 +307,175 @@ FC 2 5 0
 FS 2 1
 WS 2 1
 MD 2
-“────Red, moon. This is───the same as the night I
-became The Night of Walachia────”\
+"────Lua... vermelha. Isso é───igual à noite em
+que me tornei A Noite de Wallachia────"\
 
 FC 1 3 2
 FS 1 1
 WS 1 1
 MD 1
-“Do you remember now? The power you received from
-the red moon that made you a phenomenon───It
-expires when the red moon appears, doesn’t it?”\
+"Lembrou-se agora? O poder que você recebeu da
+Lua vermelha e que o tornou um fenômeno───ele
+expira quando a Lua vermelha surge, não é?"\
 
 
 MD 2 1
-“Indeed. However, the red moon should be in the
-distant future. My cycle’s equation is measured in
-millennia.\
+"De fato. Contudo, a Lua vermelha deveria surgir
+em um futuro distante. A equação do meu ciclo é
+medida em milênios.\
 
 MD 2
- The conclusion of my predetermined cycle is after
-a thousand years.
- Until then, I should remain as Tatari────”\
+ A conclusão do meu ciclo predeterminado ocorre
+após mil anos.
+ Até lá, eu deveria permanecer como TATARI────"\
 
 
 MD 1 1
-“But once the cycle ends, you return to your
-normal self.\
+"Mas, assim que o ciclo se encerra, você retorna
+ao seu estado normal.\
 
 MD 1
- After the end of your thousand-year long
-equation, if you cannot obtain even once the
-answer───The Night of Walachia may as well return
-to the Dead Apostle called Zepia.\
+ Ao fim da sua equação de mil anos, se não puder
+obter a resposta sequer uma vez───A Noite de
+Wallachia bem que pode voltar a ser o Apóstolo
+Morto chamado Zepia.\
 
 MD 1
- Was that not the contract you made with
-Altrouge?”\
+ Não foi esse o contrato que você firmou com
+Altrouge?"\
 
 
 MD 2
-“────Wait. Then this is──”\
+"────Espere. Então isso é──"\
 
 MD 1
-“Yes, the end of your pointless journey, Walachia.
+"Sim, o fim da sua jornada sem sentido, Wallachia.
  \
 
 MD 1
- Aren’t you happy?
- I made into reality right here and now your
-fruitless efforts over a thousand years.”\
+ Não está feliz?
+ Tornei realidade, aqui e agora, os seus esforços
+infrutíferos de mil anos."\
 
 
 FC 2 0 20
 MD 2
-“I can’t believe it────With her Marble Phantasm
-she created the moon from a thousand years in the
-future...... !?”\
+"Não posso acreditar────Com a Projeção de
+Fantasia dela, criou a Lua de mil anos no
+futuro......!?"\
 
 
 FC 2 5 0
 MD 2
-“Impossible......! Time travel is on the order of
-sorcery, and to bring the moon from a thousand
-years in the future is just────!”\
+"Impossível......! Viajar no tempo pertence ao
+domínio da Magia Verdadeira; trazer a Lua de mil
+anos no futuro é simplesmente────!"\
 
 
 FC 1 3 8
 MD 1
-“This is my world.
- Although it can only exist for one night like
-yours, there is no world I cannot make.\
+"Este é o meu mundo.
+ Embora só possa existir por uma noite como o seu,
+não há mundo que eu não possa criar.\
 
 MD 1 1
- To put it in your terms, you and I are both
-rulers of lies that can last only for one night.
+ Para usar os seus termos, você e eu somos ambos
+soberanos de mentiras que só duram uma única
+noite.
  \
 
 MD 1
- It’s only obvious that an inferior imagination
-will fall into delusion when faced with a superior
-one, isn’t it?”\
+ É mais do que óbvio que uma imaginação inferior
+cairá em delírio diante de uma superior, não
+concorda?"\
 
 
 MD 2
-“────────Then, my wish──”\
+"────────Então, o meu desejo──"\
 
 
 MD 1 1
-“Will never come true. The end of your equation’s
-cycle is the end of humanity.\
+"Jamais se realizará. O fim do ciclo da sua
+equação é o fim da humanidade.\
 
 MD 1
- You may rule over a desolate land devoid of
-anyone, but knowing that result already must be
-painful.\
+ Você pode reinar sobre uma terra desolada e sem
+ninguém, mas já conhecer esse resultado deve ser
+doloroso.\
 
 FC 1 3 2
 MD 1
- I no longer intend to use my power for your
-absurdity, and more than anything else, your play
-is rather annoying.\
+ Não tenho mais intenção de usar meu poder para o
+seu absurdo e, acima de tudo, a sua peça é
+bastante irritante.\
 
 MD 1
- Just end your life and existence here, Walachia.
- You are nothing more than the rumors of people,
-anyway. If the world is less a few rumors, it’s no
-loss at all, is it?”\
+ Encerre sua vida e sua existência aqui,
+Wallachia. Afinal, você não passa dos boatos das
+pessoas. Se o mundo ficar sem alguns boatos, não
+será perda alguma, certo?"\
 
 FC 2 2 16
 MD 2
-“...... (Hey, Sion. What is Arcueid saying?)”\
+"...... (Ei, Sion. O que a Arcueid está dizendo?)"\
 
 
 FC 1 0 7
 MD 1
-“──(She is not the True Ancestor that we know, but
-I understand her words. She is essentially telling
-Walachia to die.)”\
+"──(Ela não é a Ancestral Original que
+conhecemos, mas compreendo as palavras dela. Em
+resumo, está mandando Wallachia morrer.)"\
 
 
 FC 2 2 18
 MD 2
-“...... (...... Pretty up front, isn’t
-she......... so, are we able to kill him now!?)”
+"...... (...... Bem direta, né......... então,
+agora a gente consegue matá-lo!?)"
  \
 
 
 FC 1 0 3
 MD 1
-“──(Without a doubt. He is Tatari, but not
-Walachia. He is the vampire named Zepia before he
-became a phenomenon. If we defeat him now, the
-Dead Apostle Tatari will cease to exist───)”\
+"──(Sem dúvida. Ele é TATARI, mas não é mais
+Wallachia. É o vampiro chamado Zepia antes de se
+tornar um fenômeno. Se o derrotarmos agora, o
+Apóstolo Morto TATARI deixará de existir───)"\
 
 
 FC 2 2 16
 MD 2
-“............!”\
+"............!"\
 
 
 FC 1 5 0
 MD 1
-“────────Ha.”\
+"────────Ha."\
 
 MD 1
-“Haha, hahaha, hahahahahahahahaha!
- I see, it is impossible. Are you saying that even
-if I am Tatari for thousands of years, I won’t be
-able to reach you, Crimson Moon!?”\
+"Haha, hahaha, hahahahahahahahaha!
+ Entendo, é impossível. Está dizendo que mesmo
+sendo TATARI por milhares de anos, não conseguirei
+alcançar você, Lua Carmesim!?"\
 
 
 FC 2 3 2
 MD 2
-“────”\
+"────"\
 
 
 MD 1
-“But, I will not vanish. I am The Night of
-Walachia, a phenomenon immune to
-destruction......!\
+"Mas eu não vou desaparecer. Sou A Noite de
+Wallachia, um fenômeno imune à destruição......!\
 
 MD 1
- If you say this night is my end, then that lie
-will disappear if I kill you here and now.\
+ Se diz que esta noite é o meu fim, então essa
+mentira desaparecerá se eu a matar aqui e agora.\
 
 MD 1
- If I can’t attain my goal using this method, then
-this midsummer night’s dream is already over.
- I will drain you here and think of the next
-step......!”\
+ Se não posso atingir meu objetivo por este
+método, então este sonho de uma noite de verão já
+acabou. Vou drenar você aqui e pensar no próximo
+passo......!"\
 
 FS 1 0
 FS 2 0
@@ -490,52 +491,53 @@ FC 2 2 10
 FS 2 1
 WS 2 1
 MD 2
-“...... He’s coming......! But, he────”\
+"...... Ele tá vindo......! Mas ele────"\
 
 
 FC 2 0 20
 MD 2
-“...... It appears he is not one we can face......
-The True Ancestor is our only hope then......”\
+"...... Parece que não é alguém que possamos
+enfrentar...... A Ancestral Original é nossa única
+esperança, então......"\
 
 
 FC 1 3 5
 FS 1 1
 WS 1 1
 MD 1
-“Oh, me? Hmmm. Sorry, but I’m using all of my
-power to maintain this place. So, I’m counting on
-you to take Walachia out, Shiki.”\
+"Ah, eu? Hmmm. Desculpa, mas tô usando todo o meu
+poder pra manter este lugar. Então conto com você
+pra dar um jeito no Wallachia, Shiki."\
 
 FC 2 2 12
 MD 2
-“C-counting on me!? What happened to your tough
-talk!? You made him serious, so stop being so
-easy-going around and take responsibility!”\
+"C-conta comigo!? O que aconteceu com toda aquela
+marra!? Você deixou o cara sério, então para de
+ficar de boa e assume a responsabilidade!"\
 
 SE 8
 FC 1 3 0
 MD 1
-“Oh look, look. He’s coming. We don’t have time to
-chit-chat, Shiki.”\
+"Olha só, olha lá. Ele tá vindo. Não temos tempo
+pra bater papo, Shiki."\
 
 
 FC 2 2 10
 MD 2
-“Uwaaa! You’re unbelievable!”\
+"Uaaah! Você é inacreditável!"\
 
 
 FC 2 0 20
 MD 2
-“I agree, but the only way is to fight with
-everything we have......!”\
+"Concordo, mas a única saída é lutar com tudo o
+que temos......!"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 
 MS 2 2 7 0
- Who will fight────
+ Quem vai lutar────
     Shiki
     Sion\
 

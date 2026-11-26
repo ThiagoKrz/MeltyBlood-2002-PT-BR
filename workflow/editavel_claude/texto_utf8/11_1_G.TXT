@@ -56,9 +56,9 @@ EF 1 1 15
 
 WS 2 1
 MD 2
- ...... My senses disconnect.
- Sion, having become a vampire, deals me a blow I
-can’t handle.\
+ ...... Meus sentidos se desconectam. Sion,
+ transformada em vampira, desfere um golpe que não
+consigo conter.\
 WS 2 0
 
 GB 42
@@ -67,22 +67,22 @@ FC 1 5 2
 FS 1 1
 WS 1 1
 MD 1
-“Well done, Sion. As your prize, you can slake
-your three-year-long thirst!”\
+"Muito bem, Sion. Como recompensa, sacie sua sede
+de três anos!"\
 FS 1 0
 WS 1 0
 
 WS 2 1
 MD 2
- ...... Wild breathing draws closer to me.\
+ ...... Uma respiração selvagem se aproxima de
+ mim.\
 
 SE 12
 GB 9
 
 MD 2
- The sound of pierced flesh.
- Her fangs sink into my neck and easily rip it
-to────\
+ O som de carne perfurada. Suas presas cravam-se
+ em meu pescoço e o rasgam facilmente────\
 
 WS 2 0
 

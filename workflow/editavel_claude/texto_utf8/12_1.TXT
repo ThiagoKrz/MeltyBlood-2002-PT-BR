@@ -65,19 +65,19 @@ EF 0 0 1
 FC 2 2 10
 FS 2 1
 MD 2
-“Gah......!”\
+"Ugh......!"\
 
 
 FC 1 3 0
 FS 1 1
 WS 1 1
 MD 1
-“Not bad. As to be expected from Number 10.
- It exceeds even my former potential.”\
+"Nada mal. Como era de se esperar do Número 10.
+ Supera até mesmo o meu potencial anterior."\
 
 MD 1
-“But───in these circumstances, it will not be
-enough────”\
+"Contudo───nestas circunstâncias, não será o
+suficiente────"\
 
 
 FC 1 5 4
@@ -85,24 +85,26 @@ FC 1 5 4
 
 FC 2 2 10
 MD 2
-“What’s going on? ...... He’s, fading......?”\
+"O que está acontecendo? ...... Ele está
+desaparecendo......?"\
 
 
 FC 2 0 18
 MD 2 1
-“──Too early. After all, you are the only one for
-whom Nrvnqsr Chaos is a strongly held fear. There
-is not enough strength of rumor for full
-conceptualization.\
+"──Cedo demais. Afinal, você é o único para quem
+Nrvnqsr Chaos representa um temor arraigado. Não
+há força de rumor suficiente para uma
+conceitualização completa.\
 
 MD 2
- In that state, anyone could kill Tatari───”\
+ Nesse estado, qualquer um poderia matar
+TATARI───"\
 
 
 
 FC 2 2 10
 MD 2
-“An opening............!”\
+"Uma brecha............!"\
 
 FS 1 0
 WS 1 0
@@ -119,14 +121,14 @@ FC 1 5 4
 FS 1 1
 WS 1 1
 MD 1
-“Ah─”\
+"Ah─"\
 
 
 FC 2 0 20
 FS 2 1
 WS 2 1
 MD 2
-“────”\
+"────"\
 
 FS 1 0
 WS 2 0
@@ -138,19 +140,19 @@ FC 1 5 4
 FS 1 1
 WS 1 1
 MD 1
-“I am to be killed by you a second time?”\
+"Serei morto por você uma segunda vez?"\
 
 MD 1
-“I see. Myself or even our Ancestors are but frail
-beings before an exception like you.
- Perhaps an irregularity like you can even summon
-the Princess and bestow upon me that form.”\
+"Entendo. Tanto eu quanto os nossos Ancestrais não
+passamos de seres frágeis diante de uma exceção
+como você. Talvez uma irregularidade como você
+seja capaz até de invocar a Princesa e me conceder
+aquela forma."\
 
 MD 1
-“Very well. Being one of the 27 Dead Apostle
-Ancestors has lost its flavor. ───Being an
-original would be much more appropriate for my
-final form.”\
+"Pois bem. Ser um dos 27 Apóstolos Ancestrais da
+Morte já perdeu a graça. ───Um original seria
+muito mais apropriado para a minha forma final."\
 
 SE 2
 FS 1 0 1
@@ -166,267 +168,260 @@ FC 2 0 10
 FS 2 1
 WS 2 1
 MD 2
-“───I can’t believe it.”\
+"───Não posso acreditar."\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2 1
- Even if it is pointless, that statement escapes
-my lips.
- The eyes of Tohno Shiki see Death.\
+ Mesmo que não faça sentido dizê-lo, essa frase
+escapa dos meus lábios. Os olhos de Tohno Shiki
+enxergam a Morte.\
 
 MD 2
- Not the death of substance, but the death of
-meaning, of existence itself.\
+ Não a morte da matéria, mas a morte do
+significado, da própria existência.\
 
 MD 2
- I knew that from reading his data.
- But I didn’t understand it.\
+ Eu já sabia disso por ter lido os dados dele.
+ Porém, não havia compreendido.\
 
 MD 2
- He truly is a God of Death.\
+ Ele é, de fato, um Deus da Morte.\
 
 FC 2 0 20
 FS 2 1
 MD 2
-“...... Tatari’s incomplete form is information.
-To be able to attack and eliminate it like a
-tangible object is──”\
+"...... A forma incompleta de TATARI é pura
+informação. Conseguir atacá-la e eliminá-la como
+se fosse um objeto tangível é──"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- What a wild card.
- For him───he can probably kill concepts beyond
-human comprehension.\
+ Que carta fora do baralho. Para ele───talvez seja
+ possível matar conceitos além da compreensão
+ humana.\
 
 
 FC 1 2 10
 FS 1 1
 WS 1 1
 MD 1
-“Gone...... did I defeat it?”\
+"Sumiu...... eu o derrotei?"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- Shiki says this in half-disbelief.
- ...... It isn’t because it was simple compared to
-the long-gone Dead Apostle.\
+ Shiki diz isso meio incrédulo. ...... Não é
+ porque tenha sido simples em comparação ao
+ Apóstolo Morto que já se foi há muito tempo.\
 
 MD 2 1
- In the first place, if Tatari is composed only of
-information, he cannot be a challenge.\
+ Em primeiro lugar, se TATARI for composto apenas
+de informação, não pode representar um desafio.\
 
 MD 2
- Shiki, being well-tuned to the life and death of
-an opponent he defeated before, is simply able to
-perceive the passing once more.\
+ Shiki, por estar bem sintonizado com a vida e a
+morte de um oponente que já derrotou antes,
+simplesmente consegue perceber esse fim mais uma
+vez.\
 
 
 FC 1 2 6
 FS 1 1
 WS 1 1
 MD 1
-“Sion, just now...”\
+"Sion, agora há pouco..."\
 
 
 FC 2 0 0
 MD 2
-“...... Yes, it is finished. You have destroyed
-the vampire you were looking for, Shiki.”\
+"...... Sim, está acabado. Você destruiu o vampiro
+que procurava, Shiki."\
 
 
 FC 1 2 16
 MD 1
-“──For real?”\
+"──Sério mesmo?"\
 
 
 FC 2 0 3
 MD 2
-“Yes. Well done, Shiki. You destroyed Tatari
-before there were any victims.”\
+"Sim. Muito bem, Shiki. Você destruiu TATARI antes
+que houvesse qualquer vítima."\
 
 
 FC 1 2 6
 WS 1 1
 FS 1 1
 MD 1
-“────────”\
+"────────"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- ...... I lied.
- With such an obvious lie, he might be able to
-tell.
- But, he really has no way of denying it.\
+ ...... Eu menti. Com uma mentira tão óbvia,
+ talvez ele consiga perceber. Mas, na verdade, ele
+ não tem como refutá-la.\
 
 MD 2
- I am his only source of information regarding
-Tatari. If I say “it is finished”, then all he can
-do is nod.\
+ Sou a única fonte de informações dele a respeito
+de TATARI. Se eu digo "está acabado", tudo o que
+ele pode fazer é assentir.\
 
 
 FC 1 2 1
 FS 1 1
 WS 1 1
 MD 1
-“I see. Got it.”\
+"Entendi. Tudo bem."\
 
 MD 1
-“Well then, what are you going to do, Sion? That
-Dead Apostle Tatari... he’s gone now.”\
+"Bom, e o que você vai fazer agora, Sion? Aquele
+Apóstolo Morto TATARI... já se foi."\
 
 
 FC 2 0 3
 FS 2 1
 MD 2
-“As the True Ancestor will not cooperate with me,
-I have no need for this town, or for you. I will
-soon be leaving.”\
+"Como a Ancestral Original não cooperará comigo,
+não tenho mais necessidade desta cidade, nem de
+você. Partirei em breve."\
 
 MD 1
-“? Is it really okay? About Arcueid?”\
+"? Está tudo bem mesmo? Quanto à Arcueid?"\
 
 
 FC 2 0 0
 MD 2
-“Yes. In the first place, I knew my chances of
-gaining her cooperation were low. Our
-negotiations failed, so there is no second time.\
+"Sim. Desde o início, eu sabia que as chances de
+obter a cooperação dela eram baixas. Nossas
+negociações falharam, portanto não haverá uma
+segunda tentativa.\
 
 MD 2
- Rather than waste time negotiating, it would be
-better for me to return to my research.
- That has always been my goal.”\
+ Em vez de desperdiçar tempo negociando, será
+melhor eu retornar à minha pesquisa. Esse sempre
+foi o meu objetivo."\
 
 MD 1
-“Oh. That’s fine, but in that case,”\
+"Ah. Tudo bem, mas nesse caso,"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- It would be better to just go back,
- he says in a perfectly natural tone as he stops.
- \
+ Seria melhor simplesmente voltar, diz ele em um
+ tom perfeitamente natural enquanto para.\
 
 
 FC 2 0 10
 FS 2 1
 WS 2 1
 MD 2
-“────────”\
+"────────"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- His words, they are correct.
- For me, it is meaningless to search for Tatari
-tonight.\
+ As palavras dele estão corretas. Para mim, não
+ faz sentido procurar TATARI esta noite.\
 
 MD 2
- I understood it was meaningless for me to try to
-use Tatari in the negotiations with the True
-Ancestor.\
+ Eu compreendia que era inútil tentar usar TATARI
+nas negociações com a Ancestral Original.\
 
 MD 2
- So,
- that is why I agreed to search for the vampire
-with Shiki, even though it promised only a small
-chance of success.\
+ Portanto, foi por isso que concordei em procurar
+ o vampiro junto com Shiki, mesmo que isso
+ prometesse apenas uma pequena chance de sucesso.\
 
 
 FC 1 2 1
 FS 1 1
 WS 1 1
 MD 1
-“Sion? What’s wrong? You don’t look too well
-again.”\
+"Sion? O que houve? Você parece não estar se
+sentindo bem de novo."\
 
 
 FC 2 0 15
 FS 2 1
 WS 2 1
 MD 2
-“No, there is no need to worry.”\
+"Não, não há necessidade de se preocupar."\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- In other words, even if it was just briefly, I
-worked with Shiki unselfishly.
- The reason is so simple, it almost does not come
-to mind.\
+ Em outras palavras, mesmo que por pouco tempo,
+trabalhei com Shiki de forma desinteressada. O
+motivo é tão simples que quase nem me ocorre.\
 
 MD 2
 
- ────What is this?
- Does this mean... I have a liking for him?\
+ ────O que é isto? Isso significa... que eu nutro
+ afeto por ele?\
 
 
 FC 2 0 9
 FS 2 1
 MD 2
-“────────”\
+"────────"\
 
 
 FC 1 2 23
 FS 1 1
 WS 1 1
 MD 1
-“Wha-what is it, Sion? Suddenly staring at my face
-like that...”\
+"O-O que foi, Sion? Me encarando de repente
+assim..."\
 
 MD 2
-“────────”\
+"────────"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- Shiki is flustered.
- Probably because my behavior is different than
-usual.\
+ Shiki está desconcertado. Provavelmente porque o
+ meu comportamento está diferente do habitual.\
 
 MD 2
- Yeah, I feel the same way.\
+ Sim, eu sinto o mesmo.\
 
 MD 2
- Until now, I never really spoke with someone of
-the opposite gender close to my own age.
- Until now, I never held a strong interest in
-that.\
+ Até hoje, nunca havia conversado de verdade com
+alguém do sexo oposto próximo da minha idade. Até
+hoje, nunca tive um grande interesse nisso.\
 
 MD 2
- I never knew it was this easy for people to start
-liking one another.\
+ Eu jamais imaginei que fosse tão fácil as pessoas
+começarem a gostar umas das outras.\
 
 MD 2
- It is troubling. My chest starts to get tighter,
-and my face starts to get hotter.
- It is a failure of the fundamental control all
-alchemists learn.\
+ É problemático. Meu peito começa a apertar e meu
+rosto começa a esquentar. É uma falha no controle
+fundamental que todos os alquimistas aprendem.\
 
 MD 2
- But, just as well.
- It does not appear to be a negative sensation.\
+ Mas tudo bem. Não parece ser uma sensação
+ negativa.\
 
 MD 2 1
- Perhaps a dog running on the ground that suddenly
-became able to fly would feel this same
-exaltation.\
+ Talvez um cão que corre pelo chão e subitamente
+se tornasse capaz de voar sentiria essa mesma
+exaltação.\
 
 MD 2
- Thinking that, I suddenly feel a strange
-happiness.\
+ Ao pensar nisso, sou subitamente tomada por uma
+estranha felicidade.\
 
 BS
 WS 2 0
@@ -440,46 +435,45 @@ FC 2 0 24
 FS 2 1
 WS 2 1
 MD 2
-“Sst............!!!!!”\
+"Ngh............!!!!!"\
 
 FS 2 0
 MD 2
- ───I’m suddenly overwhelmed by nausea.\
+ ───Sou subitamente dominada pela náusea.\
 
 FC 1 2 11
 FS 1 1
 WS 1 1
 MD 1
-“Sion? You’ve been acting a little strange for a
-while now. Isn’t it better to just rest after
-all?”\
+"Sion? Você está agindo meio estranha faz um
+tempo. Não é melhor descansar logo, afinal?"\
 
 
 FC 2 0 18
 FS 2 1
 WS 2 1
 MD 2
-“...... I am feeling poorly, so I will return.
-Because the vampire causing disturbances in this
-town is now gone, our cooperative relationship is
-now finished.”\
+"...... Não estou me sentindo bem, então vou
+voltar. Como o vampiro que causava distúrbios
+nesta cidade já se foi, nossa relação de
+cooperação chegou ao fim."\
 
 
 FC 1 2 1
 MD 1
-“Yeah, that’s true.”\
+"É, faz sentido."\
 
 MD 2
-“Then, we will part here. Farewell, Shiki.”\
+"Então, nos separamos aqui. Adeus, Shiki."\
 
 FS 1 0
 WS 1 0
 FS 2 0
 
 MD 2
- ...... I withdraw my Etherlite from Shiki.
- The thread connecting us is now broken. The
-contract between us also reaches its end.\
+ ...... Recolho meu Etherlite de Shiki. O fio que
+ nos conectava agora se rompeu. O contrato entre
+ nós também chega ao fim.\
 WS 2 0
 
 
@@ -487,57 +481,55 @@ GB 42 60 1
 
 WS 2 1
 MD 2
- I turn away from him.
- My nausea vanishes, as does my feeling of
-exaltation.\
+ Dou-lhe as costas. Minha náusea desaparece, assim
+ como a minha sensação de exaltação.\
 
 MD 2
 
- ──With that, the type of miracle occurring until
-now becomes elucidated.\
+ ──Com isso, o tipo de milagre que ocorria até
+agora fica elucidado.\
 
 MD 2
- Because I never liked anyone,
- I could only feel unhappy about myself.\
+ Por nunca ter gostado de ninguém, eu só conseguia
+ sentir infelicidade em relação a mim mesma.\
 
 MD 2
- So, I endured it.
- I endured it by my dry, empty, and meaningless
-actions.\
+ Assim, eu suportei. Suportei por meio de minhas
+ ações secas, vazias e sem sentido.\
 
 MD 2 1
- What moved me was emotions that I never truly
-felt before.
- These emotions... No, the emotion of liking
-something was barely a part of my life.\
+ O que me movia eram emoções que eu nunca havia
+sentido de verdade antes. Essas emoções... Não, o
+sentimento de gostar de algo mal fazia parte da
+minha vida.\
 
 MD 2
- So these past three years, I just endured it.\
+ Por isso, nos últimos três anos, eu apenas
+suportei.\
 
 MD 2
- But, even that is at an end.  
- Whether I like someone or not, this body has
-reached its limit.\
+ Contudo, até isso chegou ao fim. Quer eu goste de
+ alguém ou não, este corpo atingiu o seu limite.\
 
 MD 2
- This body has reached a level where I can no
-longer maintain it without drinking blood.\
+ Este corpo chegou a um estágio em que não consigo
+mais mantê-lo sem beber sangue.\
 
 MD 2
- ...... But, maybe there is a plus side.\
+ ...... Porém, talvez haja um lado positivo.\
 
 MD 2
- A human before it transforms into a vampire.\
+ Um humano antes de se transformar em vampiro.\
 
 MD 2
- Being bitten by a vampire,
- a human that can only become a vampire is brought
-down by one thing.\
+ Mordido por um vampiro, um humano cujo único
+ destino é se tornar vampiro é derrubado por uma
+ única coisa.\
 
 MD 2
 
- “Wanting someone else.”
- Just that simple emotion. I know that now.\
+ "Desejar outra pessoa." Apenas essa simples
+ emoção. Agora eu sei disso.\
 
 WS 2 0
 BS 1
@@ -568,166 +560,168 @@ MD 0 1
 
 
 
- ...... Hot.
+ ...... Calor.
 \
 MP 0 1
- My throat is parched.
+ Minha garganta está ressecada.
 \
 MP 0
- How long has it been since my thirst has been quenched?\
+ Há quanto tempo minha sede não é saciada?\
 
 MD 0 1
 
 
- My body is harmed by the rising sun.
+ Meu corpo é ferido pelo Sol nascente.
 \
 MP 0 1
- In exchange, these abilities far surpass my previous ones.
+ Em troca, estas capacidades superam em muito as que eu tinha
+antes.
 \
 MP 0 1
- That is only natural.
+ Isso é apenas natural.
 \
 MP 0 1
- If your momentum increases, you must increase your intake of
-nutrients.
+ Se o seu impulso aumenta, é necessário aumentar também a
+ingestão de nutrientes.
 \
 MP 0
- Regular food will not suffice. It will not satisfy. This
-thirst will not leave me.\
+ Comida comum não basta. Não satisfaz. Esta sede não me
+abandona.\
 
 MD 0 1
 
 
- Red, blood, screaming from anguish.
+ Vermelho, sangue, gritos de angústia.
 \
 MP 0 1
- This body which can only be healed by corruption.
-\
-MP 0 1
-
- Always.
- For these past three years, I have always resisted the
-temptation.
+ Este corpo que só pode ser curado pela corrupção.
 \
 MP 0 1
 
- ───That night.
+ Sempre. Durante estes últimos três anos, eu sempre resisti à
+ tentação.
+\
+MP 0 1
+
+ ───Naquela noite.
 \
 MP 0
- Ever since that summer when I was bitten by Tatari.\
+ Desde aquele verão em que fui mordida por TATARI.\
 
 MD 0 1
 
- ...... Hot. Hot. Hot.
+ ...... Calor. Calor. Calor.
 \
 MP 0 1
 
- The walls of my throat stick together, as if to block off my
-head from the rest of my body.
+ As paredes da minha garganta colam uma na outra, como se
+quisessem isolar minha cabeça do resto do corpo.
 \
 MP 0 1
- My head floats above my body, as if not even attached.
+ Minha cabeça flutua acima do corpo, como se nem estivesse
+presa a ele.
 \
 MP 0 1
- There is only one way to bring everything together.
+ Há apenas uma maneira de unir tudo novamente.
 \
 MP 0 1
- There are no nerves connecting the limbs of a vampire.
+ Não existem nervos conectando os membros de um vampiro.
 \
 MP 0 1
- What connects a vampire is just red, red blood.
+ O que conecta um vampiro é apenas sangue vermelho,
+intensamente vermelho.
 \
 MP 0 1
- Moreover, the blood of others.
+ E mais ainda: o sangue dos outros.
 \
 MP 0 1
- Vampires cannot survive without stealing the blood of others.
+ Vampiros não conseguem sobreviver sem roubar o sangue alheio.
 \
 MP 0 1
- ...... I won’t do it. I will never do it.
+ ...... Não farei isso. Eu jamais farei isso.
 \
 MP 0 1
- I never want to be the same as that one.
+ Jamais quero me tornar igual àquele ser.
 \
 MP 0
- Because, an existence like mine that cannot survive without
-stealing from others is a mistake.\
-
-MD 0 1
-
-
- ...... But at the same time, I know.
-\
-MP 0 1
- It is only natural to require a greater intake of energy in
-order to maintain such a desired existence, an existence where
-such a supreme level of life force exists.
-\
-MP 0 1
- The race of vampires is an existence far beyond that of
-humans.
-\
-MP 0 1
- So a human diet could not compare to that of a vampire’s.
-\
-MP 0 1
-
- In other words... red. Blood. Anguish. Despair.
-\
-MP 0
-
- Of course, you cannot say that is normal.
- But, the energy it provides is immense.\
+ Porque uma existência como a minha, que não consegue
+sobreviver sem roubar dos outros, é um erro.\
 
 MD 0 1
 
 
+ ...... Mas, ao mesmo tempo, eu sei.
+\
+MP 0 1
+ É perfeitamente natural exigir uma ingestão maior de energia
+para sustentar uma existência tão almejada, uma existência
+dotada de um nível tão supremo de força vital.
+\
+MP 0 1
+ A raça dos vampiros é uma existência muito além da humana.
+\
+MP 0 1
+ Logo, a dieta de um humano não poderia se comparar à de um
+vampiro.
+\
+MP 0 1
 
- I know that. I understand.
-\
-MP 0 1
- As an alchemist, what makes sense is justified.
-\
-MP 0 1
- So, does that make the race of vampires justified?
-\
-MP 0 1
- For them, as living organisms, they are not doing anything
-wrong.
+ Em outras palavras... vermelho. Sangue. Angústia. Desespero.
 \
 MP 0
 
- Drinking blood is a totally natural phenomenon, without any
-shame.\
-
-MD 0 1
-
- ...... But, I continue my refusal to do it.
-\
-MP 0 1
- I don’t understand.
-\
-MP 0
- Why do I keep clinging to my “humanity”?\
+ É claro que não se pode chamar isso de normal. Contudo, a
+ energia que proporciona é imensa.\
 
 MD 0 1
 
 
- ...... It does not add up.
-\
-MP 0 1
- Some numerical value must be incorrect.
-\
-MP 0 1
- Otherwise, I would not still have these doubts.
-\
-MP 0 1
 
- I can think of this all calmly.
+ Eu sei disso. Eu compreendo.
+\
+MP 0 1
+ Para um alquimista, aquilo que faz sentido é justificado.
+\
+MP 0 1
+ Então, isso torna a raça dos vampiros justificada?
+\
+MP 0 1
+ Para eles, enquanto organismos vivos, não estão fazendo nada
+de errado.
 \
 MP 0
 
- But just where, when, and what is mistaken?───\
+ Beber sangue é um fenômeno totalmente natural, sem qualquer
+vergonha.\
+
+MD 0 1
+
+ ...... Ainda assim, continuo me recusando a fazê-lo.
+\
+MP 0 1
+ Não entendo.
+\
+MP 0
+ Por que continuo me agarrando à minha "humanidade"?\
+
+MD 0 1
+
+
+ ...... A conta não fecha.
+\
+MP 0 1
+ Algum valor numérico deve estar incorreto.
+\
+MP 0 1
+ Do contrário, eu não continuaria tendo essas dúvidas.
+\
+MP 0 1
+
+ Consigo pensar em tudo isso com calma.
+\
+MP 0
+
+ Mas exatamente onde, quando e o que está errado?───\
 
 WS 0 0
 GB 42 120
@@ -743,108 +737,102 @@ FC 2 0 25
 FS 2 1
 WS 2 1
 MD 2
-“...... What is mistaken?”\
+"...... O que está errado?"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- ......
- Mumbling that, I awaken.\
+ ...... Murmurando isso, eu desperto.\
 
 FC 2 0 18
 FS 2 1
 MD 2
-“...... Night. It is finally a full moon.”\
+"...... Noite. Finalmente é Lua cheia."\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- That is the time limit.
- All the ripening rumors will become Tatari
-tonight.\
+ Esse é o prazo limite. Todos os rumores
+ amadurecidos se tornarão TATARI esta noite.\
 
 MD 2
- My true goal.
- Bringing vengeance to the one who initiated me
-into the race of vampires.
- Attacking the enemy of Eltnam.\
+ Meu verdadeiro objetivo. Levar vingança àquele
+ que me iniciou na raça dos vampiros. Atacar o
+ inimigo dos Eltnam.\
 
 FC 2 0 18
 FS 2 1
 MD 2
-“It will end here. No matter what, by tomorrow...”
- \
+"Vai terminar aqui. Aconteça o que acontecer, até
+amanhã..."\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2 1
- I think I am finished.
- ...... These past three years.
- Never returning to Atlas, continuing my flight
-from The Church, and my relentless pursuit.\
+ Acho que estou no fim. ...... Estes últimos três
+ anos. Nunca retornar a Atlas, continuar minha
+ fuga da Igreja e minha perseguição implacável.\
 
 MD 2
- All in these past three years.\
+ Tudo nestes últimos três anos.\
 
 MD 2
- During that time, all I have gained is just an
-understanding that my vampiric impulse may cause
-me to develop a liking for others?\
+ Durante esse tempo, tudo o que ganhei foi apenas
+a compreensão de que meu impulso vampírico pode me
+fazer desenvolver afeto por outra pessoa?\
 
 FC 2 0 13
 FS 2 1
 MD 2
-“...... In the end, I didn’t even discover what
-was wrong.”\
+"...... No fim, eu sequer descobri o que estava
+errado."\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- Not that I wanted an answer.
- All I wanted to know was where I, Sion Eltnam,
-went wrong.\
+ Não que eu quisesse uma resposta. Tudo o que eu
+ queria saber era onde eu, Sion Eltnam, havia
+ errado.\
 
 MD 2
- I didn’t need an answer.
- Because, that was...\
+ Eu não precisava de uma resposta. Porque isso
+ era...\
 
 FC 2 0 18
 WS 2 1
 MD 2
-“───After all,
- Even if I found an answer, the dullness of my
-existence would not change.”\
+"───Afinal, mesmo que eu encontrasse uma resposta,
+ a monotonia da minha existência não mudaria."\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- ...... It isn’t that what is wrong is right.
- Just, I only wanted to know what was wrong.\
+ ...... Não é que o errado esteja certo. Apenas,
+ eu só queria saber o que estava errado.\
 
 MD 2
 
- ...... All the same,
- I couldn’t even fulfill that simple desire.\
+ ...... Mesmo assim, não consegui realizar nem
+ esse simples desejo.\
 
 FC 2 0 18
 WS 2 1
 MD 2
-“───Time to go. Tonight, will be the last night.”
- \
+"───Hora de ir. Esta noite será a última noite."\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- I emerge from the back alley.
- There is only one place to go.
- That shrine where the whole town can be seen.
-Where he and I first met───\
+ Saio do beco. Há apenas um lugar para onde ir.
+ Aquele santuário de onde se pode ver toda a
+ cidade. Onde ele e eu nos encontramos pela
+ primeira vez───\
 
 
 FS 2 0
@@ -862,33 +850,34 @@ WS 1 0
 FS 2 0
 WS 2 1
 MD 2
- The tall, partially constructed skyscraper.
- This place, by some strange twist of fate called
-“Shrine”, will be my final stop tonight.\
+ O alto arranha-céu parcialmente construído. Este
+ lugar, por alguma estranha ironia do destino
+ chamado de "Santuário", será minha parada final
+ esta noite.\
 
 MD 2
- I knew from the very beginning where Tatari would
-converge.
- I didn’t come to this city because I could sense
-his presence like an agent or a hunter.\
+ Eu sabia desde o princípio onde TATARI
+convergiria. Não vim a esta cidade por conseguir
+sentir a presença dele como uma agente ou
+caçadora.\
 
 MD 2
- I reached my conclusions through my calculations.
- They projected a location, and this city matched
-it.\
+ Cheguei às minhas conclusões através de meus
+ cálculos. Eles projetaram uma localização, e esta
+ cidade correspondia a ela.\
 
 
 FC 2 0 18
 FS 2 1
 WS 2 1
 MD 2
-“Almost time? This time, I will...”\
+"Quase na hora? Desta vez, eu vou..."\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- Even if I am alone, I will defeat Tatari.\
+ Mesmo que esteja sozinha, eu derrotarei TATARI.\
 
 WS 2 0
 SE 5
@@ -900,217 +889,214 @@ FC 2 0 18
 FS 2 1
 WS 2 1
 MD 2
-“────────”\
+"────────"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- My entire body freezes.
- Just thinking that I am unable to combat that
-monster causes my thoughts to halt.\
+ Meu corpo inteiro congela. Apenas pensar que sou
+ incapaz de combater aquele monstro faz meus
+ pensamentos paralisarem.\
 
 MD 2
- That is only natural.
- Not knowing what shape it will take, I do not
-know if I can hold my own against it.\
+ Isso é apenas natural. Sem saber que forma
+ assumirá, não sei se conseguirei resistir contra
+ ele.\
 
 MD 2
- An enemy who has not taken form cannot be
-analyzed for data.
- Alchemists are those who fight using information.
- Yet, I do not even have that to draw on.\
+ Um inimigo que ainda não assumiu forma não pode
+ter seus dados analisados. Alquimistas são aqueles
+que lutam usando informação. Contudo, não disponho
+nem mesmo disso.\
 
 FC 2 0 3
 FS 2 1
 WS 2 1
 MD 2
-“────I must go. It is almost midnight.”\
+"────Preciso ir. Já é quase meia-noite."\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- With shaking legs, I advance forward with my mind
-still encased in ice.\
+ Com as pernas trêmulas, avanço enquanto minha
+mente continua envolta em gelo.\
 
 MD 2
- And then,\
+ E então,\
 
 
 FC 1 2 1
 FS 1 1
 WS 1 1
 MD 1
-“Ah, you finally came.”\
+"Ah, finalmente você chegou."\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- In the entrance to the building,\
+ Na entrada do edifício,\
 
 
 FC 1 2 3
 FS 1 1
 WS 1 1
 MD 1
-“Hey. You’re an hour late, Sion.”\
+"Ei. Você está uma hora atrasada, Sion."\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- He’s there, raising his hand in easy greeting.\
+ Ele está ali, erguendo a mão em um cumprimento
+descontraído.\
 
 
 FC 2 0 10
 FS 2 1
 WS 2 1
 MD 2
-“......................
-................ Shiki?”\
+"...................... ................ Shiki?"\
 
 
 FC 1 2 1
 FS 1 1
 WS 1 1
 MD 1
-“Yeah...... but what’s with that expression? You
-look like you’ve seen a ghost.\
+"Sim...... mas o que há com essa expressão? Parece
+que viu um fantasma."\
 
 MD 2
-“Because────you, why?”\
+"Porque────você, por quê?"\
 
 MD 1
-“Why not? Didn’t we promise? Until we both met our
-objectives, that we would cooperate?
- So, it’s not quite over yet. You haven’t found
-what you were looking for, Sion.”\
+"Por que não? A gente não combinou? Que
+cooperaríamos até nós dois cumprirmos nossos
+objetivos? Então ainda não acabou. Você ainda não
+encontrou o que estava procurando, Sion."\
 
 MD 2
-“────”\
+"────"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- ...... I see.
- In short, he saw through everything and was
-playing dumb.\
+ ...... Entendo. Em resumo, ele percebeu tudo e
+ estava se fazendo de desentendido.\
 
 MD 2
- I am a little surprised.\
+ Estou um pouco surpresa.\
 
 MD 2
- My Etherlite is detached, so I don’t know what he
-is thinking.
- But I truly know just how good of a person he is.
- \
+ Meu Etherlite está desconectado, então não sei o
+que ele está pensando. Mas eu realmente sei o
+quanto ele é uma boa pessoa.\
 
 MD 2
- Because he knew he didn’t destroy the vampire,
-and that I was hiding something from him.
- Yet he still waited for Sion Eltnam just like
-before.\
+ Porque ele sabia que não havia destruído o
+vampiro e que eu estava escondendo algo dele.
+Ainda assim, esperou por Sion Eltnam exatamente
+como antes.\
 
 
 FC 2 0 6
 FS 2 1
 MD 2 1
-“...... Certainly, there still remains one of my
-objectives, but that is my problem.\
+"...... Certamente ainda resta um dos meus
+objetivos, mas esse é um problema meu.\
 
 MD 2
- Your objective was met last night, so I do not
-think there is any reason for you to wait for me.”
- \
+ O seu objetivo foi cumprido na noite passada,
+então não vejo motivo algum para você me esperar."\
 
 
 FC 1 2 1
 FS 1 1
 WS 1 1
 MD 1
-“Oh, yeah. Sorry, but please don’t worry about it.
-After all, I couldn’t quite rest easy unless it
-was completely confirmed. If the vampire was still
-here, it would be bad.”\
+"Ah, sim. Desculpa, mas não se preocupe com isso.
+Afinal, eu não conseguiria ficar tranquilo sem ter
+certeza absoluta. Se o vampiro ainda estivesse por
+aqui, seria um problema."\
 
 MD 1
-“I’m not finished yet so there’s no reason for me
-to go back.\
+"Eu ainda não terminei, então não tenho motivo
+para voltar.\
 
 MD 1
- ...... Well, since our goals are pretty similar,
-can’t we just team up like before?
- So, let’s stay together a little longer.”\
+ ...... Bem, já que nossos objetivos são bem
+parecidos, não podemos continuar formando dupla
+como antes? Então, vamos ficar juntos mais um
+pouco."\
 
 
 FC 2 0 3
 FS 2 1
 WS 2 1
 MD 2
-“I do not mind, but I cannot bear responsibility
-for what happens. It will get deadly, and I will
-look out for myself more than for you. Are you
-still okay with that?”\
+"Não me importo, mas não posso assumir
+responsabilidade pelo que acontecer. A situação
+será mortal, e eu priorizarei a mim mesma acima de
+você. Ainda está de acordo com isso?"\
 
 
 FC 1 2 3
 FS 1 1
 WS 1 1
 MD 1
-“Sure. I do the same thing, so I won’t mind one
-bit.”\
+"Claro. Eu faço a mesma coisa, então não vou me
+importar nem um pouco."\
 
 FC 2 0 7
 MD 2
-“Hm, I wonder.”\
+"Hmm, será mesmo?"\
 
 FC 1 2 1
 MD 1
-“Hm? Did you say something, Sion?”\
+"Hã? Você disse alguma coisa, Sion?"\
 
 
 FC 2 0 5
 MD 2
-“I cannot believe what you just said, but I do not
-mind.”\
+"Não consigo acreditar no que você acabou de
+dizer, mas não me importo."\
 
 FC 2 0 19
 MD 2
-“Because, I can believe in you, Shiki.”\
+"Porque em você eu consigo acreditar, Shiki."\
 
 
 FC 1 2 23
 MD 1
-“────”\
+"────"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- And, the two of us enter the building.
- My legs which were shaking so hard earlier slip
-into an easy gait as if my trembling from before
-never happened.\
+ E assim, nós dois entramos no edifício. Minhas
+ pernas, que tremiam tanto há pouco, recuperam um
+ passo leve, como se aquele tremor de antes nunca
+ tivesse acontecido.\
 
 MD 2
- Probably because I am happy.
- To not fool myself and say it bluntly, I am
-overjoyed.\
+ Provavelmente porque estou feliz. Para não me
+ enganar e dizer sem rodeios, estou radiante.\
 
 MD 2
- ...... I am less embarrassed than I thought I
-would be. Moreover, I feel splendid.\
+ ...... Estou menos envergonhada do que pensei que
+ficaria. Além disso, sinto-me esplêndida.\
 
 MD 2
- ───Now, time to switch off my emotions.\
+ ───Agora, hora de desligar minhas emoções.\
 
 MD 2
- I have to try as hard as I can to hide my
-feelings from Shiki and act like the way I was
-before──\
+ Preciso me esforçar ao máximo para esconder meus
+sentimentos de Shiki e agir da mesma forma de
+antes──\
 
 WS 2 0
 BS BGMStop
@@ -1127,515 +1113,513 @@ WS 1 0
 FS 2 0
 WS 2 1
 MD 2
- The elevator rises.
- There wasn’t any electricity, but after a little
-fiddling by Sion, our trip to the rooftop began.\
+ O elevador sobe. Não havia eletricidade, mas
+ depois que Sion mexeu um pouco nele, nossa subida
+ até o terraço começou.\
 
 
 FC 2 2 1
 FS 2 1
 WS 2 1
 MD 2
-“Hey, Sion. Yesterday, we defeated the Tatari that
-became Nrvnqsr. Yet he’s still here. ...... Does
-that mean we have to defeat the true Tatari?”\
+"Ei, Sion. Ontem nós derrotamos o TATARI que se
+transformou no Nrvnqsr. Mesmo assim ele ainda está
+aqui. ...... Isso quer dizer que temos que
+derrotar o verdadeiro TATARI?"\
 
 
 FC 1 0 0
 FS 1 1
 WS 1 1
 MD 1 1
-“No. When it comes to Tatari, there is no such
-thing as ‘true Tatari’ or ‘fake Tatari’.
-...... Yes, not even you can completely kill
-Tatari.\
+"Não. Quando se trata de TATARI, não existe isso
+de ‘verdadeiro TATARI’ ou ‘falso TATARI’. ......
+Sim, nem mesmo você é capaz de matar TATARI por
+completo.\
 
 MD 1
- It is special among all the 27 Ancestors of the
-Dead Apostles.”\
+ Ele é especial entre todos os 27 Ancestrais dos
+Apóstolos Mortos."\
 
 
 FC 2 2 17
 MD 2
-“Huh?”\
+"Hã?"\
 
 MD 1
-“Tatari can exist forever through others. The same
-as Roa, the Infinite Reincarnator.”\
+"TATARI pode existir para sempre através dos
+outros. Assim como Roa, o Reencarnador Infinito."\
 
 
 FC 2 2 15
 MD 2
-“Wait, wait a minute, Sion......!
- What did you say just now......!?”\
+"Espera, espera um minuto, Sion......! O que você
+ acabou de dizer......!?"\
 
 FC 1 0 5
 MD 1
-“Hm? Ah, about Roa. You were connected to him,
-weren’t you?”\
+"Hmm? Ah, sobre Roa. Você teve envolvimento com
+ele, não teve?"\
 
 
 FC 2 2 15
 MD 2
-“Yeah, I was...... wait, that’s not it! What you
-said before!
- Um, what did you say exactly about Tatari!?”\
+"Sim, eu tive...... não, não é isso! O que você
+disse antes! Ér, o que exatamente você disse sobre
+TATARI!?"\
 
 FC 1 0 3
 MD 1
-“Tatari is one of the 27 Ancestors of the Dead
-Apostles.
- ...... Hm, come to think of it, I never did tell
-you.”\
+"TATARI é um dos 27 Ancestrais dos Apóstolos
+Mortos. ...... Hmm, pensando bem, eu realmente
+nunca lhe disse isso."\
 
 
 FC 2 2 11
 MD 2
-“No, you didn’t!───Those 27 Ancestors of the Dead
-Apostles are the strongest, aren’t they!?
- I never knew he was one of those!”\
+"Não disse mesmo!───Esses 27 Ancestrais dos
+Apóstolos Mortos são os mais fortes, não são!? Eu
+não fazia ideia de que ele era um deles!"\
 
 MD 1
-“That was an omission on my part.
- I will explain everything, so please do not be
-angry.”\
+"Foi uma omissão de minha parte. Explicarei tudo,
+ portanto, por favor, não fique irritado."\
 
 MD 1
-“Simply put, Tatari is an unprecedented vampire.
- \
+"Em termos simples, TATARI é um vampiro sem
+precedentes.\
 
 MD 1
- The Dead Apostles are only humans who became
-vampires.\
+ Os Apóstolos Mortos são apenas humanos que se
+tornaram vampiros.\
 
 MD 1
- They are second generation vampires who are their
-own breed of vampires apart from the True
-Ancestors.\
+ São vampiros de segunda geração que formam uma
+linhagem própria, distinta dos Ancestrais
+Originais.\
 
 MD 1
- The highest among these are called the 27
-Ancestors.”\
+ Os mais elevados dentre eles são chamados de 27
+Ancestrais."\
 
 MD 1
-“Among these 27, there are those whose true form
-is unknown.\
+"Entre esses 27, há aqueles cuja verdadeira forma
+é desconhecida.\
 
 MD 1
- Even other Dead Apostles do not know of them, and
-not even The Church pursues them. Because they are
-Ancestors, the others of the 27 do not face them
-either.\
+ Nem outros Apóstolos Mortos sabem a respeito
+deles, e nem mesmo a Igreja os persegue. Por serem
+Ancestrais, os demais dos 27 tampouco os
+enfrentam.\
 
 MD 1
- Their existence is strange even among vampires.
- Enigmas which stray from the norms of the 27.\
+ A existência deles é estranha até mesmo entre
+ vampiros. Enigmas que fogem às normas dos 27.\
 
 MD 1
- That is Tatari───Number 13.
- The vampire called ‘The Night of Walachia’.”\
+ Esse é TATARI───Número 13. O vampiro chamado
+ ‘Noite de Wallachia’."\
 
 
 FC 2 2 1
 MD 2
-“The Night of Walachia? ...... I’ve heard
-something about that from Senpai. The Church knows
-where the lairs of the 27 Ancestors are, with the
-exception of one of them......”\
+"Noite de Wallachia? ...... Já ouvi algo sobre
+isso da Senpai. A Igreja sabe onde ficam os covis
+dos 27 Ancestrais, com exceção de um deles......"\
 
 MD 1
-“Yes. Tatari──No, ‘The Night of Walachia’ does not
-have a lair. In the first place, it is something
-that does not even exist in this world.”\
+"Sim. TATARI──Não, a ‘Noite de Wallachia’ não
+possui um covil. Em primeiro lugar, trata-se de
+algo que sequer existe neste mundo."\
 
 MD 2
-“...... Something that doesn’t even exist in this
-world......? You mean, he’s dead?”\
+"...... Algo que sequer existe neste mundo......?
+Quer dizer que ele está morto?"\
 
 MD 1 1
-“No. There are those among the Ancestors that
-exist even though their bodies have been
-destroyed.\
+"Não. Há aqueles entre os Ancestrais que continuam
+existindo mesmo após seus corpos terem sido
+destruídos.\
 
 MD 1
- Simply, you cannot destroy the 27 Ancestors by
-destroying just their bodies.\
+ Simplesmente não se pode destruir os 27
+Ancestrais destruindo apenas os seus corpos.\
 
 MD 1
- But that is not what I meant. ‘The Night of
-Walachia’ truly does not exist.\
+ Porém, não foi isso o que quis dizer. A ‘Noite de
+Wallachia’ verdadeiramente não existe.\
 
 MD 1 1
- A Dead Apostle that cannot exist unless certain
-conditions are met.
- But as long as they are met, it is a Dead Apostle
-that can live forever.\
+ Um Apóstolo Morto que não pode existir a menos
+que certas condições sejam cumpridas. Contudo,
+enquanto elas forem cumpridas, é um Apóstolo Morto
+capaz de viver para sempre.\
 
 MD 1
- That is the form of the immortality possessed by
-‘The Night of Walachia’.”\
+ Essa é a forma de imortalidade possuída pela
+‘Noite de Wallachia’."\
 
 MD 2
-“Immortality? ...... Not even Dead Apostles last
-forever, yet they still yearn for eternity......
-right?”\
+"Imortalidade? ...... Nem mesmo os Apóstolos
+Mortos duram para sempre, mas ainda assim anseiam
+pela eternidade...... certo?"\
 
 MD 1 1
-“Those are the words of the Infinite Reincarnator
-Roa.
- Yes, ‘The Night of Walachia’ resembles him
-terribly.\
+"Essas são as palavras do Reencarnador Infinito,
+Roa. Sim, a ‘Noite de Wallachia’ assemelha-se
+terrivelmente a ele.\
 
 MD 1
- It does not independently exist eternally, only
-by others.”\
+ Não existe eternamente por conta própria, mas
+apenas através dos outros."\
 
 MD 1
-“Dead Apostles are immortal, but not eternal. An
-immortality which requires them to drink the blood
-of others means they will not age, but does not
-mean they will not die.\
+"Apóstolos Mortos são imortais, mas não eternos.
+Uma imortalidade que exige beber o sangue dos
+outros significa que não envelhecem, mas não
+significa que não possam morrer.\
 
 MD 1
- Most Ancestors work to perfect that incomplete
-immortality, but they all fall short.
- Among them, there are those who seek eternity not
-from themselves, but from others.\
+ A maioria dos Ancestrais se dedica a aperfeiçoar
+essa imortalidade incompleta, mas todos fracassam.
+Dentre eles, há aqueles que buscam a eternidade
+não em si mesmos, mas nos outros.\
 
 MD 1
- One was Michael Roa Valdamjong.
- A Dead Apostle who reincarnated into those with
-ability.\
+ Um foi Michael Roa Valdamjong. Um Apóstolo Morto
+ que reencarnava em indivíduos dotados de aptidão.\
 
 MD 1
- Another is ‘The Night of Walachia’, Zepia Eltnam
-Oberon.
- He took another approach from Roa, but still
-obtains eternity through others.”\
+ Outro é a ‘Noite de Wallachia’, Zepia Eltnam
+Oberon. Ele seguiu uma abordagem distinta da de
+Roa, mas ainda assim obtém a eternidade através
+dos outros."\
 
 
 FC 2 2 15
 MD 2
-“Zepia Eltnam Oberon...... Wait, his name is the
-same as......!”\
+"Zepia Eltnam Oberon...... Espera, o sobrenome
+dele é igual ao......!"\
 
 FC 1 0 6
 MD 1
-“Quiet. The details of his name have nothing to do
-with this explanation. It would take too long to
-explain that.”\
+"Silêncio. Os detalhes do nome dele não têm
+relação com esta explicação. Levaria tempo demais
+para explicar isso."\
 
 FC 2 2 1
 MD 2
-“────”\
+"────"\
 
 FC 1 0 3
 MD 1
-“He had his eye on using others to obtain
-eternity. No, you must say a circumstantial
-eternity. His life does not reach eternity, but
-his ‘phenomenon’ does.”\
+"Ele voltou os olhos para o uso de terceiros a fim
+de alcançar a eternidade. Não, deve-se dizer uma
+eternidade circunstancial. A vida dele não alcança
+a eternidade, mas o seu ‘fenômeno’ sim."\
 
 MD 1
-“No matter how strong a life form is, it can only
-know defeat against a life form which exceeds it.
- If its life is destroyed... if it dies, it will
-disappear.\
+"Não importa quão forte seja uma forma de vida,
+ela só pode conhecer a derrota diante de uma forma
+de vida que a supere. Se sua vida for destruída...
+se ela morrer, desaparecerá.\
 
 MD 1
- But, if its origin is a ‘phenomenon’ that occurs
-after a certain set of circumstances, then it
-cannot truly die. Because as soon as those
-conditions are met, it will occur once again.”\
+ Contudo, se a sua origem for um ‘fenômeno’ que
+ocorre após um determinado conjunto de
+circunstâncias, então não pode realmente morrer.
+Pois, assim que essas condições forem atendidas,
+voltará a ocorrer mais uma vez."\
 
 MD 1
-“Zepia chose his occurrence conditions to be based
-on human conceptions.\
+"Zepia escolheu que suas condições de ocorrência
+fossem baseadas nas concepções humanas.\
 
 MD 1 1
- ...... Yes, to carry this analogy to the
-extremes, he is like a typhoon.\
+ ...... Sim, levando essa analogia ao extremo, ele
+é como um tufão.\
 
 MD 1
- A typhoon stems from low pressure, and is a
-continual menace, occurring over and over as long
-as conditions are met.\
+ Um tufão origina-se da baixa pressão e é uma
+ameaça contínua, ocorrendo repetidas vezes
+enquanto as condições forem atendidas.\
 
 MD 1
- But even if you could destroy the phenomenon of a
-typhoon, it will still reoccur within this world.
- That is what Tatari is like.\
+ Mas, mesmo que você conseguisse destruir o
+fenômeno de um tufão, ele ainda voltaria a ocorrer
+neste mundo. É assim que TATARI funciona.\
 
 MD 1 1
- ───A societal phenomenon, a rumor relying on
-information, which will continue as long as the
-human world continues.\
+ ───Um fenômeno social, um rumor sustentado por
+informação, que continuará existindo enquanto o
+mundo humano continuar.\
 
 MD 1
- What is born from that is Tatari, the vampire
-called ‘The Night of Walachia’.”\
+ O que nasce disso é TATARI, o vampiro chamado
+‘Noite de Wallachia’."\
 
 
 FC 2 2 17
 MD 2
-“──Sorry, Sion. Could you explain it in terms a
-little easier to understand?”\
+"──Desculpa, Sion. Dá para explicar em termos um
+pouco mais fáceis de entender?"\
 
 MD 1
-“There truly is no such orientation, but please
-think of it as a kind of energy that gives things
-orientation.\
+"Na verdade não existe tal orientação, mas pense
+nisso como um tipo de energia que dá orientação às
+coisas.\
 
 MD 1
- The Dead Apostle Zepia failed in his attempts to
-gain the arcane secret called The Sixth.
- ...... But as expected from a Dead Apostle, he
-did not fail completely.\
+ O Apóstolo Morto Zepia fracassou em suas
+tentativas de alcançar o segredo arcano chamado O
+Sexto. ...... Porém, como era de se esperar de um
+Apóstolo Morto, ele não fracassou por completo.\
 
 MD 1
- He was unable to rewrite The System, but he was
-able to remain inside.\
+ Ele não conseguiu reescrever O Sistema, mas
+conseguiu permanecer em seu interior.\
 
 MD 1 1
- After failing to gain The Sixth, Zepia’s body was
-dispersed.
- But, it was dispersed according to his wishes.\
+ Após fracassar em obter O Sexto, o corpo de Zepia
+se dispersou. Contudo, dispersou-se conforme a
+vontade dele.\
 
 MD 1
- The diffusion of his strong spiritual elements
-caused them to remain in this world.\
+ A difusão de seus poderosos elementos espirituais
+fez com que permanecessem neste mundo.\
 
 MD 1 1
- Normally, the separation of these spiritual
-elements...... the soul’s seperation from the body
-causes it to fall into nothing.\
+ Normalmente, a separação desses elementos
+espirituais...... a separação entre a alma e o
+corpo faz com que ela se desfaça no nada.\
 
 MD 1
- Whether it happens quickly or slowly, it is all
-the same. A natural process one cannot resist.\
+ Quer aconteça rápido ou devagar, o resultado é o
+mesmo. Um processo natural ao qual não se pode
+resistir.\
 
 MD 1 1
- Released from the prison of the flesh, the
-spiritual elements with no intent of their own or
-salvation to orient them,\
+ Libertados da prisão da carne, os elementos
+espirituais, sem intenção própria nem salvação que
+os oriente,\
 
 MD 1
- perhaps fall into nothingness until they are once
-again transformed.\
+ talvez se desfaçam no nada até voltarem a se
+transformar.\
 
 MD 1
- ...... But before that happened to Zepia, he
-mastered the ‘Tatari’ equation.\
+ ...... Porém, antes que isso acontecesse a Zepia,
+ele dominou a equação ‘TATARI’.\
 
 MD 1
- As long as the certain conditions are met, his
-dispersed spiritual elements converge upon
-‘rumors’ and are born anew in this world.\
+ Enquanto determinadas condições forem cumpridas,
+seus elementos espirituais dispersos convergem
+sobre ‘rumores’ e renascem neste mundo.\
 
 MD 1 1
- In the span it takes for a human to disappear,
-the alchemist Zepia calculated the place where
-Tatari would occur.\
+ No intervalo de tempo que um humano leva para
+desaparecer, o alquimista Zepia calculou o local
+onde TATARI ocorreria.\
 
 MD 1
- All that was left was to chart his journey over a
-thousand year cycle and send his body along such a
-route.\
+ Tudo o que restava era traçar sua jornada ao
+longo de um ciclo de mil anos e enviar seu corpo
+por essa rota.\
 
 MD 1
- Of course, that route is an endless, one-way
-trip.\
+ É claro que essa rota é uma viagem sem fim, só de
+ida.\
 
 MD 1
- Zepia placed himself into that cyclical route so
-that even after the intent called Zepia ceased to
-exist, his scattered parts would continue along
-that program.\
+ Zepia inseriu a si mesmo nessa rota cíclica para
+que, mesmo depois de a intenção chamada Zepia
+deixar de existir, suas partes dispersas
+continuassem seguindo esse programa.\
 
 MD 1 1
- The Dead Apostle named Zepia no longer exists. So
-the 13th slot has no name.\
+ O Apóstolo Morto chamado Zepia não existe mais.
+Por isso o 13º assento não possui nome.\
 
 MD 1
- The Dead Apostle called Tatari isn’t actually a
-Dead Apostle, but is nothing more than a
-phenomenon.”\
+ O Apóstolo Morto chamado TATARI não é, na
+verdade, um Apóstolo Morto, mas nada além de um
+fenômeno."\
 
 FC 2 2 1
 MD 2
-“Nothing more than a phenomenon......? But, a
-phenomenon that just enters reality from
-unpleasant rumors is just...”\
+"Nada além de um fenômeno......? Mas um fenômeno
+que simplesmente invade a realidade a partir de
+rumores sinistros é..."\
 
 MD 1
-“Yes. The dispersed Dead Apostle does not have
-anything left of its former self. No, in the first
-place, there is no way for such a thing to come
-back.\
+"Sim. O Apóstolo Morto disperso não guarda nada do
+que foi um dia. Não, em primeiro lugar, não há
+meio de algo assim retornar.\
 
 MD 1
- Where the Dead Apostle called ‘The Night of
-Walachia’ went is simple. It has to do with
-mastering the system of authenticating rumors and
-realizing them in his own body.\
+ O que aconteceu com o Apóstolo Morto chamado
+‘Noite de Wallachia’ é simples. Trata-se de
+dominar o sistema de autenticar rumores e
+concretizá-los em seu próprio corpo.\
 
 MD 1
- When a community of people imagines one thing at
-the same time, there emerges a consensus of the
-village, a legend.\
+ Quando uma comunidade de pessoas imagina a mesma
+coisa ao mesmo tempo, surge um consenso no
+vilarejo, uma lenda.\
 
 MD 1
- When such a legend becomes universally
-established, The Night of Walachia becomes that
-legend, and disappears in the same manner.\
+ Quando essa lenda se estabelece de forma
+universal, a Noite de Wallachia torna-se essa
+lenda e desaparece da mesma maneira.\
 
 MD 1
- ...... And it appears that the first appearance
-was in Romania───occurring in Walachia.”\
+ ...... E, ao que tudo indica, sua primeira
+aparição foi na Romênia───ocorrendo em Wallachia."\
 
 
 FC 2 2 15
 MD 2
-“...... Occurring in Walachia?”\
+"...... Ocorrendo em Wallachia?"\
 
 MD 1
-“...... Yes. The Walachia region of Romania was
-once home to the feudal lord Vlad Tepes.\
+"...... Sim. A região de Wallachia, na Romênia,
+foi outrora o domínio do senhor feudal Vlad Tepes.\
 
 MD 1
- It is said that while he was lenient to his
-people, Vlad was incredibly brutal towards his
-enemies, the invading Turks.\
+ Diz-se que, embora fosse benevolente com seu
+povo, Vlad era incrivelmente brutal com seus
+inimigos, os invasores turcos.\
 
 MD 1 1
- Doing the unthinkable to other people. Not only
-killing the enemy, but going even farther by using
-their flowing blood in his strategy.\
+ Fazendo o impensável a outros seres humanos. Não
+apenas matando o inimigo, mas indo ainda mais
+longe, usando o sangue derramado deles em sua
+estratégia.\
 
 MD 1
- Despite going so far to protect his own people,
-rumors began to say he was a vampire.\
+ Apesar de ir tão longe para proteger seu próprio
+povo, começaram a circular rumores de que ele
+seria um vampiro.\
 
 MD 1 1
- Of course, those were just rumors. Yet in a
-civilization blanketed in darkness, vampires did
-exist.\
+ É claro que eram apenas rumores. Contudo, em uma
+civilização envolta em trevas, vampiros de fato
+existiam.\
 
 MD 1
- And people feared that Vlad Tepes was a vampire.
-It had nothing to do with reality.”\
+ E as pessoas temiam que Vlad Tepes fosse um
+vampiro. Isso não tinha relação alguma com a
+realidade."\
 
 MD 1
-“And after Vlad Tepes died, the town still
-circulated the rumor.\
+"E, mesmo após a morte de Vlad Tepes, a cidade
+continuou espalhando o rumor.\
 
 MD 1
- ──If the lord is a vampire, then during the full
-moon he will return to drink our blood, won’t
-he?──\
+ ──Se o senhor feudal é um vampiro, então na Lua
+cheia ele voltará para beber nosso sangue, não
+vai?──\
 
 MD 1 1
- Vlad, rumored to be a vampire even while he was
-alive, was still feared for being a vampire after
-he died.\
+ Vlad, alvo de rumores de ser um vampiro ainda em
+vida, continuou sendo temido como vampiro depois
+de morto.\
 
 MD 1
- The rumor of a vampire in such an isolated place
-was very useful to Zepia.\
+ O rumor de um vampiro em um lugar tão isolado foi
+extremamente útil para Zepia.\
 
 MD 1
- He chose Walachia, the place of the death of Vlad
-Tepes, as his best sample case to begin from.\
+ Ele escolheu Wallachia, o lugar da morte de Vlad
+Tepes, como seu melhor caso de amostra para
+começar.\
 
 MD 1
- ...... On the night of the full moon.
- He transformed into the rumored ‘Vlad the
-vampire’ and began massacring the people.\
+ ...... Na noite de Lua cheia. Ele se transformou
+ no lendário ‘Vlad, o vampiro’ e deu início ao
+ massacre do povo.\
 
 MD 1
- After the Knights of The Church arrived, there
-was not a single body with any liquid left. From
-street to street, human skins were spread all over
-the ground.\
+ Quando os Cavaleiros da Igreja chegaram, não
+restava um único cadáver com qualquer vestígio de
+líquido. De rua em rua, peles humanas jaziam
+espalhadas pelo chão.\
 
 MD 1
-Vlad, the vampire rumored to ‘drink until there is
-nothing left’ drank not only their blood, but all
-the water within their bodies.\
+Vlad, o vampiro sobre o qual corriam rumores de
+‘beber até não restar nada’, não bebeu apenas o
+sangue deles, mas toda a água de seus corpos.\
 
 MD 1
- Every one of the Knights must have thought it was
-a true nightmare.\
+ Cada um dos Cavaleiros deve ter pensado se tratar
+de um verdadeiro pesadelo.\
 
 MD 1 1
- That event, that massacre was so terrible, The
-Church could only call it one thing.\
+ Aquele evento, aquele massacre foi tão terrível
+que a Igreja só pôde chamá-lo por um único nome.\
 
 MD 1
- ───The ultimate nightmare, the gathering of all
-terror,
- Just, ‘The Night of Walachia’.”\
+ ───O pesadelo supremo, a convergência de todo o
+terror, simplesmente ‘A Noite de Wallachia’."\
 
 
 FC 2 2 1
 MD 2
-“The Night of Walachia? ...... And? What happened
-to him after that?”\
+"A Noite de Wallachia? ...... E então? O que
+aconteceu com ele depois disso?"\
 
 MD 1 1
-“He disappeared. With the death of all those who
-feared his curse, his curse could no longer
-spread.\
+"Ele desapareceu. Com a morte de todos os que
+temiam sua maldição, a maldição não podia mais se
+espalhar.\
 
 MD 1
- After The Night of Walachia kills all those who
-made him, he vanishes.\
+ Depois que a Noite de Wallachia mata todos
+aqueles que o criaram, ele desaparece.\
 
 MD 1
- Well, he was only able to appear for one night,
-so it is possible for people to survive.”\
+ Bem, ele só pôde aparecer por uma única noite,
+então é possível que algumas pessoas sobrevivam."\
 
 MD 2
-“I don’t get it. That Night of Walachia
-materializes curses, right? So if he left the
-people alone that first spawned him, wouldn’t he
-be able to last forever?”\
+"Não entendo. Essa Noite de Wallachia materializa
+maldições, certo? Então, se ele deixasse em paz as
+pessoas que o geraram, não conseguiria durar para
+sempre?"\
 
 MD 1
-“...... No. Tatari receives the form of a curse.
-Unless he acts according to that
-conceptualization, he will not be able to exist.
- \
+"...... Não. TATARI recebe a forma de uma
+maldição. A menos que aja de acordo com essa
+conceitualização, não conseguirá existir.\
 
 MD 1
- After crystallizing into the object of the
-people’s dreaded wishes, he kills them all and
-then vanishes according to those wishes.\
+ Após se cristalizar no objeto dos desejos temidos
+pelas pessoas, ele mata a todos e então desaparece
+conforme esses mesmos desejos.\
 
 MD 1
- Appearing as a curse, Tatari must be above all
-else, a curse.”\
+ Surgindo como uma maldição, TATARI deve ser,
+acima de tudo, uma maldição."\
 
 MD 2
-“──I guess I understand a little. Then, it was
-humans who made The Night of Walachia into a
-curse, so────”\
+"──Acho que entendo um pouco. Então foram os
+humanos que transformaram a Noite de Wallachia em
+uma maldição, logo────"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2 1
- Tatari could be made into something bad or
-something good.\
+ TATARI poderia se tornar algo mau ou algo bom.\
 
 MD 2
- Kind of like that story about the monkey’s paw,
-where it granted your wishes in all too simple of
-a manner.\
+ Meio parecido com aquela história da pata de
+macaco, que realizava os desejos de um jeito
+simples demais.\
 
 MD 2
- So───If humans thought of something good, then it
-wouldn’t turn into a vampire, right?\
+ Então───Se os humanos pensassem em algo bom, ele
+não viraria um vampiro, certo?\
 
 WS 2 0
 
@@ -1647,27 +1631,27 @@ FC 1 0 7
 FS 1 1
 WS 1 1
 MD 1
-“We have arrived at the rooftop, Shiki.”\
+"Chegamos ao terraço, Shiki."\
 
 
 FC 2 2 1
 FS 2 1
 WS 2 1
 MD 2
-“...... Then, right here is where, um...”\
+"...... Então é bem aqui que, ér..."\
 
 MD 1
-“Yes. At midnight, The Night of Walachia will
-begin. ───You cannot die, Shiki, so please discard
-any useless thoughts right now.”\
+"Sim. À meia-noite, a Noite de Wallachia terá
+início. ───Você não pode morrer, Shiki, portanto
+descarte quaisquer pensamentos inúteis agora
+mesmo."\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- Sion pushes the control panel.
- The not-quite finished elevator groans as the
-door opens.\
+ Sion aperta o painel de controle. O elevador
+ inacabado range enquanto a porta se abre.\
 
 FS 1 0
 WS 1 0
@@ -1685,27 +1669,27 @@ FC 2 2 1
 FS 2 1
 WS 2 1
 MD 2
-“The rooftop is still being constructed......”\
+"O terraço ainda está em construção......"\
 
 FC 1 0 0
 FS 1 1
 WS 1 1
 MD 1
-“It seems no one is around...... hmm...... There
-probably has not been anyone around these past few
-days.”\
+"Parece não haver ninguém por perto......
+hmm...... Provavelmente não houve ninguém aqui nos
+últimos dias."\
 
 
 FC 2 2 17
 MD 2
-“? Sion, what are you doing? Spinning around like
-that... is that ballet?”\
+"? Sion, o que você está fazendo? Girando desse
+jeito... isso é balé?"\
 
 FC 1 0 9
 MD 1
-“No! I am using my Etherlite to draw information
-from the surroundings. Joking around at a time
-like this, you really are────”\
+"Não! Estou usando meu Etherlite para extrair
+informações dos arredores. Fazer piada em um
+momento como este, você realmente é────"\
 
 FS 1 0
 WS 1 0
@@ -1721,13 +1705,13 @@ FC 2 2 15
 FS 2 1
 WS 2 1
 MD 2
-“────!”\
+"────!"\
 
 FC 1 0 20
 FS 1 1
 WS 1 1
 MD 1
-“────!”\
+"────!"\
 FS 1 0
 FS 2 0
 WS 1 0
@@ -1742,74 +1726,72 @@ FC 1 0 20
 FS 1 1
 WS 1 1
 MD 1
-“It has begun. ...... That is, Tatari......”\
+"Começou. ...... Aquilo é TATARI......"\
 
 
 FC 2 2 6
 FS 2 1
 WS 2 1
 MD 2
-“This isn’t good───I can’t really see them.”\
+"Isso não é nada bom───eu quase não consigo
+enxergar."\
 
 MD 1
-“Of course. Right now, you cannot see any lines of
-death there.
- Even you cannot kill words. Inside there, it is
-still nothing but words.\
+"Naturalmente. Agora, você não consegue ver
+nenhuma linha da morte ali. Nem mesmo você pode
+matar palavras. Lá dentro, ainda não há nada além
+de palavras.\
 
 MD 1
- You cannot kill that which has yet to exist.
- At this stage, the only thing which can kill it
-is something like Arcueid Brunestud.”\
+ Você não pode matar aquilo que ainda não existe.
+ Neste estágio, a única coisa capaz de destruí-lo
+ é algo como Arcueid Brunestud."\
 
 
 FC 2 2 18
 MD 2
-“Arcueid......?
- You mean, only something that is so recklessly
-strong can break it?”\
+"Arcueid......? Quer dizer que só algo
+ absurdamente forte assim consegue quebrar isso?"\
 
 FC 1 0 5
 MD 1
-“───You really are quite direct.
- ...... I have been wondering for quite a while,
-but how come you are only so direct when it comes
-to the True Ancestor?”\
+"───Você é realmente bastante direto. ...... Venho
+ me perguntando há algum tempo, mas por que você
+ só é tão direto quando se trata da Ancestral
+ Original?"\
 
 
 FC 2 2 5
 MD 2
-“No, that’s not it. She won’t understand unless
-you really spell it out for her.”\
+"Não, não é isso. Ela não entende a menos que você
+diga tudo bem na cara."\
 
 
 FC 1 0 7
 MD 1
-“────(Click).
- ............ I see. That is how Akiha feels. It
-may be wishful thinking, but I may get along with
-her.”\
+"────(Estalo). ............ Entendo. É assim que
+ Akiha se sente. Pode ser ilusão minha, mas talvez
+ eu me desse bem com ela."\
 
 
 FC 2 2 18
 MD 2
-“Um...... What are you saying over there, Sion?”
- \
+"Ér...... O que você está murmurando aí, Sion?"\
 
 
 FC 1 0 6
 MD 1
-“Can you not tell? I am just thinking aloud to
-myself.”\
+"Não percebe? Estou apenas pensando alto comigo
+mesma."\
 
 FC 1 0 3
 MD 1
-“Let us move on, Shiki.
- ...... It seems Tatari is taking shape.”\
+"Vamos avançar, Shiki. ...... Parece que TATARI
+ está tomando forma."\
 
 FC 2 2 16
 MD 1
-“────!”\
+"────!"\
 
 WS 1 0
 FS 1 0
@@ -1830,412 +1812,397 @@ FC 1 5 3
 FS 1 1
 WS 1 1
 MD 1
-“────────────────”\
+"────────────────"\
 
 FC 2 0 3
 FS 2 1
 WS 2 1
 MD 2
-“I knew it───You chose to take the strongest form
-by drawing upon the thoughts of the person who
-knew of vampires in this town.”\
+"Eu sabia───Você escolheu assumir a forma mais
+forte ao extrair os pensamentos da pessoa que
+conhecia vampiros nesta cidade."\
 
 FC 1 3 8
 FS 1 1
 WS 1 1
 MD 1
-“But of course. The Night of Walachia’s goal has
-nothing to do with being a curse. Zepia’s goal was
-to become a True Ancestor.\
+"Mas é claro. O objetivo da Noite de Wallachia não
+tem nada a ver com ser uma maldição. O objetivo de
+Zepia era se tornar um Ancestral Original.\
 
 MD 1
- Zepia never knew things would turn out like this,
-but in this town the method to become a True
-Ancestor, the answer he was seeking, has emerged.
- \
+ Zepia jamais imaginou que as coisas tomariam este
+rumo, mas nesta cidade emergiu o método para se
+tornar um Ancestral Original, a resposta que ele
+buscava.\
 
 MD 1
- As a backup plan, Zepia investigated places where
-the Princess of the True Ancestors would appear,
-which is why I am now here.\
+ Como plano de contingência, Zepia investigou os
+locais onde a Princesa dos Ancestrais Originais
+apareceria, razão pela qual estou aqui agora.\
 
 MD 1
- ───There’s been a lot of ups and downs, but
-Zepia’s goal is within my grasp.
- Tonight, the name The Night of Walachia will
-end.”\
+ ───Houve muitos altos e baixos, mas o objetivo de
+Zepia está ao meu alcance. Esta noite, o nome
+Noite de Wallachia chegará ao fim."\
 
 
 FC 2 2 16
 FS 2 1
 MD 2
-“──────”\
+"──────"\
 
 FS 2 0
 MD 2
- Without even thinking, I hold my breath.
- This is Tatari...... The Night of Walachia not
-only took her appearance, but took Arcueid’s
-personality and mannerisms.\
+ Sem nem perceber, prendo a respiração. Isso é
+ TATARI...... A Noite de Wallachia não assumiu
+ apenas a aparência dela, mas também a
+ personalidade e os trejeitos da Arcueid.\
 
 
 FC 1 3 5
 MD 1
-“Oh, you’re here too, Shiki?”\
+"Ah, você também está aqui, Shiki?"\
 
 FC 1 3 3
 MD 1
-“Wow───I thought you would have come by yourself,
-so I’m pretty surprised Shiki is with you, Sion.
- You’ve gotten a little softer over these past
-three years.\
+"Nossa───Achei que você viria sozinha, então estou
+bem surpresa de ver o Shiki com você, Sion. Você
+amoleceu um pouco nestes últimos três anos.\
 
 MD 1
- Yeah, Reeze Baife was the one to protect you back
-then.”\
+ É verdade, foi Riesbyfe quem protegeu você
+naquela época."\
 
 
 FC 2 0 22
 MD 2
-“Bastard......! Don’t speak so lightly about
-her......!”\
+"Desgraçado......! Não fale dela com tanta
+leviandade......!"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- Sion’s whole body is shaking.
- Arcueid────No, The Night of Walachia seems to
-enjoy seeing her like that.\
+ O corpo inteiro de Sion está tremendo.
+ Arcueid────Não, a Noite de Wallachia parece se
+ divertir ao vê-la assim.\
 
 
 FC 2 2 16
 FS 2 1
 WS 2 1
 MD 2
-“Wait, Sion. Can I try and talk for a little bit?”
- \
+"Espera, Sion. Posso tentar conversar um pouco?"\
 
 
 FC 2 0 20
 MD 2
-“Shiki......!? It’s dangerous. That may look like
-the True Ancestor, but is totally different on the
-inside! Trying to hold a conversation, that’s just
-being────”\
+"Shiki......!? É perigoso. Aquilo pode ter a
+aparência da Ancestral Original, mas por dentro é
+totalmente diferente! Tentar manter uma conversa é
+simplesmente────"\
 
 
 FC 2 2 16
 MD 2
-“I know. But there’s something I want to ask.\
+"Eu sei. Mas há algo que eu quero perguntar.\
 
 FC 2 2 6
 MD 2
- ...... The Night of Walachia, right? If you’re
-the vampire who truly takes the form of others,
-then answer me.\
+ ...... Noite de Wallachia, certo? Se você é o
+vampiro que realmente assume a forma dos outros,
+então me responda.\
 
 MD 2
- You───have you even once not had the will to
-drink someone’s blood?”\
+ Você───já houve sequer uma única vez em que você
+não teve vontade de beber o sangue de alguém?"\
 
 
 FC 1 3 2
 FS 1 1
 WS 1 1
 MD 1
-“────”\
+"────"\
 
 FC 1 3 3
 MD 1
-“I see now. Shiki, even though it’s me, you’re
-really concerned about that.”\
+"Agora entendo. Shiki, mesmo sendo comigo, você
+realmente se preocupa com isso."\
 
 MD 2
-“...... I’m just asking you a question. You can
-take the form of people’s wishes, right?\
+"...... Estou apenas fazendo uma pergunta. Você
+pode assumir a forma dos desejos das pessoas, não
+pode?\
 
 MD 2
- Then, maybe...
- Maybe once, you can actually become something
-good.”\
+ Então, talvez... Talvez, uma vez, você consiga
+ realmente se tornar algo bom."\
 
 
 FC 1 3 7
 MD 1
-“Huhu...... Ahaha, Ahahahahahaha!
- Oh, you’re so good. To ask me something so nice
-like that, it’s wonderful! Wonderful!”\
+"Fufu...... Ahaha, ahahahahahaha! Oh, você é tão
+ bondoso. Me perguntar algo tão gentil assim, é
+ maravilhoso! Maravilhoso!"\
 
 
 FC 2 2 16
 MD 2
-“Don’t poke fun. If you’re in that form, then I
-know you’ll answer me. Well, then? Has that ever
-happened?”\
+"Não tire sarro. Se está nessa forma, sei que vai
+me responder. E então? Isso já aconteceu alguma
+vez?"\
 
 FC 1 3 3
 MD 1
-“Yeah, it happened. Not once, but many times. When
-people wish for a bumper crop, or for arguing
-villagers to become friends, or for the god of a
-sacred tree, or to have a plague lifted.\
+"Sim, aconteceu. Não apenas uma vez, mas muitas
+vezes. Quando o povo deseja uma colheita farta, ou
+que aldeões em conflito façam as pazes, ou o deus
+de uma árvore sagrada, ou o fim de uma praga.\
 
 MD 1
- Of course, I grant each and every one of those.
-After all, I am the vampire who appeared according
-to everyone’s wishes, right? Then I have to at
-least grant their wishes, don’t I?”\
+ É claro que eu concedo cada um desses desejos.
+Afinal, sou o vampiro que surgiu conforme o desejo
+de todos, certo? Então tenho ao menos de realizar
+seus desejos, não é mesmo?"\
 
 
 FC 2 2 16
 MD 2
-“...... Then if you become something evil, it is
-because of people. You don’t have any will of your
-own, so you can only do what people wish upon
-themselves, right?”\
+"...... Então, se você se torna algo maligno, é
+por culpa das pessoas. Você não tem vontade
+própria, então só pode fazer o que as pessoas
+desejam sobre si mesmas, não é?"\
 
 MD 1
-“Yeah, that’s right. Even now, I am the result of
-your uneasiness, Shiki.
- I never thought once from my own will to harm
-other people, you know.”\
+"Sim, exatamente. Mesmo agora, sou o resultado da
+sua inquietação, Shiki. Nunca pensei, por vontade
+própria, em fazer mal aos outros, sabia?"\
 
 MD 2
-“────────”\
+"────────"\
 
 
 FC 2 0 22
 MD 2
-“That is a lie. You, you have always killed people
-because you wanted to.”\
+"Isso é mentira. Você sempre matou pessoas porque
+quis."\
 
 
 FC 2 2 16
 MD 2
-“...... Sion?”\
+"...... Sion?"\
 
 
 FC 1 3 8
 MD 1
-“Oh? That’s terrible, Sion.
- I even let you go, so that’s news to me.”\
+"Ora? Que crueldade, Sion. Eu até deixei você
+ escapar, então isso é novidade para mim."\
 
 
 FC 2 0 3
 MD 2
-“Then I’ll ask, Night of Walachia.
- You said there was a village that wanted a bumper
-crop. How did you make that happen?”\
+"Então eu lhe pergunto, Noite de Wallachia. Você
+ disse que houve um vilarejo que desejava uma
+ colheita farta. Como realizou isso?"\
 
 MD 1 1
-“Simple. Without the proper agricultural
-conditions, you cannot have a great harvest,
-right? So I provided plenty of fertilizer.\
+"Simples. Sem as condições agrícolas adequadas,
+não se pode ter uma grande colheita, não é? Então
+forneci fertilizante em abundância.\
 
 MD 1
- The dead bodies of everyone in the village, of
-course.”\
+ Os cadáveres de todos no vilarejo, é claro."\
 
 FC 2 0 7
 MD 2
-“And for the quarrelling townspeople? How did you
-make them friends?”\
+"E quanto aos moradores que brigavam entre si?
+Como os fez se tornarem amigos?"\
 
 MD 1
-“That was also simple. Everyone had a different
-opinion so that is why they were quarrelling,
-right? So I granted their wish. In the end, they
-all tried to escape from me together.”\
+"Isso também foi simples. Cada um tinha uma
+opinião diferente, e era por isso que brigavam,
+certo? Então realizei o desejo deles. No fim,
+todos tentaram fugir de mim juntos."\
 
 FC 2 0 20
 MD 2
-“...... And the village wanting their local god?”
- \
+"...... E o vilarejo que desejava seu deus local?"\
 
 MD 1
-“I became their god.
- And because their god demanded it, I took the
-heart of each and every one of them.”\
+"Tornei-me o deus deles. E, como o deus deles
+ exigia, tomei o coração de cada um deles."\
 
 
 MD 2
-“And the town praying for release from the
-plague......!?”\
+"E a cidade que rezava para ser libertada da
+praga......!?"\
 
 MD 1
-“I helped them from the plague, too. The quickest
-way to end someone’s suffering from the plague is
-for them to die, you know.”\
+"Também os salvei da praga. O modo mais rápido de
+encerrar o sofrimento de alguém acometido pela
+praga é morrer, sabe."\
 
 
 FC 2 2 16
 MD 2
-“────Why... you────”\
+"────Seu... desgraçado────"\
 
 
 MD 1
-“What are you so surprised about, Shiki? If you’re
-that rude, I’ll just kill you.”\
+"Por que tanta surpresa, Shiki? Se for grosseiro
+assim, eu simplesmente o mato."\
 
 FC 1 3 7
 MD 1
- Well, I’ll kill you no matter what, actually.
- I am a vampire, and according to you all, I will
-drink the blood of everyone in this entire town.”
- \
+ "Bem, na verdade vou matá-lo de qualquer jeito.
+ Sou um vampiro e, conforme o desejo de todos
+ vocês, beberei o sangue de cada pessoa desta
+ cidade inteira."\
 
 
 FC 2 0 7
 MD 2 1
-“That is how things are, Shiki.
- The Night of Walachia grants nothing other than
-the sucking of blood.\
+"É assim que as coisas são, Shiki. A Noite de
+ Wallachia não concede nada além de sugar sangue.\
 
 MD 2
- A vile demon that broadly interprets every desire
-of the people into ‘killing everyone and sucking
-their blood’.\
+ Um demônio vil que interpreta de forma perversa
+todo desejo humano como ‘matar a todos e sugar o
+sangue deles’.\
 
 FC 2 0 20
 MD 2
- The Night of Walachia...... No, the man named
-Zepia who made it, will always kill everyone
-because he enjoyed it......!”\
+ A Noite de Wallachia...... Não, o homem chamado
+Zepia que o criou sempre matará a todos porque
+sente prazer nisso......!"\
 
 
 MD 1
-“Of course. I wouldn’t do it if it wasn’t
-interesting. I appear according to everyone’s
-desires, and then I leave in the manner that they
-wish.\
+"Evidentemente. Eu não o faria se não fosse
+divertido. Surjo conforme os desejos de todos e
+parto da maneira que almejam.\
 
 MD 1
- Huhu, the irony, the irony. Humans are so ironic!
- It’s so wonderful that only humans are filled
-with this much irony, isn’t it?\
+ Fufu, a ironia, a ironia. Os humanos são tão
+ irônicos! Não é maravilhoso que apenas os humanos
+ transbordem de tamanha ironia?\
 
 MD 1
- A perfect, beautiful setting where everything
-goes right would be a boring play.
- What humans really enjoy is not a happy ending,
-but tragedy, right?\
+ Um cenário perfeito e belo onde tudo dá certo
+seria uma peça enfadonha. O que os humanos
+verdadeiramente apreciam não é um final feliz, mas
+sim a tragédia, não é mesmo?\
 
 MD 1
- What is beautiful is dirty, what is dirty is
-beautiful.
- If you cannot understand that, then you really
-can’t take my place, Sion.”\
+ O que é belo é imundo, o que é imundo é belo. Se
+não consegue compreender isso, então realmente não
+pode tomar o meu lugar, Sion."\
 
 FC 2 2 15
 MD 2
-“Eh───What did, he just say?”\
+"Hã───O que ele acabou de dizer?"\
 
 
 FC 2 0 22
 MD 2
-“Don’t be ridiculous. I have nothing to do with
-you!”\
+"Não seja ridículo. Não tenho nada a ver com
+você!"\
 
 FC 1 3 8
 MD 1
-“Is that so? But your body is already at its
-limit.
- I don’t know why you keep resisting it, but you
-should just hurry up and dirty yourself.\
+"É mesmo? Contudo, seu corpo já atingiu o limite.
+Não sei por que continua resistindo, mas deveria
+se apressar e se corromper de uma vez.\
 
 MD 1
- If you become the Night of Walachia, it’s alright
-if Tatari never occurs again.\
+ Se você se tornar a Noite de Wallachia, não
+importará se TATARI jamais voltar a ocorrer.\
 
 MD 1
- Zepia may not have gained anything, but if it is
-you and The Night of Walachia, you may achieve
-everything.
- At least the rate of success will increase.”\
+ Zepia pode nada ter alcançado, mas, se forem você
+e a Noite de Wallachia, poderá alcançar tudo. Ao
+menos a taxa de sucesso aumentará."\
 
 
 FC 2 0 20
 MD 2
-“............”\
+"............"\
 
 FC 1 3 7
 MD 1
-“What I introduced you to and the fact that you
-understand me will not change.
- I do not have to be the one in charge. As long as
-the Sixth is obtained, I will be satisfied.\
+"Aquilo que lhe apresentei e o fato de você me
+compreender não mudarão. Não preciso ser eu no
+comando. Desde que O Sexto seja obtido, ficarei
+satisfeito.\
 
 MD 1
- It isn’t a bad thing, is it?
- With the two of us together, you could wield a
-veto over any orders from The Night of Walachia.
- \
+ Não é uma má proposta, concorda? Com nós dois
+ juntos, você poderia exercer poder de veto sobre
+ quaisquer ordens da Noite de Wallachia.\
 
 MD 1
- After all, you would be The Night of Walachia.
- After that happens, all you would need to worry
-about is how you intake sustenance.\
+ Afinal, você própria seria a Noite de Wallachia.
+ Depois que isso acontecer, tudo com o que
+ precisaria se preocupar seria como obter
+ sustento.\
 
 MD 1
- If attacking humans is not to your liking, there
-are other ways.
- You could find a compromise between your dignity
-and The Night of Walachia.”\
+ Se atacar humanos não lhe agrada, existem outros
+meios. Você poderia encontrar um meio-termo entre
+a sua dignidade e a Noite de Wallachia."\
 
 
 FC 2 0 22
 MD 2
-“────I am amazed.
- You have created quite the useless formula,
-Walachia.\
+"────Estou espantada. Você formulou uma equação
+ bastante inútil, Wallachia.\
 
 FC 2 0 5
 MD 2
- After all these hundreds of years, you’ve just
-managed to gain a strong host.
- Your intelligence is being controlled by the
-intelligence of Arcueid Brunestud.\
+ Depois de todas estas centenas de anos, você
+enfim conseguiu um hospedeiro poderoso. Sua
+inteligência está sendo dominada pela inteligência
+de Arcueid Brunestud.\
 
 MD 2
- ...... My. For one such as you, becoming a True
-Ancestor is impossible.”\
+ ...... Ora. Para alguém como você, tornar-se um
+Ancestral Original é impossível."\
 
 FC 1 3 2
 MD 1
-“───What!?”\
+"───O quê!?"\
 
 FC 2 0 3
 MD 2 1
-“I do not even need to consider your proposal.
- I came here to destroy you by my own hand.
-It is entirely a matter of my own personal grudge.
- \
+"Não preciso sequer considerar a sua proposta. Vim
+ aqui para destruí-lo com minhas próprias mãos.
+ Trata-se inteiramente de uma questão de rancor
+ pessoal.\
 
 MD 2
- Attempting to do business with me by appealing to
-emotion rather than calculation is the height of
-folly.”\
+ Tentar negociar comigo apelando à emoção em vez
+do cálculo é o cúmulo da tolice."\
 
 FC 1 3 6
 MD 1
-“────”\
+"────"\
 
 MD 2
-“Now please disappear, Walachia. This night will
-not dance to the tune of your lies.
- Before they can permeate this town, I will
-destroy you now that you have taken shape.”\
+"Agora, por favor, desapareça, Wallachia. Esta
+noite não dançará ao ritmo das suas mentiras.
+Antes que elas possam permear esta cidade, eu o
+destruirei agora que assumiu forma."\
 
 FC 1 3 2
 MD 1
-“───Oh? As one of my kind, I thought you would
-have sympathized with me. But, I was mistaken.”\
+"───Oh? Sendo da minha própria espécie, pensei que
+simpatizaria comigo. Contudo, enganei-me."\
 
 MD 1
-“The feeling is mutual, and you have ruined all
-the fun, Sion. Challenging me to fight when your
-odds of success are so low...”\
+"O sentimento é mútuo, e você arruinou toda a
+diversão, Sion. Desafiar-me para um combate quando
+suas chances de vitória são tão ínfimas..."\
 
 FS 1 0
 WS 1 0
@@ -2252,37 +2219,34 @@ FC 2 2 16
 FS 2 1
 WS 2 1
 MD 2
-“This, this is Arcueid’s castle......!?”\
+"Este... este é o castelo da Arcueid......!?"\
 
 
 FC 1 3 7
 FS 1 1
 WS 1 1
 MD 1
-“Yes. I am Arcueid Brunestud, Princess of the True
-Ancestors.
- Materializing my world here is rather simple.\
+"Sim. Eu sou Arcueid Brunestud, Princesa dos
+Ancestrais Originais. Materializar o meu mundo
+aqui é algo bastante simples.\
 
 MD 1
- Sion.
- For you, defeating me is impossible.”\
+ Sion. Para você, derrotar-me é impossível."\
 
 FC 1 3 8
 MD 1
-“Shiki, you’re very unfortunate. There are no
-restrictions to bind me here. Even if you killed
-Arcueid once, you will meet nothing but despair.”
- \
+"Shiki, você é muito desafortunado. Não há
+restrições que me prendam aqui. Mesmo que tenha
+matado Arcueid uma vez, só encontrará desespero."\
 
 FC 1 3 7
 MD 1
-“Well then, this town is much bigger than usual.
-Time is very precious, you know.\
+"Pois bem, esta cidade é muito maior do que o
+habitual. O tempo é muito precioso, sabiam?\
 
 MD 1
- Welcome, both of you.
- I will destroy everything without leaving a
-trace───!”\
+ Sejam bem-vindos, vocês dois. Destruirei tudo sem
+ deixar vestígio───!"\
 
 FS 1 0
 WS 1 0
@@ -2292,7 +2256,7 @@ FS 2 0
 
 
 MS 2 2 7 0
- Who will fight───
+ Quem vai lutar───
     Shiki
     Sion\
 

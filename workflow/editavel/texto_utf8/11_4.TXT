@@ -54,305 +54,307 @@ WS 1 0
 FS 2 0
 WS 2 1
 MD 2
- The time has come to lower the curtain.\
+ Chegou a hora de baixar a cortina.\
 
 
 FC 1 5 1
 FS 1 1
 WS 1 1
 MD 1
-“Ki────”\
+"Ki────"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- Like a silver stake, Shiki’s knife drives into
-Walachia’s chest.
- Walachia simply stares down at the knife,
-puzzled.\
+ Como uma estaca de prata, a faca de Shiki crava-se
+no peito de Wallachia.
+ Wallachia apenas baixa o olhar para a faca,
+perplexo.\
 
 FS 1 1
 WS 1 1
 MD 1
-“Kiki, kikiki, ki.”\
+"Kiki, kikiki, ki."\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- Splat.
- He spits forth the blood he gathered over these
-hundreds of years.\
+ Um jorro viscoso.
+ Ele cospe o sangue que acumulou ao longo de
+centenas de anos.\
 
 ///ここ、ワラキアフェイス足すなら。
 FC 1 5 1
 FS 1 1
 WS 1 1
 MD 1 1
-“Kiki, kikiki,\
+"Kiki, kikiki,\
 
 MD 1
  kikikikikikikikikikikikikikikikikikikikikikikiki
 kikikikikikikikikikikikikikikikikikikikikikikikiki
 kikikikikikikikikikikikikikikikikikikikikikikikiki
-kikikikikikikikikikikikikikikikiki!!!!!!!!!!!”\
+kikikikikikikikikikikikikikikikiki!!!!!!!!!!!"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- Brimming forth.
- With the waves of life so obstinately, so
-blindly, so uselessly gathered until now.\
+ Transbordando.
+ Com as ondas de vida reunidas até agora de modo
+tão obstinado, tão cego, tão inútil.\
 
 
 FC 1 5 1
 FS 1 1
 WS 1 1
 MD 1 1
-“I see, it was a waste, it was ALL a
-waste――――!!\
+"Entendo, foi um desperdício, TUDO foi um
+desperdício────!!\
 
 MD 1
- After all, eVEn iF A beAst weaRS shOes, IT WilL
-STilL bE CasT ASidE aND TramPLED TORN Apart LiKE a
-BAD Piece of SHit foRTuNE by THosE SeEkINg thE
-EtERNal PRiZe.\
+ Afinal, meSMo qUe uMA bEsTA caLCe sAPatOs, eLa
+AiNDa SeRá dEScaRtaDa e PiSOteADa dILaCeRaDa CoMo
+uMa sORte dE MeRDa pOR aqUeLeS qUe BuSCaM o
+PrêMiO EtErNo.\
 
 MD 1 1
-CRy Out YOu FLiES, FOr ThE WorLD wilL EluDe YoU
-MagGoTS! Ki, MiSSing, LOSs, VaGuE, iGnoraNt aS
-exPeCTEd, alreADY ChaNGed, ALReaDy low, AlrEady
-DeAD! Ki, kiki, kikiki, kikikikikikikiki!\
+GrItEm, sUaS mOsCaS, pOiS o MuNdO lHeS eScApArá,
+VeRmEs! Ki, FaLtAnDo, PeRdA, VaGo, iGnOrAnTe cOmO
+eSpErAdO, jÁ mUdOu, jÁ cAiU, jÁ eStÁ
+MoRtO! Ki, kiki, kikiki, kikikikikikikiki!\
 
 MD 1
- Oh! WhaT-wHAt-whAT WAs I sEeKiNg!!?”\
+ Oh! O QuE-o QuE-o QuE eU eStAvA bUsCaNdO!!?"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- Blood pours forth from the sunken caves of the
-eyes on Walachia’s mask-like face.\
+ Sangue jorra das cavidades fundas dos olhos no
+rosto semelhante a uma máscara de Wallachia.\
 
 MD 2
- Soon, it will no longer even have a human shape.
- Just a mask smiling tearfully as an endless
-pillar of blood flows out.\
+ Logo, sequer restará uma forma humana.
+ Apenas uma máscara sorrindo em lágrimas enquanto
+um pilar interminável de sangue transborda.\
 
 FC 1 5 1
 FS 1 1
 WS 1 1
 MD 1
-“Blood. Gushing gushing. Blood. Pouring pouring.
-Blood. Oozing oozing. Blood. Pumping pumping.
-Blood. Blood? Blood! BLOODーーーーーーーーーー!”\
+"Sangue. Jorrando, jorrando. Sangue. Vertendo,
+vertendo. Sangue. Escorrendo, escorrendo. Sangue.
+Pulsando, pulsando. Sangue. Sangue? Sangue!
+SANGUE──────────!"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- With sickeningly wet sounds, Walachia becomes
-smaller and smaller.
- All that’s left is a mask.
- Soon the pillar of blood subsides as well.\
+ Com sons úmidos e nauseantes, Wallachia encolhe
+cada vez mais.
+ Tudo o que resta é uma máscara.
+ Logo, o pilar de sangue também se esvai.\
 
 
 FC 2 3 2
 FS 2 1
 MD 2
-“...... The smell of blood is really strong.
-Shiki, let’s go. Walachia’s already gone, and
-there’s nothing more to do here, right?”\
+"...... O cheiro de sangue tá muito forte.
+Shiki, vamos embora. O Wallachia já sumiu e não
+tem mais nada pra fazer aqui, né?"\
 
 
 FC 2 2 1
 MD 2
-“────Ah, but before that.”\
+"────Ah, mas antes disso."\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- Shiki looks at me.
- All I can do is look at Walachia disappear.\
+ Shiki olha para mim.
+ Tudo o que consigo fazer é observar Wallachia
+desaparecer.\
 
 
 FC 2 0 3
 FS 2 1
 MD 2
-“......... Walachia. Why did...”\
+"......... Wallachia. Por que..."\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- Those vague, unnecessary words leave my mouth.\
+ Essas palavras vagas e desnecessárias escapam dos meus lábios.\
 
 MD 2
-“... you become a vampire?”
- I couldn’t ask why he left Atlas.\
+"... você se tornou um vampiro?"
+ Não consegui perguntar por que ele deixou Atlas.\
 
 
 FC 1 5 1
 FS 1 1
 WS 1 1
 MD 1
-“────?”\
+"────?"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- Like a small animal, it turns almost lovingly
-towards me.\
+ Como um pequeno animal, ele se vira quase
+carinhosamente para mim.\
 
 
 FC 2 0 0
 MD 2
-“...... How foolish of me. To expect Walachia to
-answer me in that state────”\
+"...... Que tolice a minha. Esperar que Wallachia
+me responda nesse estado────"\
 
 BS
 FC 1 5 1
 FS 1 1
 WS 1 1
 MD 1
-“──────────────────────────────────────────────
+"──────────────────────────────────────────────
 ───────────────────────────────────────────────
 ───────────────────────────────────────────────
-────Well, Sion, that’s because I saw my answer.”\
+────Bem, Sion, foi porque eu vi a minha resposta."\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- From the tearfully smiling mask,
- comes that exceedingly kind voice.\
+ Da máscara que sorri em lágrimas,
+emerge aquela voz excessivamente gentil.\
 
 FC 2 0 10
 MD 2
-“Eh────”\
+"Hã────"\
 
 FC 1 5 1
 FS 1 1
 WS 1 1
 MD 1
-“I saw my answer, Sion.
- I saw my answer. You will probably find it
-someday as well.”\
+"Eu vi a minha resposta, Sion.
+ Eu vi a minha resposta. Você provavelmente a
+encontrará um dia também."\
 
 MD 1 1
-“Any highly-skilled alchemist can find the path to
-it after hard work. We have none of the qualms a
-sorcerer would.\
+"Qualquer alquimista altamente habilidoso pode
+encontrar o caminho até ela após árduo esforço.
+Não temos nenhum dos escrúpulos de um Feiticeiro.\
 
 MD 1
- Anyone could find the answer after knowing
-everything about this world and making precise
-calculations.\
+ Qualquer um poderia encontrar a resposta depois
+de conhecer tudo sobre este mundo e realizar
+cálculos precisos.\
 
 MD 1
- That unchangeable end.\
+ Aquele fim imutável.\
 
 MD 1
- Atlas is a warehouse of madmen.
- Even knowing that there is an inescapable end,
-they come up with ways to try and resist it.\
+ Atlas é um depósito de loucos.
+ Mesmo sabendo que existe um fim inescapável, eles
+inventam meios para tentar resistir a ele.\
 
 MD 1
- But the more they come up with these ways, the
-worse the future destruction becomes.\
+ Mas quanto mais meios inventam, pior se torna a
+destruição futura.\
 
 MD 1
- There is no salvation. Working to achieve a world
-of equality, we try to read the future and manage
-it. But from the very beginning, there was nothing
-but destruction waiting.\
+ Não há salvação. Trabalhando para alcançar um
+mundo de igualdade, tentamos ler o futuro e
+controlá-lo. Mas, desde o princípio, não havia
+nada além de destruição à espera.\
 
 MD 1
- I thought. And thought. And thought.
-And thought. And thought. And thought.
-And thought. And thought. And thought.
-And thought. And thought. And thought......!!\
+ Eu pensei. E pensei. E pensei.
+E pensei. E pensei. E pensei.
+E pensei. E pensei. E pensei.
+E pensei. E pensei. E pensei......!!\
 
 
 MD 1
- Yes, I simulated all the different ways!
- But no matter what method is used, the future is
-steered only towards a more grotesque fate!\
+ Sim, simulei todas as possibilidades distintas!
+ Mas não importa que método se utilize, o futuro é
+conduzido apenas a um destino mais grotesco!\
 
 MD 1
- I went mad. All alchemists who foresee the
-impending destruction go mad. Defying the future
-as if crazed. That is truly going crazy.\
+ Eu enlouqueci. Todos os alquimistas que preveem a
+destruição iminente enlouquecem. Desafiar o futuro
+como possessos. Isso é enlouquecer de verdade.\
 
 MD 1
- ───Ah, since you bear the name Atlasia, you will
-eventually fall into that pit.\
+ ───Ah, já que você carrega o nome Atlasia,
+acabará caindo nesse abismo também.\
 
 MD 1
- Successor Atlasia, you will go crazy while
-falling into hell and calculating new destruction!
+ Sucessora Atlasia, você enlouquecerá enquanto cai
+no inferno e calcula uma nova destruição!
  \
 
 MD 1 1
- I───challenged that.
- Making the impossible possible is what it means
-to be Atlasia.\
+ Eu───desafiei isso.
+ Tornar o impossível possível é o que significa
+ser Atlasia.\
 
 MD 1
- I became a vampire to increase my own abilities
-to obtain that miracle.”\
+ Tornei-me um vampiro para ampliar minhas próprias
+capacidades e obter esse milagre."\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- The tearfully smiling mask says all that.\
+ A máscara que sorri em lágrimas diz tudo isso.\
 
 MD 2
- ...... Yes, it truly is crying while smiling.
- Even that face has been warped.\
+ ...... Sim, ela realmente chora enquanto sorri.
+ Até aquele rosto foi distorcido.\
 
 MD 2
- Is it because it realized the meaninglessness of
-our reading the future?\
+ Será porque percebeu a futilidade de lermos o
+futuro?\
 
 MD 2
- Frantically denying our powerlessness and rushing
-forward, and going crazy in the end───\
+ Negar desesperadamente nossa impotência, avançar
+sem parar e enlouquecer no fim───\
 
 
 FC 2 0 0
 WS 2 1
 MD 2
-“...... Walachia, you......”\
+"...... Wallachia, você......"\
 
 
 FC 1 5 1
 FS 1 1
 WS 1 1
 MD 1
-“Ki...... kiki, kikikikiki! Eat EAT EAT EAT EAT,
-EAT TILL even the BONES are Gone! There IS no
-SALVation there IS no PLEAsuRe HumAns are Trivial,
-tRiVIAl TRiviAL!\
+"Ki...... kiki, kikikikiki! Coma COMA COMA COMA
+COMA, COMA ATÉ que os OSSOS Sumam! Não HÁ
+SALVação não HÁ PRAzeR os HumAnos são Triviais,
+tRiViAiS TRiviAIS!\
 
 MD 1 1
-TRIVial TriViAl StruGGLing IN A figHT to THe
-DeAtH! AnD BriNginG SelF DestRUCtion Self
-DetruCTION trIVIal TRIvial self DestruCTION!\
+TRIViais TriViAis LuTaNdO nUmA bAtAlHa aTé A
+MoRtE! E TrAzEnDo AuToDeStRuIçÃo AuTo
+DeStRuIçÃo trIVIal TRIvial auto DeStRuIçÃo!\
 
 MD 1
  Ki, kiki, kikiki, kikikikikikikikikikiki
-Kikikikiki───kikiki, ki, ki. Hee.\
+Kikikikiki───kikiki, ki, ki. Hii.\
 
 MD 1
- Heeheeheee, ahahahahahah!
- Yes, I, I, Yes───I just, wanted an incalculable
-future────”\
+ Hiihiiihiii, ahahahahahah!
+ Sim, eu, eu, sim───eu só queria um futuro
+incalculável────"\
 
 FS 1 0
 FS 2 0
@@ -368,82 +370,82 @@ FC 1 3 4
 FS 1 1
 WS 1 1
 MD 1
-“How foolish. You were born, so you have an end.
-Our terminal stop is always destruction. If you
-cannot accept that, then just accept your
-self-destruction.”\
+"Que tolice. Se você nasceu, tem um fim.
+Nosso ponto final é sempre a destruição. Se não
+consegue aceitar isso, então aceite a própria
+autodestruição."\
 
 FS 1 0
 WS 1 0
 FS 2 0
 WS 2 1
 MD 2
- The True Ancestor’s words are correct.
- I also agree.\
+ As palavras da Ancestral Original estão certas.
+ Eu também concordo.\
 
 
 FC 1 2 1
 FS 1 1
 WS 1 1
 MD 1
-“...... Yeah.  But, he knew.
-Even though that future existed, there is a way to
-avoid it.\
+"...... É. Mas ele sabia.
+Mesmo que aquele futuro existisse, há um jeito de
+evitá-lo.\
 
 MD 1
- But, he didn’t want to admit it.
- As long as you are looking at your escape route,
-you can keep testing that route as long as it
-lasts.”\
+ Só que ele não quis admitir.
+ Enquanto você estiver olhando para a rota de
+fuga, pode continuar testando essa rota enquanto
+ela durar."\
 
 
 FC 2 0 0
 FS 2 1
 MD 2
-“..................”\
+".................."\
 
 
 FC 1 2 1
 MD 1
-“Isn’t it hard to always look forward? I don’t
-really sympathize with him, but───maybe the
-beginning of The Night of Walachia wasn’t started
-with bad intentions.”\
+"Não é difícil olhar sempre para a frente? Não
+chego a sentir pena dele, mas───talvez o começo
+da Noite de Wallachia não tenha partido de más
+intenções."\
 
 FC 2 0 7
 MD 2
-“Shiki, you are naive. No matter how it started,
-it killed countless people. No amount of
-punishment can change that.”\
+"Shiki, você é ingênuo. Não importa como começou,
+ele matou incontáveis pessoas. Nenhuma punição
+pode mudar isso."\
 
 
 MD 1
-“I know that. But don’t you feel the same way? He
-even called you Sion at the very end.”\
+"Eu sei disso. Mas você também não sente o mesmo?
+Ele até chamou você de Sion bem no final."\
 
 
 FC 2 0 0
 MD 2 1
-“───Hmph. But that doesn’t excuse all the people
-he killed.
- Zepia, no, The Night of Walachia was a mass
-murderer.\
+"───Hunf. Mas isso não justifica todas as pessoas
+que ele matou.
+ Zepia, não, A Noite de Wallachia era um assassino
+em massa.\
 
 MD 2
- There’s no room for any sentimentality.”\
+ Não há espaço para sentimentalismo."\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- That is the certain truth.
- Shiki’s words are just sentimentalism.
- ............ But, to be completely honest,\
+ Essa é a verdade incontestável.
+ As palavras de Shiki são mero sentimentalismo.
+ ............ Mas, para ser totalmente honesta,\
 
 MD 2
 
- I would like to believe he could have been saved
-by that one word.\
+ Eu gostaria de acreditar que ele poderia ter sido
+salvo por aquela única palavra.\
 
 BS 1
 
@@ -464,65 +466,63 @@ WS 1 0
 FS 2 0
 WS 2 1
 MD 2
- Returning back to ground level, the sun is
-starting to rise.
- As usual, there is no wind and the air is
-stiflingly hot.\
+ Ao retornarmos ao nível do chão, o Sol começa a
+nascer.
+ Como de costume, não há vento e o ar está
+sufocantemente quente.\
 
 MD 2
- ───However,
- When I left the building and started walking on
-the ground, I began to see the world in a
-different light.\
+ ───Contudo,
+ Quando deixei o edifício e comecei a caminhar
+pelo chão, passei a ver o mundo sob uma nova luz.\
 
 
 FC 2 0 0
 MD 2
-“Then, this is as far as we will go. I really am
-grateful for your help, Shiki.”\
+"Então, é até aqui que vamos. Sou realmente grata
+pela sua ajuda, Shiki."\
 
 
 FC 1 2 3
 FS 1 1
 WS 1 1
 MD 1
-“That makes me really happy. I’m glad I could be
-of help to you even if it was just me being
-there.”\
+"Isso me deixa muito feliz. Fico contente de ter
+ajudado você, mesmo que só por estar ali ao seu
+lado."\
 
 
 FC 2 0 0
 MD 2
-“Yes. If you were not there, I could not have
-finished this journey.”\
+"Sim. Se você não estivesse lá, eu não teria
+conseguido concluir esta jornada."\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- And, I look around me.
- The place where I first fought with him.
- And the place where we must part.\
+ E então, olho ao meu redor.
+ O lugar onde lutei com ele pela primeira vez.
+ E o lugar onde devemos nos separar.\
 
 MD 2
- Come to think of it, back then───because I lost
-to Shiki, I am able to stand here like this.\
+ Pensando bem, naquela hora───por ter perdido para
+Shiki, consigo estar aqui assim.\
 
 MD 2
- That fight back then was simply the result of him
-being superior.\
+ Aquela luta foi simplesmente o resultado de ele
+ser superior.\
 
 MD 2
- I did have greater prospects of victory, but
-thanks to chance, I was able to pair up with
-Shiki.\
+ Eu tinha maiores probabilidades de vitória, mas
+graças ao acaso, pude formar uma dupla com Shiki.\
 
 
 FC 2 0 0
 FS 2 1
 WS 2 1
 MD 2
-“............ Chance really isn’t a bad thing...”
+"............ O acaso realmente não é algo ruim..."
  \
 
 
@@ -530,203 +530,204 @@ FC 1 2 1
 FS 1 1
 WS 1 1
 MD 1
-“? Did you say something, Sion?”\
+"? Você disse alguma coisa, Sion?"\
 
 
 FC 2 0 0
 MD 2
-“Yes, I said even losing is okay.
- Looking at the situation now, I was able to be
-with you because I wanted to find an opportunity
-to gloat since you defeated me.”\
+"Sim, disse que até perder não faz mal.
+ Observando a situação agora, eu só fiquei com
+você porque queria encontrar uma oportunidade para
+me vangloriar depois que você me derrotou."\
 
 
 FC 1 2 15
 MD 1
-“Huh? Gloat? I wasn’t rubbing it in though.”\
+"Hã? Se vangloriar? Eu nem fiquei me achando."\
 
 
 FC 2 0 6
 MD 2
-“Yes, you never did look down on me. But I was
-really offended many times.”\
+"Sim, você nunca me menosprezou. Mas eu realmente
+me senti ofendida muitas vezes."\
 
 
 FC 1 2 17
 MD 1
-“Uhh───but it was all a misunderstanding.
- Weren’t you hiding things to keep me ignorant?”
+"Ér───mas foi tudo um mal-entendido.
+ Não era você quem escondia as coisas pra eu ficar no escuro?"
  \
 
 FC 2 0 0
 MD 2
-“Then, a word of advice. Ignorance can be a sword,
-but never a shield. Please pay more attention to
-that in the future.”\
+"Então, um conselho. A ignorância pode ser uma
+espada, mas nunca um escudo. Por favor, preste
+mais atenção nisso no futuro."\
 
 
 FC 1 2 0
 MD 1
-“Ah────yeah. I’ll do that.”\
+"Ah────tá. Pode deixar."\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- He nods seriously.
- That is another one of his good points.
- He listens so well to people.
- ...... Well, that may also be a shortcoming.\
+ Ele assente com seriedade.
+ Esse é mais um de seus pontos positivos.
+ Ele escuta as pessoas com tanta atenção.
+ ...... Bem, isso talvez também seja um defeito.\
 
 
 FC 2 0 9
 FS 2 1
 MD 2
-“────────”\
+"────────"\
 
 
 FC 1 2 3
 FS 1 1
 WS 1 1
 MD 1
-“? Did you recall some good memory, Sion?”\
+"? Lembrou de alguma coisa boa, Sion?"\
 
 FC 2 0 0
 MD 2
-“No. I never had anything good to remember until
-now. I will have to make some good memories after
-we part, Shiki.”\
+"Não. Eu nunca tive nada de bom para recordar até
+agora. Terei de criar algumas boas lembranças
+depois que nos separarmos, Shiki."\
 
 MD 1
-“??? ...... Uh, I don’t really get it, but
-whatever. Moving on, Sion, are you okay with
-your conversation with Arcueid? I think she’d be
-willing to listen to you right now.”\
+"??? ...... Ér, não entendi muito bem, mas tudo
+bem. Mudando de assunto, Sion, você tá tranquila
+quanto a conversar com a Arcueid? Acho que agora
+ela toparia te ouvir."\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- The True Ancestor...... Arcueid is waiting about
-20 meters away.\
+ A Ancestral Original...... Arcueid está esperando
+a cerca de vinte metros de distância.\
 
 MD 2
- Shiki told her he wished to speak to me and
-walked away from her.\
+ Shiki disse a ela que desejava falar comigo e
+afastou-se dela.\
 
 MD 2
- ...... From twenty meters away she can probably
-still hear us, but that doesn’t really matter.
- Really,
- I don’t have anything to hide.\
+ ...... A vinte metros de distância ela
+provavelmente ainda consegue nos ouvir, mas isso
+não importa de verdade.
+ Realmente,
+ Não tenho nada a esconder.\
 
 
 FC 2 0 0
 FS 2 1
 MD 2
-“No, that matter is settled. With Walachia’s
-demise, the vampire in me is no longer getting
-stronger.\
+"Não, esse assunto está resolvido. Com o fim de
+Wallachia, o lado vampírico em mim não está mais
+ficando mais forte.\
 
 MD 2
- My body is still part vampire, but I can resist
-the vampiric impulse well enough. It should not
-prevent me from living normally. I will go back to
-Atlas and research a cure for vampirism.\
+ Meu corpo ainda é em parte vampiro, mas consigo
+resistir bem ao impulso vampírico. Isso não deve
+me impedir de viver normalmente. Voltarei a Atlas
+e pesquisarei uma cura para o vampirismo.\
 
 MD 2
- Not alone like before, but by teaming up with the
-members of Atlas.”\
+ Não sozinha como antes, mas trabalhando em equipe
+com os membros de Atlas."\
 
 
 FC 1 2 3
 FS 1 1
 WS 1 1
 MD 1
-“──────”\
+"──────"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- Shiki seems really happy that I said I would team
-up with others.
- ...... I feel like maybe I have changed a little
-since working with him.\
+ Shiki parece realmente feliz por eu ter dito que
+trabalharia em equipe com os outros.
+ ...... Sinto que talvez eu tenha mudado um pouco
+desde que trabalhei com ele.\
 
 MD 2
- But, all the same,
- I can’t change the fact that I steal information
-from others.\
+ Mas, ainda assim,
+ não posso mudar o fato de que roubo informações
+dos outros.\
 
 FC 2 0 0
 MD 2
-“Shiki. A lot happened, but I gained so much. I
-have made a lot of mistakes, but that’s because I
-wasn’t looking for an answer.\
+"Shiki. Muita coisa aconteceu, mas ganhei tanto.
+Cometi muitos erros, mas foi porque eu não estava
+buscando uma resposta.\
 
 MD 2
- ...... Yes, knowing my mistakes, I will continue
-to search.
- Humans are full of contradictions. Please do not
-forget the example you just witnessed.”\
+ ...... Sim, conhecendo meus erros, continuarei a
+procurar.
+ Os humanos são cheios de contradições. Por favor,
+não se esqueça do exemplo que acabou de presenciar."\
 
 
 FC 1 2 4
 FS 1 1
 WS 1 1
 MD 1
-“What’s that all about? Treating people like study
-cases still? Sion, you really haven’t changed at
-all.”\
+"Que papo é esse? Ainda tratando as pessoas como
+objetos de estudo? Sion, você realmente não mudou
+nada."\
 
 
 FC 2 0 19
 MD 2
-“────Thank you, that makes me feel a little more
-confident.”\
+"────Obrigada, isso me deixa um pouco mais
+confiante."\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- I reach out my right hand.\
+ Estendo a minha mão direita.\
 
 
 FC 2 0 0
 FS 2 1
 MD 2
-“Shiki,
- before we go, shall we, ah, shake hands?”\
+"Shiki,
+ antes de irmos, podemos, ah, apertar as mãos?"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- I still haven’t expressed my gratitude and
-friendship.
- All I can rely on is my confidence in my
-memories.\
+ Eu ainda não expressei minha gratidão e minha
+amizade.
+ Tudo em que posso me apoiar é a confiança nas
+minhas memórias.\
 
 MD 2
- But, doing this,
- by making this contact,
- I want to remember absolutely everything.\
+ Mas, ao fazer isso,
+ ao estabelecer este contato,
+ quero me lembrar de absolutamente tudo.\
 
 
 FC 1 2 3
 FS 1 1
 WS 1 1
 MD 1
-“Yeah. Thanks for everything, Sion.
- I really am grateful.”\
+"Claro. Obrigado por tudo, Sion.
+ Sou muito grato de verdade."\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- Shiki takes my hand and shakes it.
- I return his handshake, squeezing his hand hard.
+ Shiki segura minha mão e a aperta.
+ Retribuo o aperto, segurando a mão dele com força.
  \
 
 
@@ -734,91 +735,90 @@ FC 2 0 0
 FS 2 1
 WS 2 1
 MD 2
-“───You are a true friend. So, I want to make an
-unrealistic promise.
- If you ever need me, I will come to help. Can you
-allow that?”\
+"───Você é um verdadeiro amigo. Por isso, quero
+fazer uma promessa irrealista.
+ Se algum dia precisar de mim, virei ajudá-lo.
+Pode me permitir isso?"\
 
 
 FC 1 2 3
 FS 1 1
 WS 1 1
 MD 1
-“What do you mean? It’s not a matter of allowing
-or not.
- And whenever you’re in trouble, Sion, just call
-me. I’ll come and help you.”\
+"Como assim? Não é questão de permitir ou não.
+ E sempre que estiver em apuros, Sion, é só me
+chamar. Eu vou lá ajudar você."\
 
 
 FC 2 0 2
 MD 2
-“────Thank goodness.
- Then, this is goodbye, Shiki.”\
+"────Que alívio.
+ Então, isto é um adeus, Shiki."\
 
 FC 1 2 3
 MD 1
-“Yeah, take care, Sion.”\
+"É, se cuida, Sion."\
 
 
 MD 2
-“I hope you have the best of luck, Shiki.”\
+"Desejo-lhe a melhor sorte do mundo, Shiki."\
 
 FS 1 0 4
 WS 1 0
 FS 2 0
 MD 2
- Shiki runs lightly over to the True Ancestor.
- She complains a little to him and he takes it all
-in stride as they both make their exits.\
+ Shiki corre com leveza até a Ancestral Original.
+ Ela reclama um pouco com ele, e ele leva tudo na
+esportiva enquanto os dois partem.\
 
 MD 2
- After watching them until they disappear, I also
-start walking.\
+ Depois de observá-los até desaparecerem, também
+começo a caminhar.\
 
 
 FC 2 0 2
 FS 2 1
 MD 2
-“────Thank goodness.
- Then, this is goodbye, Shiki.”\
+"────Que alívio.
+ Então, isto é um adeus, Shiki."\
 
 FS 2 0
 MD 2
- I repeat those words of farewell to myself.\
+ Repito essas palavras de despedida para mim mesma.\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- Yes, it really was a good thing.
- Because our promise still lasts.\
+ Sim, realmente foi algo muito bom.
+ Porque a nossa promessa continua viva.\
 
 MD 2
- Thanks to that, neither of us will stray.
- As long as that promise lasts, I will always feel
-this moment.
- My first friend, my first partner.\
+ Graças a isso, nenhum de nós se perderá.
+ Enquanto essa promessa durar, sempre sentirei
+este momento.
+ Meu primeiro amigo, meu primeiro parceiro.\
 
 MD 2
 
- And, my first────\
+ E o meu primeiro────\
 
 FC 2 0 3
 FS 2 1
 WS 2 1
 MD 2
-“Well then, first I have to return to Atlas and
-offer repentance to the president there. After
-that, I will probably have to persuade the faculty
-as well.”\
+"Pois bem, primeiro preciso retornar ao Instituto
+Atlas e me retratar com o Diretor do Instituto.
+Depois disso, provavelmente terei de persuadir o
+corpo docente também."\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
- There is a lot to do.
- I cannot let myself be carried away by these
-emotions forever.\
+ Há muito o que fazer.
+ Não posso me deixar levar por essas emoções para
+sempre.\
 
 FS 2 0
 WS 2 0
@@ -828,18 +828,18 @@ GB 7 80
 
 WS 2 1
 MD 2
- ───With skillful planning so as not to lose to
-him, I leave this place.\
+ ───Com um planejamento habilidoso para não perder
+para ele, deixo este lugar.\
 
 MD 2
- What I leave behind is the hot summer,
- and the completely fictitious night made by that
-alchemist.\
+ O que deixo para trás é o verão escaldante,
+ e a noite completamente fictícia criada por
+aquele alquimista.\
 
 MD 2
- Turning away from the night that I will never
-have to experience again,
- I start walking towards a brand new future────\
+ Dando as costas à noite que jamais terei de
+vivenciar novamente,
+ começo a caminhar rumo a um futuro inteiramente novo────\
 
 FS 1 0
 WS 1 0

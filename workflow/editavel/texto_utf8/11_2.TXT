@@ -58,25 +58,25 @@ WS 0 1
 MD 0 1
 
 
- ...... Heavy.
+ ...... Pesado.
 \
 MP 0 1
 
- Even though my body is many times superior than before, it
-feels so many times heavier.
+ Embora meu corpo seja muitas vezes superior ao de antes, ele
+parece muitas vezes mais pesado.
 \
 MP 0 1
- Just moving my arms and lifting my head hurts this much.
+ Só de mover os braços e erguer a cabeça já dói tanto assim.
 \
 MP 0 1
- Like a machine.
+ Como uma máquina.
 \
 MP 0 1
- I look like a machine trying to move around without any power.
+ Pareço uma máquina tentando se mover sem energia alguma.
 \
 MP 0
 
- Actually, I look more like a corpse drained of blood.\
+ Na verdade, pareço mais um cadáver drenado de sangue.\
 
 MD 0
 
@@ -87,17 +87,17 @@ MD 0
 
 
 
-                          “────────!”\
+                          "────────!"\
 
 
 MD 0 1
 
 
- My bloodless ears hear something.
+ Meus ouvidos sem sangue captam alguma coisa.
 \
 MP 0
- Even though I am unable to hear the wind or the distant trees,
-I am able to hear the voice of the one in front of me.\
+ Embora eu não consiga ouvir o vento nem as árvores distantes,
+consigo ouvir a voz de quem está diante de mim.\
 
 
 MD 0
@@ -109,32 +109,14 @@ MD 0
 
 
 
-              “...... Sion, hang in there......!”\
+              "...... Sion, aguente firme......!"\
 
 MD 0
 
- By listening carefully little by little,
- like gathering grains of sand one-by-one,
- I am finally able to understand his voice.\
+ Ouvindo com atenção, pouco a pouco,
+ como quem recolhe grãos de areia um por um,
+ finalmente consigo compreender a voz dele.\
 
-
-MD 0
-
-
-
-
-
-
-“What is wrong, human? Have you not won? You should hurry and
-end her misery. Whatever the outcome, she will meet her end. No
-matter how long you may try and stave it off, it will not
-change the inevitable destruction that awaits.”\
-
-
-MD 0
-
-
- Black noise.\
 
 MD 0
 
@@ -143,26 +125,16 @@ MD 0
 
 
 
+"O que houve, humano? Não saiu vitorioso? Deveria se apressar
+e pôr fim à miséria dela. Seja qual for o desfecho, ela
+encontrará o próprio fim. Por mais que tente adiá-lo, isso
+não mudará a destruição inevitável que a aguarda."\
 
 
-                      “────────Shut up.”\
+MD 0
 
 
-MD 0 1
-
-
- A cold voice.
-\
-MP 0 1
- With his breathing even wilder than mine, he seems to be in a
-predicament.
-\
-MP 0 1
- ...... I see.
-\
-MP 0
- I couldn’t feel my limbs because they were so heavy, but I
-must have torn into him with my claws after all.\
+ Ruído negro.\
 
 MD 0
 
@@ -171,96 +143,125 @@ MD 0
 
 
 
-“You still have sympathy? If you leave it alone, it will soon
-heal and attack you.
- When that happens, you will die. In your state, you cannot
-defend yourself.”\
+
+
+                      "────────Cale a boca."\
 
 
 MD 0 1
 
 
- Warped noise.
+ Uma voz fria.
 \
 MP 0 1
- Laughing.
+ Com a respiração ainda mais ofegante que a minha, ele parece
+estar em uma situação difícil.
 \
 MP 0 1
- It definitely is very amused.
-\
-MP 0 1
- Amused at my uselessness and his ridiculousness.
-\
-MP 0 1
-
- ...... He even told me that he understood.
+ ...... Entendo.
 \
 MP 0
+ Eu não sentia meus membros de tão pesados, mas devo tê-lo
+dilacerado com minhas garras, afinal.\
 
- He promised to kill me if I became like this.\
-
-MD 0 1
-
-
+MD 0
 
 
-“Look, she is starting to recover.
-\
-MP 0 1
-  ...... Excellent. The nerves you cut were unable to be
-repaired, so she immediately replaced them with her Etherlite.
-They were originally intended as false nerves for use by
-surgeons. She can easily heal if all you cut is her circuits.
-\
-MP 0
- You may wish to defeat me, the one who stole her freedom, but
-she will not stop. If you want to fight me, you must first kill
-her completely.”\
+
+
+
+
+"Ainda nutre compaixão? Se a deixar assim, ela logo se
+regenerará e o atacará.
+ Quando isso acontecer, você morrerá. Nesse estado, não tem
+como se defender."\
 
 
 MD 0 1
 
 
- Jarring, grating noise.
+ Ruído distorcido.
 \
 MP 0 1
- But, that noise is correct.
+ Rindo.
 \
 MP 0 1
- He is mistaken.
+ Com certeza está se divertindo muito.
+\
+MP 0 1
+ Divertindo-se com a minha inutilidade e com a tolice dele.
+\
+MP 0 1
+
+ ...... Ele até me disse que entendia.
 \
 MP 0
 
- At this rate, I───\
+ Prometeu me matar se eu me tornasse algo assim.\
 
 MD 0 1
 
 
 
 
-
-
-
-“You are quite deluded. Do you think that by calming her down
-you can return her to the way she was? Such lovable optimism is
-useless.
+"Veja, ela já está começando a se recuperar.
+\
+MP 0 1
+  ...... Excelente. Os nervos que você cortou não puderam ser
+reparados, então ela imediatamente os substituiu por seu
+Etherlite. Ele foi originalmente concebido como nervos
+artificiais para uso cirúrgico. Ela se recupera com facilidade
+se tudo o que você cortar forem seus circuitos.
 \
 MP 0
- Boy, if you think anything of her at all, you have no other
-recourse than to kill her, do you not?”\
+ Talvez deseje derrotar a mim, aquele que lhe roubou a
+liberdade, mas ela não irá parar. Se quer lutar comigo,
+precisa primeiro matá-la por completo."\
+
 
 MD 0 1
 
 
- ...... Noise. Like a sandstorm.
+ Um ruído estridente e irritante.
 \
 MP 0 1
-
- An unpleasant sound, leaking into my head, into my thoughts.
+ Porém, esse ruído está certo.
+\
+MP 0 1
+ Ele está enganado.
 \
 MP 0
 
- ────But,\
+ Desse jeito, eu───\
+
+MD 0 1
+
+
+
+
+
+
+
+"Você é bastante iludido. Acredita mesmo que, acalmando-a,
+poderá devolvê-la ao que era? Um otimismo tão adorável é
+completamente inútil.
+\
+MP 0
+ Rapaz, se nutre qualquer consideração por ela, não tem outro
+recurso senão matá-la, não concorda?"\
+
+MD 0 1
+
+
+ ...... Ruído. Como uma tempestade de areia.
+\
+MP 0 1
+
+ Um som desagradável, infiltrando-se na minha cabeça, nos meus pensamentos.
+\
+MP 0
+
+ ────Mas,\
 BS
 
 MD 0
@@ -271,9 +272,9 @@ MD 0
 
 
 
-“You, you──────just shut up!!
- You’ve been doing nothing but running your mouth you annoying
-bastard......!!”\
+"Você, seu──────cale logo a boca!!
+ Só fica tagarelando sem parar, seu desgraçado
+irritante......!!"\
 
 MD 0 1
 
@@ -283,46 +284,46 @@ MD 0 1
 
 
 
- But,
+ Mas,
 \
 MP 0
- That sharp voice cuts through the noise and makes it disappear
-like magic.\
+ Aquela voz cortante atravessa o ruído e o faz desaparecer
+como em um passe de mágica.\
 WS 0 0
 GB 49
 WS 0 1
 
 MD 0 1
 
-“Well, Sion? Are you okay with being like that?”
+"E aí, Sion? Você tá bem ficando desse jeito?"
 \
 MP 0 1
 
- His strong voice.
+ A voz firme dele.
 \
 MP 0 1
- It is enough to make me stop hearing that bothersome noise.
-\
-MP 0 1
-
-“I know you can’t be. You probably want to go on a rampage a
-little more, don’t you? You look like you want to go crazy
-because you’ve wanted to drink blood so much. Fine, I’ll roll
-with you until you’re fully satisfied.
-\
-MP 0 1
- However────”
+ Basta isso para me fazer parar de ouvir aquele ruído incômodo.
 \
 MP 0 1
 
- The darkness covering my vision lifts.
+"Eu sei que não tá. Provavelmente ainda quer fazer mais um
+pouco de estrago, né? Tá com cara de quem quer perder a cabeça
+de tanta vontade de beber sangue. Beleza, eu te acompanho até
+você ficar satisfeita.
 \
 MP 0 1
- Blood returns to my dead body.
+ Contudo────"
+\
+MP 0 1
+
+ A escuridão que cobria minha visão se dissipa.
+\
+MP 0 1
+ O sangue retorna ao meu corpo morto.
 \
 MP 0
- In my mind which tried to escape by stopping, light starts to
-idly shine forth.\
+ Em minha mente, que tentara escapar parando de funcionar,
+uma luz começa a brilhar suavemente.\
 
 WS 0 0
 GB 40
@@ -330,43 +331,43 @@ WS 0 1
 
 MD 0 1
 
-“However, I’m going to knock you around.
+"Contudo, eu vou acabar com você na porrada.
 \
 MP 0 1
- Until you give up, until you realize how much you despise your
-weakness, I’ll keep beating you up.”
+ Até você desistir, até perceber o quanto detesta a própria
+fraqueza, eu vou continuar te derrubando."
 \
 MP 0 1
 
- He says this with his body covered in wounds.
+ Ele diz isso com o corpo coberto de ferimentos.
 \
 MP 0 1
- But you cannot win a fight with spirit alone.
+ Porém, não se vence uma luta apenas com força de vontade.
 \
 MP 0 1
- If he fights again, he will lose.
+ Se lutar de novo, ele vai perder.
 \
 MP 0
- If I beat him, I can quench my thirst.\
+ Se eu o derrotar, poderei saciar minha sede.\
 
 MD 0 1
 
-“I see, certainly she is weak. That is why she gave in to me───
-but she may also have a weakness to you.
+"Entendo, de fato ela é fraca. Foi por isso que cedeu a mim───
+mas talvez ela também tenha uma fraqueza diante de você.
 \
 MP 0 1
- Her being weak to me means that she is weak to the vampiric
-impulse.
+ Ser fraca diante de mim significa ser fraca diante do
+impulso vampírico.
 \
 MP 0 1
- And you are also weak to the vampire Sion Eltnam.”
+ E você também é fraco diante da vampira Sion Eltnam."
 \
 MP 0 1
 
- The noise sneers at him.
+ O ruído zomba dele.
 \
 MP 0
- He ignores the noise, acting like he can’t hear it.\
+ Ele ignora o ruído, agindo como se nem pudesse ouvi-lo.\
 
 WS 0 0
 GB 51 20
@@ -374,13 +375,13 @@ WS 0 1
 
 MD 0 1
 
- The noise is now barely audible.
+ O ruído agora mal pode ser ouvido.
 \
 MP 0 1
- ...... Smile.
+ ...... Um sorriso.
 \
 MP 0
- Just now, Walachia released his hold over me.\
+ Neste instante, Wallachia afrouxou o domínio sobre mim.\
 
 MD 0
 
@@ -391,66 +392,66 @@ MD 0
 
 
 
-                 “──────What is mistaken, is──”\
+                 "──────O que está errado, é──"\
 
 MD 0 1
 
 
- My weakness was just against myself.
+ Minha fraqueza era apenas contra mim mesma.
 \
 MP 0 1
- I wanted to run away from myself.
+ Eu queria fugir de mim mesma.
 \
 MP 0 1
- I didn’t want to realize that I depended on the information I
-obtained from others, just like Walachia.
-\
-MP 0 1
-
- Because even once I realized my mistake, I would not
-be able to change it.
+ Eu não queria admitir que dependia das informações que
+obtinha dos outros, exatamente como Wallachia.
 \
 MP 0 1
 
- That is how I was born, how I was raised, how I lived.
+ Porque, mesmo quando percebesse meu erro, eu não seria
+capaz de mudá-lo.
 \
 MP 0 1
- I felt I couldn’t change the way I lived.
+
+ Foi assim que nasci, assim que fui criada, assim que vivi.
+\
+MP 0 1
+ Eu sentia que não podia mudar o modo como vivia.
 \
 MP 0
- If I realized my mistake, I would have to acknowledge it and
-continue moving forward.\
+ Se eu percebesse meu erro, teria de reconhecê-lo e
+continuar seguindo em frente.\
 
 MD 0 1
 
 
 
- So, I ran.
+ Por isso, eu fugi.
 \
 MP 0 1
- From Atlas, from myself, from Walachia.
-\
-MP 0 1
-
- That was my weakness.
-\
-MP 0 1
- Because the path Walachia offered me was easy,
-I fled onto it.
+ De Atlas, de mim mesma, de Wallachia.
 \
 MP 0 1
 
- But, he is wrong.
+ Essa era a minha fraqueza.
 \
 MP 0 1
- His words are exceedingly difficult.
+ Como o caminho que Wallachia me ofereceu era fácil,
+eu me refugiei nele.
 \
 MP 0 1
- If I fight, I will be utterly defeated.
+
+ Mas ele está errado.
+\
+MP 0 1
+ As palavras dele são excessivamente difíceis.
+\
+MP 0 1
+ Se eu lutar, serei completamente derrotada.
 \
 MP 0
- Because───it is his strong words that are difficult.
-They are what I cannot beat.\
+ Porque───são as palavras firmes dele que são difíceis.
+São elas que eu não consigo vencer.\
 
 MD 0
 
@@ -461,52 +462,39 @@ MD 0
 
 
 
-            “──────But, I will take that challenge.”\
+            "──────Mas eu aceito esse desafio."\
 
 MD 0 1
 
 
- Walachia is wrong.
+ Wallachia está errado.
 \
 MP 0 1
- Even though it was just noise, it was correct, so it made me
-empty.
+ Mesmo sendo apenas ruído, ele tinha razão, e por isso me
+esvaziou.
 \
 MP 0 1
- But, incorrect noise is really just noise.
+ Porém, um ruído errado é realmente apenas ruído.
 \
 MP 0 1
- I am not so weak as to be controlled by that.
-\
-MP 0 1
-
- ─────Right, I am not weak.
+ Não sou tão fraca a ponto de ser controlada por isso.
 \
 MP 0 1
 
- I understand my doubts.
+ ─────Sim, eu não sou fraca.
 \
 MP 0 1
- I don’t need his help.
+
+ Eu compreendo as minhas dúvidas.
 \
 MP 0 1
- I’ve known I was weak for a long, long time.
+ Não preciso da ajuda dele.
+\
+MP 0 1
+ Já sei que sou fraca há muito, muito tempo.
 \
 MP 0
- However, all the same...\
-
-MD 0 1
-
-
-
-
-
-
-
-“───I do not need help, Shiki.
-\
-MP 0
- I will not lose to anything outside of my self.”\
+ Contudo, ainda assim...\
 
 MD 0 1
 
@@ -514,21 +502,34 @@ MD 0 1
 
 
 
- I am strong.
-\
-MP 0 1
- I fight to tear away from my weak self.
-\
-MP 0 1
- Of course, my opponent is not Walachia.
-\
-MP 0 1
- My opponent is that man.
+
+
+"───Não preciso de ajuda, Shiki.
 \
 MP 0
- Telling me to walk a difficult path...
- That’s just fighting so you can rub it in your irresponsible
-partner’s face────\
+ Não vou perder para nada fora de mim mesma."\
+
+MD 0 1
+
+
+
+
+
+ Eu sou forte.
+\
+MP 0 1
+ Eu luto para me libertar do meu eu fraco.
+\
+MP 0 1
+ É claro, meu oponente não é Wallachia.
+\
+MP 0 1
+ Meu oponente é aquele rapaz.
+\
+MP 0
+ Mandar-me trilhar um caminho difícil...
+ Isso é apenas lutar para poder esfregar a vitória na cara
+de um parceiro irresponsável────\
 
 FS 0 0
 WS 0 0
@@ -542,8 +543,8 @@ FC 2 0 3
 FS 2 1
 WS 2 1
 MD 2
-“I do not need help, Shiki.
- I will not lose to anything outside of my self.”
+"Não preciso de ajuda, Shiki.
+ Não vou perder para nada fora de mim mesma."
  \
 
 
@@ -551,83 +552,83 @@ FC 1 5 2
 FS 1 1
 WS 1 1
 MD 1
-“Wha────t?”\
+"O quê────?"\
 
 
 FC 1 2 6
 MD 1
-“Sion......! You’ve returned to sanity!?”\
+"Sion......! Você recuperou a sanidade!?"\
 
 
 FC 2 0 7
 MD 2
-“Please correct yourself, Shiki. I have always
-been sane. Even if I was being controlled by the
-vampiric impulse, I never lost my sanity.”\
+"Por favor, corrija-se, Shiki. Eu sempre estive
+sã. Mesmo estando controlada pelo impulso
+vampírico, jamais perdi a minha sanidade."\
 
 
 FC 1 2 5
 MD 1
-“Oh, I see. Yeah, since it’s you, that’s probably
-right.”\
+"Ah, entendi. É, vindo de você, deve ser verdade
+mesmo."\
 
 
 FC 2 0 3
 MD 2
-“...... I do not know why you are so happy......
-Well, I will not ask right now. There are more
-important matters to attend to.”\
+"...... Não sei por que está tão contente......
+Bem, não perguntarei agora. Há assuntos mais
+importantes a tratar."\
 
 
 FC 1 2 6
 MD 1
-“───(Gulp)”\
+"───(Engole em seco)"\
 
 
 FC 2 0 3
 MD 2
-“It is already past midnight, Night of Walachia.
- Instead of staying in that useless state, how
-about taking form as Tatari?”\
+"Já passa da meia-noite, Noite de Wallachia.
+ Em vez de permanecer nesse estado inútil, que tal
+assumir a forma de TATARI?"\
 
 FC 1 5 2
 MD 1
-“─────────────────────
+"─────────────────────
 ──────────────────────
 ──────────────────────
-──────────────────────”\
+──────────────────────"\
 
 
 FC 2 0 3
 FS 2 1
 WS 2 1
 MD 2
-“As you are now, you cannot do anything. I will
-not stop you if you decide to disappear without
-becoming Tatari tonight.”\
+"Do jeito que está agora, você não pode fazer
+nada. Não o impedirei se decidir desaparecer sem
+se tornar TATARI esta noite."\
 
 
 MD 1
-“─────────────────────
+"─────────────────────
 ──────────────────────
 ──────────────────────
-──────────────────────”\
+──────────────────────"\
 
 
 FC 2 0 22
 MD 2
-“How long do you plan on staying like that,
-Walachia!?
- Tonight is the appointed time. You have no time
-to do anything but become Tatari. So────”\
+"Por quanto tempo pretende continuar assim,
+Wallachia!?
+ Esta noite é a hora marcada. Você não tem tempo
+para nada além de se tornar TATARI. Então────"\
 
 BP 87
 
 MD 1
-“─────────────────────
+"─────────────────────
 ──────────────────────
 ──────────────────────
-──────────────────Cut!”\
+────────────────Corta!"\
 
 SE 1
 EF 0 1 1
@@ -637,11 +638,11 @@ EF 0 0 1
 
 FC 1 2 10
 MD 1
-“!?”\
+"!?"\
 
 FC 2 0 20
 MD 2
-“!?”\
+"!?"\
 
 SE 2
 EF 0 1 1
@@ -651,10 +652,10 @@ EF 0 0 1
 
 FC 1 5 2
 MD 1
-“Cut, Cut, Cut, Cut, Cut, Cut, Cut, 
-Cut, Cut, Cut, Cut, Cut, Cut, Cut, 
-Cut, Cut, Cut, Cut, Cut, Cut,
-Cut, Cut, Cut, Cut──────!!!!”\
+"Corta, corta, corta, corta, corta, corta, corta,
+corta, corta, corta, corta, corta, corta, corta,
+corta, corta, corta, corta, corta, corta,
+corta, corta, corta, corta──────!!!!"\
 
 SE 2
 EF 0 1 1
@@ -662,19 +663,19 @@ EF 0 0 1
 EF 0 1 1
 EF 0 0 1
 MD 1
-“It is entertaining no longer. I spent this time
-trying to get my daughter to submit, but for it to
-end up meaningless is just......!\
+"Já não tem mais graça. Desperdicei este tempo
+tentando dobrar minha filha, e terminar sem
+significado algum é simplesmente......!\
 
 MD 1
- Ah, how truly boring. All that’s left is to
-destroy everything with my own hands. It is a mess
-that I have to clean up as fast as possible!\
+ Ah, que tédio absoluto. Só me resta destruir
+tudo com minhas próprias mãos. É uma bagunça que
+preciso limpar o mais depressa possível!\
 
 MD 1
- Until dawn, I will feed off the people of this
-town and seek out The Sixth once more. Now where
-can I amuse myself!?”\
+ Até o amanhecer, vou me alimentar das pessoas
+desta cidade e buscar O Sexto mais uma vez. Agora,
+onde poderei me divertir!?"\
 
 FS 1 0
 WS 1 0
@@ -694,7 +695,7 @@ FC 2 2 16
 FS 2 1
 WS 2 1
 MD 2
-“Wha-this is Arcueid’s......!?”\
+"O qu── isso é da Arcueid......!?"\
 
 GF 3 1
 
@@ -702,62 +703,62 @@ FC 1 3 7
 FS 1 1
 WS 1 1
 MD 1
-“Yeah. This is my world.
- The place where the one connected to you, Arcueid
-Brunestud, can use her powers without any
-constraint.”\
+"Sim. Este é o meu mundo.
+ O lugar onde aquela ligada a você, Arcueid
+Brunestud, pode usar seus poderes sem qualquer
+restrição."\
 
 
 FC 2 2 10
 MD 2
-“Arcueid───No, you───”\
+"Arcueid───Não, você───"\
 
 
 FC 2 0 20
 MD 2
-“Exactly, Shiki. Walachia took the shape of the
-True Ancestor.\
+"Exatamente, Shiki. Wallachia assumiu a forma da
+Ancestral Original.\
 
 MD 2
- While not the real True Ancestor, it does not
-make much difference in terms of existence. It is
-a fake, but do not take it lightly.”\
+ Embora não seja a verdadeira Ancestral Original,
+não há muita diferença em termos de existência. É
+uma farsa, mas não a subestime."\
 
 
 FC 2 2 10
 MD 2
-“────────”\
+"────────"\
 
 
 FC 1 3 8
 MD 1
-“How unexpected, Sion. It’s not a matter of taking
-anything lightly.
- Between you and me, you can’t even call it a
-fight.”\
+"Que inesperado, Sion. Não se trata de subestimar
+nada.
+ Entre você e eu, isso sequer pode ser chamado de
+luta."\
 
 
 FC 2 0 22
 MD 2
-“────”\
+"────"\
 
 
 FC 1 3 7
 MD 1 1
-“What is going to happen is the extermination of
-pests.
- You can’t fight me, you’ll be crushed like a
-bunch of bugs.\
+"O que vai acontecer aqui é um extermínio de
+pragas.
+ Vocês não podem me enfrentar; serão esmagados
+como meros insetos.\
 
 MD 1
- Thanks to the power of this fake moon────!”\
+ Graças ao poder desta Lua falsa────!"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 
 MS 2 2 7 0
- Who will fight────
+ Quem vai lutar────
     Shiki
     Sion\
 

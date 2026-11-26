@@ -72,34 +72,34 @@ MD 0
 
 
 
-"Sion Eltnam Sokaris. Fica decretada candidata a Diretora da Academia."
-
+      "Sion Eltnam Sokaris.
+       Fica decretada candidata a Diretora do Instituto."\
 
 
 MD 0 1
 
 
 
-O rosto austero do reitor lendo o edito.
+ O rosto austero do diretor lendo o decreto.
 \
 MP 0 1
-Alunos e professores se entreolham, arregalados.
+ Alunos e professores se entreolham, de olhos arregalados.
 \
 MP 0 1
-Sussurros se erguem e centenas de olhos me encaram.
+ Sussurros nada discretos se erguem e centenas de olhos se voltam para mim.
 \
 MP 0 1
-Surpresa. Estou aturdida, jamais pensei.
+ Surpresa. Que espanto, jamais teria pensado nisso.
 \
 MP 0 1
-Culpa. Imperdoavel.
+ Acusação. Imperdoável.
 \
 MP 0 1
-Negacao. Nao acredito.
+ Negação. Não posso acreditar.
 \
 MP 0
-Palavras que nao distingo, feito silabas de feitico.
-
+ Outras palavras que não consigo distinguir, fundindo-se em sons tão
+arcanos quanto as sílabas de um encantamento.\
 
 MD 0
 
@@ -108,145 +108,144 @@ MD 0
 
 
 
-"A partir de agora, Sion sera Sion Eltnam Atlasia. A ela os privilegios de instrutora e status de embaixadora plenipotenciaria."
-
-
-
-
-MD 0 1
-
-
-
-As palavras do reitor sao absolutas.
-\
-MP 0 1
-Nao so pela autoridade, mas porque as palavras deixam claro que e uma ordem.
-
-\
-MP 0
-Nao ha protesto, so mais olhares pra mim.
-
+"A partir de agora, Sion Eltnam será Sion Eltnam Atlasia.
+ A ela serão concedidos os privilégios e o respeito de uma
+instrutora, bem como o mesmo status de embaixadora plenipotenciária."\
 
 
 MD 0 1
 
 
 
-"----"
+ As palavras do diretor são absolutas.
 \
 MP 0 1
-Nao e que eu tenha mudado.
-\
-MP 0 1
-De todos no salao, so o reitor e eu parecemos calmos.
-
-\
-MP 0 1
-Quanto ao resto--alunos e professores estao pasmos.
-
-\
-MP 0 1
-E natural, suponho.
-\
-MP 0 1
-Agora sou Sion Eltnam Atlasia.
-\
-MP 0 1
-Os que recebem o nome Atlas representam a Academia.
-
+ Não apenas pela autoridade de seu cargo, mas porque suas palavras
+deixam claro que se trata de uma ordem.
 \
 MP 0
-Ninguem imaginou que seria uma Eltnam.
+ Não há protestos da plateia, apenas mais olhares hostis
+direcionados a mim.\
 
 
 MD 0 1
 
 
 
-"--------"
+"────"
 \
 MP 0 1
-Claro, eu estava calma.
+ Não é como se eu tivesse mudado de repente.
 \
 MP 0 1
-Nao fui avisada que receberia o nome Atlasia.
-
+ De todos os reunidos no grande salão, apenas o diretor
+e eu parecemos calmos.
 \
 MP 0 1
-Na Associacao de Atlas, eu era a unica com o poder.
-
+ Quanto aos demais──tanto os alunos quanto os professores estão
+estupefatos de surpresa.
+\
+MP 0 1
+ Suponho que seja natural.
+\
+MP 0 1
+ Agora sou Sion Eltnam Atlasia.
+\
+MP 0 1
+ Aqueles que recebem o nome de Atlas são escolhidos para representar
+este Instituto.
 \
 MP 0
-
-Em vez de surpresa, era natural sentir tedio.
+ Ninguém imaginou que, dentre todos os alunos e docentes,
+a escolhida seria uma Eltnam.\
 
 MD 0 1
 
 
 
-... O que mudou na minha vida desde entao?
+"────────"
 \
 MP 0 1
-Nao pareco diferente no espelho.
+ É claro que eu estava calma.
 \
 MP 0 1
-Sendo Eltnam, casa outrora nobre, me tratavam com desprezo.
-
+ Não que eu tivesse sido informada previamente de que receberia
+o nome Atlasia.
 \
 MP 0 1
-Me destaquei como aluna pra apagar o pecado.
-\
-MP 0 1
-Os outros so queriam me ver removida.
-\
-MP 0 1
-Enquanto fosse a melhor, tudo que podiam era me ignorar.
-
+ Simplesmente porque, dentro do Instituto Atlas, eu era a única
+com a capacidade necessária.
 \
 MP 0
-Quando me tornei Atlasia, tinha poder pra remove-los.
+
+ Em vez de surpresa, era até natural sentir tédio.\
 
 MD 0 1
 
 
 
-Eles temiam minha retribuicao.
+ ...... O que exatamente mudou na minha vida desde então?
 \
 MP 0 1
-Achavam que eu os trataria como me trataram.
-
+ Não pareço diferente no espelho.
 \
 MP 0 1
-
-Nao queriam receber desprezo.
+ Por eu ser uma Eltnam, de uma casa outrora nobre, os outros
+me tratavam com desprezo.
 \
 MP 0 1
-Sou nobre.
+ Destaquei-me como aluna para apagar o pecado do meu ancestral.
 \
 MP 0 1
-O sangue de Eltnam corre em mim, mas nao sou guiada por emocoes.
-
+ Os outros só queriam me ver removida.
+\
+MP 0 1
+ Enquanto eu fosse a melhor aluna da turma, tudo o que podiam
+fazer era me ignorar.
 \
 MP 0
-Nao sinto nada por eles, afinal.
-
+ Quando me tornei Atlasia, passei a ter o poder de removê-los.\
 
 MD 0 1
 
 
 
-Se queriam me afastar, os manterei longe.
+ Eles temiam minha retaliação.
 \
 MP 0 1
-Isso nao mudara.
+ Provavelmente acreditavam que eu os trataria da mesma forma
+que me trataram.
 \
 MP 0 1
-Nao preciso de ninguem, nao preciso me associar.
+
+ Não queriam ser tratados com desprezo.
+\
+MP 0 1
+ Eu sou uma nobre.
+\
+MP 0 1
+ O sangue do pecador Eltnam corre em mim, mas não sou
+governada por minhas emoções.
+\
+MP 0
+ Em primeiro lugar, eu sequer nutro qualquer sentimento por eles.\
+
+MD 0 1
+
+
+
+ Se desejavam me manter distante, então eu os manterei distantes.
+\
+MP 0 1
+ Isso não mudará em relação a antes.
+\
+MP 0 1
+ Não preciso de ninguém, portanto não preciso me associar a eles.
 \
 MP 0
 
-Eu ja tinha o laboratorio, segui me destacando.
-
+ Eu já possuía o laboratório necessário, então apenas continuei
+a me destacar em meus estudos.\
 WS 0 0
 GB 42
 WS 0 1
@@ -257,12 +256,12 @@ MD 0 1
 
 
 
-Foi oito anos atras. Certo ou errado?
-
+         Isso foi há oito anos.
+         O que estava certo? O que estava errado?
 \
 MP 0
 
-----Ate agora nao sei ao certo.
+         ────Até hoje não sei ao certo.\
 
 
 WS 0 0
@@ -282,19 +281,19 @@ FC 2 0 18
 FS 2 1
 WS 2 1
 MD 2
-"... Ruim. Ja esta tarde assim."
+"...... Nada bom. Já está tarde assim."\
 
 FS 2 0
 MD 2
-Abro os olhos. Exaustao? Tive um sonho sem sentido.
-
-
+ Abro os olhos.
+ Terá sido pelo excesso de exaustão? Tive um
+sonho sem sentido.\
 
 MD 2
-Nao, porque sonhei, pode-se dizer que nao
-estava totalmente exausta.
-Se minha mente estivesse sobrecarregada,
-nao veria nada.\
+ Não, por ter sonhado, pode-se dizer que eu não
+estava completamente exausta.
+ Se minha mente estivesse de fato sobrecarregada,
+eu não teria visto nada.\
 
 
 FS 2 0
@@ -306,67 +305,65 @@ FC 2 0 18
 FS 2 1
 WS 2 1
 MD 2
-"... Deve ser esforco do dia. Ha algo errado com este calor."
-
-
+"...... Provavelmente foi o esforço excessivo durante
+o dia. Há algo de errado com tanto calor assim."\
 
 FS 2 0
 MD 2
-Eu ouvira que veroes japoneses eram quentes, mas nao assim. O calor daqui e demais ate pra mim, filha do deserto.
-
-
-
+ Eu ouvira dizer que os verões japoneses eram quentes,
+mas não imaginei que fossem tão intensos.
+ O calor irradiado por esta cidade é forte demais
+até mesmo para mim, uma filha do deserto.\
 
 MD 2
-Pensei em dormir no calor do dia, mas nao controlei a hora de despertar.
-
-
+ Pensei em dormir durante o calor do dia, mas parece
+que não consegui controlar o momento do meu despertar.\
 
 
 FC 2 0 18
 FS 2 1
 WS 2 1
 MD 2
-"... Uma noite fria. Dormi demais?"
-
+"...... Uma noite fria. Devo ter dormido tempo demais?"
+ \
 
 FS 2 0
 MD 2
-Seja como for, confusao e certa. Nao dormir e nao organizar e me preparar pro fracasso.
-
-
+ Seja como for, a confusão é certa.
+ Não dormir adequadamente e não organizar todas estas
+informações é preparar o terreno para o fracasso.\
 
 FC 2 0 18
 FS 2 1
 WS 2 1
 MD 2
-"... Mas antes, devo confirmar onde sera o proximo incidente."
-
+"...... Mas, antes disso, preciso confirmar onde
+ocorrerá o próximo incidente."\
 
 FS 2 0
 MD 2
-Enquanto me mover, devo acabar os preparativos.
-
+ Enquanto puder me mover, devo concluir os
+preparativos.\
 
 MD 2
-Felizmente, tenho dados de Tohno Shiki. Posso achar a origem disso sem vagar a toa.
-
-
-
+ Felizmente, possuo os dados desta cidade que
+baixei de Tohno Shiki. Posso encontrar a origem de
+todos esses incidentes sem vagar sem necessidade.
+ \
 
 
 FC 2 0 5
 FS 2 1
 MD 2
-"Ah, pensando bem... Tohno Shiki. Assegura-lo tambem e prioridade."
-
+"Ah, pensando bem...... Tohno Shiki.
+Assegurá-lo também é uma prioridade."\
 
 FS 2 0
 MD 2
-E antes da meia-noite. Ha tres rotas possiveis. Nao deve ser dificil achar sua posicao.
-
-
-
+ Ainda é antes da meia-noite.
+ Há três rotas possíveis que ele pode tomar.
+ Não deve ser difícil determinar sua localização
+atual.\
 WS 2 0
 
 GB 42 60 2
@@ -388,145 +385,144 @@ WS 2 1
 FC 2 2 1
 FS 2 1
 MD 2
-"... Entao, so falta isso?"
+"...... Então, só falta por aqui?"\
 
 FS 2 0
 MD 2
-Saio para uma clareira desconhecida. Uma clareira afastada dos predios.
-
-
+ Chego a um terreno aberto desconhecido.
+ Uma pequena clareira afastada dos prédios comerciais.
+ \
 
 MD 2
-Ate pouco atras era um parque, mas agora transiciona pra propriedade privada.
-
-
+ Até pouco tempo atrás, tudo aqui era mais um
+grande parque da cidade, mas agora está se tornando
+propriedade privada.\
 
 FC 2 2 17
 FS 2 1
 MD 2
-"Uau. Daqui debaixo parece impressionante."
-
+"Nossa. Daqui de baixo parece mesmo impressionante."
+ \
 
 FS 2 0
 MD 2
-Olho pro predio em construcao.
+ Olho para o prédio em construção.\
 
 MD 2 1
-Ouvi que ficaria pronto na primavera. Ninguem sabe o que sera, mas e importante.
-
-
-
+ Ouvi dizer que essa construção monumental ficaria
+pronta na próxima primavera. Ninguém parece saber ao
+certo o que vai ser, mas é algo importante.\
 
 MD 2
-Ouvi de tudo, de uma grande loja a sede de empresa de eletronicos.
-
-
+ Já ouvi de tudo, desde uma grande loja de departamentos
+até a sede corporativa de uma poderosa empresa de
+eletrônicos.\
 
 FC 2 2 15
 FS 2 1
 MD 2
-"A area ao redor tambem esta arrumada. Talvez eu nao precise ir tao longe."
-
+"A área ao redor também está sendo nivelada.
+Talvez eu nem precise ir tão longe."\
 
 FS 2 0
 MD 2
-O terreno ao redor e plano como espelho. O nome, Santuario, pode ser adequado... mas e ir longe demais.
-
-
-
+ O terreno ao redor do prédio é perfeitamente
+plano, como um espelho.
+ O nome do edifício, "Santuário", pode até ser
+apropriado... mas isso já é exagero.\
 
 FC 2 2 1
 FS 2 1
 MD 2
-"----Bom..."
+"────Bem..."\
 
 FS 2 0
 MD 2
-Prendo a respiracao e examino. Nenhum sinal de ninguem.
-
-
-MD 2
-Claro que ha menos gente a noite, pelos rumores do vampiro, mas...
-
-
+ Prendo a respiração e examino os arredores.
+ Nenhum sinal de mais ninguém por perto.\
 
 MD 2
-Entendo por que ninguem estaria no parque ou beco, mas aqui esta vazio por outro motivo.
+ Claro que há cada vez menos gente ao cair da noite,
+por causa dos rumores de que os assassinatos do
+vampiro recomeçaram, mas...\
 
-
+MD 2
+ Até entendo por que ninguém estaria no parque ou
+nos becos, mas este lugar está vazio por outro
+motivo.\
 
 FC 2 2 1
 FS 2 1
 MD 2
-"... Bem, e propriedade privada. Quem estivesse aqui estaria invadindo, entao por que esperar ver alguem...?"
-
-
+"...... Bem, afinal, isto aqui é propriedade privada.
+ Quem estivesse por perto estaria invadindo, então por
+que eu esperaria encontrar alguém......?"\
 
 SE 4
 GB 41 15
 GB 14 15
 FS 2 0
 MD 2
----E entao, sou assaltada por nausea. Dedos dormentes e garganta seca.
-
-
+ ───E então,
+ sou tomado de repente por uma náusea.
+ Meus dedos ficam dormentes e minha garganta resseca.\
 
 MD 2 1
-Pulsacao acelera. Veneno rastejando atras do meu cerebro.
-
-
+ Meu pulso acelera.
+ Uma sensação como veneno rastejando pelo fundo do
+meu cérebro.\
 
 MD 2
-Sem perceber, minha mao entra no bolso e tira a faca sem barulho.
-
-
+ Sem nem perceber, minha mão direita vai ao bolso e
+saca a faca sem fazer um único ruído.
+ \
 
 FC 2 2 7
 FS 2 1
 MD 2
-"----Essa... sensacao."
+"────Essa... sensação."\
 
 FS 2 0
 MD 2 1
-... Ja senti esses calafrios antes. Sou propensa a isso?
-
-
+ ...... Já senti esses calafrios tantas vezes
+antes.
+ Será que eu simplesmente tenho propensão a isso?\
 
 MD 2
-Antes de encontrar algo sobrenatural, sempre essa sensacao.
-
+ Sempre antes de me deparar com algo que não pertence
+a este mundo, sou acometido por essa sensação.\
 
 FS 2 1
 MD 2
-"............"
+"............"\
 
 FS 2 0
 MD 2
-... Sinto alguem. Alguem parado logo atras.
-
+ ...... Sinto alguém.
+ Alguém parado bem atrás de mim.\
 
 MD 2
-Alguem (humano?) aqui onde ninguem deveria estar. Calafrio. E... o vampiro voltou----!
-
-
-
+ Alguém (um humano?) nesta propriedade privada onde
+ninguém deveria estar.
+ Um leve calafrio.
+ E...... o vampiro retornou────!\
 
 FC 2 2 1
 FS 2 1
 MD 2
-"... Mas, algo esta..."
+"...... Mas algo está......"\
 
 FS 2 0
 MD 2
-A sensacao e diferente. Reacoes fracas? Parece "diferente", desconforto que indica um estranho.
-
-
-
+ Parece um pouco diferente.
+ Minhas reações estão fracas? Apenas parece "diferente
+do normal", um desconforto que indica a presença de
+um estranho.\
 
 FC 2 2 1
 FS 2 1
 MD 2
-"--Apareca...!"
+"──Vamos, apareça......!"\
 
 FS 2 0
 WS 2 0
@@ -541,12 +537,12 @@ WS 2 1
 FC 2 2 1
 FS 2 1
 MD 2
-"Ola? Tem alguem ai?"
+"Olá? Tem alguém aí?"\
 
 FS 2 0
 MD 2
-Falo com a faca nas costas. ---E entao,
-
+ Falo com a faca escondida atrás das costas.
+ ───E então,\
 
 BP 83
 
@@ -554,127 +550,124 @@ FC 1 0 0
 FS 1 1
 WS 1 1
 MD 1
-"Boa noite. Tem assunto comigo?"
+"Boa noite. Tem algum assunto comigo?"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
-Mesmo sendo repentino, a garota fala com calma.
-
+ Mesmo sendo tudo tão repentino, a garota fala
+com total calma.\
 
 FC 2 2 11
 FS 2 1
 MD 2
-"----"
+"────"\
 
 FS 2 0
 MD 2
-Ao ve-la, fiquei aturdida.
+ Ao vê-la, fiquei surpreso.\
 
 MD 2
-Vestido e chapeu distintos. Visual estrangeiro, e quase tenho receio, mas e muito bonita.
-
-
+ Aquele vestido e chapéu chamativos.
+ Um visual claramente estrangeiro e, quase tenho receio
+de dizer, mas ela é muito bonita.\
 
 
 FC 1 0 3
 FS 1 1
 WS 1 1
 MD 1
-"O que foi?"
+"O que houve?"\
 
 FC 2 2 1
 FC 2 2 11
 FS 2 1
 MD 2
-"Ah, eh... nao, nada demais."
+"Ah, ér... bem, não, nada demais."\
 
 FC 2 2 1
 FS 2 1
 MD 2
-"Er--desculpe, te confundi. Desculpe a grosseria."
-
+"Ér──Desculpe, eu te confundi com outra pessoa.
+Desculpe pela grosseria."\
 
 FC 1 0 3
 FS 1 1
 WS 1 1
 MD 1
-"Nao precisa se desculpar. Mas nao e assim que se cumprimenta, ne?"
-
+"Não precisa se desculpar. Contudo, essa não é a
+maneira adequada de cumprimentar alguém, não é mesmo?"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
-Tom suave. ... Faz todo sentido. Ando desajustada.
-
-
-
+ O tom de voz dela é tão suave.
+ ...... Agora que ela mencionou, faz todo sentido.
+ Ultimamente, ando meio fora de eixo.\
 
 FC 2 2 3
 FS 2 1
 MD 2
-"... Tem razao. E tarde, mas, boa noite."
-
+"...... Você tem razão. É um pouco tarde, mas...
+boa noite."\
 
 FC 1 0 0
 FS 1 1
 WS 1 1
 MD 1
-"Sim, prazer."
+"Sim, muito prazer."\
 
 
 FC 1 0 3
 FS 1 1
 WS 1 1
 MD 1
-"Entao, o que faz aqui? Procurando algo a essa hora?"
-
+"Então, o que faz aqui?
+Está procurando algo a esta hora?"\
 
 FC 2 2 1
 FS 2 1
 MD 2
-"Eh? ... Ah, sim, algo assim. E voce? Nao pode nao ter ouvido como e perigoso a noite--"
-
-
-
+"Hã? ...... Ah, sim, algo assim.
+ E quanto a você?
+ Não é possível que não tenha ouvido como é perigoso
+andar à noite──"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2 1
-Ah, e mesmo. Se estrangeira, nao ouviria os rumores desta cidade.
-
-
+ Ah, é mesmo.
+ Se ela é estrangeira, não teria ouvido os rumores
+que circulam por esta cidade.\
 
 MD 2
-Como deve estar passeando, nao saberia dos assassinatos vampiricos do ano passado...
-
-
+ Como provavelmente está apenas a turismo, também não
+saberia nada sobre os assassinatos do vampiro do ano
+passado......\
 
 FC 2 2 19
 FS 2 1
 MD 2
-"Nao e nada... Er, nao sei por que esta aqui, mas e melhor nao ficar onde nao ha ninguem. Nunca se sabe o que pode acontecer."
-
-
-
+"Não é nada...... Ér, não sei por que você está
+aqui, mas é melhor não ficar perambulando por lugares
+desertos. Nunca se sabe o que pode acontecer."\
 
 FC 1 0 7
 FS 1 1
 WS 1 1
 MD 1
-"----"
+"────"\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
-Ela so me fita. ... E natural. Nao ha como entender se fico soltando tudo de repente.
-
-
-
+ Ela apenas me encara.
+ ...... É natural. Não há como ela me entender se eu
+continuar soltando essas coisas de repente.\
 
 BS 1
 
@@ -682,64 +675,64 @@ FC 1 0 6
 FS 1 1
 WS 1 1
 MD 1
-"Nao, nao diga que nao sabe. Seja qual for a forma, o vampiro vira. Ate voce esta patrulhando pra acha-lo, nao, Tohno Shiki?"
-
-
-
+"Não, não se pode dizer que eu desconheça o que vai
+acontecer. Seja qual forma assumir, o vampiro surgirá.
+Até mesmo você está patrulhando para encontrá-lo, não
+está, Tohno Shiki?"\
 
 FC 2 2 1
 FS 2 1
 MD 2
-"Q----que?"
+"O────o quê?"\
 
 BP 81
 
 FC 1 0 3
 MD 1
-"Pode-se dizer que buscamos a mesma coisa,
-Tohno Shiki. ... Embora nossos motivos sejam
+"Pode-se dizer que estamos buscando a mesma coisa,
+Tohno Shiki. ...... Embora nossos motivos sejam
 muito diferentes."\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
-Ela fala sem expressao. Calafrios voltam. Dor nas temporas como agulha...
-
-
-
-FC 1 0 3
-FS 1 1
-WS 1 1
-MD 1
-"Uma irregularidade como voce desequilibra
-a equacao. A menos que eu aja rapido pra
-eliminar problemas, os resultados desta vez
-tambem serao indesejaveis."\
-
-FS 1 0
-WS 1 0
-FS 2 0
-MD 2
-O braco se estende e ouco um clique. Segura uma arma preta.
-
-
+ Ela fala desprovida de qualquer expressão.
+ Os calafrios retornam.
+ Uma dor nas têmporas, como a perfuração de uma agulha...\
 
 FC 1 0 3
 FS 1 1
 WS 1 1
 MD 1
-"----Resista se desejar. Meu nome e Sion Eltnam Atlasia. Sua liberdade agora me pertence."
-
-
+"Uma irregularidade como você desequilibra a
+equação. A menos que eu aja rapidamente para
+eliminar quaisquer problemas, os resultados desta vez
+também serão indesejáveis."\
 
 FS 1 0
 WS 1 0
 FS 2 0
 MD 2
-E com isso, ela salta. Essa garota ataca com velocidade quase indescritivel.
+ O braço dela se ergue à frente e ouço um clique
+desconhecido.
+ Ela segura uma arma preta na mão.\
 
+FC 1 0 3
+FS 1 1
+WS 1 1
+MD 1
+"────Por favor, resista se desejar.
+ Meu nome é Sion Eltnam Atlasia.
+ Sua liberdade agora me pertence."\
 
+FS 1 0
+WS 1 0
+FS 2 0
+MD 2
+ E, com isso, ela salta em minha direção.
+ Essa garota estrangeira que eu nunca tinha visto
+antes me ataca com uma velocidade quase indescritível.\
 BS
 
 WS 2 0

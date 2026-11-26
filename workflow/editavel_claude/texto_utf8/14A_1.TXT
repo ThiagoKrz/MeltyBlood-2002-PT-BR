@@ -71,108 +71,109 @@ WS 0 0
 FS 2 1
 WS 2 1
 MD 2
-“───It’s over. I don’t know who you are, but don’t
-speak of killers with that face.”\
+"───Acabou. Não sei quem você é, mas não fale de
+assassinos com esse rosto."\
 
 
 FC 1 4 29
 FS 1 1
 WS 1 1
 MD 1
-“Hu────ha, haha, hahahahaha!
- No, that was amazing. I have to truly acknowledge
-what it means to be a ‘killer’.”\
+"Hu────ha, haha, hahahahaha!
+ Não, isso foi esplêndido. Devo reconhecer de
+verdade o que significa ser um 'assassino'."\
 
 
 FC 2 0 7
 FS 2 1
 WS 2 1
 MD 2
-“Shiki, get away from there. Tatari is not
-disappearing. It is too early, so it still has
-some strength.”\
+"Shiki, afaste-se daí. O TATARI não está
+desaparecendo. É cedo demais, portanto ainda lhe
+resta alguma força."\
 
 
 FC 2 2 16
 MD 2
-“It is too early......?
- Sion, what does that mean───”\
+"Cedo demais......?
+ Sion, o que isso quer dizer───"\
 
 
 FC 2 0 7
 MD 2 1
-“When Tatari is fully matured, it becomes a
-‘materialized rumor’ no matter how many times it
-is defeated. Tatari does not exist, it is a
-phenomenon.\
+"Quando o TATARI amadurece por completo, ele se
+torna um 'rumor materializado', não importa
+quantas vezes seja derrotado. O TATARI não existe;
+ele é um fenômeno.\
 
 MD 2
- Even if defeated, it will seek out another
-rumor.”\
+ Mesmo que seja derrotado, ele buscará outro
+rumor."\
 
 
 FC 1 4 29
 MD 1
-“Exactly, Eltnam. Like you said, I appear no
-matter how many times I am defeated. That is how I
-operate in this human world, this museum which I
-amuse myself with.\
+"Exatamente, Eltnam. Como você disse, eu surjo não
+importa quantas vezes seja derrotado. É assim que
+opero neste mundo humano, este museu com o qual me
+divirto.\
 
 MD 1
- ...... But, this stage is set. For the first
-time, I was defeated by the same ones who caused
-me.\
+ ...... Mas este palco está montado. Pela primeira
+vez, fui derrotado pelos mesmos que me deram
+origem.\
 
 MD 1
- ───So how was it, human?
- Defeating your sin with your sin?”\
+ ───E então, como foi, humano?
+ Derrotar o seu pecado com o seu próprio pecado?"\
 
 
 FC 2 2 16
 MD 2
-“────What──”\
+"────O quê──"\
 
 MD 1
-“I am punishment.
- I became your sin which could not take shape, and
-I am also the phenomenon which will award your
-penalty.\
+"Eu sou o castigo.
+ Tornei-me o seu pecado que não podia assumir
+forma, e sou também o fenômeno que lhe infligirá a
+pena.\
 
 MD 1
- Not accepting that, you sinned further to dispel
-it.\
+ Sem aceitar isso, você pecou ainda mais para
+dissipá-lo.\
 
 MD 1
- You penalized yourself with murdering in order to
-eliminate your sin of murder.”\
+ Você puniu a si mesmo com o assassinato para
+eliminar o seu pecado de assassinar."\
 
 FC 2 2 10
 MD 2
-“────Bastard. Smiling like that, are you enjoying
-yourself?”\
+"────Desgraçado. Sorrindo desse jeito, está se
+divertindo?"\
 
 
 MD 1
-“Yes, very. There have been many short plays until
-now, but never one stunted like this.\
+"Sim, imensamente. Houve muitas peças curtas até
+hoje, mas nunca uma tão grotescamente distorcida
+quanto esta.\
 
 MD 1 1
- In order to cover up your past, you do the same
-horrible acts you tried to seal away in the first
-place.\
+ Para encobrir o seu passado, você comete os
+mesmos atos hediondos que tentou selar desde o
+início.\
 
 MD 1
- What skill. I know of nothing compared to humans
-when it comes to glittering emotion.”\
+ Que destreza. Não conheço nada comparável aos
+humanos quando se trata de emoções cintilantes."\
 
 
 FC 2 2 16
 MD 2
-“That’s────”\
+"Isso é────"\
 
 
 MD 1
-“But, that’s that.”\
+"Mas isso já basta."\
 FS 1 0
 WS 1 0
 FS 2 0
@@ -186,54 +187,54 @@ FC 1 5 4
 FS 1 1
 WS 1 1
 MD 1
-“I will compensate you many times over for ruining
-my fun, boy.”\
+"Eu o compensarei muitas vezes mais por ter
+estragado a minha diversão, garoto."\
 
 
 FC 2 2 10
 FS 2 1
 WS 2 1
 MD 2
-“N, Nrvnqsr......!?”\
+"N-Nrvnqsr......!?"\
 
 
 FC 1 3 0
 MD 1
-“Curses will always return to those who uttered
-them. You are the one who killed yourself.
-Therefore, it is logical that you should be killed
-by your sin.\
+"As maldições sempre retornam àqueles que as
+proferiram. Foi você quem matou a si mesmo.
+Portanto, é lógico que seja morto pelo seu
+pecado.\
 
 MD 1
- As the one you fear, I am also compelled to carry
-out the curse.”\
+ Como aquele que você teme, sou igualmente
+impelido a cumprir a maldição."\
 
 
 FC 2 2 16
 MD 2
-“────”\
+"────"\
 
 
 FC 2 0 20
 MD 2
-“Shiki......! His words use Suggestion, do not
-listen to them! Please think only of defeating the
-vampire before you!”\
+"Shiki......! As palavras dele usam Sugestão, não
+dê ouvidos a elas! Por favor, concentre-se apenas
+em derrotar o vampiro diante de você!"\
 
 SE 1
 MD 1
-“Very well. If such a thing was possible, people
-would not be living in such agony.”\
+"Pois bem. Se tal coisa fosse possível, as pessoas
+não viveriam em tamanha agonia."\
 
 MD 1
-“Now───die by Tatari, human.”\
+"Agora───morra pelo TATARI, humano."\
 
 FS 1 0
 WS 1 0
 FS 2 0
 
 MS 2 2 7 0
- Who will fight────
+ Quem vai lutar────
     Shiki
     Sion\
 

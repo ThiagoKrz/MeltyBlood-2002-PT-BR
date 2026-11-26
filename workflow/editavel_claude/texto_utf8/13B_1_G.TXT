@@ -49,19 +49,19 @@ FS 0 0
 
 WS 2 1
 MD 2
-“Tch────!”\
+"Tsc────!"\
 
 MD 2
- My knife falls.
- My collapsed body can no longer even move a
-single finger.\
+ Minha faca cai.
+ Meu corpo caído não consegue mais mover sequer um
+único dedo.\
 
 
 FC 1 0 4
 FS 1 1
 WS 1 1
 MD 1
-“────Farewell Shiki. With this, I will...”\
+"────Adeus, Shiki. Com isso, eu..."\
 FS 1 0 3
 WS 1 0
 WS 2 0
@@ -70,24 +70,24 @@ GB 42
 
 WS 2 1
 MD 2 1
- ...... I hear footsteps getting closer.
- ...... Is it the Etherlite that’s commanding my
-limbs?\
+ ...... Ouço passos se aproximando.
+ ...... É o Etherlite que está controlando os meus
+membros?\
 
 MD 2
- My five senses are fading, and I don’t even know
-if I’m alive.\
+ Meus cinco sentidos estão se apagando, e eu já nem
+sei se ainda estou vivo.\
 
 MD 2
- ...... A slight pain runs through my neck.
- I feel hot breathing.
- And at the very end, in a whisper full of regret,
+ ...... Uma leve dor percorre o meu pescoço.
+ Sinto uma respiração quente.
+ E, bem no final, em um sussurro cheio de arrependimento,
  \
 
 GB 43
 MD 2
 
- I feel like I hear the words “I’m sorry”────\
+ Tenho a impressão de ouvir as palavras "Sinto muito"────\
 
 WS 2 0
 BS

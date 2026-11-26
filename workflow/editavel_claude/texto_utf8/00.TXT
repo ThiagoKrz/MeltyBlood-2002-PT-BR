@@ -66,14 +66,14 @@ MD 0 1
 
 
 
-Comeco de agosto.
+Começo de agosto.
 \
 MP 0 1
-Trafego: cinco carros por hora.
+Tráfego: cinco carros por hora.
 \
 MP 0 1
-Estimativa diaria de cerca de 100 pessoas
-usando ferrovias eletricas.
+Estimativa diária de cerca de 100 pessoas
+usando ferrovias elétricas.
 \
 MP 0
 Temperatura: 38 graus Celsius.
@@ -86,11 +86,11 @@ MD 0 1
 
 
 
----Este verao.
+---Este verão.
 \
 MP 0 1
 
-O clima umido torna doloroso ate respirar. Alguem disse que parecemos peixes num aquario, ofegantes.
+O clima úmido torna doloroso até respirar. Alguém disse que parecemos peixes num aquário, ofegantes.
 
 
 
@@ -113,26 +113,26 @@ MP 0 1
 Tive que rir sozinho.
 \
 MP 0 1
-Um peixe num aquario ofegante?
+Um peixe num aquário ofegante?
 \
 MP 0
-E verdade que peixes fora d'agua sufocam, mas nao peixes num aquario, cercados de umidade.
+É verdade que peixes fora d'água sufocam, mas não peixes num aquário, cercados de umidade.
 
 
 MD 0 1
 
 
 
-... Entao pensei um pouco mais.
+... Então pensei um pouco mais.
 \
 MP 0 1
 Um peixe sozinho.
 \
 MP 0 1
-Flutua, imovel, ate a tona, de barriga.
+Flutua, imóvel, até a tona, de barriga.
 \
 MP 0 1
-A agua estagna.
+A água estagna.
 \
 MP 0 1
 Escurece com as algas.
@@ -148,22 +148,22 @@ MD 0 1
 
 \
 MP 0 1
-Sim, essas palavras descrevem o verao.
+Sim, essas palavras descrevem o verão.
 \
 MP 0 1
-O ar escaldante parece palpavel. Impossivel ver mais de dez metros.
+O ar escaldante parece palpável. Impossível ver mais de dez metros.
 
 \
 MP 0 1
-Mesmo sendo meio-dia, ninguem por perto. O silencio de ruinas paira sobre a cidade.
+Mesmo sendo meio-dia, ninguém por perto. O silêncio de ruínas paira sobre a cidade.
 
 \
 MP 0 1
-Nas ruas, nao ha nem sombra de carros. Da pra dormir na avenida sem preocupacao.
+Nas ruas, não há nem sombra de carros. Dá pra dormir na avenida sem preocupação.
 
 \
 MP 0
-E como caminhar pelas ruinas de uma cidade antiga, perdida sob o mar.
+É como caminhar pelas ruínas de uma cidade antiga, perdida sob o mar.
 
 
 MD 0 1
@@ -193,26 +193,26 @@ WS 0 1
 MD 0 1
 
 
-Um verao estranho.
+Um verão estranho.
 \
 MP 0 1
-Nao e que nao ha ninguem, e que ninguem esta nas ruas.
+Não é que não há ninguém, é que ninguém está nas ruas.
 
 \
 MP 0 1
-As plataformas dos trens estao vazias. So passam os trens cheios de gente.
+As plataformas dos trens estão vazias. Só passam os trens cheios de gente.
 
 \
 MP 0 1
-Por outro lado, da pra ver onde as pessoas estao se olhar com cuidado.
+Por outro lado, dá pra ver onde as pessoas estão se olhar com cuidado.
 
 \
 MP 0 1
-Dentro das lojas, tudo segue agitado. Os cafes estao cheios como sempre.
+Dentro das lojas, tudo segue agitado. Os cafés estão cheios como sempre.
 
 \
 MP 0
-So do lado de fora parece vazio e abandonado. Nos predios, e um dia normal.
+Só do lado de fora parece vazio e abandonado. Nos prédios, é um dia normal.
 
 
 MD 0 1
@@ -223,10 +223,10 @@ MD 0 1
 
 
 
-Isso, todos estao la dentro.
+Isso, todos estão lá dentro.
 \
 MP 0
-Nao e pelo calor. Na verdade, o rumor e a causa.
+Não é pelo calor. Na verdade, o rumor é a causa.
 
 
 
@@ -242,22 +242,22 @@ MD 0 1
 MP 0
 
 
-"---Aquele serial killer vampiro dos rumores? Entao nao acabou---"
+"---Aquele serial killer vampiro dos rumores? Então não acabou---"
 
 
 MD 0 1
 
 
 
-Ouco vozes contando a mesma historia.
+Ouço vozes contando a mesma história.
 \
 MP 0 1
-As vozes atras de mim, garotas ansiosas trocando fofocas enquanto andam.
+As vozes atrás de mim, garotas ansiosas trocando fofocas enquanto andam.
 
 \
 MP 0 1
 
-“───Ei, com licenca.”
+“───Ei, com licença.”
 \
 MP 0
 
@@ -272,17 +272,17 @@ MD 0 1
 
 
 
-Nao ha ninguem ali.
+Não há ninguém ali.
 \
 MP 0 1
-A cidade esta deserta.
+A cidade está deserta.
 \
 MP 0 1
 Como se as vozes fossem o vento e aquelas garotas fossem uma miragem.
 
 \
 MP 0
-Talvez pra elas, eu tambem fosse uma miragem.
+Talvez pra elas, eu também fosse uma miragem.
 
 
 WS 0 0
@@ -298,7 +298,7 @@ MD 0 1
 Minhas pernas me trouxeram ao parque.
 \
 MP 0 1
-Tambem nao ha ninguem aqui: so profundo silencio.
+Também não há ninguém aqui: só profundo silêncio.
 \
 MP 0
 Talvez seja o que chamam de "sol da meia-noite".
@@ -308,13 +308,13 @@ MD 0 1
 
 
 
-"---aquilo? Tipo antes? Os assassinatos? O assassino que matava mulheres sem razao---"
+"---aquilo? Tipo antes? Os assassinatos? O assassino que matava mulheres sem razão---"
 
 \
 MP 0
 
 
-"---Eu sei, eu sei. Voltou! Acharam corpos despedacados num beco---"
+"---Eu sei, eu sei. Voltou! Acharam corpos despedaçados num beco---"
 
 
 MD 0
@@ -325,7 +325,7 @@ MD 0
 
 
 
-As vozes me alcancam e eu me viro. Estudantes turvos no sol do meio-dia somem.
+As vozes me alcançam e eu me viro. Estudantes turvos no sol do meio-dia somem.
 
 
 
@@ -344,11 +344,11 @@ MD 0 1
 
 
 
-E por isso que Tohno Shiki anda pela cidade sozinho.
+É por isso que Tohno Shiki anda pela cidade sozinho.
 
 \
 MP 0
-Quando esses rumores comecaram a se espalhar?
+Quando esses rumores começaram a se espalhar?
 
 
 MD 0 1
@@ -362,20 +362,20 @@ MD 0 1
 Dizem que o assassino voltou.
 \
 MP 0 1
-Dizem que as vitimas morrem sem sangue.
+Dizem que as vítimas morrem sem sangue.
 \
 MP 0
-Dizem que o assassino e um vampiro, a Morte.
+Dizem que o assassino é um vampiro, a Morte.
 
 
 MD 0 1
 
 
 
-Os incidentes de um ano atras ja tinham sido esquecidos.
+Os incidentes de um ano atrás já tinham sido esquecidos.
 \
 MP 0 1
-Mas eu sei que e impossivel aquele vampiro ter voltado.
+Mas eu sei que é impossível aquele vampiro ter voltado.
 
 \
 MP 0 1
@@ -388,27 +388,27 @@ MD 0 1
 
 
 
-Mas os rumores nao param de se espalhar.
+Mas os rumores não param de se espalhar.
 \
 MP 0 1
 Por toda a cidade sussurram, os mortos crescendo a cada relato.
 
 \
 MP 0 1
-Ontem foi no parque. Hoje e no beco. Sera na escola amanha?
+Ontem foi no parque. Hoje é no beco. Será na escola amanhã?
 
 \
 MP 0 1
 
-O numero de mortos segue subindo.
+O número de mortos segue subindo.
 \
 MP 0 1
 
-Mais e mais acreditam, ate ninguem mais sair a noite.
+Mais e mais acreditam, até ninguém mais sair à noite.
 
 \
 MP 0
-... Isso e exatamente o que houve um ano atras.
+... Isso é exatamente o que houve um ano atrás.
 
 
 MD 0 1
@@ -421,11 +421,11 @@ MD 0 1
 O calor sufocante.
 \
 MP 0 1
-A cidade onde o trafego cessou.
+A cidade onde o tráfego cessou.
 \
 MP 0
 
-Mas, o mais estranho e...
+Mas, o mais estranho é...
 
 
 MD 0
@@ -437,7 +437,7 @@ MD 0
 
 
 
-----Nao ha assassinatos desta vez. So rumores.
+----Não há assassinatos desta vez. Só rumores.
 
 FS 0 1
 WS 0 0
@@ -459,11 +459,11 @@ MD 0 1
 Sinto tontura.
 \
 MP 0 1
-Nao surpreende, ando pela cidade desde a manha.
+Não surpreende, ando pela cidade desde a manhã.
 
 \
 MP 0 1
-Minha garganta seca quer algo da maquina, mas perdi a carteira.
+Minha garganta seca quer algo da máquina, mas perdi a carteira.
 
 \
 MP 0 1
@@ -472,10 +472,10 @@ MP 0 1
 \
 MP 0 1
 
-Reclamo baixo, mas e verdade.
+Reclamo baixo, mas é verdade.
 \
 MP 0 1
-Essa frase virou moda neste verao.
+Essa frase virou moda neste verão.
 \
 MP 0
 Todos que cruzam meu caminho dizem a mesma coisa.
@@ -487,21 +487,21 @@ MD 0 1
 
 
 
-Ma sorte.
+Má sorte.
 \
 MP 0 1
-Me sinto tao inquieto.
+Me sinto tão inquieto.
 \
 MP 0 1
-So coisas ruins.
+Só coisas ruins.
 \
 MP 0
-Vou numa direcao ruim; acidentes nao param.
+Vou numa direção ruim; acidentes não param.
 
 MD 0 1
 
 
-Como a vez que meu pe escorregou na escada.
+Como a vez que meu pé escorregou na escada.
 \
 MP 0 1
 Ou quando vi Hisui se trocando e Akiha e Kohaku ficaram me provocando.
@@ -515,7 +515,7 @@ Ou quando quebrei o prato que a Senpai gostava. Tanta infelicidade.
 
 \
 MP 0 1
-O calor dificulta pensar, mas... talvez nao haja nada estranho. Outros tambem estao com ma sorte.
+O calor dificulta pensar, mas... talvez não haja nada estranho. Outros também estão com má sorte.
 
 
 \
@@ -526,7 +526,7 @@ Mas parece pular Arcueid, a calma Ciel-senpai, a perfeccionista Akiha, e a Mestr
 \
 MP 0
 
-Ou seja, sao so coincidencias que me dao essa sensacao ruim?
+Ou seja, são só coincidências que me dão essa sensação ruim?
 
 
 WS 0 0
@@ -542,7 +542,7 @@ MD 0
 
 
 
-"----Nao e coincidencia, mas inevitabilidade?"
+"----Não é coincidência, mas inevitabilidade?"
 
 FS 0 0
 WS 0 0
@@ -555,7 +555,7 @@ MD 0 1
 \
 MP 0 1
 
-De novo, palavras de alguem passando.
+De novo, palavras de alguém passando.
 \
 MP 0 1
 
@@ -563,7 +563,7 @@ MP 0 1
 \
 MP 0
 
-Sinto alguem se virar atras de mim.
+Sinto alguém se virar atrás de mim.
 
 FS 0 0
 WS 0 0
@@ -578,7 +578,7 @@ MD 0
 
 
 
-                       “──────Com licenca.”\
+                       “──────Com licença.”\
 WS 0 0
 GC 0 -1
 FS 0 1
@@ -589,7 +589,7 @@ MD 0 1
 
 
 
-Uma garota que nunca vi faz reverencia e se afasta.
+Uma garota que nunca vi faz reverência e se afasta.
 \
 MP 0 1
 
@@ -597,10 +597,10 @@ MP 0 1
 \
 MP 0 1
 
-Bem, nao tao raro.
+Bem, não tão raro.
 \
 MP 0
-Afinal, Arcueid e Ciel-senpai sao estrangeiras.
+Afinal, Arcueid e Ciel-senpai são estrangeiras.
 
 
 MD 0 1
@@ -608,7 +608,7 @@ MD 0 1
 "--------"
 \
 MP 0 1
-Os pelos da nuca comecam a se arrepiar.
+Os pelos da nuca começam a se arrepiar.
 \
 MP 0 1
 Paro e penso no motivo. Depois de uns minutos, caiu a ficha.
@@ -616,17 +616,17 @@ Paro e penso no motivo. Depois de uns minutos, caiu a ficha.
 \
 MP 0 1
 
-"Ah, e isso?"
+"Ah, é isso?"
 \
 MP 0 1
 
 Simples.
 \
 MP 0 1
-Comecei a vagar pela cidade dois dias atras.
+Comecei a vagar pela cidade dois dias atrás.
 \
 MP 0
-Aquela garota e a primeira pessoa que vi----
+Aquela garota é a primeira pessoa que vi----
 
 
 WS 0 0
@@ -654,11 +654,11 @@ MD 0 1
 
 
 
-... Sabe, e verdade.
+... Sabe, é verdade.
 \
 MP 0
 
-Este verao e como um pesadelo----
+Este verão é como um pesadelo----
 
 FS 0 0
 WS 0 0
@@ -682,7 +682,7 @@ WS 0 0
 FS 2 0
 WS 2 1
 MD 2
-Cortando contato com Tohno Shiki. Etherlite retirada do cerebro ao passar, ja estou a distancia segura.
+Cortando contato com Tohno Shiki. Etherlite retirada do cérebro ao passar, já estou a distância segura.
 
 
 
@@ -693,7 +693,7 @@ MD 2
 
 
 MD 2
-Nao creio que alguem detecte um filamento de um micron.
+Não creio que alguém detecte um filamento de um mícron.
 
 
 
@@ -702,7 +702,7 @@ FC 1 2 4
 FS 1 1
 WS 1 1
 MD 1
-"----Ah, e isso?"
+"----Ah, é isso?"
 
 WS 1 0
 FS 1 0
@@ -711,11 +711,11 @@ WS 0 0
 FS 2 0
 WS 2 1
 MD 2
-Tohno Shiki disse palavras ambiguas e sentou ao lado de um canteiro.
+Tohno Shiki disse palavras ambíguas e sentou ao lado de um canteiro.
 
 
 MD 2
-Provavelmente tonto. Os dados indicam que nao esta em boa saude.
+Provavelmente tonto. Os dados indicam que não está em boa saúde.
 
 
 
@@ -733,7 +733,7 @@ GB 1 60 1
 WS 2 1
 FS 2 0
 MD 2
-... Este e o beco. Nenhum sinal de alguem por pelo menos uma semana.
+... Este é o beco. Nenhum sinal de alguém por pelo menos uma semana.
 
 
 
@@ -749,7 +749,7 @@ MD 2
 FS 2 0
 WS 2 1
 MD 2
-Os "Olhos Misticos da Morte" de Tohno Shiki permitem ver o fim da existencia de qualquer objeto.
+Os "Olhos Místicos de Percepção da Morte" de Tohno Shiki permitem ver o fim da existência de qualquer objeto.
 
 
 
@@ -758,24 +758,24 @@ Aqui encontrou a Ancestral Arcueid Brunestud.
 
 
 MD 2
-Nao, foi o segundo encontro. Da primeira vez, Shiki era um matador dominado pelo gosto pela morte que invadiu os planos dela.
+Não, foi o segundo encontro. Da primeira vez, Shiki era um matador dominado pelo gosto pela morte que invadiu os planos dela.
 
 
 
 
 MD 2
-...Sim. Pelos arquivos de memoria que leio, Tohno Shiki e normalmente bondoso.
+...Sim. Pelos arquivos de memória que leio, Tohno Shiki é normalmente bondoso.
 
 
 
 MD 2
 Contudo, impulsos homicidas podem emergir.
-Nao pode ser tido como inofensivo.\
+Não pode ser tido como inofensivo.\
 
 FC 2 0 3
 WS 2 1
 MD 2
-"Capaz de ver a 'morte', Tohno Shiki desmonta tudo com a faca. E o unico que pode matar os Ancestrais imortais."
+"Capaz de ver a 'morte', Tohno Shiki desmonta tudo com a faca. É o único que pode matar os Ancestrais imortais."
 
 
 
@@ -788,12 +788,12 @@ Ancestrais Originais. Uma lenda de eras que nunca desvanece.
 
 
 MD 2
-Vampiros, destruidos pelo sol, mortos-vivos que bebem sangue alheio por imortalidade.
+Vampiros, destruídos pelo sol, mortos-vivos que bebem sangue alheio por imortalidade.
 
 
 
 MD 2
-E o inicio da raca vampirica, os Ancestrais.
+É o início da raça vampírica, os Ancestrais.
 
 
 MD 2
@@ -802,11 +802,11 @@ Humanos cujo sangue foi sugado pelos Ancestrais se tornam monstros bebedores de 
 
 
 MD 2
-Os que viraram vampiros pelos Ancestrais sao os Apostolos Mortos.
+Os que viraram vampiros pelos Ancestrais são os Apóstolos Mortos.
 
 
 MD 2
-A maioria dos vampiros hoje e dessa subespecie. Os mais velhos e fortes sao os 27 Ancestrais.
+A maioria dos vampiros hoje é dessa subespécie. Os mais velhos e fortes são os 27 Ancestrais.
 
 
 
@@ -821,19 +821,19 @@ MD 2 1
 
 
 MD 2
-Logo apos, A Serpente de Akasha, que teve sangue sugado por um Ancestral, teve seu ciclo de reencarnar encerrado aqui."
+Logo após, A Serpente de Akasha, que teve sangue sugado por um Ancestral, teve seu ciclo de reencarnar encerrado aqui."
 
 
 
 FS 2 0
 WS 2 1
 MD 2
-#10 dos 27 Ancestrais, Nrvnqsr Chaos. Sem numero, A Serpente de Akasha: Michael Roa Valdamjong.
+#10 dos 27 Ancestrais, Nrvnqsr Chaos. Sem número, A Serpente de Akasha: Michael Roa Valdamjong.
 
 
 
 MD 2
-Ate os Cavaleiros da Igreja falharam contra eles. Ninguem previu que cairiam no Extremo Oriente?
+Até os Cavaleiros da Igreja falharam contra eles. Ninguém previu que cairiam no Extremo Oriente?
 
 
 
@@ -841,17 +841,17 @@ Ate os Cavaleiros da Igreja falharam contra eles. Ninguem previu que cairiam no 
 FC 2 0 18
 WS 2 1
 MD 2
-"...Nao, houve quem previu."
+"...Não, houve quem previu."
 
 
 FS 2 0
 WS 2 1
 MD 2
-Previu. Alguem viu a possibilidade desse resultado.
+Previu. Alguém viu a possibilidade desse resultado.
 
 
 MD 2
-Nao foi previsao detalhada. Suas equacoes formularam que "o ancestral cairia nesta terra."
+Não foi previsão detalhada. Suas equações formularam que "o ancestral cairia nesta terra."
 
 
 
@@ -865,23 +865,23 @@ MD 2 1
 
 
 MD 2
-E claro, a agente da Igreja vigia e outros fatores interferem nos calculos adiante."
+É claro, a agente da Igreja vigia e outros fatores interferem nos cálculos adiante."
 
 
 
 FS 2 0
 WS 2 1
 MD 2
-A estrutura de poder do Japao e diferente. Ha regras peculiares neste pais insular.
+A estrutura de poder do Japão é diferente. Há regras peculiares neste país insular.
 
 
 
 MD 2
-Uma dessas regras e deixar demonios
-cuidarem de demonios.\
+Uma dessas regras é deixar demônios
+cuidarem de demônios.\
 
 MD 2
-Os que unificam os demonios aqui sao a familia Tohno. O sangue misto da lider gerou habilidades similares a raca vampirica.
+Os que unificam os demônios aqui são a família Tohno. O sangue misto da líder gerou habilidades similares à raça vampírica.
 
 
 
@@ -890,30 +890,30 @@ Os que unificam os demonios aqui sao a familia Tohno. O sangue misto da lider ge
 FC 2 0 5
 WS 2 1
 MD 2
-"...Tohno Akiha? Tenho interesse, mas ele e a Ancestral sao minha preocupacao."
+"...Tohno Akiha? Tenho interesse, mas ele e a Ancestral são minha preocupação."
 
 
 
 FS 2 0
 WS 2 1
 MD 2
-Nao ha tempo. Passei tempo demais observando.
+Não há tempo. Passei tempo demais observando.
 
 
 
 MD 2 1
-Se escapar, pode nao haver segunda chance. Tres anos atras, aquele vampiro escapou da Igreja.
+Se escapar, pode não haver segunda chance. Três anos atrás, aquele vampiro escapou da Igreja.
 
 
 
 
 MD 2
-Eu o destruirei com minhas maos.
+Eu o destruirei com minhas mãos.
 
 FC 2 0 5
 WS 2 1
 MD 2
-"Ha dias ate a lua cheia. Por mais que eu nao deseje admitir, vou lutar com calculos que nao garantem vitoria."
+"Há dias até a lua cheia. Por mais que eu não deseje admitir, vou lutar com cálculos que não garantem vitória."
 
 
 
@@ -921,22 +921,22 @@ MD 2
 FS 2 0
 WS 2 1
 MD 2
-Algo triste pra uma alquimista de Atlas dizer. Contudo, nao e tarde.
+Algo triste para uma alquimista de Atlas dizer. Contudo, não é tarde.
 
 
 
 MD 2
-Tres anos atras. Apos aquela caca fracassada, deixei Atlas.
+Três anos atrás. Após aquela caça fracassada, deixei Atlas.
 
 
 
 MD 2
-A Associacao dos Magos lancou tentaculos pra me buscar, uma desertora, e me trazer.
+A Associação dos Magos lançou tentáculos para me buscar, uma desertora, e me trazer.
 
 
 
 MD 2
-Fugir cobrou um preco do corpo e mente, que ja falham. Mesmo assim----
+Fugir cobrou um preço do corpo e mente, que já falham. Mesmo assim----
 
 
 
@@ -944,19 +944,19 @@ Fugir cobrou um preco do corpo e mente, que ja falham. Mesmo assim----
 FC 2 0 3
 WS 2 1
 MD 2
-"----Consegui. Ainda posso alcancar meu objetivo."
+"----Consegui. Ainda posso alcançar meu objetivo."
 
 
 
 FS 2 0
 WS 2 1
 MD 2
-Devo me apressar. Meu proposito: exterminar o vampiro.
+Devo me apressar. Meu propósito: exterminar o vampiro.
 
 
 
 MD 2
-A afliccao vampirica sobre o corpo humano e o vampiro cujas raizes se espalham nesta cidade. Porque devo remover ambos, eu---
+A aflição vampírica sobre o corpo humano e o vampiro cujas raízes se espalham nesta cidade. Porque devo remover ambos, eu---
 
 
 
