@@ -1,30 +1,12 @@
-# --- Jogo instalado (arquivos protegidos por direitos autorais, ~780 MB) ---
+# Pasta local do jogo (arquivos originais/binários não versionados)
 MeltyBlood+English Patch/
 
-# --- Saida de build (distribuir pelo GitHub Releases) ---
-workflow/saida/*.p
-workflow/saida/*.zip
-
-# --- Python ---
+# Cache Python
 __pycache__/
-*.py[cod]
-.venv/
-venv/
-.pytest_cache/
+*.pyc
+*.pyo
 
-# --- Temporarios / backups ---
-*.bak
-*.tmp
-*.orig
-*~
-scratch*/
-
-# --- Sistema / editores ---
-Thumbs.db
-desktop.ini
-.DS_Store
-.vscode/
-.idea/
-
-# --- Config local do Claude Code ---
-.claude/settings.local.json
+# Extrações temporárias de referência
+workflow/imagens_para_traduzir/
+workflow/saida/preview_fonte_ptbr.png
+workflow/saida/build_report_overflow.txt

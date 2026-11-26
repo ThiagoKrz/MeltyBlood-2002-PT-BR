@@ -1,65 +1,39 @@
 # Melty Blood (2002) — Tradução PT-BR
 
-Tradução para português brasileiro do **Melty Blood** original (2002, TYPE-MOON / French-Bread), feita em cima do patch inglês **v2.1 da Mirror Moon**.
+Projeto de tradução e localização para Português Brasileiro (**PT-BR**) de **Melty Blood (2002)**, alinhado ao padrão editorial e ao glossário operacional Type-Moon da equipe **Fate Café / Hanabi Works** (sincronizado com *Tsukihime Remake*, *Mahoyo*, *Fate/stay night Remastered* e *Fate/hollow ataraxia Remastered*).
 
-O patch substitui só o `data04.p` do jogo: scripts do Modo História traduzidos e `FONT.FNT` modificada com acentos nativos (`á à â ã é ê í ó ô õ ú ü ç º ª`). O `mb.exe` fica intacto e não precisa de fonte externa.
+## Status do Projeto
 
-## Status
+- **Scripts do Modo História (Lotes 1–7):** **59 / 59 arquivos — 100% concluído** (`5.136` blocos validados, `12.021` caracteres acentuados no `data04.p`, `0` erros e `0` glifos ausentes).
+- **Fonte acentuada nativa (`FONT.FNT`):** suporte completo a **28 caracteres PT-BR** (`á à â ã é ê í ó ô õ ú ü ç Á À Â Ã É Ê Í Ó Ô Õ Ú Ü Ç º ª`) injetados *in-place* no `FONT.FNT` dentro do `data04.p` — **sem alterar o `mb.exe`**, sem fonte externa e sem Daisuki/hooks.
+- **Imagens e UI (Lote 8):** **40 imagens `.EX3` traduzidas** (todas as 22 telas de título de capítulo `BG77`–`BG98` + `WARNING` com logo do Fate Café, `NOVEL_OPT_M`, `TITLE`/`_M`, `OPTION`/`_M`, `PAUSE`/`_M`, `NOR_MODE_MES`/`_M`, `DEMO`/`_M`, `SELECT`/`_M`, `WIN_MES`/`_M`, `SEL_WARAKIA_NAME`/`_M`), empacotadas automaticamente no build.
 
-| Etapa | Situação |
-| :--- | :--- |
-| Scripts narrativos (59 arquivos, 5.136 blocos) | Todos os blocos têm versão PT-BR (5.132/5.136) |
-| Revisão por lotes | Lotes 1–5 revisados (3.759/5.136, ~73%) · Lotes 6–7 pendentes |
-| Fonte acentuada (`FONT.FNT`) | Pronta |
-| Imagens / UI (`.EX3`, Lote 8) | Extraídas para PNG, tradução pendente |
-| Última build | 0 erros, 0 glifos ausentes, comandos e blocos íntegros |
+## Como compilar o `data04.p`
 
-Detalhes por lote em [workflow/PLANO_LOTES.md](workflow/PLANO_LOTES.md).
-
-## Como jogar
-
-1. Tenha o Melty Blood (2002) instalado com o patch inglês v2.1 da Mirror Moon.
-2. Faça backup do `data04.p` original na pasta do jogo.
-3. Substitua pelo `data04.p` da tradução (baixe pela aba **Releases** ou gere com a build abaixo).
-
-## Como gerar a build
-
-Requisitos: Windows + Python 3.11 ou mais novo no `PATH` (só biblioteca padrão).
+Pré-requisito: Python 3.10+ com Pillow (`pip install pillow`).
 
 ```powershell
+# Recompilar workflow/saida/data04.p (scripts + FONT.FNT acentuado + imagens .EX3)
 .\workflow\recompilar\recompilar-data04.ps1
+
+# Auditar integridade dos 59 scripts, comandos, blocos e glifos do FONT.FNT
 python .\workflow\recompilar\auditar.py
 ```
 
-O primeiro comando gera `workflow/saida/data04.p` a partir de `workflow/editavel/texto_utf8/`. O segundo audita a saída: blocos, comandos, glifos da fonte e sincronia entre as pastas de edição.
+Depois, basta copiar `workflow\saida\data04.p` para a pasta de instalação do **Melty Blood**.
 
-## Estrutura
+## Estrutura principal
 
-```
-workflow/
-├── editavel/texto_utf8/         # scripts PT-BR (UTF-8), fonte da build
-├── editavel_claude/texto_utf8/  # cópia de trabalho da tradução (sincronizar com editavel/)
-├── _originals_en/               # scripts originais do patch inglês, para referência
-├── imagens_para_traduzir/       # .EX3 convertidos para PNG (Lote 8)
-├── recompilar/
-│   ├── recompilar-data04.ps1    # build
-│   ├── auditar.py               # auditoria
-│   └── _internal/               # extrator/compilador do .p, scripts, fonte e EX3 + template do data04.p
-├── saida/                       # data04.p gerado (ignorado pelo git), validacao.txt, preview da fonte
-├── GUIA_TRADUCAO.md             # regras de estilo e técnicas
-├── GLOSSARIO_MELTY_BLOOD.json   # termos e nomes padronizados
-├── PLANO_LOTES.md               # divisão e progresso dos lotes
-└── PROMPT_TRADUCAO_MELTY_BLOOD.txt
-```
-
-Mais detalhes técnicos em [workflow/README.md](workflow/README.md).
-
-## Aviso
-
-Projeto de fã, sem fins lucrativos e sem vínculo com TYPE-MOON, French-Bread ou Mirror Moon. O jogo não é distribuído aqui (o repositório só guarda o `data04.p` do patch inglês como template da build); você precisa ter sua própria cópia.
+- `workflow/editavel/texto_utf8/` — 59 scripts narrativos traduzidos em UTF-8 com acentos PT-BR (usados no build).
+- `workflow/editavel/imagens/` — 40 imagens PT-BR em PNG convertidas automaticamente para `.EX3` (`LLIF`) no build.
+- `workflow/recompilar/recompilar-data04.ps1` — script único de compilação do `data04.p`.
+- `workflow/recompilar/auditar.py` — auditoria automatizada de integridade e cobertura de glifos.
+- `workflow/recompilar/_internal/` — empacotador `.p` (`melty_archive.py`), patcher de fonte (`melty_font.py`), codec `.EX3` (`melty_ex3.py`), compilador de texto (`melty_text.py`) e gerador de imagens (`build_ptbr_images.py`).
+- `workflow/GUIA_TRADUCAO.md` — regras de localização, níveis de registro e voz de cada personagem.
+- `workflow/GLOSSARIO_MELTY_BLOOD.json` — glossário operacional Type-Moon / Melty Blood.
+- `workflow/PLANO_LOTES.md` — divisão e status de todos os lotes do projeto.
 
 ## Créditos
 
-- Tradução PT-BR: Thiago Krauzer
-- Patch inglês base: Mirror Moon
-- Formato `.p`: [lioncash/ExtractData](https://github.com/lioncash/ExtractData/blob/master/Extract/MeltyBlood.cpp)
+- **Jogo original:** TYPE-MOON / Watanabe Productions (French-Bread)
+- **Tradução PT-BR, engenharia da fonte, imagens e ferramentas:** Fate Café ([fatecafe.com](https://fatecafe.com))

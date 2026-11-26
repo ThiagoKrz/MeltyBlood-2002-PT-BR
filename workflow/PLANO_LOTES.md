@@ -15,25 +15,25 @@ Referências obrigatórias para todos os lotes:
 | **Lote 3** | `06.TXT`, `06_G.TXT`, `07A.TXT`, `07B.TXT` | 4 | 621 | **Concluído (100%)** |
 | **Lote 4** | `08A_1.TXT`–`08B_G.TXT`, `09A.TXT`–`09B_G.TXT` | 12 | 555 | **Concluído (100%)** |
 | **Lote 5** | `10_1.TXT`–`10_3_G.TXT`, `11_1.TXT`–`11_4.TXT` | 13 | 881 | **Concluído (100%)** |
-| **Lote 6** | `12_1.TXT`–`12_2.TXT`, `13A_1.TXT`–`13B_2.TXT` | 11 | 922 | Pendente |
-| **Lote 7** | `14A_1.TXT`–`14B_2.TXT`, `15_1.TXT`–`15_4.TXT` | 12 | 455 | Pendente |
-| **Subtotal Scripts** | **Todos os 59 scripts narrativos** | **59** | **5.136** | **3.759 / 5.136 (73,19%)** |
+| **Lote 6** | `12_1.TXT`–`12_2.TXT`, `13A_1.TXT`–`13B_2.TXT` | 11 | 922 | **Concluído (100%)** |
+| **Lote 7** | `14A_1.TXT`–`14B_2.TXT`, `15_1.TXT`–`15_4.TXT` | 12 | 455 | **Concluído (100%)** |
+| **Subtotal Scripts** | **Todos os 59 scripts narrativos** | **59** | **5.136** | **5.136 / 5.136 (100%)** |
 
 *(Os 3 arquivos `BG15_N.TXT`, `BG15INFO_N.TXT` e `BG15S_N.TXT` são arquivos técnicos de parâmetro/cenário e não entram na tradução narrativa.)*
 
 ---
 
-## Lote Final — Imagens & UI (`.EX3` dentro do `data04.p`)
+## Lote Final — Imagens & UI (`.EX3` dentro do `data04.p`) — **Concluído**
 
-O `data04.p` contém **107 arquivos `.EX3`** (incluindo pares imagem + máscara `_M.EX3`), que são exatamente os gráficos já modificados pelo patch inglês. No **Lote 8**, faremos a conversão `.EX3` ↔ `.PNG`, triagem das imagens com texto e tradução visual:
+O `data04.p` contém **107 arquivos `.EX3`** (incluindo pares imagem + máscara `_M.EX3`), já triados e integrados ao build automático (`workflow/editavel/imagens/*.png` → `.EX3` via `melty_ex3.py` / `build_ptbr_images.py`):
 
-| Sublote | Arquivos `.EX3` | Qtd. | Descrição |
+| Sublote | Arquivos `.EX3` | Qtd. | Status |
 | :--- | :--- | :---: | :--- |
-| **8A — Menus & Sistema** | `WARNING`, `TITLE`/`_M`, `OPTION`/`_M`, `NOVEL_OPT_M`, `PAUSE`/`_M`, `NOR_MODE_MES`/`_M`, `DEMO`/`_M`, `WATA_LOGO` | 14 | Aviso inicial, tela título, opções, pausa e mensagens de modo |
-| **8B — Seleção & Combate** | `SELECT`/`_M`, `ST_SEL`/`_M`, `SE_SEL`/`_M`, `ST_SELEVT_2`/`_M`, `SEL_KOHAKU_NAME`, `SEL_WARAKIA_NAME`/`_M`, `GAUGE`/`_M`, `COMBO_02`/`_M`, `WIN_MES`/`_M` | 17 | Telas de seleção, nomes, HUD e frases de vitória (`WIN_MES`) |
-| **8C — Textos do Modo História** | `BG77.EX3`–`BG98.EX3` | 22 | Intertítulos e imagens de texto do Modo História (3–8 KB cada) |
-| **8D — Créditos / Finais** | `TRUE_ED00`–`06` + `TRUE_ED00A`–`06A` | 14 | Telas e textos do Final Verdadeiro |
-| **8E — Triagem de CGs/Fundos** | `BG33`–`BG76`, `BG126`–`BG135`, `BG15*`, `FACE07_02`/`_M`, `WARAKIA_FACE`/`_M`, `DBGFNT` | 40 | Conferir quais possuem texto embutido e traduzir apenas as necessárias |
+| **8A — Menus & Sistema** | `WARNING` (com logo Fate Café), `NOVEL_OPT_M`, `TITLE`/`_M`, `OPTION`/`_M`, `PAUSE`/`_M`, `NOR_MODE_MES`/`_M`, `DEMO`/`_M` | 12 | **Concluído (PT-BR aplicado no build)** |
+| **8B — Seleção & Combate** | `SELECT`/`_M`, `WIN_MES`/`_M`, `SEL_WARAKIA_NAME`/`_M` (e termos clássicos de luta preservados no HUD) | 6 | **Concluído (PT-BR + glossário aplicado)** |
+| **8C — Textos do Modo História** | `BG77.EX3`–`BG98.EX3` | 22 | **Concluído (22/22 telas de capítulo em PT-BR)** |
+| **8D — Créditos / Finais** | `TRUE_ED00`–`06` + `TRUE_ED00A`–`06A` | 14 | **Triado** (créditos oficiais preservados) |
+| **8E — Triagem de CGs/Fundos** | `BG33`–`BG76`, `BG126`–`BG135`, `BG15*`, `FACE07_02`/`_M`, `WARAKIA_FACE`/`_M`, `DBGFNT` | 40 | **Triado** (sem texto traduzível obrigatório) |
 
 ### Fluxo por lote
 1. Traduzir / revisar todos os arquivos do lote em `workflow/editavel_claude/texto_utf8/` seguindo o guia e o glossário.

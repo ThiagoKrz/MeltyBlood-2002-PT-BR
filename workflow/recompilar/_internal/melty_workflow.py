@@ -2,13 +2,34 @@ from __future__ import annotations
 
 import argparse
 import hashlib
+import io
 import shutil
 import tempfile
 from pathlib import Path
 
 from melty_archive import extract_archive, repack_archive
+from melty_ex3 import encode_bmp_to_ex3
 from melty_font import patch_font_file
 from melty_text import BASIC_SAFE_PROFILE, compile_texts, export_texts
+
+
+def patch_images(stage_root: Path, images_root: Path) -> int:
+    if not images_root.is_dir():
+        return 0
+    from PIL import Image
+
+    patched = 0
+    for png_path in sorted(images_root.glob("*.png")):
+        ex3_path = stage_root / f"{png_path.stem}.EX3"
+        if not ex3_path.is_file():
+            continue
+        raw_orig = ex3_path.read_bytes()
+        orig_name = raw_orig[4:0x40].split(b"\x00", 1)[0].decode("cp932", errors="replace")
+        buf = io.BytesIO()
+        Image.open(png_path).convert("RGB").save(buf, format="BMP")
+        ex3_path.write_bytes(encode_bmp_to_ex3(buf.getvalue(), orig_name))
+        patched += 1
+    return patched
 
 
 def ensure_clean_dir(path: Path) -> None:
@@ -71,6 +92,7 @@ def build_data04(root: Path, unsafe: bool = False) -> tuple[Path, list[str]]:
         font_path = stage_root / "FONT.FNT"
         if font_path.is_file():
             patch_font_file(font_path)
+        patch_images(stage_root, root / "editavel" / "imagens")
         _, overflows = compile_texts(
             stage_root,
             text_root,
